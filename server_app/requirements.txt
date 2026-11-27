@@ -1,0 +1,6 @@
+# Web server runtime (Python 3.11+). Keep notebook tools in requirements-notebook.txt.
+Django==5.2.19
+asgiref==3.13.0
+sqlparse==0.6.1
+# Provide America/Edmonton time zone data even when the OS does not include it.
+tzdata==2026.6

@@ -1,0 +1,2565 @@
+
+Chapter 1
+
+1. Find the quantity of heat required to raise the temperature of 2700 litres of fresh water from 10°C to 70°C, if the specific heat of fresh water is 4.2 kJ/kg°C. Assume that 1 litre of fresh water has a mass of 1 kg.
+a. 334 640 kJ
+*b. 680 400 kJ
+c. 580 400 kJ
+d. 380 640 kJ
+
+2. Find the quantity of heat required to raise the temperature of 500 kg of mild steel from 20°C to 100°C, if the specific heat of steel is 0.494 kJ/kg°C.
+a. 19.760 kJ
+b. 1976.0 kJ
+*c. 19 760 kJ
+d. 197 600 kJ
+
+3. For a one tonne mixture of Copper 25 % and Nickel 75 %; find the heat capacity of the mixture.
+a. 0.455 kJ/kg°C
+b. 0.399 kJ/kg°C
+c. 0.909 kJ/kg°C
+*d. 0.436 kJ/kg°C
+
+4. For a 1500 kg mixture of Zinc 35% and Tin 65%; find the heat capacity of the mixture.
+a. 0.385 kJ/kg°C
+*b. 0.285 kJ/kg°C
+c. 0.215 kJ/kg°C
+d. 0.415 kJ/kg°C
+
+5. Calculate the change in length of a nickel bar 12 m long when its temperature is increased from 40°C to 190°C.
+a. 2.67 x 10 -2 m
+*b. 2.34 x 10 -2m
+c. 2.34 m
+d. 2.67 m
+
+6. A steel pipe is 350 m long at 10°C. It transports steam at 180°C. Calculate the length of the pipe in its fully expanded condition.
+a. 351.714 m
+*b. 350.714 m
+c. 349.714 m
+d. 350.174 m
+
+7. A nickel shaft is 15 m long and its temperature is at 20°C.  When raised to operating temperature, the shaft lengthens by 52.4 mm. Calculate the operating temperature.
+a. 258.22 C
+b. 268.12 C
+*c. 288.72 C
+d. 308.72 C
+
+8. A steam pipe, with a length of 3.85 m is installed at 18 °C.  Find the increase in length when the temperature is raised to 260°C.
+a. 12.18 mm
+*b. 11.18 mm
+c. 10.18 mm
+d. 22.18 mm
+
+9. A copper plate has an area of 5.00 m2 at 185°C. Calculate its area at 15°C.
+*a. 4.971 m2
+b. 5.028 m2
+c. 4.891 m2
+d. 5.891 m2
+
+10. An aluminum plate has an area of 6.00 m2 at 25°C. Calculate its area at 250°C.
+a. 6.264 m2
+b. 6.164 m2
+*c. 6.064 m2
+d. 6.461 m2
+
+11. A piece of platinum has a 76 mm diameter hole in it. The platinum is heated from 25°C to 145°C. Calculate the diameter of the hole after heating.
+a. 75.177 mm
+*b. 76.078 mm
+c. 76.177 mm
+d. 77.178 mm
+
+12. A piece of gold has an 88 mm diameter hole in it. The gold is heated from 45°C to 109°C. Calculate the area of the hole after heating.
+a. 6193.15 mm2
+b. 6393.15 mm2
+c. 6293.15 mm2
+*d. 6093.15 mm2
+
+13. At 5°C, a brass cube measures 78 mm by 78 mm by 78 mm. Calculate its volume at 98°C.
+*a. 476 988.1 mm3
+b. 477 988.1 mm3
+c. 478 988.1 mm3
+d. 479 988.1 mm3
+
+14. A cast iron sphere is 150 mm in diameter at 10°C.  It is heated to 98°C.  Calculate the final volume.
+a. 1 781 175.6 mm3
+*b. 1 771 997.6 mm3
+c. 1 779 997.6 mm3
+d. 1 772 175.6 mm3
+
+15. An aluminum tank has a diameter of 3 m and is 15 m high at 95°C. Calculate its volume at 20°C
+a. 108.43 m3
+b. 197.43 m3
+c. 106.56 m3
+*d. 105.43 m3
+
+16. A steel tank has a radius of 7 m and is 20 m high at 10°C. Calculate its volume at 90°C.
+a. 4087.67 m3
+b. 3587.67 m3
+c. 2887.76 m3
+*d. 3087.67 m3
+
+17. Calculate the heat transfer per minute through a concrete wall which is 8 m long, 3 m high, and 203 mm thick. The outer surface temperature is 10°C and the inner surface temperature is 22°C.
+a. 85.65 kJ
+*b. 72.35 kJ
+c. 72.35 J
+d. 7235.4 J
+
+18. Calculate the heat transfer per hour through a solid brick wall which is 12 m long, 2.7 m high, and 175 mm thick. The outer surface temperature is 9°C and the inner surface temperature is 21°C.
+a. 7.498.9 MJ
+b. 4698.9 kJ
+*c. 4.798.9 MJ
+d. 4.111.6 MJ
+
+19. The temperature of the flame in a natural gas fired furnace is 1530°C. The metal temperature of the water wall is 250°C. The wall dimensions are 4.8 m by 12 m. Calculate the maximum theoretical quantity of heat energy radiated per minute to the wall area.
+*a. 2056 MJ
+b. 3406 MJ
+c. 3604 MJ
+d. 1056 MJ
+
+20. A steam line has an external pipe diameter of 273.05 mm and is surrounded by fibre glass insulation which has a thickness of 76.2 mm. The pipe is 50 m long and carries steam at a temperature of 250°C. Assuming the outer temperature of the insulation is 25°C, calculate the heat loss from the pipeline, per hour. Neglect any temperature change across the pipe wall (i.e. in this case the external pipe diameter is considered as equal to the inner diameter (d)).
+a. 24.987 MJ
+b. 32.789 MJ
+c. 20.981 MJ
+*d. 22.981 MJ
+
+21. Calculate the heat flow per hour through the fluid film from a 2500 m2 flat horizontal floor of a warehouse at 23.0°C, to an ambient air temperature of 17.5°C. Use 2 m/s conditions. h=12W/m2K.
+a. 495 MJ
+*b. 594 MJ
+c. 694 MJ
+d. 549 MJ
+
+22. Calculate the heat flow per minute through the fluid film from a 500 m2 flat horizontal floor of an office at 22.0°C, to an ambient air temperature of 14.5°C. Use 30 m/s conditions. h=75W/m2K
+*a. 16.875 MJ
+b. 15.875 MJ
+c. 14.875 MJ
+d. 18.875 MJ
+
+23. Calculate the heat flow per hour through the fluid film from a 15 000 m2 flat horizontal floor of a warehouse at 20.0°C, to an ambient air temperature of 12°C. Use 2 m/s conditions. h=12W/m2K.
+a. 5841 MJ
+b. 8514 MJ
+*c. 5184 MJ
+d. 4841 MJ
+
+
+Chapter 2
+
+1. "The specific heat of a gas remains constant at all temperatures and pressures." This is:
+a. Charles' law
+b. Regnault's law
+c. Dalton's law
+d. Boyle's law
+*e. Regnault’s law
+
+2. Γ (gamma) represents the:
+*a. Ratio of specific heats of a gas at constant pressure to that at constant volume
+b. index of expansion/compression for a gas in an isothermal process
+c. index of expansion/compression for a gas in a polytropic process
+d. change in internal energy of a gas undergoing expansion/compression
+e. the slope of the curve of a pressure/volume diagram for the process
+
+3. (P1V1 - P2V2)/n - 1  = mR(T1 – T2)/n - 1 is the formula for work done during expansion of a gas under what conditions?
+*a. polytropic
+b. constant pressure
+c. adiabatic
+d. isothermal
+e. isentropic
+
+4. 0.05 m³ of gas at 1200 kPa is expanded in a closed system to a volume of 0.45 m³ and the final pressure is 100 kPa. If expansion takes place according to PVⁿ = constant, find the value of n.
+a. 0.72
+b. 1.35
+*c. 1.13
+d. 1.41
+e. 0.85
+
+5. 0.05 m³ of gas at 4200 kPa is expanded to a volume of 0.55 m³ and 160 kPa. If the law of expansion is PVⁿ = constant calculate the value of n.
+a. 1.3725
+*b. 1.3627
+c. 1.4120
+d. 1.1701
+e. 2.3864
+
+6. 0.15 m³ of air at 800 kPa is expanded in a cylinder until the volume is 0.45 m³. Calculate the work done if expansion is adiabatic taking gamma= 1.35.
+*a. 109.4 kJ
+b. 94.4 kJ
+c. 284.4 kJ
+d. 266.7 kJ
+e. 181.5 kJ
+
+7. 0.25 kg of air is heated from 21 to 143°C at constant pressure in a cylinder with a gas tight moveable piston to allow the air to expand. If the specific heat at constant pressure is 1.005 kJ/kg K and the original volume was 0.2 m³ calculate the quantity of heat supplied to the air and the final volume.
+*a. 30.65 kJ, 0.283 m³
+b. 27 kJ, 0.283 m³
+c. 30.65 kJ, 2.8 m³
+d. 30.65 kJ, 0.314 m³
+e. 30.65 kJ, 1.36m³
+
+8. 1 m³ of air at 200 kPa and 10°C is compressed to a volume of 0.2 m³. If the law of compression follows PV^(exp 1.4) = constant, what is the final pressure?
+a. 1000 kPa
+*b. 1904 kPa
+c. 1654 kPa
+d. 8325 kPa
+e. 2755 kPa
+
+9. 1 m³^ of air at 200 kPa and 17°C is compressed to a volume of 0.2 m³. If the law of compression follows PV^(exp 1.4) = constant what is the final temperature?
+*a. 279°C
+b. -120°C
+c. 212°C
+d. 152°C
+e. 552°C
+
+10. 1.4 m³ of air at 100 kPa and 27°C are compressed to a volume of 0.4 m³. If the law of compression follows PV^(exp 1.4) = constant, what is the final pressure and temperature?
+a. 350 kPa, 27°C
+b. 700 kPa, 287°C
+c. 636.3 kPa, 287°C
+*d. 577.7 kPa, 222°C
+e. 1155 kPa, 717°C
+
+11. 2165 kJ were required to compress 1.5 m³ of gas to a volume of 0.3 m³. If the compression took place at constant pressure, what was that pressure, in kpa?
+a. 1202 kPa
+*b. 1804 kPa
+c. 2165 kPa
+d. 1900 kPa
+e. 1704 kPa
+
+12. 4 m³^ of air at 30 kPa gauge are compressed at constant temperature to a pressure of 550 kpa gauge. What is the air's final volume? Use 100 kPa for atmospheric pressure.
+a. 0.22 m³
+b. 0.10 m³
+*c. 0.80 m³
+d. 0.95 m³
+e. 20.0 m³
+
+13. 4.5 m³ of air at 120 kPa gauge are compressed at constant temperature. The final volume is 2 m³. What is the air's final pressure? Use 100 kPa for atmospheric pressure.
+*a. 395 kPa gauge
+b. 495 kPa gauge
+c. 270 kPa gauge
+d. 370 kPa gauge
+e. 295 kPa gauge
+
+14. 4.7 m³ of air at 140 kPa gauge are compressed at constant temperature to a pressure of 600 kPa gauge. What is the air's final volume? Use 100 kPa for atmospheric pressure.
+a. 1.88 m³
+*b. 1.61 m³
+c. 2.24 m³
+d. 0.94 m³
+e. 1.10 m³
+
+15. 8 m³ of air are at 800 kPa. The air is allowed to expand in a cylinder to 100 kPa. What is the work done if the expansion follows PV = constant?
+a. 12880 kJ
+b. 5600 kJ
+c. 44800 kJ
+*d. 13308 kJ
+e. 5780 kJ
+
+16. A motor weighing 400 kg is pulled along a horizontal floor a distance of 5 m. The coefficient of friction is 0.35. How much heat is generated?
+a. 7848 J
+b. 700 J
+c. 7241 J
+*d. 6867 J
+e. 7000 J
+
+17. Absolute pressure is obtained by adding atmospheric pressure to __________ pressure.
+a. ideal
+b. discharge
+*c. gauge
+d. Kelvin
+e. Rankine
+
+18. Air at a temperature of 7°C is in an air receiver at 420 kPa (a) . Neglecting any volume increase in the receiver, find the pressure if the temperature is increased to 37°C.
+a. 2749 kPa (a)
+b. 2220 kPa (a)
+c. 576 kPa (a)
+*d. 465 kPa (a)
+e. 456 kPa (a)
+
+19. An air receiver contains 15 kg of air at 1700 kPa gauge at 7°C.  Neglecting any receiver expansion calculate the gauge pressure and heat energy transferred when the temperature goes to 27°C. Air characteristic gas constant = 0.287 kJ/kg K, atmospheric pressure = 100 kPa, specific heat at constant volume = 0.718 kJ/kg K.
+a. 1821 kPa gauge, 75.4 kJ
+b. 1821 kPa gauge, 430.4 kJ
+c. 1828.6 kPa gauge, 430.4 kJ
+*d. 1828.6 kPa gauge, 215.4 kJ
+e. 1928.6 kPa gauge, 215.4 kJ
+
+20. An air receiver contains 25 kg of air at 12°C and 3900 kPa gauge. The air characteristic gas constant is 0.287 kJ/kg K and the specific heat at constant volume is 0.718 kJ/kg K. Atmospheric pressure is 100 kPa. Neglecting any receiver expansion calculate the gauge pressure and heat energy transferred when the temperature goes to 22°C.
+*a. 4040 kPa gauge, 179.5 kJ
+b. 4140 kPa gauge, 179.5 kJ
+c. 4140 kPa gauge, 143.6 kJ
+d. 4040 kPa gauge, 143.6 kJ
+e. 4037 kPa gauge, 179.5 kJ
+
+21. An air receiver is cylindrical with hemispherical ends. The diameter is 1.1 m and the overall length is 3.1 m. How much air (air at atmospheric pressure of 100 kPa) is to be taken from the atmosphere and pumped into the vessel at 700 kPa gauge. The air receiver initially contains air at atmospheric pressure and the compressed air is the same temperature as the atmospheric air.
+a. 25.5 m^3
+b. 20.78 m^3
+*c. 18.18 m^3
+d. 29.14 m^3
+e. 7.79 m^3
+
+22. An air receiver is cylindrical with hemispherical ends. The diameter is 1.2 m and the overall length is 4.2 m. How much air (air at atmospheric pressure of 100 kPa) is to be taken from the atmosphere and pumped into the vessel at 500 kPa gauge. The air receiver initially contains air at atmospheric pressure and the compressed air is the same temperature as the atmospheric air.
+a. 25.8 m^3
+*b. 21.5 m^3
+c. 28.25 m^3
+d. 33.9 m^3
+e. 8.59 m^3
+
+23. An expansion/compression process that occurs at constant pressure in the system is called:
+a. isothermal
+b. adiabatic
+c. polytropic
+d. isentropic
+*e. isobaric
+
+24. An expansion/compression process where no heat is transferred to or from the system is called:
+a. isothermal
+*b. adiabatic
+c. polytropic
+d. constant pressure
+e. isobaric
+
+25. An expansion/compression process where some heat is transferred to or from the system is called:
+a. isothermal
+b. adiabatic
+*c. polytropic
+d. constant pressure
+e. isobaric
+
+26. An expansion/compression process where the temperature remains constant is called:
+*a. isothermal
+b. adiabatic
+c. polytropic
+d. constant pressure
+e. isobaric
+
+27. Change in internal energy is equal to:
+a. ratio of specific heats times mass times change in temperature
+b. pressure times volume divided by heat transfer
+c. mass times characteristic gas constant times temperature change
+d. heat transferred at constant pressure minus heat transferred at constant pressure
+*e. heat transfer minus work done
+
+28. Compression where a partial amount of heat energy exchange occurs between the gas and an outside source is called:
+a. isentropic compression
+b. isothermal compression
+c. adiabatic compression
+*d. polytropic compression
+e. isobaric compression
+
+29. Cp is greater than Cv for any gas because:
+a. gamma equals  Cp/Cv
+b. the gas is not allowed to expand under conditions of Cp
+c. there is no heat transfer under conditions of Cv
+d. there is no heat transfer under conditions of Cp
+*e. work is done expanding the gas under conditions of Cp
+
+30. Dalton’s law states that:
+a. the internal energy of a gas depends only upon its temperature and is independent of pressure and volume
+b. the volume of a gas varies directly as its temperature if the pressure remains the same
+*c. if a mixture of gases occupies a space, the pressure that they exert together is equal to the sum of the pressures they would individually exert in the space.
+d. under equal conditions of temperature and pressure, equal volumes of all gases contain the same number of molecules
+e. the change of internal energy in a perfect gas is equal to the amount of heat transferred to the gas minus the amount of work done by the gas in expanding
+
+31. For any gas, the specific heat at constant pressure is greater than the specific heat at constant volume because:
+a. if it was smaller, the value of R, the characteristic gas constant, would be less than 1(one) and that is not possible
+b. as the gas expands under constant pressure conditions, the gas is better able to accept the transferred heat energy
+c. greater heat is lost from the system under constant pressure conditions
+d. under constant pressure conditions, the internal energy is dependent on absolute temperature
+*e. when a gas is heated at constant pressure, it must expand and some of the heat transferred goes into doing the work of expansion
+
+32. Gas at a pressure of 1000 kPa gauge and temperature of 137°C is expanded in a cylinder to a volume of 2.5 m³, pressure 150 kPa gauge and final temperature of 57°C. What was it's initial volume?
+a. 0.466 m³
+b. 1.366 m³
+*c. 0.706 m³
+d. 0.457 m³
+e. 0.901 m³
+
+33. Gas at a pressure of 1200 kPa, volume 0.75 m³ and temperature of 157°C is expanded in a cylinder to a volume of 2.5 m³ and a pressure of 300 kPa. What is the final temperature?
+*a. 85.33°C
+b. 130.83°C
+c. 358.33°C
+d. 146.25°C
+e. 419.25°C
+
+34. Heat supplied = Change of Internal Energy + Work Done. This is:
+a. Joule's law
+b. fundamental energy equation
+*c. first law of thermodynamics
+d. Dalton's law
+e. Dana's law
+
+35. If a gas is compressed in a cylinder and all the heat of compression is removed, the process is called:
+a. isentropic compression
+b. adiabatic compression
+c. isobaric compression
+d. perfect compression
+*e. isothermal compression
+
+36. If two gases occupy a space, the pressure they exert together is:
+a. equal to that of the highest pressure gas in the space
+b. equal to twice the pressure they would exert individually in the space alone
+c. dependent on the ratio of their specific heats
+*d. equal to the sum of the pressures they would individually exert in the space
+e. equal to the total mass times the ratio of their specific heats times the thermodynamic temperature in the space
+
+37. In a pressure volume diagram the curve showing relationship between volume and pressure is steepest in both compression and expansion in:
+a. isentropic compression
+b. adiabatic compression
+c. adiabatic compression
+d. polytropic compression
+*e. isothermal compression
+
+38. In computing using the perfect gas the following properties must be converted to absolute values:
+a. mass and temperature
+*b. pressure and temperature
+c. volume and pressure
+d. pressure, volume, and temperature
+e. mass, volume, and tempereture
+
+39. In the formula for the work done by isothermal expansion W = P*V*lnr, “r” represents: 
+
+
+  P1 / P2 
+  V1 / V2 
+  P2 / P1 
+  P2 – P1 
+  V2 – V1
+a. 1 and 3
+b. 4 and 5
+*c. 1 and 2
+d. 3 only
+e. 5 only
+
+40. Internal energy of a perfect gas is directly related to:
+*a. temperature
+b. pressure
+c. pressure and volume
+d. pressure and temperature
+e. volume
+
+41. Isothermal compression follows:
+*a. Boyle's law
+b. Charles’ law
+c. Joule's law
+d. Dalton's law
+e. Avogrado’s law
+
+42. Joule’s law states that:
+a. if the temperature is held constant, the volume of a gas will vary inversely as its pressure
+b. if the pressure is held constant, the volume of a gas will vary directly with the temperature
+c. the pressure exerted on a space by a mixture of gases is equal to the sum of the individual pressures that each gas would exert if alone in the space
+*d. the internal energy of a gas depends upon its temperature and is independent of pressure and volume
+e. for any gas, the specific heat at constant pressure minus the specific heat at constant volume equals the characteristic constant for the gas
+
+43. Oxygen at 17°C and 300 kPa gauge has a volume of 0.15 m³. Calculate the mass. Atmospheric pressure is 100 kPa and the characteristic gas constant for oxygen is 0.2598 kJ/kg K.
+a. 10.19 kg
+b. 1.21 kg
+c. 0.60 kg
+*d. 0.796 kg
+e. 13.59 kg
+
+44. P1/T1 = P2/T2 represents:
+a. first law of thermodynamics
+b. Boyle's law
+*c. Charles' law
+d. second law of thermodynamics
+e. Joule’s law
+
+45. P1V1 = P2V2 represents:
+a. Joule’s law
+b. Charles' law
+c. first law of thermodynamics
+d. second law of thermodynamics
+*e. Boyle's law
+
+46. P1V1/T1 = P2V2/T2 represents:
+a. Boyle's law
+b. Charles' law
+c. second law of thermodynamics
+*d. Gay Lussac's Law
+e. Joule’s law
+
+47. Polytropic compression's relationship between pressure and volume follows:
+*a. P1V1^n = P2V2^n (where n lies between 1 and r)
+b. P1V1 = P2V2
+c. P1V1^Γ = P2V2^Γ  (where gamma is specific heat ratio at constant pressure to specific heat  at constant volume)
+d. P1V1/T1 = P2V2/T2
+e. P1V1 = log e P2V2
+
+48. The area under the line in a pressure/volume graph indicates
+a. internal energy change
+b. heat transfer
+c. volume change
+d. entropy transfer
+*e. work transfer
+
+49. The characteristic gas constant, R, for any perfect gas can be calculated by:
+a. multiplying the characteristic constant of the gas by its molecular weight
+b. dividing the molecular weight of the gas by the universal gas constant
+*c. dividing the universal gas constant by molecular weight of the gas
+d. multiplying the characteristic constant for air by the molecular weight of the gas
+e. multiplying the universal gas constant by the ratio of the gas’s specific heats
+
+50. The characteristic gas constant, R, for any perfect gas can be calculated by:
+a. multiplying the characteristic constant of the gas by its molecular weight
+b. dividing the molecular weight of the gas by the universal gas constant
+*c. dividing the universal gas constant by molecular weight of the gas
+d. multiplying the characteristic constant for air by the molecular weight of the gas
+e. multiplying the universal gas constant by the ratio of the gas’s specific heats
+
+51. The characteristic gas equation may also be called:
+a. Gay-Lussac’s law
+*b. general gas law
+c. Dalton’s law
+d. Bernoulli’s Principle
+e. Joule’s law
+
+52. The compression ratio in an engine is 7.6 to 1 the gas temperature at the beginning is 17°C and assuming compression follows PVⁿ= constant and n = 1.33 what is the temperature at the end of compression?
+*a. 293.3°C
+b. 270.4°C
+c. 299.0°C
+d. 391.6°C
+e. 148.0°C
+
+53. The first law of thermodynamics may be expressed as:
+a. P1V1 = P2V2
+*b. ΔQ = ΔU + Work
+c. P1V1 = P2V2
+d. W = P (V2-V1)
+e. PV = mRT
+
+54. The first law of thermodynamics states that: "__________ and __________ are two mutually convertible forms of energy."
+a. pressure and temperature
+b. temperature and heat
+c. pressure and heat
+d. pressure and work
+*e. heat and work
+
+55. The general gas law may also be written as:
+a. P1V1 = P2V2
+b. W = P (V2-V1)
+*c. PV = mRT
+d. Delta Q = Delta U + Work
+e. R = Cp-Cv
+
+56. The internal energy of a gas is energy contained:
+a. in the space between molecules
+b. as stored up power that is derived from chemical bonds
+c. as stored up power that is dependent on pressure
+d. as stored up power that is dependent on volume
+*e. as stored up work by virtue of the movement of its molecules
+
+57. The pressure exerted by each gas in a gas mixture is termed __________ pressure.
+a. absolute
+b. kinetic
+*c. partial
+d. total
+e. limited
+
+58. The relationship between heat and energy is called the:
+a. power equivalent of heat
+b. Dalton’s law
+c. the third law of thermodynamics
+d. the isentropic principle
+*e. mechanical equivalent of heat
+
+59. The relationship between pressure and volume in an adiabatic compression is:
+a. P1V1 = P2V2
+b. P1V1^n = P2V2^n (where n lies between 1 and r)
+*c. P1V1^Γ = P2V2^gamma (where ^Γ is specific heat ratio at constant pressure to specific heat  at constant volume)
+d. P1V1/T1 = P2V2/T2
+e. P1V1 = log e P2V2
+
+60. The specific heat of a gas at constant pressure is:
+*a. less than the specific heat of the gas at constant volume
+b. directly related to the volume change of the gas
+c. greater than the specific heat of the gas at constant volume
+d. the same as the specific heat of the gas at constant volume
+e. directly related to the volume change of the gas
+
+61. The specific heats of gases are given for conditions at constant pressure and constant volume because:
+a. perfect gases only exist under conditions of constant pressure or volume.
+b. perfect gases cannot be expanded under conditions of constant temperature
+*c. characteristics of perfect gases vary at different temperatures and pressures
+d. characteristics of perfect gases vary at different volumes and pressures
+e. the specific heat at constant pressure varies widely
+
+62. The steady flow energy equation assumes that:
+a. no work is done
+b. no heat energy is lost to atmosphere
+*c. energy in equals energy out
+d. no heat energy is added to the system
+e. gas velocity is zero
+
+63. The work done in expansion/compression of a gas can be determined by:
+a. multiplying the specific heat at constant pressure times the volume change
+b. subtracting the heat content at condition 1 from the heat content at condition 2
+c. multiplying the mass of gas times 9.81 times the specific heat at constant temperature times the temperature change
+*d. the area under a pressure/volume graph showing condition 1 and condition 2 for the gas
+e. multiplying the mass of gas times the specific heat at constant pressure times the temperature change
+
+64. The __________ heat of a gas is the quantity of heat energy required to be transferred to unit mass of the gas to raise its temperature by one degree.
+a. absolute
+*b. specific
+c. latent
+d. constant volume
+e. sensible
+
+65. Transfer of work from the gas to the operating mechanism of a cylinder is one means by which internal energy of a gas is reduced. Another is:
+a. adding heat energy
+*b. removing heat energy
+c. increasing the temperature
+d. compressing the gas
+e. removing some of the mass
+
+66. When gas is compressed and no heat energy transfer takes place between the gas and an external source this is known as:
+a. isentropic compression
+b. isothermal compression
+*c. adiabatic compression
+d. polytropic compression
+e. isobaric compression
+
+67. When gas is compressed at constant temperature the process is referred to as:
+a. adiabatic compression
+*b. isothermal compression
+c. polytropic compression
+d. isentropic compression
+e. latentropic compression
+
+68. Work done = p(V2-V1) is the formula for work done during expansion of a gas under what conditions?
+a. isothermal
+*b. constant pressure
+c. polytropic
+d. adiabatic
+e. isentropic
+
+69. Work done = pVlnr = mRTlnr is the formula for work done during expansion of a gas under what conditions? Note: ln = logarithms to the base e and r = final volume divided by initial volume.
+a. polytropic
+*b. isothermal
+c. adiabatic
+d. constant pressure
+e. isobaric
+
+70. "Pressure exerted by two gases is equal to the sum of the partial pressures of the constituents. The partial pressure of each constituent is that pressure which the gas would exert if it alone occupied that volume occupied by the mixture at the same temperature." This is:
+*a. Dalton's law
+b. Regnault's law
+c. Charles' law
+d. Boyle's law
+e. Joule’s law
+
+71. “Under equal conditions of temperature and volume, equal volumes of all gasses contain the same number of molecules.” This is _________.
+a. the universal gas law
+b. the third law of thermodynamics
+c. Gay-Lussac’s law
+d. the general gas law
+*e. Avogadro’s law
+
+72. The pressure measured above a perfect vacuum is called:
+a. barometric pressure
+b. vacuum pressure
+c. vacuum gauge pressure
+*d. absolute pressure
+e. relative pressure
+
+
+Chapter 3
+
+1. ΔU = ΔH - pV is the formula for __________.
+a. heat transfer
+b. isentropic compression
+c. Boyle’s Law
+*d. internal energy
+e. perfect gases
+
+2. 0.25 m³ of superheated steam with a pressure and temperature of 2500 kPa and 400°C is expanded to 10 kPa and a dryness fraction of 0.9. What is the final steam volume?
+a. 0.26 m³
+b. 263 m³
+c. 26.3 m³
+d. 32.4 m³
+*e. 3.3 m³
+
+3. A mixture of dry saturated steam and saturated water is referred to as __________ steam.
+a. supercritical
+*b. wet
+c. sub cooled
+d. super cooled
+e. mixed
+
+4. A throttling calorimeter operates on the principle that throttling takes place at:
+*a. constant enthalpy
+b. constant temperature
+c. constant entropy
+d. constant pressure
+e. constant volume
+
+5. After throttling in a throttling calorimeter the steam is:
+a. always condensed and weighed
+b. returned to the main steam line
+c. reheated
+*d. discharged to atmosphere
+e. separated
+
+6. All __________ values in the steam tables are given in joules/gram = kJ/kg.
+a. expansion
+b. work
+c. specific volume
+d. specific density
+*e. heat
+
+7. An energy function of a constant pressure process is:
+a. heat energy
+b. entropy
+c. internal energy
+*d. enthalpy
+e. specific volume
+
+8. Dryness fraction can only be determined by a throttling calorimeter when:
+a. dryness fraction is above 94 %
+b. dryness fraction is above 95 %
+*c. the throttled steam in the calorimeter is superheated
+d. the temperature of the throttled steam corresponds to the saturation temperature
+e. the throttled steam id wet
+
+9. f the specific enthalpy of wet saturated steam at a pressure of 1200 kPa is 2626 kJ/kg what is its dryness fraction?I
+a. 0.90
+b. 0.95
+c. 0.96
+*d. 0.92
+e. 0.93
+
+10. Given the following boiler data, estimate its operating pressure: 
+  - fuel calorific value = 43 500 kJ/kg 
+  - fuel consumption = 81 kg/hr 
+  - boiler efficiency = 68 % 
+  - feedwater rate = 16.4 kg/min 
+  - steam - dry saturated 
+  - feedwater temperatutre = 80°C
+a. 500 kPa
+b. 1000 kPa
+c. 700 kPa
+*d. 800 kPa
+e. 1200 kPa
+
+11. Given the following data on a boiler calculate the hourly fuel consumption.  Operating pressure 1750 kPa, feedwater temperature is 95°C, steam is 98 % dry, boiler efficiency = 82 %, 8500 kg steam/hour, and fuel calorific value = 41600 kJ/kg.
+a. 580.2 kg/hr
+*b. 588.1 kg/hr
+c. 627.6 kg/hr
+d. 611.2 kg/hr
+e. 511.6 kg/hr
+
+12. Hfg = (ug - uf)+ p(vg - vf) shows heat energy __________ during the evaporation of water into steam in a boiler after it reaches the boiling point.
+a. removed
+b. of enthalpy
+c. before expansion
+*d. transferred
+e. of expansion
+
+13. Hfg = hg – hf equals:
+a. specific enthalpy
+*b. specific enthalpy of evaporation
+c. specific enthalpy of either liquid or vapor
+d. specific enthalpy of saturated vapor
+e. specific internal energy of evaporation
+
+14. If the specific enthalpy of wet saturated steam at 1500 kPa is 2597.46 kJ/kg what is its dryness fraction?
+*a. 0.90
+b. 0.92
+c. 0.97
+d. 0.96
+e. 0.95
+
+15. If the specific enthalpy of wet saturated steam at 1500 kPa is 2597.46 kJ/kg what is its dryness fraction?
+*a. 0.90
+b. 0.92
+c. 0.97
+d. 0.96
+e. 0.95
+
+16. In the steam tables the change in enthalpy during evaporation is given the symbols:
+a. Hev
+b. H
+c. hg
+d. vg
+*e. hfg
+
+17. In the steam tables, the properties of water may be found in:
+a. the saturated steam temperature table
+b. the saturated steam pressure table
+c. the superheated steam table
+d. either saturated table, but the pressure table is the handiest
+*e. either saturated table, but the temperature table is the handiest
+
+18. Isentropic processes:
+a. take place in turbines only
+b. take place with an increase in entropy
+c. take place at constant enthalpy
+d. are non-reversible.
+*e. take place at constant entropy
+
+19. On the enthalpy/entropy diagram, an constant pressure process can be determined by following:
+a. entropy lines running vertically
+*b. pressure lines running from lower left to upper right
+c. enthalpy lines running horizontally
+d. steam temperature lines running horizontally
+e. quality lines running from left to right
+
+20. On the enthalpy/entropy diagram, an isentropic process can be determined by following:
+*a. entropy lines running vertically
+b. pressure lines running from lower left to upper right
+c. enthalpy lines running horizontally
+d. steam temperature lines running horizontally
+e. quality lines running from left to right
+
+21. On the enthalpy/entropy diagram, an isothermal process can be determined by following:
+a. entropy lines running vertically
+b. pressure lines running from lower left to upper right
+*c. enthalpy lines running horizontally
+d. steam temperature lines running horizontally
+e. quality lines running from left to right
+
+22. On the enthalpy/entropy diagram, the saturation line separates what two main sections?
+a. Enthalpy and entropy
+b. Wet and dry steam zones
+*c. Wet and superheated steam zones
+d. Steam temperature and steam pressure
+e. Steam quality and enthalpy
+
+23. One of the following statements about throttling is not true.
+a. throttling reduces steam temperature
+b. throttling occurs when a vapour is passed through a small opening
+*c. throttling causes an increase in steam enthalpy
+d. throttling is not reversible
+e. throttling always causes an increase in steam quality
+
+24. p(vg - vf) is equal to the ____________________ when the water evaporates into steam in a boiler.
+a. increase in entropy
+b. change in specific volume
+*c. work done
+d. increase in enthalpy
+e. increase in volume
+
+25. Steam at 3000 kPa and 300ºC is used in a process at constant pressure. If 560 kJ/kg of heat is removed from the steam, what is the steam quality at the end of the process?
+a. 83.87 %
+b. 78.29 %
+c. 83.57 %
+d. 72.5 %
+*e. 74.35 %
+
+26. Steam at 400ºC is used in a process. If 546.14 kJ/kg of heat is removed from the steam and it leaves the process at 2000 kPa and 0.96 dry, what was the original pressure of the steam?
+a. 2000 kPa and 310.5ºC
+b. 2000 kPa and 97.25% dry
+c. 2000 kPa and 97.25% wet
+*d. 2000 kPa and 222.5ºC
+e. 5000 kPa and 310.5ºC
+
+27. Steam at 6000 kPa and 400ºC is used in a process. If 350 kJ/kg of heat is removed from the steam and it leaves the process at 2000 kPa, what is the final condition of the steam at the end of the process?
+a. 2000 kPa and 310.5ºC
+b. 200 kPa and 97.25% dry
+c. 2000 kPa and 97.25% wet
+*d. 2000 kPa and 222.5ºC
+e. 5000 kPa and 310.5ºC
+
+28. Steam at 800 kPa and 96 % dry requires how much heat per kg to completely dry it?
+*a. 82 kJ/kg
+b. 212 kJ/kg
+c. 99 kJ/kg
+d. 74 kJ/kg
+e. 68 kJ/kg
+
+29. Steam that is 98 % dry and 1600 kPa is reduced in pressure through a pressure control valve to 800 kPa. What is the new dryness fraction?
+a. 0.987
+b. 0.997
+*c. 0.993
+d. 0.983
+e. 0.998
+
+30. The effect of throttling is to reduce:
+a. quality, pressure and increase temperature
+*b. pressure, temperature, and increase quality
+c. temperature, quality and increase pressure
+d. pressure, temperature and quality
+e. pressure and increase temperature and quality
+
+31. The enthalpy/entropy diagram is also known as the:
+a. Rankine Cycle Chart
+b. Carnot Chart
+*c. Mollier Chart
+d. Gibson Chart
+e. P-S Chart
+
+32. The heat energy transferred to feedwater in a boiler is equal to:
+a. increase in entropy plus the external work done
+*b. increase in internal energy plus external work done
+c. change in enthalpy plus the change in volume
+d. the enthalpy minus the external work done
+e. the internal energy of the steam minus that of the feedwater
+
+33. The process of passing steam through a restricting orifice which causes a "wire-drawing" effect and reduces pressure is called:
+*a. throttling
+b. sciving
+c. induction
+d. ductility
+e. decompression
+
+34. The thermodynamic properties of liquids depend almost entirely on:
+a. pressure
+b. entropy
+c. enthalpy
+*d. temperature
+e. heat
+
+35. The ratio of the heat energy transferred to the feedwater in converting it into steam to the heat energy supplied to the boiler by the combustion of the fuel is the __________ of the boiler.
+*a. efficiency
+b. capacity
+c. eqivalent evaporation
+d. loss factor
+e. factor of evaporation
+
+36. The throttling calorimeter is an instrument used to measure:
+a. degrees of superheat
+*b. dryness fraction
+c. enthalpy
+d. flow
+e. calorific value
+
+37. The units for the specific volumes given in the steam tables are __________ .
+*a. cm³/g or 10(exp -3) m³/kg
+b. cm³/g or cm³/kg
+c. cm³/kg or m³/kg
+d. g/cm³ or kg/m³
+e. kg/cm³ or kg/m³
+
+38. Theoretically, enthalpy after throttling is _______ enthalpy before throttling.
+a. greater than
+*b. equal to
+c. less than
+d. at higher pressure than
+e. cooler than
+
+39. To find properties, at an intermediate pressure or temperature, to those given in the tables, an estimate can be made by taking values from the nearest listed pressure or temperature above and below that required and assume a linear variation between the two, this is called __________.
+a. estimation
+b. extrapolation
+*c. interpolation
+d. manipulation
+e. defenestration
+
+40. Using the enthalpy/entropy diagram, for steam that is throttled from 2000 kPa and 250ºC to 500 kPa, the change in entropy is:
+*a. 0.62 J/g
+b. 0 J/g
+c. -0.25 J/g
+d. –0.62 J/g
+e. 0.78 J/g
+
+41. Using the enthalpy/entropy diagram, it can be seen that, for wet steam, an increase in entropy at constant enthalpy will cause:
+a. an increase in steam quality and increase in pressure
+*b. an increase in steam quality and decrease in pressure
+c. a decrease in steam quality and increase in pressure
+d. a decrease in steam temperature and decrease in pressure
+e. an decrease in steam quality and increase in temperature
+
+42. Wet steam at 1400 kPa passes through a throttling calorimeter. What is the dryness fraction of the steam if the final pressure and temperature are 120 kPa and 119°C? Take the specific heat of the low pressure superheated steam as 2.0 kJ/kg K.
+a. 0.949
+b. 0.978
+c. 0.975
+d. 0.952
+*e. 0.960
+
+43. Wet steam at 1600 kPa passes through a throttling calorimeter. What is the dryness fraction of the steam if the final pressure and temperature are 200 kPa and 150°C?
+a. 0.97
+b. 0.945
+*c. 0.987
+d. 0.949
+e. 0.978
+
+44. What is the enthalpy of 1 kg of steam at 1800 kPa, 0.95 dry?
+a. 2604.7 kJ
+b. 2789.3 kJ
+c. 2795.6 kJ
+*d. 2701.4 kJ
+e. 2797.0 kJ
+
+45. What is the heat required to convert 5 kg of feedwater at 30°C into saturated steam at 1600 kPa?
+a. 2663 kJ
+*b. 13327 kJ
+c. 2727 kJ
+d. 13635 kJ
+e. 13956 kJ
+
+46. When boiling water, if the vapor produced is pure steam it is called:
+a. saturated steam
+*b. dry saturated steam
+c. steam
+d. sensible steam
+e. a gas
+
+47. When calculating volume for wet steam the volume occupied by the __________ is extremely small and is usually neglected in practical problems.
+a. steam
+b. mixture
+c. enthalpy
+d. specific volume
+*e. water
+
+48. When determining dryness fraction for average boiler pressures a separating calorimeter is generally used for steam when the moisture content is:
+a. > 2 %
+b. > 4 %
+*c. > 5 %
+d. > 7 %
+e. > 10 %
+
+49. When determining dryness fraction of low pressure steam a separating calorimeter is generally used for steam when the moisture content is:
+a. 5 %
+*b. > 2 %
+c. 2 %
+d. > 5 %
+e. > 10 %
+
+50. When looking up volume (v) in the steam tables, the volume of __________ is comparatively very small and therefore, for most practical calculations can be neglected.
+*a. water
+b. dry steam
+c. saturated steam
+d. entropy
+e. internal energy
+
+51. When measuring dryness fraction using a throttling calorimeter it is important to be able to:
+a. superheat the steam so that it is hot
+b. preheat the steam prior to entry into the calorimeter
+c. reduce the steam pressure to a manageable level
+d. catch the condensate in a separator.
+*e. superheat the steam so that its temperature can be measured
+
+52. When sampling very wet steam samples approximate dryness fraction values may be determined by passing steam through a:
+a. dehydrator
+b. desalinator
+*c. separating calorimeter
+d. throttling calorimeter
+e. desuperheater
+
+53. The temperature at which water changes into steam depends directly upon the:
+a. enthalpy
+b. entropy
+*c. pressure
+d. steam quality
+e. critical pressure
+
+
+Chapter 4
+
+1. 1 - [(h2 - h3) / (h2 - h1)] is the expression for efficiency for the:
+a. Brayton cycle
+b. Otto cycle
+c. Diesel cycle
+d. Carnot cycle
+*e. Rankine cycle
+
+2. 1 - [(T4 -T1) / (T3 - T2)] is the expression for efficiency for the:
+a. Brayton cycle
+*b. Otto cycle
+c. Diesel cycle
+d. Carnot cycle
+e. Lenoir cycle
+
+3. 1 - [mCv(T4 - T1) / mCp(T3 - T2)] is the expression for efficiency for the:
+a. Brayton cycle
+b. Otto cycle
+*c. Diesel cycle
+d. Rankine cycle
+e. Carnot cycle
+
+4. A Carnot engine is one in which all the heat supplied is accounted for by
+*a. the sum of the heat converted to work and the heat rejected
+b. the difference between the heat converted to work and the heat rejected
+c. the difference between temperature of heat supplied and temperature of heat rejected
+d. sum of the temperatures of heat supplied and of heat rejected
+e. the Carnot efficiency of the machine divided into the heat converted to work
+
+5. A Carnot engine would have to have:
+a. pistons which are perfect nonconductors of heat
+b. cylinders and pistons which are perfect conductors of heat
+*c. cylinders and pistons which are perfect nonconductors of heat and are frictionless
+d. cylinders and pistons which are perfect nonconductors of heat
+e. cylinders which are perfect conductors of heat and are frictionless
+
+6. A difficulty encountered in designing a heat engine to work on the Carnot cycle is that:
+a. Its efficiency is so low
+b. It cannot be reversed
+c. It operates with heat addition at constant pressure
+d. It operates with heat addition at constant volume
+*e. It operates with heat addition at constant temperature
+
+7. A higher compression ratio:
+*a. increases the Otto Cycle efficiency
+b. reduces Otto Cycle efficiency if compression is isentropic
+c. does not effect the Otto Cycle efficiency
+d. is produced by higher Otto Cycle efficiency
+e. always reduces the Otto Cycle efficiency
+
+8. A more realistic cycle, other than the Carnot Cycle, for a steam plant would be:
+*a. Rankine cycle
+b. Brayton cycle
+c. Otto cycle
+d. Diesel cycle
+e. Stirling cycle
+
+9. A typical compression ratio of a Diesel engine would be:
+a. 8:1
+b. 10:1
+c. 12:1
+*d. 15:1
+e. 30:1
+
+10. Air in the Diesel Cycle is compressed:
+*a. isentropically
+b. isothermally
+c. dynamically
+d. polytropically
+e. irreversibly
+
+11. An engine operating on the constant volume cycle has a ratio of compression of 9.6:1.  If the inlet temperature of the air is 25°C and the temperature at the end of combustion is 1250°C, the theoretical thermal efficiency would be:
+a. 53.8%
+*b. 59.5%
+c. 55.4%
+d. 62.7%
+e. 47.9%
+
+12. Another name for the Brayton Cycle is:
+a. Otto cycle
+b. Diesel cycle
+c. Carnot cycle
+*d. Constant Pressure cycle
+e. Constant Volume cycle
+
+13. Another name for the constant volume cycle is the:
+*a. Otto cycle
+b. Brayton cycle
+c. Diesel cycle
+d. Rankine cycle
+e. Carnot cycle
+
+14. As far as the Air Standard Cycle is concerned, the greater the __________ ratio of a gas turbine, the higher the efficiency.
+a. velocity ratio
+b. volume ratio
+*c. pressure ratio
+d. air mass flow
+e. temperature change
+
+15. Carnot cycles consist of:
+a. isothermal compressions and heat additions and adiabatic expansions and heat rejected
+b. adiabatic compressions and isothermal expansions and adiabatic heat additions and rejections
+c. isothermal compressions and expansions and adiabatic heat additions and rejections
+*d. adiabatic compressions and expansions and isothermal heat additions and rejections
+e. adiabatic compressions and heat additions and isothermal expansions and heat rejections
+
+16. Carnot efficiency is:
+a. 1-T1/T3
+b. 1-T3/T4
+c. 1-T1/T2
+*d. 1-T2/T1
+e. 1-T3/T2
+
+17. Dry saturated steam is supplied to a turbine at 42 bar and the condenser pressure is .035 bar and the exhaust is 70% dry.  If the plant operates on the Rankine Cycle, what is the efficiency.
+a. 33.7%
+*b. 36.4%
+c. 39.4%
+d. 41.3%
+e. 18.8%
+
+18. During the adiabatic expansion of the gas in the Carnot Cycle:
+a. the amount of heat supplied is equal to the work done
+b. the heat rejected = Pc Vc 1nr
+*c. no heat is supplied or rejected
+d. heat is given up to a cold sink
+e. temperature remains constant
+
+19. For the constant pressure Brayton cycle, the thermal efficiency depends only on the:
+a. outlet pressure
+b. mass flow of air
+c. type of fuel for combustion
+*d. pressure ratio
+e. compression ration
+
+20. Further increases in Rankine Cycle efficiency can be realized if bled steam is used for feedwater heating as in the __________ cycle.
+a. Carnot
+b. expansion
+*c. regenerative
+d. compressive
+e. isothermal
+
+21. h2 - h3 over h2 - hf is the expression for the thermal efficiency for the:
+a. Diesel cycle
+b. Brayton cycle
+c. Otto cycle
+*d. Rankine cycle
+e. Carnot cycle
+
+22. Higher efficiencies are obtained with the Diesel Cycle by:
+a. increasing the engine dimensions
+b. reducing the compression ratio
+c. injecting the fuel prior to ignition
+*d. decreasing the cut-off ratio
+e. increasing heat rejection
+
+23. If a heat engine is capable of achieving 64% efficiency with availability of a 10°C sink, what would the maximum efficiency be if the sink temperature was increased to 75°C.  Assume a Carnot Cycle.
+a. 36.6%
+b. 48.0%
+c. 44.3%
+d. 42.4%
+*e. 55.7%
+
+24. In order for a process to follow the Carnot Cycle:
+*a. heat supplied equals heat rejected
+b. all heat must be rejected during expansion
+c. heat from compression is not rejected
+d. work done during isothermal expansion is done at the expense of the internal energy of the gas
+e. the hot body must have an infinite capacity for supplying heat
+
+25. In order for the Carnot cycle to work it requires:
+a. a infinite heat sink at constant volume
+b. a infinite heat sink during expansion
+c. a infinite heat supply during compression
+*d. a infinite supply of heat at constant temperature
+e. a infinite heat sink at constant pressure
+
+26. In the Brayton Cycle, pressure ratio affects:
+*a. efficiency
+b. power output
+c. work input
+d. T4 –T1
+e. work ratio
+
+27. In the Brayton Cycle, pressure ratio is:
+a. p1/p2
+*b. p2/p1
+c. p4/p1
+d. p1/p4
+e. p2/p3
+
+28. In the Diesel Cycle heat rejection occurs at:
+*a. constant volume
+b. isentropic compression
+c. constant pressure
+d. isentropic expansion
+e. isentropic cooling
+
+29. In the Diesel Cycle, a long cut-off:
+*a. gives greater power.
+b. increases the engine efficiency.
+c. allows cheaper fuels to be utilized.
+d. requires a longer engine stroke.
+e. reduces pre-ignition
+
+30. In the Diesel Cycle, during expansion and compression it is assumed that:
+a. the process is isothermal
+b. pressure is constant
+*c. the process is isentropic
+d. volume is constant
+e. irreversible heating is occurring
+
+31. In the Diesel Cycle, short cut-off gives high __________ but long cut-off gives greater __________.
+a. heat addition, efficiency
+b. power, efficiency
+*c. efficiency, power
+d. power, net work
+e. efficiency, heat addition
+
+32. In the Diesel Cycle:
+a. heat energy is supplied and rejected at constant pressure.
+b. heat energy is converted to mechanical at constant pressure.
+*c. heat is supplied at constant pressure but rejected at constant volume.
+d. air expands isothermally during the power stroke.
+e. heat is rejected at constant pressure only
+
+33. In the Otto cycle heat rejection occurs at:
+*a. constant volume
+b. isentropic compression
+c. constant pressure
+d. isentropic expansion
+e. isentropic cooling
+
+34. In the Otto Cycle, a reduction in efficiency will occur with:
+*a. an increase in inlet pressure
+b. an increase in clearance volume
+c. a decrease in inlet pressure
+d. a decrease in clearance volume
+e. an increase in heat addition
+
+35. In the Otto Cycle, the higher the __________,  the higher the engine efficiency.
+a. intake stroke
+*b. compression  ratio
+c. swept volume
+d. pressure ratio
+e. intake temperature
+
+36. In the Rankine Cycle the purpose of the feed pump is to:
+*a. provide isentropic compression of the working fluid
+b. provide adiabatic expansion of the working fluid
+c. provide isothermal compression of the working fluid
+d. provide isobaric transfer of the working fluid
+e. provide isobaric compression of the working fluid
+
+37. In the Rankine Cycle, regenerative feedwater heating is an attempt at:
+a. reducing the size of the boiler
+b. raising the heat output of the cycle
+c. increasing the specific steam consumption
+d. increasing the specific steam efficiency
+*e. approaching the Carnot Cycle efficiency
+
+38. In the Rankine Cycle, the condenser fulfills the function of:
+a. Isothermal heat addition
+b. Adiabatic heat rejection
+c. Isentropic heat rejection
+*d. Isothermal heat rejection
+e. Isobaric heat addition
+
+39. In the Rankine cycle, the net work output is:
+a. the heat supplied by the boiler
+b. the isothermal heat supplied to the boiler
+c. isothermal heat rejected in condenser
+d. heat rejected in turbine
+*e. heat transformed in turbine
+
+40. In the Rankine Cycle, the work done  by the working fluid:
+a. is equivalent to the change in internal energy
+b. is equivalent to the work done by the turbine minus the heat input in the boiler
+c. is dependent upon the amount of superheat provided
+d. is equal to the amount of heat input into the boiler
+*e. is equivalent to the heat released in its passage through the turbine
+
+41. One major difference between the Rankine Cycle and the Carnot Cycle is that the Rankine Cycle allows __________ to continue to completion.
+*a. condensation
+b. expansion
+c. heating
+d. compression
+e. the cycle
+
+42. Rankine Cycle efficiency can be improved by:
+a. reducing turbine heat transfer
+*b. increasing heat available at the turbine inlet
+c. increasing heat rejection in condenser
+d. increasing heat available at the turbine inlet and heat rejection in condenser
+e. reducing heat available at boiler outlet
+
+43. Rankine cycle efficiency is:
+*a. Net work output of the turbine divided by heat supplied by the boiler
+b. Net work input to the turbine divided by heat supplied by the boiler
+c. Net work output of the turbine divided by heat supplied to the boiler
+d. Net heat supplied to the boiler divided by heat output of the boiler
+e. Net heat input to the turbine divided by heat supplied to the boiler
+
+44. Rankine cycle efficiency is:
+*a. Net work output of the turbine divided by heat supplied by the boiler
+b. Net work input to the turbine divided by heat supplied by the boiler
+c. Net work output of the turbine divided by heat supplied to the boiler
+d. Net heat supplied to the boiler divided by heat output of the boiler
+e. Net heat input to the turbine divided by heat supplied to the boiler
+
+45. Since the expansion and compression of the air is adiabatic in the Otto Cycle:
+a. all the heat supplied takes place at constant pressure
+b. heat is expended only during the power stroke
+*c. all the heat is rejected at constant volume
+d. heat is removed by a cooling medium
+e. no heat is rejected
+
+46. T1 - T2 over T1 is the expression used for the thermal efficiency of:
+a. the Otto Cycle
+b. the Rankine Cycle
+c. the Brayton Cycle
+*d. the Carnot Cycle
+e. the reversed Carnot cycle
+
+47. The Brayton Cycle air standard efficiency is the same as the:
+a. Diesel cycle
+b. Rankine cycle
+c. Carnot cycle
+*d. Otto cycle
+e. dual combustion cycle
+
+48. The Brayton Cycle consists of:
+a. 1 isothermal and 3 constant volume processes
+b. 2 isothermal and 2 constant volume processes
+*c. 2 isothermal and 2 constant pressure processes
+d. 3 isothermal and 1 constant volume processes
+e. irreversible heating processes
+
+49. The Brayton Cycle is characterized by:
+a. reversible isentropic heating and cooling
+b. irreversible constant volume cooling
+c. reversible constant volume heating and cooling
+d. reversible constant volume compression
+*e. reversible isentropic compression and expansion
+
+50. The Brayton Cycle is defined as:
+a. a non-flow cycle
+*b. an open cycle
+c. the air standard cycle
+d. a pressure ratio cycle
+e. constant volume cycle
+
+51. The Brayton power plant consists of an air compressor and turbine operating in __________ and since energy is not stored at any point, it is of the __________ flow type.
+a. parallel ; unit
+b. unison ; constant volume
+c. series ; semi-closed
+d. parallel ; closed
+*e. series ; steady
+
+52. The Carnot cycle is:
+a. a practical cycle for a steam plant
+b. a non-ideal cycle
+c. irreversible
+*d. an ideal cycle
+e. typical of all heat engines
+
+53. The Carnot cycle requires a system that can accept and reject heat at:
+a. constant pressure
+b. constant enthalpy
+*c. constant temperature
+d. constant volume
+e. constant gross wok output
+
+54. The Carnot engine cycle has remained as a/an  __________ for heat engines of all types.
+a. efficiency increasing means
+*b. ideal upper limit of efficiency
+c. indicator of efficiency
+d. efficiency determining means
+e. ideal lower limit of efficiency
+
+55. The cycle that has the highest efficiency for a given temperature range is the:
+a. Rankine Cycle
+b. Otto Cycle
+c. Brayton Cycle
+*d. Carnot Cycle
+e. Diesel Cycle
+
+56. The Diesel Cycle carries out compression:
+*a. on an air charge only
+b. until the point of pre-ignition
+c. to a maximum compression ratio of about 11 to 1
+d. as part of a continuous-flow cycle
+e. isothermally
+
+57. The Diesel Cycle employs:
+*a. constant pressure heating
+b. isothermal expansion
+c. isothermal compression
+d. constant volume heating
+e. constant pressure compression
+
+58. The Diesel Cycle is characterized by:
+a. constant volume heating
+b. constant pressure cooling
+*c. constant pressure heating
+d. constant pressure heating and cooling
+e. constant volume compression and expansion
+
+59. The Diesel Cycle is characterized by:
+a. constant volume heating
+b. constant pressure cooling
+*c. constant pressure heating
+d. constant pressure heating and cooling
+e. constant volume compression and expansion
+
+60. The efficiency of the Diesel Cycle depends on __________ and the compression ratio.
+*a. the point of cut-off
+b. the fuel quality
+c. the speed of the engine
+d. adiabatic rejection
+e. constant volume heat supplied
+
+61. The efficiency of the Otto Cycle is directly dependant on:
+*a. the compression ratio
+b. the type of fuel
+c. the air standard
+d. the size of the cylinder
+e. the speed of the engine
+
+62. The expansion of steam through a prime mover is:
+*a. adiabatic
+b. isothermal
+c. isentropic
+d. polytropic
+e. isobaric
+
+63. The four stages (in order) of the Carnot cycle are:
+a. isothermal expansion, isothermal compression, adiabatic expansion, adiabatic compression
+b. adiabatic expansion, isothermal compression, isothermal expansion, adiabatic compression
+c. isothermal compression, adiabatic compression, isothermal expansion, adiabatic expansion
+d. adiabatic compression, adiabatic expansion, isothermal expansion, isothermal compression
+*e. isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression
+
+64. The gas law PV=constant applies in the Carnot Cycle:
+a. to the initial expansion
+b. to the second phase of expansion
+*c. to the initial phases of expansion and compression
+d. to the final stage of compression
+e. to expansion and compression at each stage
+
+65. The gasoline engine will use the:
+a. Joule Cycle
+b. Brayton Cycle
+c. constant pressure cycle
+*d. constant volume cycle
+e. Rankine Cycle
+
+66. The Joule Cycle is another name given to the:
+a. Otto cycle
+*b. Brayton cycle
+c. Diesel cycle
+d. Rankine cycle
+e. Carnot cycle
+
+67. The modern gas turbine uses the:
+a. Diesel Cycle
+b. Lenoir Cycle
+c. constant volume cycle
+*d. Joule Cycle
+e. Rankine Cycle
+
+68. The Otto Cycle can be improved by:
+a. reducing the compression ratio
+b. increasing adiabatic heating
+c. increasing heat rejection
+*d. increasing compression ratio
+e. reducing heat addition
+
+69. The Otto Cycle employs:
+*a. reversible constant volume heating
+b. isothermal expansion
+c. isothermal  compression
+d. irreversible constant volume heating
+e. constant pressure compression
+
+70. The Otto Cycle is also known as:
+a. a closed cycle
+b. an ideal cycle
+c. a Joule Cycle
+*d. a constant volume cycle
+e. a constant pressure cycle
+
+71. The Otto cycle is characterized by:
+a. reversible constant isentropic heating and cooling
+b. irreversible constant volume cooling
+c. reversible constant volume heating and cooling
+d. reversible constant volume compression
+*e. reversible isentropic volume compression and expansion
+
+72. The Otto Cycle is the air standard cycle for the:
+a. constant pressure cycle
+b. gas turbine
+*c. petrol engine
+d. diesel engine
+e. External combustion engine
+
+73. The power output of gas turbines is limited by:
+*a. efficiency of the compressor
+b. the mass of the working substance that they can handle
+c. speed of rotation
+d. size of the compressor
+e. temperature handled by the blading
+
+74. The prime use for the Carnot cycle is:
+*a. comparing the performance of heat engines
+b. determining the efficiency of a power plant
+c. determining the isentropic efficiency of a turbine
+d. determining the work ratio of turbines
+e. comparing the net work output of heat engines
+
+75. The Rankine cycle calls for heat addition to be carried out at constant __________.
+a. volume
+*b. pressure
+c. temperature
+d. volume and pressure
+e. temperature and pressure
+
+76. The Rankine Cycle efficiency of a steam plant may be increased by:
+a. superheating the steam and using some for feed heating.
+b. using steam for feed heating and by reheating the steam as it passes through the turbine.
+c. superheating the steam and reheating the steam as it passes through the turbine.
+*d. superheating, feed heating and by reheating.
+e. expanding the steam in the turbine at constant temperature
+
+77. The Rankine Cycle is much more practical for __________ cycles than the Carnot Cycle.
+a. condensate
+b. compression
+c. heating
+*d. steam
+e. all
+
+78. The Rankine Cycle is the basic cycle against which the operation of a steam plant may be compared because:
+a. heat rejection takes place at constant temperature
+b. compression of the fluid is isothermal
+*c. It can accommodate superheating of the steam
+d. the amount of sensible heat is always accounted for
+e. Latent heat is removed at constant enthalpy
+
+79. The Rankine Cycle specifies that:
+a. heat addition take place at constant temperature.
+b. heat rejection take place at constant pressure.
+c. heat rejection take place at constant temperature.
+*d. heat addition and rejection take place at constant pressure.
+e. Heat rejection takes place at constant pressure and temperature
+
+80. The term constant pressure cycle refers to one where:
+a. heat energy is supplied at constant pressure.
+*b. heat energy is supplied and rejected at constant pressure.
+c. heat is rejected isentropically
+d. heat energy is converted to mechanical work at constant pressure.
+e. heat is rejected while the volume remains constant.
+
+81. The working substance passed to the gas turbine where it does work by expanding __________ down to atmospheric pressure again.
+*a. adiabatically
+b. isothermally
+c. differentially
+d. isobarically
+e. polytropically
+
+82. To obtain the highest Carnot efficiency a heat engine should:
+a. take heat in at the highest temperature and reject it at the highest pressure
+*b. take heat in at the highest temperature and reject it at the lowest temperature
+c. take heat in at the lowest temperature and reject it at the lowest temperature
+d. take heat in at the lowest pressure and reject it at the highest temperature
+e. take heat in at the lowest temperature and reject it at the lowest pressure
+
+83. What is the Carnot Cycle efficiency of an electrical generating station operating with a boiler stop valve pressure of 4000 kPa at 150 C of superheat if the steam exhausts to a condenser operating at 10 kPa.
+a. 88.56%
+*b. 52.66%
+c. 74.32%
+d. 63.84%
+e. 99.75%
+
+84. What is the highest possible theoretical efficiency of a heat engine operating with a hot reservoir of furnace gases a 2400°C when the cooling water available is at 18°C.
+a. 77.64%
+b. 83.21%
+c. 94.25%
+*d. 89.11%
+e. 99.25%
+
+85. What is the Rankine efficiency if the following conditions hold: Boiler steam pressure is 3000 kPa (Abs.) at 525°C and the condenser pressure is 15 mm Hg (Abs.) with the exhaust steam being 17% wet.
+*a. 39.7%
+b. 33.7%
+c. 43.2%
+d. 37.9%
+e. 27.8%
+
+86. What is the Rankine efficiency of a plant operating with steam conditions of 7000 kPa and 773 K.  Turbine exhaust conditions are 4 kPa and 18% wet.
+a. 36.9%
+b. 49.4%
+c. 42.1%
+d. 33.9%
+*e. 39.3%
+
+87. When comparing the Otto and Diesel Cycles for the same compression ratio:
+a. the Diesel Cycle generates a higher temperature
+b. the Diesel Cycle requires a longer cut-off
+c. the Otto Cycle becomes an open cycle
+*d. the Otto Cycle is more efficient
+e. the Diesel cycle is more efficient
+
+88. When dealing with cycles using vapours as the working fluid, the most realistic cycle used is:
+a. Carnot cycle
+*b. Rankine cycle
+c. Otto cycle
+d. Brayton cycle
+e. Diesel cycle
+
+89. In the Carnot Cycle, initial expansion is:
+a. adiabatic
+*b. isothermal
+c. isentropic
+d. polytropic
+e. isobaric
+
+
+Chapter 5
+
+1. A body-centered cubic iron atom arrangement which is ductile and soft is called:
+*a. ferrite.
+b. cementite.
+c. pearlite.
+d. austenite.
+e. ductite
+
+2. A continuous granular mixture composed of alternate layers of pure iron and iron carbide is called:
+a. austenite.
+*b. pearlite.
+c. ferrite.
+d. cementite.
+e. ferric layers
+
+3. A solid solution of carbon or iron-carbide in a face centered cubic iron atom arrangement is called:
+a. cementite.
+*b. austenite.
+c. ferrite.
+d. pearlite.
+e. carbon oxides
+
+4. Aluminum is produced by ________ from an ore known as bauxite.
+a. smelting
+b. annealing
+c. machining
+*d. electrolysis
+e. puddling
+
+5. Aluminum is produced from an ore known as:
+a. iron
+b. zinc
+*c. bauxite
+d. ferrite
+e. alum
+
+6. Certain metals are __________ which means that their atoms can rearrange from one crystal structure to another at certain critical temperatures with each structure being stable within definite limits of temperature and pressure and having distinct properties.
+*a. allotropic
+b. alloys
+c. critical
+d. cementite
+e. ferrite
+
+7. Commonly used copper alloys are:
+*a. brasses and bronzes
+b. tins and zinc
+c. brasses, tins
+d. bronzes, zinc
+e. brasses, tins, bronzes
+
+8. The process used to soften steel by heating above the transformation range and then cooling it slowly is called:
+a. stress relieving.
+b. case hardening.
+*c. annealing.
+d. tempering.
+e. softening
+
+9. The strength of steel __________ as the carbon content increases but the ductility __________.
+*a. increases, decreases
+b. increases, increases
+c. decreases, decreases
+d. decreases, increases
+e. remains the same, increases
+
+10. These non-ferrous alloys are made up primarily of lead and tin and are used primarily for bearing materials because they are easily melted and cast and have sufficient strength and ductility not to crack or squeeze under heavy loads:
+a. aluminum bronze.
+b. copper alloy.
+c. bronze.
+*d. white metal.
+e. zinc
+
+11. This non-ferrous alloy is used for tubing, conduit, internal combustion engine parts, and aircraft parts:
+a. bronze.
+b. aluminum bronze.
+*c. aluminum alloy.
+d. copper alloy.
+e. ceramics
+
+12. This non-ferrous metal has good corrosion resistance, is an excellent heat conductor, is very malleable and ductile, has low density and low tensile strength:
+*a. aluminum.
+b. bronze.
+c. copper.
+d. lead.
+e. tin
+
+13. This non-ferrous metal is primarily used in a power plant for electrical equipment and as an alloy in heat exchanger tubes, valves and fittings:
+a. aluminum.
+*b. copper.
+c. lead.
+d. tin.
+e. steel
+
+14. This non-ferrous metal is used for gears, cans, rollers, dies sliding machine numbers, etc.  It has superior strength to brass and is corrosion resistant:
+a. white metal.
+b. bronze.
+*c. aluminum bronze.
+d. cast aluminum.
+e. zinc
+
+15. This type of steel has a maximum carbon content of 0.3% and is commonly referred to as mild steel. It is tough, ductile, easily formed, machined and welded and is used in pipe, chain, bars, nails, and wire.
+a. medium carbon
+b. very high carbon
+*c. low carbon
+d. high carbon
+e. zero carbon steel
+
+16. What influences the characteristics of steel?
+a. carbon content.
+b. type of refining and carbon content.
+*c. degree to which impurities are not removed and carbon content.
+d. type of refining
+e. temperature
+
+17. What is the carbon content of medium carbon steel?
+*a. 0.30 - 0.60%,
+b. 0.03 - 0.3%,
+c. 0.45 - 0.75%,
+d. 0.3 - 0.45%,
+e. 1.3 – 1.45%,
+
+18. What is the comparison of carbon content between steel and cast iron?
+a. steel greater than 3%, cast iron less than 3%
+b. steel greater than 2%, cast iron less than 2%
+c. steel less than 3%, cast iron greater than 3%
+*d. steel less than 2%, cast iron greater than 2%
+e. steel less than 2%, cast iron greater than 1%
+
+19. What type of steel is used to make small tools, is strong and hard, can only be welded with special welding techniques and has a carbon content of 0.60 - 1.00%?
+a. mild
+*b. high carbon
+c. very high carbon
+d. medium carbon
+e. zero carbon
+
+20. __________ steel is steel that owes its special physical and mechanical properties to some element or elements other than carbon or jointly to such elements and carbon.
+*a. alloy
+b. carbon
+c. ferric
+d. plain
+e. wrought
+
+
+Chapter 6
+
+1. A developing powder is sprayed over the workpiece to see the final results in this test.
+*a. dye penetrant
+b. visual
+c. magnetic
+d. ultrasonic
+e. x-ray
+
+2. Gamma rays are used in this type of welding and material test:
+a. dye penetrant
+b. visual
+c. magnetic
+d. ultrasonic
+*e. x-ray
+
+3. Hardness is the:
+a. ability of metal to withstand shock of occurring applied load.
+*b. ability to resist abrasion, cutting, wear and indentation.
+c. resistance to deformation under load.
+d. resistance to crushing force.
+e. density of materials
+
+4. With reference to metal testing, what does the term NDE stand for?
+a. Near destruction effect
+*b. Non-destructive examination
+c. Near decimal environment
+d. Net depth examination
+e. Non-destructive environment
+
+5. With reference to metal testing, what does the term PT stand for?
+*a. Liquid Penetrant Testing
+b. Magnetic Particle Testing
+c. Liquid Particle Testing
+d. Magnetic Penetrant Testing
+e. Ultrasonic Particle Testing
+
+6. With reference to metal testing, what does the term MT stand for?
+a. Liquid Penetrant Testing
+*b. Magnetic Particle Testing
+c. Liquid Particle Testing
+d. Magnetic Penetrant Testing
+e. Ultrasonic Particle Testing
+
+7. With reference to NDE, what is the definition of “flaw”?
+a. A discontinuity, whose size, shape, type, location, or orientation creates a substantial chance of material failure.
+*b. An imperfection in the material that may or may not be harmful.
+c. A noticeable response to an NDE test that requires interpretation to determine its significance.
+d. A study to determine the cause of an indication. (labelling or naming the discontinuity, i.e. cold lap, fatigue crack)
+e. Any local variation in material continuity including changes in geometry, properties or composition, holes, cavities, cracks, or structure.
+
+8. With reference to NDE, what is the definition of “defect”?
+*a. A discontinuity, whose size, shape, type, location, or orientation creates a substantial chance of material failure.
+b. An imperfection in the material that may or may not be harmful.
+c. A noticeable response to an NDE test that requires interpretation to determine its significance.
+d. A study to determine the cause of an indication. (labelling or naming the discontinuity, i.e. cold lap, fatigue crack)
+e. Any local variation in material continuity including changes in geometry, properties or composition, holes, cavities, cracks, or structure.
+
+9. With reference to NDE, what is the definition of “indication”?
+a. A discontinuity, whose size, shape, type, location, or orientation creates a substantial chance of material failure.
+b. An imperfection in the material that may or may not be harmful.
+*c. A noticeable response to an NDE test that requires interpretation to determine its significance.
+d. A study to determine the cause of an indication. (labelling or naming the discontinuity, i.e. cold lap, fatigue crack)
+e. Any local variation in material continuity including changes in geometry, properties or composition, holes, cavities, cracks, or structure.
+
+10. With reference to NDE, what is the definition of “interpretation”?
+a. A discontinuity, whose size, shape, type, location, or orientation creates a substantial chance of material failure.
+b. An imperfection in the material that may or may not be harmful.
+c. A noticeable response to an NDE test that requires interpretation to determine its significance.
+*d. A study to determine the cause of an indication. (labelling or naming the discontinuity, i.e. cold lap, fatigue crack)
+e. Any local variation in material continuity including changes in geometry, properties or composition, holes, cavities, cracks, or structure.
+
+11. With reference to NDE, what is the definition of “discontinuity”?
+a. A discontinuity, whose size, shape, type, location, or orientation creates a substantial chance of material failure.
+b. An imperfection in the material that may or may not be harmful.
+c. A noticeable response to an NDE test that requires interpretation to determine its significance.
+d. A study to determine the cause of an indication. (labelling or naming the discontinuity, i.e. cold lap, fatigue crack)
+*e. Any local variation in material continuity including changes in geometry, properties or composition, holes, cavities, cracks, or structure.
+
+12. In a tensile test, what is done to the metal?
+a. Flattened
+*b. Elongated
+c. Twisted
+d. Punched
+e. Cut
+
+13. The diagram shown here is a specimen for what type of metal test?
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_01.gif]
+a. Hardness Test
+*b. Tensile Test
+c. Impact Test
+d. Creep Test
+e. Fatigue Test
+
+14. The diagram shown here is an apparatus for what type of metal test?
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_02.gif]
+a. Hardness Test
+*b. Tensile Test
+c. Impact Test
+d. Creep Test
+e. Fatigue Test
+
+15. In the diagram shown here with reference to metal testing, what is shown at point B? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_04.gif]
+a. Final instability point
+b. Ultimate tensile strength (UTS)
+c. Proof stress
+*d. Yield stress
+e. Limit of proportionality
+
+16. In the diagram shown here with reference to metal testing, what is shown at point C?  
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_04.gif]
+a. Final instability point
+b. Ultimate tensile strength (UTS)
+*c. Proof stress
+d. Yield stress
+e. Limit of proportionality
+
+17. In the diagram shown here with reference to metal testing, what is shown at point D? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_04.gif]
+a. Final instability point
+*b. Ultimate tensile strength (UTS)
+c. Proof stress
+d. Yield stress
+e. Limit of proportionality
+
+18. In the diagram shown here with reference to metal testing, what is shown at point E?  
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_04.gif]
+*a. Final instability point
+b. Ultimate tensile strength (UTS)
+c. Proof stress
+d. Yield stress
+e. Limit of proportionality
+
+19. What is the point in a tensile test, at which plastic deformation becomes unstable and a narrow region (a neck) forms in the specimen?
+a. Final instability point
+*b. Ultimate tensile strength (UTS)
+c. Proof stress
+d. Yield stress
+e. Limit of proportionality
+
+20. Which hardness test uses the equation Load / Indented Area?
+a. Knoop
+*b. Vickers
+c. Rockwell
+d. Brinell
+e. Hopkins
+
+21. Which hardness test utilizes a rhombic-based pyramidal diamond that produces a diamond shape with a long diagonal of seven times the short diagonal?
+*a. Knoop
+b. Vickers
+c. Rockwell
+d. Brinell
+e. Hopkins
+
+22. Macrohardness testing, uses a load of greater than what loading in kg?
+a. 1
+b. 2
+*c. 3
+d. 4
+e. 5
+
+23. Hardness tests completed in the shop or in the field on pressure components are which type of portable hardness tests?
+a. Knoop
+b. Vickers
+c. Rockwell
+*d. Brinell
+e. Hopkins
+
+24. The diagram shown here is an apparatus for what type of metal test? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_08.gif]
+a. Hardness Test
+b. Tensile Test
+*c. Impact Test
+d. Creep Test
+e. Fatigue Test
+
+25. The behaviour of what type of material cannot be predicted under notch conditions as the tension test reveals.
+a. Face-centered cubic metals
+b. Face-centered cubic alloys
+c. Non ferrous materials
+d. Austenitic steels
+*e. Ferritic steels
+
+26. With reference to permissible creep values, what is the maximum permissible strain in mm allowed for turbine rotor wheels, shrunk on shafts?
+a. 0.00025
+b. 0.075
+c. 0.05
+d. 0.5
+*e. 0.0025
+
+27. With reference to permissible creep values, what is the maximum permissible strain in mm allowed for steam piping, welded joints, boiler tubes?
+a. 0.00025
+*b. 0.075
+c. 0.05
+d. 0.5
+e. 0.0025
+
+28. With reference to permissible creep values, what is the maximum permissible strain in mm allowed for superheated tubes?
+a. 0.00025
+b. 0.075
+c. 0.05
+*d. 0.5
+e. 0.0025
+
+29. Superheater and reheater tubing are critical components and creep is a function of what three conditions?
+a. Pressure, stress and operating time
+b. Pressure, temperature and operation time
+*c. Temperature, stress and operating time
+d. Pressure, temperature and stress
+e. Temperature, vibration and pressure
+
+30. What are the three factors influencing creep fatigue in superheater high temperature headers?
+a. Temperature, pressure, stress
+b. Combustion, pressure, expansion
+c. Temperature, combustion, expansion
+*d. Combustion, steam flow and boiler load.
+e. Combustion, water flow and stress
+
+31. During load decreases, the firing rate decreases slightly faster than steam flow in the superheater with a resulting decrease in tube outlet temperature relative to that of the header.  What does the header experience as a result of this?
+a. Overall failure
+*b. Localized stresses
+c. Overall stresses
+d. Elongation
+e. Corrosion
+
+32. With reference to stress associated with header expansion, this can cause damage to cycling units which causes fatigue cracks at what locations?
+a. Piping stays
+*b. Tube stub to header welds
+c. Steam drum internals
+d. Piping shell
+e. Main stays
+
+33. What is defined as the flaws having the ability to amplify an applied stress in a locale?
+a. Cross metal stressors
+*b. Stress raisers
+c. Metal fatigue
+d. Elongation
+e. Tubular failure
+
+34. In the attached chart, what action is required at position A?  
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_11.gif]
+a. Repair immediately as failure is imminent
+b. Repair within the next 6 months and limit service
+c. Limit the service of the component and schedule repairs
+d. Schedule regular metallographic replication testing
+*e. No action required at this stage
+
+35. In the attached chart, what action is required at position B?  
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_11.gif]
+a. Repair immediately as failure is imminent
+b. Repair within the next 6 months and limit service
+c. Limit the service of the component and schedule repairs
+*d. Schedule regular metallographic replication testing
+e. No action required at this stage
+
+36. In the attached chart, what action is required at position D?  
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A2_05_11.gif]
+*a. Repair immediately as failure is imminent
+b. Repair within the next 6 months and limit service
+c. Limit the service of the component and schedule repairs
+d. Schedule regular metallographic replication testing
+e. No action required at this stage
+
+37. When the frequency of straining is given by the number of stops and starts endured during the full life of the plant, it is possible to encounter situations that are classified as what type of fatigue?
+a. Hydraulic
+b. Mechanical
+c. Localized
+*d. Thermal
+e. Pressurized
+
+38. Most metals form an oxide or hydroxide corrosion film when exposed to water. This oxide layer acts as a coating on the metal and does what?
+a. Creates a corrosive layer that heats the metal and makes it susceptible to failure
+b. Acts as a thermal resistance to heat transfer
+*c. Protects the metal from most types of corrosion
+d. Washes off as the water moves in the tubes
+e. Protects the water from becoming too acidic
+
+39. The typical process of finding and identifying corrosion begins with what type of inspection?
+a. Mechanical
+*b. Visual
+c. Ultrasonic
+d. Eddy Current
+e. Heat
+
+40. Of the corrosion detection types listed, which on has the best resolution of ~1%?
+a. Thermography
+b. Enhanced Visual
+c. Eddy Current
+d. Ultrasonic
+*e. Radiography
+
+41. Of the corrosion detection types listed, which on has the best resolution of ~1%?
+a. Thermography
+b. Enhanced Visual
+c. Eddy Current
+d. Ultrasonic
+*e. Radiography
+
+42. Of the corrosion detection types listed, which on gives macro view of structures?
+*a. Thermography
+b. Enhanced Visual
+c. Eddy Current
+d. Ultrasonic
+e. Radiography
+
+43. What impact does departure from qualified procedures have on productions of weldments with integrity?
+a. May increase the quality of the weldments
+b. Will not impact the quality of the weldments
+*c. Weld discontinuities, which may lead to defects
+d. Will always cause catastrophic failures of the weldments
+e. Will definitely increase the quality of the weldments as continuous improvements in procedures and techniques is required
+
+44. What impact does altering weld designs have on productions of weldments with integrity?
+a. May increase the quality of the weldments
+b. Will not impact the quality of the weldments
+*c. Weld discontinuities, which may lead to defects
+d. Will always cause catastrophic failures of the weldments
+e. Will definitely increase the quality of the weldments as continuous improvements in procedures and techniques is required
+
+45. What impact does substituting or using defective electrodes have on productions of weldments with integrity?
+a. May increase the quality of the weldments
+b. Will not impact the quality of the weldments
+*c. Weld discontinuities, which may lead to defects
+d. Will always cause catastrophic failures of the weldments
+e. Will save money and time and not impact the quality as long as the base material is solid
+
+46. What impact does substituting or using defective materials have on productions of weldments with integrity?
+a. May increase the quality of the weldments
+b. Will not impact the quality of the weldments
+*c. Weld discontinuities, which may lead to defects
+d. Will always cause catastrophic failures of the weldments
+e. Will save money and time and not impact the quality as long as the welding electrodes are of top quality and one level higher standard rod than normal is used
+
+47. What percentage of welding imperfections are not usually revealed by visual inspection techniques?
+a. 10
+*b. 20
+c. 40
+d. 60
+e. 80
+
+48. How is information from the personnel involved in the inspection and evaluation of weld discontinuities to the personnel who make decisions on redesign, repair, and rework of welded structures communicated?
+a. In a common technical language specific to the welding shop and province
+b. In terminology agreed by the company and the welding inspection personnel
+c. In industry specific and shop language
+*d. In a common technical language that all understands and accept
+e. All communication is done through the boiler and welding inspector government agency to ensure continuity
+
+49. With reference to Welding Terminology, which statement is correct about the term “defect”?
+*a. A discontinuity whose size, shape, type, location, or orientation creates a substantial chance of material failure.
+b. The word is not included in the ANSI/AWS Standard Welding Terms and Definitions and lacks definition in a welding sense.
+
+
+Chapter 7
+
+1. In a corrosion cell, the electrolyte:
+a. is acidic
+b. is basic
+*c. is conductive
+d. is corrosive
+
+2. In a typical corrosion cell, with water as the electrolyte, _______________ is produced at the __________________ as a result of the galvanic corrosion process.
+*a. hydrogen, cathode
+b. hydrogen, anode
+c. hydroxide, anode
+d. reactive metal ions, cathode
+
+3. In a redox reaction,
+a. oxidation occurs twice
+b. hydrogen loses electrons
+*c. reduction and oxidation occur simultaneously
+d. oxygen gains electrons
+
+4. _______________ occurs at the _____________.
+*a. oxidation, anode
+b. oxidation, cathode
+c. reduction, anode
+d. corrosion, cathode
+
+5. In an active corrosion cell, electrons are:
+a. transferred from the anode to the cathode, through the electrolyte
+*b. captured by hydrogen ions, forming hydrogen gas
+c. captured at the anode surface by the metal ions
+d. transferred from the metal that is more noble, to the metal that is less noble.
+
+6. With regard to the electrochemistry of corrosion, if iron loses two electrons:
+*a. it becomes a soluble metal ion
+b. it develops a passive metal surface
+c. it must also lose two protons
+d. it undergoes reduction
+
+7. ?Fe ? 2e^- ? Fe^2+? is an example of:
+a. Reduction
+*b. Oxidation
+c. Plating
+d. Passivation
+
+8. Soil is more corrosive to buried metal pipe if the soil is:
+a. dry
+b. cold
+*c. low in pH
+d. anaerobic
+
+9. Industrial sites that burn fossil fuel in large amounts emit corrosion-causing combustion products, which include:
+a. ammonia
+*b. NOx
+c. H2S
+d. chlorides
+
+10. Corrosion rates, that are influenced by atmospheric conditions, are increased by:
+*a. high humidity
+b. low temperature
+c. insufficient sunlight
+d. high wind conditions
+
+11. For galvanic corrosion to occur, there must be:
+a. a dielectric barrier to impede the electron flow between the anode and cathode
+*b. an electrolyte in contact with both anodic and cathodic metal surfaces
+c. an impressed current in the electrical connection between anode and cathode
+d. a path for current to travel to ground
+
+12. Copper has an electrical potential of +0.52 Volts. Aluminum has an electrical potential of -1.66 Volts. If connected in a galvanic cell,
+a. the potential difference would equal 1.14 Volts
+*b. the aluminum would provide electrons to the copper
+c. the copper would be anodic to the aluminum
+d. the aluminum would be more noble than the copper.
+
+13. The process whereby corrosive products concentrate adjacent to boiler metal, beneath a porous heating surface deposit, is called:
+a. oxygen pitting
+b. crevice corrosion
+c. selective leaching
+*d. wick boiling
+
+14. The most destructive form of stray current corrosion is:
+a. alternating current
+*b. direct current
+c. low voltage
+d. naturally occurring
+
+15. A buried pipe suffers from stray current corrosion. The corrosion will be severe:
+*a. at the location where the current exits the pipe
+b. at the cathodic portion of the pipe
+c. over the entire length of the pipe
+d. inside the pipe
+
+16. For stress corrosion cracking to occur, there must be:
+a. stray current
+b. facultative bacterial growth
+c. atmospheric humidity of about 70% or more
+*d. residual stress, or an applied load, on the material.
+
+17. Grain boundaries:
+a. are corrosion resistant
+b. have regular, geometric patterns
+*c. contain impurities and other irregularities
+d. are caused by welding-related process known as ?weld decay.?
+
+18. A corrosion-causing bacterium that is unaffected by either the presence or absence of dissolved oxygen is termed:
+*a. facultative
+b. anaerobic
+c. sulfate-reducing
+d. aerobic
+
+19. The likelihood of sulfide stress corrosion cracking increases:
+*a. with increasing tensile strength of the steel
+b. with increasing pH of the electrolyte
+c. with increasing environmental temperature
+d. with increasing compressive stress
+
+20. When monoatomic hydrogen diffuses into steel, affecting its crystal boundaries, the steel:
+a. blisters
+*b. becomes brittle
+c. becomes ductile
+
+21. To prevent oxygen pitting in a boiler:
+a. add sodium sulphate to the boiler water
+*b. maintain proper concentration of hydrazine in the boiler water
+c. close the deaerator vent to prevent oxygen from entering the deaerated water
+d. decrease the feedwater temperature
+
+22. The most important way of preventing boiler waterside corrosion is:
+a. to install impressed current cathodic protection system in the boiler
+b. to install sacrificial magnesium coupons in accessible waterside locations
+c. to inject boiler biocide to prevent facultative bacterial growth on the waterside
+*d. to promote the formation of magnetite on the waterside surfaces
+
+23. Hydrazine decomposes into ammonia, which:
+a. destroys passivating iron on the boiler waterside, thereby accelerating waterside corrosion
+b. is acidic, thus accelerating waterside corrosion
+*c. attacks copper and copper alloy tubes in steam condensers
+d. encourages the action of sulfate reducing bacteria in condenser tubes
+
+24. A contributor to boiler waterside caustic gouging may be:
+*a. excessive boiler water phosphate concentration
+b. excessive boiler magnetite formation
+c. oxygen attack of the boiler metal
+d. excessive sodium ion concentration in the boiler feedwater
+
+25. To help protect an economizer from corrosion:
+*a. ensure the feedwater is properly deaerated
+b. decrease the flue gas temperature to below 150 degrees Celsius
+c. maintain a high chelant residual, to prevent scale deposition
+d. avoid draining the economizer during shutdown periods
+
+26. The steam-side of a non-drainable pendant superheater may corrode due to:
+a. overheating
+*b. oxygen pitting, if not drained and purged with nitrogen during boiler downtimes
+c. heavy metal impurities found in the fuel
+d. adherent flyash
+
+27. Fuel side boiler corrosion:
+a. is inhibited by the addition of sulphur, vanadium, and sodium into the fuel
+b. occurs only in the highest temperature region of the fire side
+*c. is extremely aggressive in municipal refuse-fire boilers, because of chlorides
+d. is not a serious factor, as long as the furnace temperature is maintained above the sulphur dewpoint.
+
+28. Corrosive ash deposition is not a corrosion factor in boilers:
+a. that are used for peak, cyclic operation
+b. that maintain high furnace temperatures
+c. that burn heavy fuel oil
+*d. that burn natural gas
+
+29. Electrical resistance probes:
+a. decrease in resistance as they corrode
+*b. have one resistor exposed to a corrosive environment and another protected resistor, whose resistances are compared over time
+c. intermittently monitor corrosion of a general nature
+d. accurately measure pitting corrosion
+
+30. A galvanic corrosion probe:
+a. directly measures the corrosion occurring in a system
+*b. varies its current output with variations in the corrosiveness of the system
+c. monitors system corrosiveness
+d. uses ultrasound to detect localized corrosion
+
+31. Corrosion coupons:
+a. are installed so that they are mechanically and electrically bound to the vessel
+b. inhibit galvanic corrosion
+c. are sacrificial components, installed to protect a vessel from corrosion
+*d. help determine a system's corrosiveness
+
+32. The form of non-destructive examination that requires the least costly equipment, and the least amount of examiner training, is:
+a. radiographic testing
+b. magnetic particle testing
+c. ultrasonic testing
+*d. liquid penetrant testing
+
+33. Hydrogen corrosion probes work:
+a. because hydrogen is the easiest corrosion product to detect
+b. because corrosion rates are inversely proportional to the hydrogen concentration in a system
+*c. by detecting the presence of hydrogen, which is capable of diffusing through metal
+d. because hydrogen is food for microbes that induce corrosion
+
+34. In a steam condensate return system, corrosion may occur due to the presence of:
+a. aerobic bacteria
+b. sulfate reducing bacteria
+c. anaerobic bacteria
+*d. dissolved carbon dioxide
+
+35. Morpholine:
+*a. increases the pH of steam condensate return systems
+b. prevents oxygen pitting
+c. forms a corrosion-inhibiting film on metal surfaces
+d. causes metal surfaces to become cathodic, thus protecting them from corrosion
+
+36. Sacrificial anodes:
+*a. may be components of a cathodic protection system
+b. are commonly installed in boiler mud drums
+c. are made of noble metals
+d. are always installed alongside sacrificial cathodes
+
+37. Impressed current cathodic protection systems:
+a. have AC power connected to the anodes and cathodes
+b. protect structures by making them anodic
+*c. have the negative terminal of the power supply attached to the protected structure
+d. prevent stray current corrosion
+
+38. An advantage of impressed current cathodic protection is that:
+a. they do not require monitoring or maintenance once installed
+*b. structures with poor or failing coatings can be protected without recoating them
+c. they inexpensive to install
+d. are self-powered
+
+39. Component failure analysis:
+*a. is the first step in root cause analysis
+b. is another name for root cause analysis
+c. is another name for root cause investigation
+d. provides a conclusive final statement which explains the factors that caused component failure to occur.
+
+40. The ultimate goal of root cause analysis is:
+a. to affix blame to parties that had roles in a component's failure
+b. to develop a warranty case to use against a component manufacturer
+*c. to learn all factors involved in a component's failure, so that future failures can be prevented
+d. to log repeated failure occurrences, and predict component life cycles
+
+41. In a corrosion cell, the anode
+a. draws electrons from the cathode
+*b. corrodes
+c. causes the cathode to corrode
+d. erodes
+
+42. In a typical corrosion cell, with water as the electrolyte, _______________ is produced at the __________________ as a result of the galvanic corrosion process.
+*a. hydrogen, cathode
+b. hydrogen, anode
+c. hydroxide, anode
+d. reactive metal ions, cathode
+
+
+Chapter 8
+
+1. The following symbol means:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_01.png]
+*a. U-groove, weld arrow side
+b. U-groove, weld other side
+c. J-groove, weld other side
+d. double-J groove, weld arrow side
+
+2. The weld joint preparation indicated by the following weld symbol is:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_02.png]
+a. SMAW
+*b. 60 degree vee groove
+c. 60 degree double bevel groove
+d. 1/2" root pass
+
+3. The "flag" in the following weld symbol represents:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_03.png]
+*a. field weld
+b. weld all around
+c. shop weld
+d. special surface preparation
+
+4. Which of the following is the most suitable weld preparation for very thick parent material?
+a. the U-groove
+b. the J-groove
+c. the Bevel groove
+*d. the Double bevel groove
+
+5. The first pass in a weld joint is called:
+a. the face pass
+b. the scarf pass
+*c. the root pass
+d. the "hot" pass
+
+6. The two fundamental weld joint categories are:
+a. riveted and welded
+*b. fillet and groove
+c. arc and gas
+d. single sided and double sided
+
+7. The most appropriate weld joint for the longitudinal joint of a very thick boiler shell is:
+a. a lap joint
+b. a square butt joint
+c. a fillet weld
+*d. a double-sided butt joint
+
+8. The standard weld symbols in use in Canada were developed by?
+a. the National Board of Boiler and Pressure Vessel Inspectors
+b. the American Society of Mechanical Engineers
+c. the International Standards Organization
+*d. the American Welding Society
+
+9. A proper weld symbol will not show:
+a. the information pertinent to the welder performing the weld
+b. the exact location of the weld
+*c. the identity of the welder performing the weld
+d. the weld joint preparation
+
+10. Material at the face of a weld, that extends above the surface of the parent material, is called:
+a. melt through
+b. convexity
+*c. reinforcement
+d. a surface defect
+
+11. Weld leg length is measured in:
+a. groove welds
+*b. fillet welds
+c. edge joints
+d. scarf welds
+
+12. All weld symbols must have:
+*a. a reference line
+b. a tail
+c. supplemental information
+d. root face dimensions
+
+13. The triangle below the reference line indicates:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_04.png]
+*a. fillet weld, arrow side
+b. bevel weld, arrow side
+c. fillet weld, other side
+d. bevel weld, arrow side
+
+14. The weld joint preparation indicated by the following diagram is:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_05.png]
+a. bevel weld, other side
+b. double-sided bevel weld
+*c. "v-groove" weld, other side
+d. "v-groove" weld, arrow side
+
+15. The weld joint preparation indicated by the following diagram is: 
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_06.png]
+*a. double-sided "J-groove" weld
+b. double-sided "U-groove" weld
+c. double-sided flare-bevel weld
+d. double-sided flare-vee weld
+
+16. The circle in the following diagram indicates:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_07.png]
+a. spot weld, both sides
+b. spot weld, either side
+c. field weld
+*d. weld all around
+
+17. In the following diagram, the "1/4" means:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_08.png]
+a. fillet leg length 1/4", arrow side
+b. bevel groove length 1/4"
+c. root opening 1/4"
+*d. fillet leg length 1/4", other side
+
+18. In the following symbol, the straight lines located on both sides of the arrow mean:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_09.png]
+a. stick weld arrow side
+b. stick weld both sides
+*c. grind flush both sides
+d. intermittent weld
+
+19. In the following diagram, the "1/8" refers to:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_010.png]
+*a. root opening width
+b. groove weld size
+c. material is 1/8" thick
+d. filler rod 1/8" minimum
+
+20. In the following diagram, the "4" means:
+
+[Image: https://www.panglobal.org/images/lms/2nd_Class/PE2_A2_07_011.png]
+a. total number of intermittent welds
+*b. length of weld on arrow side
+c. four passes required to finish weld on arrow side
+d. length of weld on other side

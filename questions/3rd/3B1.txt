@@ -1,0 +1,4569 @@
+
+Chapter 1
+
+157. Packaged watertube boilers capacities range from? 
+*a. 2300 kg to 65000 kg per hour 
+b. 500 kg to 100 mg per hour 
+c. 15 psi to 15000 kg per hour 
+d. 65000 to 100000 kg per hour 
+
+158. The main advantage of the packaged boiler is its _____ _____. 
+a. small size 	
+b. compact design 
+*c. low cost 
+d. quality steam  
+
+159. Field erected boilers have outputs of? 
+a. 75000 kg/h 
+b. 100000 kg/h 
+c. 100 mg/h 
+*d. 150000 kg/h or more 
+
+160. One square metre of heating surface equals 10 kilowatts. The heating surface of a boiler must be determined by computing the area of the surface involved in square metres and where a computation is to be made of a curved surface; the surface having the greater radius shall be taken. 
+*a. True 
+b. False 
+
+161. Where electric power is used as the heating source, the boiler rating shall be the maximum kilowatt rating of the ______ ______. 
+a. power plant 
+*b. heating element 
+c. boiler wiring 
+d. MCC  
+
+162. Where the boiler provides the entire steam supply to an electric generating unit, the output of the boiler is expressed in terms of power output of the generator (for example a 300 megawatt boiler). 
+*a. True 
+b. False 
+
+163. The downcomers are located in the ______ regions of the boiler, or external to the furnace altogether. The risers are located in the ________ zones of the boiler, being exposed to radiant heat of the furnace or to the very hot flue gases near the furnace. 
+a. back, front 
+*b. cooler, hottest 
+c. water, furnace 
+d. drum, radiant 
+
+164. Most downcomers run horizontally between the steam drum and the mud drum. 
+a. True 
+*b. False  
+
+165. The steam separating equipment separates the _______ from the steam/water mixture. 
+a. water 
+*b. steam 
+c. impurities 
+d. water droplets 
+
+166. There are several factors that influence the natural circulation in a watertube boiler. These are: 
+a. The height of the steam drum above the bottom drum or header. 
+b. The amount of heat applied to the tube. The hotter the tube becomes, the more steam bubbles are formed, creating more mass differential and thus more circulation. 
+c. The operating pressure of the boiler. As boiler pressures increase, the density of the steam increases 
+d. The cleanliness of the tubes can also affect circulation. 
+*e. All of the above 
+
+167. The purpose of the downcomer is to supply: 
+a. Hot water to the steam drum 
+b. Cool water to the steam drum 
+*c. Cool water from steam drum to rest of boiler 
+d. Steam to steam drum 
+e. Boiler feed water to the boiler 
+
+168. These types of boilers (A, D, and O) have furnaces cooled by _________ lining the furnace walls. 
+*a. watertubes 
+b. fans 
+c. desuperheaters 
+d. air circulation 
+
+169. In the A, D & O type boiler steam bubbles form in the hottest tubes and rise to the steam drum, where the steam is separated out of the water and steam mixture. Circulation is maintained by water returning to the mud drum through the cooler tubes. The hotter tubes, risers, are the ones in the radiant area of the furnace and the hottest areas of the generating bank of tubes. 
+*a. True 
+b. False  
+
+170. A steam generating unit consists of a number of elements all of which contribute to the production of steam. The elements of a typical steam generator include:
+    1)     Boiler 
+    2)     Superheater 
+    3)     Ash removal equipment 
+    4)     Reheater 
+    5)     Economizer 
+    6)     Steam piping
+    7)     Air heater 
+    8)     Fuel equipment 
+    9)     Draft fans 
+a. 1, 2, 7, 8, 9 
+b. 1, 2, 4, 5, 7, 8, 9 
+c. 3, 4, 6, 7, 8 
+*d. 1, 2, 3, 4, 5, 7, 8, 9  
+
+171. In steam generating units the feed-water entering the boiler section first passes through the __________ section where it is heated by the combustion gases leaving the boiler. 
+a. furnace 
+*b. economizer 
+c. boiler drum 
+d. superheater  
+
+172. Combustion air for the burners is preheated to ______in the air heater section by combustion gases leaving the economizer section. 
+a. 150 °C 
+b. 100 °C 
+*c. 350 °C 
+d. 500 °C  
+
+173. Generally two types of draft fans are used. A _____ ____ fan supplies air to the air preheater. The preheated air (350°C) for combustion goes to the coal pulverizers and to the burners. An ______ ____ fan exhausts the combustion gases (170°C) from the air heater to the stack. 
+a. center mounted, external mounted 
+*b. forced draft, induced draft 
+c. induced draft, forced draft 
+d. turbine draft, ejection draft 
+
+174. Natural circulation in a boiler depends upon the ___________ in the density of a column of water and the density of a column containing a steam/water mixture. 
+a. amount 
+b. mass 
+*c. difference 
+d. density  
+
+175. The difference in density between water and saturated steam becomes progressively less with increased pressure and disappears altogether at the critical pressure _______ . 
+*a. 22106 kPa 
+b. 15000 kPa 
+c. 10000 kPa 
+d. 25000 kPa 
+
+176. Steam generators operating above critical pressure are said to be ______-critical and steam generators operating below critical pressure are classed as ____-critical. 
+a. sub , super 
+*b. super, sub 
+c. normal, pre 
+d. high, low 
+
+177. The advantage of forced circulation in a boiler is a _________ flow in all tubes. 
+a. negative 
+b. greater 
+*c. positive 
+d. mass 
+
+178. The disadvantages of forced circulation in a boiler are the ______ _____ of equipment, pumps, piping, etc. 
+a. greater use 
+*b. increased costs 
+c. higher maintenance 
+d. numbers of 
+
+179. The main feature of a Controlled Circulation Boiler is a (circulating) pump, which is used to provide circulation. 
+*a. True 
+b. False 
+
+180. Not all Once-through boilers use forced circulation. 
+a. True 
+*b. False 
+
+181. The arrangement of a once through boiler has no drums. The feed water is heated and then evaporated and superheated in ______ ______ through the unit. 
+a. two passes 
+*b. one passage 
+c. 3 passes 
+d. 4 passes
+
+
+Chapter 2
+
+182. A particular application of the once-through boiler design is the steam-flooding boiler. This is a boiler used for flooding oil wells with steam in order to increase the oil recovery. 
+*a. True 
+b. False 
+
+183. Steam injection is a procedure for increasing the recovery of oil from wells, which have been _______ depleted. 
+a. completely 
+*b. partially 
+c. entirely 
+d. almost 
+
+184. The reason for the use of steam is to allow the maximum quantity of heat to be put into the well with the ________ quantity of injected fluid. 
+*a. minimum 
+b. maximum 
+c. most 
+d. super 
+
+185. In order to keep the salts in the boiler water dissolved, and to avoid deposits on the tubes, the steam produced contains _____ moisture. 
+a. 15% 
+b. 30% 
+*c. 20% 
+d. 50% 
+
+186. Outputs from Steam Flooding Boilers range from ___ million kJ/h to ___ million kJ/h in standard sizes. 
+a. 1 , 100 
+*b. 5 , 50 
+c. 100 , 200 
+d. 1 , 50 
+
+187. One method of burning _____ is called fluidized bed combustion. 
+a. liquids 
+b. wood 
+c. methane 
+*d. coal 
+
+188. Crushed coal from 1.6mm to 6mm is injected into the bed by means of an ________. 
+a. elevator 
+*b. air-stream 
+c. injector 
+d. pulverizer 
+
+189. Combustion air is introduced underneath the bed and is blown through the entire bed. 
+*a. True 
+b. False 
+
+190. Fluidized bed boilers have the ability to burn ________ fuels in an environmentally acceptable manner. 
+*a. low grade 
+b. high grade 
+c. liquid 
+d. vaporized 
+
+191. Combustion can take place at temperatures ranging from ____°C to ____°C instead of normal combustion temperatures of 1600°C to 1900°C for pulverized coal and oil firing. 
+a. 300 , 500 
+b. 200 , 400 
+*c. 800 , 900 
+d. 600 , 700 
+
+192. Because of the low operating temperatures, an inexpensive material such as CaCO3 (lime) can be added to the bed. It acts as a sorbent to remove _____ from the flue gases. 
+*a. SO2 
+b. O2 
+c. NoX 
+d. Water  
+
+193. Bubbling Fluid Bed Boilers (BFB) are subject to _____ erosion rates. 
+a. low 
+b. moderate 
+c. extreme 
+*d. high 
+
+194. The concept of using waste energy to generate steam has been gaining in popularity. This is mainly because of ______ fuel costs. 
+a. lower 
+b. moderate 
+*c. higher 
+d. more 
+
+195. A simple combined cycle power generation system can consist of: 
+a. A single gas turbine generator 
+b. A HRSG (heat recovery steam generator) 
+c. A single steam turbine-generator 
+d. Condenser 
+*e. All of the above  
+
+196. The HRSG has supplemental firing in the form of duct burners. These are coal fired and are used to add additional heat to the boiler coils. 
+a. True 
+*b. False 
+
+197. The main application for ______ boilers is steam generation using gas turbine exhaust gas as a heat source. 
+a. fluidized bed 
+*b. HRSG 
+c. once through 
+d. steam flooding  
+
+198. The Kraft Process uses sodium sulfide (NaSO4) as a makeup chemical. 
+a. True 
+*b. False  
+
+199. In the black liquor process combustion air is fed at three elevations of the furnace: primary, secondary, and ________. 
+a. upper 
+b. lower 
+*c. tertiary 
+d. after  
+
+200. The black liquor droplets must be ______ enough to minimize entrainment in the combustion gases. 
+a. small 
+*b. large 
+c. dispersed 
+d. fine  
+
+201. The primary function of the recovery boiler is to process ______ liquor. 
+a. white 
+b. green 
+*c. black 
+d. liquor 
+
+202. List the five functions of the auxiliary fuel burners:
+    1)     Raise steam during startup 
+    2)     Sustain a stable ignition while establishing a char bed 
+    3)     Stabilize conditions during upsets in the black liquor feed 
+    4)     Produce extra steam as required by the process of for power production 
+    5)     Burn out the char bed when shutting down 
+    6)     Maintain furnace temperatures 
+*a. 1, 2, 3, 4, 5 
+b. 3, 4, 5, 6 
+c. 1, 3, 5 
+d. 1, 2, 3, 4, 5, 6  
+
+203. If water contacts molten smelt, a violent explosion will result. It is not a _______ reaction but a _________ reaction. 
+*a. chemical, physical 
+b. physical, chemical 
+c. violent, mild 
+d. small, large 
+
+204. If the black liquor is too ______, it too can result in an explosion. 
+a. strong 
+b. thin 
+*c. weak 
+d. thick 
+
+205. Heat recovery started to be added to the refuse incinerators, as did strict air pollution guidelines. The basic incinerators with waste heat recovery have evolved into _________ boilers with integral stokers. 
+a. packaged 
+b. fire tubed 
+c. open harth 
+*d. water-wall 
+
+206. The combustion products from burning municipal waste are very ________. 
+a. hot 
+*b. corrosive 
+c. many 
+d. wet 
+
+207. There is also corrosion caused by _________ in refuse-fired boilers. 
+*a. chlorides 
+b. fuels 
+c. materials 
+d. burning 
+
+208. The higher the tube metal temperature, the ________ the degree of tube metal loss. 
+a. less 
+*b. greater 
+c. minimum 
+d. smaller 
+
+209. Corrosion of the ______ furnace area of the boiler can be severe during refuse firing. 
+a. upper 
+b. middle 
+*c. lower 
+d. recovery 
+
+210. Inconel™ is an alloy composed mostly of ______ and chromium. 
+a. lead 
+b. copper 
+c. steel 
+*d. nickel 
+
+211. Biomass is anything that is or recently was alive, such as leaves, grasses, bamboo, vine clippings, sugar cane, coffee grounds, and rice hulls. 
+*a. True 
+b. False 
+
+212. Systems to burn wood and biomass usually involve a separate ________, called a dutch oven, or a traveling grate or vibrating grate arrangement. 
+a. oven 
+*b. furnace 
+c. collection 
+d. burner 
+
+213. The pinhole grates have __________ air holes to admit air to the burning material on the grate. 
+*a. venture-type 
+b. square 
+c. round 
+d. large 
+
+214. The vibrating grate systems, have grate bars attached to a frame that _______ to remove the ash. 
+a. rotate 
+b. move 
+*c. vibrate 
+d. turn  
+
+215. The vibration also serves to aid combustion by _______ out the bed of burning biomass. 
+a. shaking 
+*b. leveling 
+c. turning 
+d. moving 
+
+Chapter 3
+
+216. What is meant by the foundation of a boiler? 
+a. The person who designed the boiler 
+*b. The ground support of the boiler 
+c. The setting of the boiler 
+d. The steel work of the boiler 
+e. The support beams on top of a boiler 
+
+217. Every boiler must be supported by a good foundation
+    1)     To allow for expansion
+    2)     To avoid movement due to settling
+    3)     To prevent extra stress in connected pipe work
+    4)     To allow accurate water indication of the boiler 
+a. 1, 2, 3, 4 
+b. 1, 3, 4 
+c. 2, 3, 4 
+d. 1, 2 
+*e. 2, 4  
+
+218. Why do boilers have allowances for expansion?
+    1)     To prevent the brickwork from cracking
+    2)     To prevent undue stress on the pipe work
+    3)     To prevent thermal shock to the steam drum
+    4)     Because the boiler is not always operating at the same temperature 
+*a. 1, 2, 4 
+b. 2, 3, 4 
+c. 1, 2 
+d. 2, 4 
+e. 2, 3  
+
+219. The boiler pressure parts are allowed to expand __________ from the main supports at the top. 
+a. up wards 
+b. sideways 
+*c. downwards 
+d. static 
+
+220. Upon completion of the structural steel installation, the "U" shaped hangers are attached to the structural steel for support of the main steam ______. 
+a. header 
+*b. drum 
+c. superheater 
+d. economizer 
+
+221. The drum is supported by U-bolts, which permit linear movement of the drum with ___________ variations. 
+*a. temperature 
+b. size 
+c. pressure 
+d. small 
+
+222. The drum is used as the _________ anchor point for other boiler components, and for this reason, accurate location is important. 
+a. minor 
+b. minimum 
+c. maximum 
+*d. major  
+
+223. The bottom-supported boiler has concrete drum _________, which support the bottom drum and bottom headers. 
+a. hangers 
+b. holders 
+*c. foundations 
+d. feet 
+
+224. The boiler tubes themselves are used to support the top _____ in a bottom-supported boiler. 
+a. cover 
+*b. drum 
+c. header 
+d. tubes 
+
+225. All piping and ductwork must have provision for _______. 
+*a. expansion 
+b. installation 
+c. vibration 
+d. shrinkage 
+
+226. Boiler ______ is the term used to describe the airtight metal casing of a boiler wall. 
+a. wall 
+b. metal 
+*c. casing 
+d. house 
+
+227. __________ is cement like. It is used to withstand very high temperatures in areas such as burner throats and boiler target walls. 
+*a. Refractory 
+b. Insulation 
+c. Cladding 
+d. Casing 
+
+228. The use of membrane or water-cooled walls has reduced the use of __________ in modern watertube boilers. 
+a. refractory 
+b. insulation 
+c. cladding 
+*d. castables 
+
+229. Cladding (also called lagging) is the metal covering, which protects the _____ surface of the boiler. 
+a. inner 
+*b. outer 
+c. wet 
+d. bottom 
+
+230. Boiler tubes may be fabricated in a _________ form, or they may be welded. 
+a. rolled 
+*b. seamless 
+c. seamed 
+d. cast 
+
+231. Tubes for boiler application are either hot-finished, or _____ -drawn depending on the size, tolerance, and finish desired. 
+*a. cold 
+b. hot 
+c. mild 
+d. rough 
+
+232. _________ tubes have no welded joints. 
+a. Boiler 
+b. Superheater 
+*c. Seamless 
+d. Cold 
+
+233. The function of the rolling mill is to ________ the tube and reduce the wall thickness to the approximate dimensions required. 
+a. smooth 
+b. roll 
+c. protect 
+*d. lengthen 
+
+234. Directly after rolling and while the tube is still hot, a reeling machine is utilized to smooth the outer surface. This is called __________. 
+a. stressing 
+b. reeling 
+*c. burnishing 
+d. smoothing  
+
+235. Another method used to produce seamless tubes is known as ________. 
+a. cold rolling 
+*b. extrusion 
+c. polishing 
+d. casting 
+
+236. To form a drum or shell of the required diameter, the plates must be rolled to the correct _________. 
+a. thickness 
+b. width 
+c. diameter 
+*d. curvature 
+
+237. The automatic submerged-arc welding process normally makes longitudinal and circumferential ______ in drums. 
+*a. seams 
+b. welds 
+c. connections 
+d. curvature  
+
+238. Drumheads are formed from flat plate by hot pressing with suitable forming dies, and then machining the circumferential welding grooves. 
+*a. True 
+b. False 
+
+239. Nozzles and stubs for connecting the drum to tubes and piping are formed by _____ forging from a solid steel cylinder, or "billet". 
+a. cold 
+*b. hot 
+c. mild 
+d. roll 
+
+240. The _____ form the connection for the attachment of the boiler steam generating tubes to the drum and the saturated steam outlet tubes from the top or steam space of the drum. 
+a. tubes 
+b. welding 
+*c. stubs 
+d. manholes 
+
+241. Upon completion of all welding, every drum must be subjected to a preweld heat treatment. 
+a. True 
+*b. False 
+
+242. It is not allowed to make any welds directly to the drum _____ stress relieving has been completed. 
+*a. after 
+b. before 
+c. during 
+d. until 
+
+243. A final test which is carried out in the manufacturer's shop is a hydraulic or hydrostatic test, (conducted according to the ASME Code Section I, PW-54), at a pressure of ____ times the design pressure. 
+a. 1 
+b. 2 
+*c. 1.5 
+d. 5 
+
+244. Only some of the firetubes in firetube boilers are _____________. 
+a. expanded 
+b. beaded 
+c. flared 
+d. rolled 
+*e. seal welded  
+
+245. A tube expander consists of three rollers mounted in a cage, which fits inside the tube end. A tapered mandrel or spindle fits between the rollers and when the mandrel is turned, the rollers are rotated and forced out against the tube wall pressing in against the tube hole. 
+*a. True 
+b. False 
+
+246. Boiler tubes are sometimes welded to _____, which have already been welded to the headers or drum. 
+a. tubes 
+b. welds 
+*c. stubs 
+d. manholes 
+
+247. Nozzles and stubs for connecting the drum to tubes and piping are formed by hot forging from a solid steel cylinder, or ______. 
+*a. billet 
+b. stub 
+c. pipe 
+d. connector 
+
+248. Postweld heat treatment, often called stress-relieving, consists of heating the welded parts uniformly, to a temperature sufficient to relieve most of the stresses created by the heat from the welding. The parts are then cooled at a constant rate. 
+*a. True 
+b. False 
+
+249. In the field, the stress-relieving of welded pipe joints may be accomplished by means of __________ induction coils, which are wrapped around the welded section of the pipe. 
+a. magnetic 
+*b. electrical 
+c. gas 
+d. heat 
+
+250. Handholes and manholes are provided in drums and ________ to give access to allow for cleaning, inspection, and repair during the life of the boiler. 
+a. furnaces 
+b. tubes 
+*c. headers 
+d. superheaters 
+
+251. The ASME Code Section __ specifies that the size of an elliptical manhole shall not be less than 280 mm by 380 mm or 250 mm by 410 mm. 
+a. IV 
+b. VII 
+c. III 
+*d. I 
+
+252. When a manhole opening is made in a drum or shell, the area becomes _______ due to the amount of metal removed. 
+a. stronger 
+*b. weaker 
+c. flatter 
+d. rougher 
+
+253. The covers fit on the ______ of the drum and are held in place by means of bolts and yoke pieces. 
+a. ends 
+b. outside 
+*c. inside 
+d. middle 
+
+254. Drum manhole openings may be elliptical or _____. 
+a. slotted 
+*b. circular 
+c. square 
+d. dished 
+
+255. The gaskets used are the woven type for pressures up to _____ kPa and the metallic type for higher pressures. 
+a. 1500 
+b. 2500 
+c. 5000 
+*d. 3450 
+
+256. For pressures up to ______ kPa and temperatures up to 454°C, handhole covers with gaskets are used and are bolted into place. 
+a. 10000 
+*b. 8370 
+c. 5000 
+d. 6210 
+
+257. ________ boilers must be built or put together in the field (field erected). 
+a. Recovery 
+b. Sectional 
+*c. Larger 
+d. Package 
+
+258. Large quantities of ______ are used to complete the foundations, which must support the loads from the boiler and all of the auxiliary equipment. 
+a. steel 
+b. refractory 
+c. earth 
+*d. cement 
+
+259. The _________ steel carries the weight of the steam drum and the major pressure components. 
+*a. structural 
+b. main 
+c. mild 
+d. welded 
+
+260. The steam drum is usually the _______ major pressure component placed in the steel structure. 
+a. last 
+*b. first 
+c. second last 
+d. only 
+
+261. Coal pulverizers must be installed _____ to allow installation of coal piping to the boiler. 
+a. last 
+b. first 
+c. only 
+*d. early 
+
+Chapter 4
+
+262. What is the main purpose of baffles in the setting of a boiler? 
+a. To supply strength to the setting 
+*b. To allow hot gases to make more than one pass through a boiler 
+c. To produce eddy currents 
+d. To cause a restriction of gas flow 
+e. To mix the fuel gas and the combustion air for complete combustion 
+
+263. Which of the following are disadvantages of using baffles in a boiler setting?
+    1)     Eddy currents can be produced
+    2)     Increased friction can result
+    3)     Coal fired boilers can result in pockets of ash accumulation
+    4)     Heat transfer is increased 
+a. 1, 2, 3, 4 
+*b. 1, 2, 3 
+c. 2, 3, 4 
+d. 2, 4 
+e. 1, 3, 4  
+
+264. In order to direct the flow of combustion gas over the tubes in a watertube boiler, it is necessary to use ____. 
+*a. baffles 
+b. deflectors 
+c. fans 
+d. preheaters 
+
+265. Baffles can be placed so as to cause the gases to flow at right angles to the tube length, in which case they are called ________ baffles. 
+a. longitudinal 
+*b. cross 
+c. back 
+d. straight 
+
+266. Baffles may be placed so as to cause the gases to flow parallel to the tubes, in which case they are called _________ baffles. 
+*a. longitudinal 
+b. cross 
+c. back 
+d. straight 
+
+267. Baffles are usually constructed of ___________ material and may be made up of individual bricks or tiles. 
+a. steel 
+b. castable 
+*c. refractory 
+d. insulation 
+
+268. Curved or streamlined baffles have the ________ of having no sharp turns to cause eddy currents, increase friction, or form pockets for ash accumulation. 
+a. disadvantage 
+b. habit 
+c. source 
+*d. advantage 
+
+269. Metal fin bars are welded to adjacent tubes, forming a continuous surface and a pressure-tight wall, this is referred to as a welded fin tube wall or a ________ wall. 
+a. solid 
+*b. membrane 
+c. screen tube 
+d. tangent tube 
+
+270. A wall suitable for severe service, here the tubes are side by side and touching each other, this is called a ________ wall. 
+a. solid 
+b. membrane 
+c. screen tube 
+*d. tangent tube 
+
+271. Flat plates or studs are welded to each side of the tubes, this is called a _______ wall. 
+*a. flat stud tube 
+b. screen tube 
+c. tangent tube 
+d. membrane 
+
+272. In the watertube boiler, water cooling of the furnace is achieved by arranging tubes to form all or part of the furnace walls. Which of the following refers to this type of construction?
+    1)     Tangent tube wall
+    2)     Fin-welded tubes
+    3)     Tube and brick wall
+    4)     Flat-stud tube wall 
+*a. 1, 2, 3, 4 
+b. 2, 3 
+c. 2, 3, 4 
+d. 1, 2 
+e. 1, 3  
+
+273. Steam produced from water in a boiler is at saturation temperature and usually contains a certain amount of moisture. The purpose of the superheater is:
+    1)     To save on chemical make-up to the boiler
+    2)     That any moisture present in the steam will be evaporated
+    3)     Is to help protect the turbine blades from erosion
+    4)     Is to allow more work per kg of steam 
+a. 1, 4 
+b. 1, 2 
+c. 2, 3 
+*d. 2, 3, 4 
+e. 1, 3  
+
+274. Which of the following are integral superheaters?
+    1)     High pressure types
+    2)     Convection types
+    3)     Radiant types
+    4)     High temperature types 
+a. 1, 4 
+b. 1, 3 
+*c. 2, 3 
+d. 3, 4 
+e. 2, 4  
+
+275. What does a "rising steam temperature characteristic" mean?
+    1)     At low loads, the steam temperature will be low
+    2)     The superheated steam temperature will rise as the firing rate or boiler output increases
+    3)     At high loads, the steam temperature will be high
+    4)     The temperature of the boiler feed water rises 
+*a. 1, 2, 3 
+b. 2, 3 
+c. 1, 3 
+d. 4 
+e. 1, 4  
+
+276. Which of the following has a rising steam temperature characteristic? 
+a. Radiant superheater 
+b. Pendent superheater 
+c. Horizontal superheater 
+*d. Convection superheater 
+e. Separately fired superheater  
+
+277. Which of the following has a falling steam temperature characteristic? 
+*a. Radiant superheater 
+b. Pendent superheater 
+c. Horizontal superheater 
+d. Convection superheater 
+e. Separately fired superheater  
+
+278. Which of the following apply to the combination of a radiant superheater and a convection heater?
+    1)     Frequently steam-generating units have a convection superheater in series with a radiant superheater
+    2)     The steam enters the radiant superheater first and then the convection superheater
+    3)     A fairly steady steam temperature characteristic is produced
+    4)     Superheated steam temperatures remain fairly constant at all boiler loads 
+a. 1, 3, 4 
+*b. 1, 2, 3, 4 
+c. 1, 2, 3 
+d. 2, 3 
+e. 2, 3, 4  
+
+279. Which of the following correctly describes the manner in which pendent superheaters are suspended? 
+a. Horizontal 
+b. Inclined at an angle of 60° 
+*c. Vertical 
+d. Inclined at an angle of 45° 
+e. Inclined at an angle of 30°   
+
+280. A convection superheater: 
+a. Has the combustion air passing across it 
+b. Is always located in the radiant furnace zone 
+*c. Has the hot combustion gases passing over it 
+d. Is located after the economizer 
+e. Is indirect contact with the flame  
+
+281. A primary superheater: 
+a. Has the hottest gases passing across it 
+b. Is always located in the radiant furnace zone 
+c. Is the most important superheater 
+*d. Receives the saturated steam from the steam drum 
+e. Is always located in the convection zone  
+
+282. Superheated steam: 
+a. Can be produced in the saturated steam drum of a water tube boiler 
+*b. Has a temperature that is higher than the saturation temperature for that pressure 
+c. Is almost dry and contains very little moisture 
+d. Cannot be used for soot blowers 
+e. May cause erosion of turbine blades  
+
+283. Which of the following are types of superheaters:
+    1)     Primary 
+    2)     Secondary 
+    3)     Conduction 
+    4)     Radiant
+    5)     Convection
+    6)     Pendant
+    7)     Attemperator 
+a. 1, 2, 3, 4 
+*b. 1, 2, 4, 5, 6 
+c. 1, 3, 4, 5, 7 
+d. 3, 4, 5, 6, 7 
+e. 1, 2, 3, 6, 7  
+
+284. Steam flow from the steam drum is fed to secondary superheater first and then to primary superheater. 
+a. True 
+*b. False 
+
+285. Which of the following are disadvantages in separately fired superheaters?
+    1)     Provides a wider range of temperature control
+    2)     Higher initial cost
+    3)     Lower operating efficiency
+    4)     Larger space requirement 
+a. 1, 2 
+b. 1, 2, 3 
+*c. 2, 3, 4 
+d. 3, 4 
+e. 1, 4  
+
+286. The separately fired superheater is located in a _______ apart from the main steam generator and is independent of the steam generator operating conditions. 
+a. boiler 
+*b. furnace 
+c. building 
+d. enclosure 
+
+287. The reheater receives steam, which has already expanded through a portion of the turbine, and as a result of this expansion has dropped in pressure and in _________. 
+a. quality 
+b. volume 
+*c. temperature 
+d. energy 
+
+288. In the reheater, the steam has its temperature raised to about the same temperature as was initially provided by the _________. 
+a. turbine 
+b. boiler 
+c. feedwater 
+*d. superheater 
+
+289. Reheaters are located in the furnace in areas of relatively _____ gas temperatures. 
+*a. high 
+b. low 
+c. moderate 
+d. average 
+
+290. The temperature control methods used for reheater temperature control are the same as those used for __________ temperature control. 
+a. boiler 
+b. fuel gas 
+*c. superheater 
+d. preheater 
+
+291. The steam flow passes through the reheater immediately after the superheater. 
+a. True 
+*b. False 
+
+292. The two basic types of economizers are: 
+a. Radiant and convection 
+b. Integral and sensible 
+c. Sensible and radiant 
+*d. Integral and separate 
+e. Recuperative and regenerative  
+
+293. An economizer transfers sensible heat to the feedwater before the feedwater is mixed with the circulating boiler water. 
+*a. True 
+b. False 
+
+294. An economizer is:
+    1)     An energy saving device
+    2)     A boiler feedwater preheater
+    3)     A device that has water inside tubes and hot gases on the outside
+    4)     A device normally located behind the air preheater 
+a. 1, 2, 3, 4 
+b. 1, 4 
+*c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3  
+
+295. Which of the following are classifications of economizers?
+    1)     Gas type
+    2)     Integral type
+    3)     Vertical type
+    4)     Separate type 
+a. 1, 3 
+*b. 2, 4 
+c. 1, 2 
+d. 3, 4 
+e. 1, 4  
+
+296. Which of the following types of economizers is the most commonly used? 
+a. Horizontal type 
+b. Integral type 
+c. Vertical type 
+*d. Separate type 
+e. Gas type  
+
+297. Which of the following tube types are used on economizers?
+    1)     Extended surface tubes
+    2)     U bend tubes
+    3)     Continuous tube
+    4)     Fin tube 
+a. 1, 2 
+b. 2, 3 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 3  
+
+298. What is the main purpose of the cast iron fins on the economizer tubes? 
+a. Added strength 
+b. To prevent corrosion 
+c. Increase heat transfer 
+*d. None of the above 
+e. To allow hot gases to make more than one pass through a boiler  
+
+299. What is the purpose of the handholes on certain economizers?
+    1)     Used for extra strength
+    2)     Used for installation
+    3)     Used for repair
+    4)     Used for inspection 
+*a. 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3 
+d. 1, 2, 3, 4 
+e. 1, 3, 4  
+
+300. Which of the following are advantages of an economizer?
+    1)     Not as much boiler feedwater is required
+    2)     There is less thermal shock to the boiler drum
+    3)     There is not as great a pressure drop through the unit
+    4)     There is an increase in boiler efficiency 
+a. 1, 3 	
+*b. 2, 4 
+c. 1, 2, 3 
+d. 2, 3, 4 
+e. 1, 3, 4  
+
+301. Which of the following are disadvantages of economizers?
+    1)     There is more thermal shock
+    2)     There is increased fan power
+    3)     Surfaces must be kept clean to provide increased efficiency
+    4)     More fuel is needed if the boiler has an economizer 
+a. 1, 2 
+*b. 2, 3 
+c. 3, 4 
+d. 2, 3, 4 
+e. 1, 4  
+
+302. Which of the following types of boilers use economizers?
+    1)     Water tube boiler
+    2)     Fire tube boiler
+    3)     Electric boiler
+    4)     Waste heat boiler 
+a. 1, 3 
+b. 2, 4 
+c. 2, 3, 4 
+*d. 1, 2, 4 
+e. 3, 4  
+
+303. Which of the following statements apply to air heaters?
+    1)     This is another method of recovering heat from the flue gases
+    2)     They are often called air preheaters
+    3)     They consist of a heat exchanger surface located in the path of the   
+           combustion gases
+    4)     Combustion efficiency is improved 
+a. 1, 2 
+b. 2, 3 
+c. 1, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 3  
+
+304. Which of the following are classes of air heaters?
+    1)     Pendent type
+    2)     Recuperative type
+    3)     Horizontal type
+    4)     Regenerative type 
+a. 1, 3 
+*b. 2, 4 
+c. 1, 2 
+d. 3, 4 
+e. 2, 3  
+
+305. Which of the following refers to recuperative air heaters?
+    1)     They are rotary heaters
+    2)     The heat from the flue gases passes through a plate or a tube wall to 
+           the air on the other side
+    3)     They are plate type air heaters
+    4)     They are tubular air heaters 
+a. 1, 2 
+b. 1, 4 
+*c. 2, 3, 4 
+d. 2, 3 
+e. 1, 3  
+
+306. What is meant by "counter flow" when referring to air heaters? 
+*a. The flue gas and the air pass through alternate passages in opposite directions. 
+b. The flue gas and air pass through alternate passages in the same direction. 
+c. The flue gas and air pass through the same passages in the same direction. 
+d. The flue gas flows through a by pass around the air heater. 
+e. The flue gas and air pass through the same passages in opposite directions.  
+
+307. The main purpose of the baffles in the tubular air heaters are: 
+a. To increase the strength of the heater 
+b. To help prevent corrosion in the heater 
+c. To act as a restriction for the air flow 
+*d. To direct the air across the tubes in a number of passes 
+e. To help prevent erosion in the heater  
+
+308. Which of the following statements refers to regenerative air heaters?
+    1)     They are stationary type heaters
+    2)     They are rotary type heaters
+    3)     Leakage of gas and air is largely prevented by means of radial and circumferential seals
+    4)     They may be arranged in either a vertical or a horizontal manner 
+a. 1, 3, 4 
+b. 1, 4 
+*c. 2, 3, 4 
+d. 3, 4 
+e. 1, 2, 3  
+
+309. Which of the following are advantages of air heaters?
+    1)     They have a low initial cost
+    2)     They increase the efficiency of the boiler
+    3)     They are easily maintained
+    4)     There is increased combustion efficiency 
+a. 1, 3 
+b. 1, 2 
+*c. 2, 4 
+d. 3, 4 
+e. 2, 3  
+
+310. Which of the following could contribute to air heater corrosion?
+    1)     If the fuel contains sulphur compounds
+    2)     If the output of the air heater is too hot
+    3)     If the output of the air heater approaches the dew point
+    4)     None of the above 
+*a. 1, 3 
+b. 1, 2 
+c. 2 
+d. 4 
+e. 1, 4  
+
+311. The two basic types of air preheaters are: 
+*a. Recuperative and regenerative 
+b. Recuperative and radiant 
+c. Convection and radiant 
+d. Plate and tube 
+e. Convection and regenerative  
+
+312. Hot spots on tubes not caused by slag are a more serious problem. They indicate poor heat _______ through the tube walls. 
+a. distribution 
+*b. transfer 
+c. flux 
+d. sensor  
+
+313. Wet tubes on startup of the boiler are a _______ occurrence, caused by condensation on the tube walls. 
+a. abnormal 
+b. emergency 
+*c. normal 
+d. flooding 
+
+314. When starting up a boiler, a steam flow is needed through the __________ tubes for cooling. 
+*a. superheater 
+b. preheater 
+c. boiler 
+d. turbine 
+
+315. There is no steam flow through the ______ tubes before the steam turbine has a steam flow through it. Be careful not to increase boiler firing too rapidly and overheat the reheat tubes, during startup. 
+a. superheater 
+b. economizer 
+*c. reheater 
+d. boiler 
+
+316. When starting the boiler, it may be necessary to keep a flow of BFW through the _________ tubes to prevent overheating and fouling. 
+a. superheater 
+*b. economizer 
+c. reheater 
+d. boiler 
+
+317. The temperatures of the flue gas leaving the preheater must be kept above the _______ to avoid condensation. 
+a. flash point 
+b. melt point 
+*c. dewpoint 
+d. ambient 
+
+318. When the boiler is shut down, the air preheater should be inspected for signs of _______. 
+a. wear 
+b. distortion 
+c. overheating 
+*d. corrosion 
+
+319. The water ________ of the economizer exit is always below that of the steam drum to prevent steaming in the economizer. 
+*a. temperature 
+b. pressure 
+c. flow 
+d. quality 
+
+320. The water and water/steam mixture in the steam generation tubes is at _________ temperature. 
+a. superheat 
+b. critical 
+*c. saturation 
+d. normal 
+
+321. The _____ increases the temperature of the steam from the H.P. turbine back up to superheat temperature. 
+a. superheater 
+b. economizer 
+c. furnace 
+*d. reheater 
+
+Chapter 5
+
+322. The popping pressure of a safety valve must be: 
+a. Lower on the economizer than the main steam drum 
+b. Higher on the main steam drum than the air preheater 
+c. Lower on the main steam drum than the superheater 
+*d. Higher on the main steam drum than on the superheater 
+e. The same on the main steam drum as on the superheater  
+
+323. Safety valves should be opened manually to: 
+a. Release internal pressure 
+b. Remove sludge 
+c. Lower boiler water level 
+*d. Test the operation of the valve 
+e. Test the low water fuel cut off  
+
+324. Safety valves:
+    1)     Prevent loss of production in a plant
+    2)     Prevent bursting of the boiler drum
+    3)     Release steam to the atmosphere
+    4)     Are not required on boilers 
+a. 1, 2, 3, 4 
+b. 1, 2 
+*c. 2, 3 
+d. 3, 4 
+e. 1, 3  
+
+325. To increase the popping pressure of a safety valve: 
+a. The adjusting ring is screwed upward 
+b. The adjusting screw is moved upward 
+c. The adjusting ring is screwed downward 
+*d. The adjusting screw is moved downward 
+e. The spring is replaced  
+
+326. To increase the blow down of a safety valve:
+    1)     Increase the spring tension
+    2)     Increase the port openings
+    3)     Screw the adjusting ring upwards
+    4)     Decrease the port opening 
+a. 1, 2 
+b. 2, 3 
+c. 2, 4 
+d. 1, 3 
+*e. 3, 4  
+
+327. The purpose of the lip or feather on a safety valve seat:
+    1)     Increases the force of steam acting on the seat
+    2)     Allows the valve to pop open
+    3)     Allows simpler construction of the valve
+    4)     Makes no difference in operation 
+a. 1, 2, 3, 4 
+*b. 1, 2 
+c. 2, 3 
+d. 3, 4 
+e. 1, 2, 3  
+
+328. Safety valves:
+    1)     Shall be attached as close as possible to the boiler drum
+    2)     Shall be attached in an upright position with the spindle vertical
+    3)     Shall have a discharge line attached
+    4)     Shall have no valve placed between the boiler and the safety valve 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 3, 4  
+
+329. A safety valve:
+    1)     Which discharges shall be located or piped clear of platforms or running boards
+    2)     Must have a gravity drain installed in the discharge line where condensate may collect
+    3)     Shall have an open gravity drain in the valve casing below the seat
+    4)     Has no discharge pipes in some cases 
+*a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+330. Every boiler must be fitted with at least one pressure gauge: 
+a. To indicate the steam flow from the boiler 
+b. To indicate that it is on or off line 
+*c. To indicate the pressure in the boiler 
+d. To indicate the pressure in the steam header 
+e. To indicate the water level in the boiler  
+
+331. A water gauge glass:
+    1)     Indicates how much steam is in the boiler
+    2)     May be connected directly to a boiler
+    3)     Must have a water column connected to the boiler first
+    4)     Indicates how much water is in the boiler 
+a. 1, 2, 4 
+b. 2, 3, 4 
+c. 1, 2 
+*d. 2, 4 
+e. 1, 3, 4  
+
+332. During the operation of a boiler, it is extremely important to maintain the correct water level:
+    1)     To prevent the gas burner from fluctuating
+    2)     To prevent water carry over
+    3)     To prevent hot spots
+    4)     To protect the alternator 
+a. 1, 2, 3, 4 
+b. 1, 2 
+c. 1, 4 
+*d. 2, 3 
+e. 1, 2, 3  
+
+333. The water column:
+    1)     Acts as a reservoir
+    2)     Dampens the agitation
+    3)     Tends to trap any sludge or sediment
+    4)     Provides a place for the installation of alarm floats 
+*a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+334. Water gauge glasses have:
+    1)     Quick closing type valves in the steam and waterside
+    2)     Valves with convenient handles, that could be remotely operated if needed
+    3)     Drain valves, which are slow opening
+    4)     No drain valves 
+a. 1, 2, 3, 4 
+*b. 1, 2, 3 
+c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 3, 4  
+
+335. Flat glass gauges:
+    1)     Are used for pressures above 2750 kPa
+    2)     Are used on water tube boilers only because they are cooler
+    3)     Consist of two glass plates, which are bolted to a steel forged housing
+    4)     Are lined with thin sheets of mica 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 4  
+
+336. When repairing a gauge glass:
+    1)     The boiler gauge glass should not be under pressure
+    2)     The steam and water connections should be closed and the drain valve should be open
+    3)     The operator should wear a face shield before pressuring up the glass
+    4)     The steam and water connection should be blown out before installing the new glass 
+*a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+337. Low-water fuel cut-offs: 
+a. Cannot be automatically reset 
+b. Do not act as an interlock device 
+*c. May have a float or electrode chamber 
+d. Cannot be adversely effected by heat 
+e. Not required on automatically fired steam boilers  
+
+338. A boiler explosion due to overheating of the heating surfaces may result from: 
+a. Improper furnace purge 
+b. A faulty low gas pressure switch 
+*c. A low-water cut-off malfunction 
+d. Combustion air switch failure 
+e. A faulty flame scanner 
+
+339. Low water level fuel cut-offs:
+    1)     Are required when a boiler is not under continuous attendance by a certified operator
+    2)     Are required on fire tube boilers only
+    3)     Must be installed so that they cannot be rendered inoperative
+    4)     Must be tested under operating conditions 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 4  
+
+340. A low water level fuel cut-off device:
+    1)     Shuts the fuel off to the boiler when the air flow drops
+    2)     Shuts the fuel off when the burner pressure is low
+    3)     Protects the boiler from overheating
+    4)     Shuts the main fuel valve during a low water condition 
+a. 1, 2, 3 
+b. 1, 2 
+c. 2, 3 
+*d. 3, 4 
+e. 1, 2, 4  
+
+341. Low water level fuel cut-off devices:
+    1)     Usually have mercury switches
+    2)     Are usually float operated
+    3)     May be used to activate alarms as well as shutting off the fuel supply
+    4)     Are usually located in float chambers 
+*a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+e. 2, 3  
+
+342. The low water level fuel cut-off device:
+    1)     Should be blown down every shift
+    2)     Should be blown down once a week
+    3)     Has a drain valve installed at the bottom connection
+    4)     Is blown down to prevent sediment build up 
+a. 1, 2, 3, 4 
+*b. 1, 3, 4 
+c. 1, 2, 3 
+d. 2, 3, 4 
+e. 1, 2, 4  
+
+343. Which of the following do not require steam stop valves?
+    1)     Safety valve
+    2)     Main steam header
+    3)     Reheater
+    4)     Superheater 
+*a. 1, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+344. Steam stop valves:
+    1)     Can be of the gate or globe type
+    2)     Can be high or are high pressure valves
+    3)     May have drain valves located on the lower part of the valve body
+    4)     Can be of flanged type construction 
+a. 1. 2 
+b. 2, 3 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+345. When two or more boilers are connected to a common main:
+    1)     It is recommended that each boiler be equipped with an automatic stop-and-check valve.
+    2)     The automatic stop-and-check valve should be located closest to the boiler.
+    3)     They should have stop valves located between the main and the automatic stop and check valve.
+    4)     The space between stop-and-check valve and boiler stop valve shall be provided with an adequate drain. 
+a. 1, 2, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+*e. 1, 2, 3, 4  
+
+346. A non-return valve:
+    1)     Can be a globe type valve
+    2)     Can be an angle type valve
+    3)     Is the same as a stop-and-check valve
+    4)     Prevents a backflow of steam from the header to the boiler 
+*a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+347. A non-return valve:
+    1)     Can use a piston to cushion the valve upon opening
+    2)     Can use a spring to cushion the valve upon opening
+    3)     Does not need anything to cushion the valve upon opening
+    4)     Opens when the boiler pressure exceeds the main steam header pressure 
+*a. 1, 2, 4 
+b. 1, 2 
+c. 1, 4 
+d. 3, 4 
+e. 2, 4  
+
+348. The purpose of the non-return valve is: 
+a. To drain water out of the main steam header 
+*b. To prevent the back flow of steam 
+c. To prevent water from entering the steam header 
+d. To prevent the safety valve from popping 
+e. To prevent steam from entering the steam header  
+
+349. The piping between the non-return valve and the stop valve has a drain valve:
+    1)     To help warm up the header
+    2)     To indicate if there is steam flowing from the boiler
+    3)     To indicate the pressure in the line
+    4)     To drain the condensate out of the header 
+a. 1, 2, 3, 4 
+b. 1, 2 
+c. 1, 3 
+*d. 1, 4 
+e. 1, 2, 4  
+
+350. The blow-off connection to a boiler:
+    1)     Is made to the lowest point of the boiler
+    2)     Is used to drain the boiler
+    3)     Is used to blow out mud and sediment
+    4)     Is used to lower the concentration of dissolved impurities 
+*a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 3, 4 
+d. 1, 2, 4 
+e. 2, 3, 4  
+
+351. The ASME code required that the blow off piping:
+    1)     Shall be painted to indicate a hot pipe.
+    2)     Shall not be less than 25 mm and not greater than 64 mm in size.
+    3)     Is exposed to direct furnace heat so it shall be protected by heat resistant material.
+    4)     Shall be of flanged connections. 
+a. 1, 2 
+b. 2, 3, 4 
+c. 3, 4 
+d. 1, 2, 3, 4 
+*e. 2, 3  
+
+352. Every steam boiler having a working pressure exceeding 103 kPa:
+    1)     Shall be equipped with two approved blow-off valves.
+    2)     Must have at least one slow-opening blow-off valve.
+    3)     Must have two slow-opening blow-off valves.
+    4)     Must have two quick-opening blow-off valves. 
+a. 1, 4 
+b. 1, 2, 4 
+*c. 1, 2 
+d. 3, 4 
+e. 1, 3  
+
+353. Steam boilers:
+    1)     Normally do not have blow-off valves.
+    2)     Are normally equipped with one slow-opening and one quick-opening blow-off valve.
+    3)     May be equipped with one slow-opening and one quick-opening blow-off valve.
+    4)     Normally have two quick-opening blow-off valves. 
+a. 1, 2, 3 
+b. 1, 2 
+*c. 2, 3 
+d. 3, 4 
+e. 1, 3  
+
+354. When a boiler has a quick-opening and a slow-opening blow-off valve:
+    1)     The slow-opening valve is next to the boiler.
+    2)     The quick-opening valve is next to the boiler.
+    3)     It does not matter which one is next to the boiler.
+    4)     It does matter which one is next to the boiler. 
+a. 1, 2, 4 
+b. 3 
+c. 1, 4 
+*d. 2, 4 
+e. 1, 2, 3  
+
+355. A slow-opening blow-off valve:
+    1)     Refers to the amount of time taken to open it.
+    2)     Refers to the amount of time taken to close it.
+    3)     Is one which requires at least five 360 degree turns to fully open or to fully close it.
+    4)     Is located down stream of a quick-opening blow-off valve. 
+a. 1, 3, 4 
+*b. 3, 4 
+c. 1, 3 
+d. 1, 4 
+e. 2, 3, 4  
+
+356. A slow opening blow-off valve:
+    1)     Creates less water hammer than a quick-opening blow-off valve.
+    2)     Creates more water hammer than a quick-opening blow-off valve.
+    3)     Creates the same amount of water hammer as a quick-opening type.
+    4)     Is opened after the quick-opening valve. 
+*a. 1, 4 
+b. 2, 4 
+c. 3, 4 
+d. 4 
+e. 3  
+
+357. Which of the following is the correct procedure, when blowing down a boiler with both a quick-opening and a slow-opening blow-off valve? 
+a. Open the slow-opening valve, then open the quick-opening valve. After blowing down: close the quick-opening valve, then close the slow-opening valve. 
+b. Open the quick-opening valve, then open the slow-opening valve. After blowing down: close the quick opening valve, then close the slow-opening valve. 
+*c. Open the quick-opening valve, then open the slow-opening valve. After blowing down: close the slow-opening valve, then close the quick-opening valve. 
+d. Open the slow-opening valve, then open the quick-opening valve. After blowing down: close the slow-opening valve, then close the quick-opening valve. 
+e. It does not matter which valve is opened first. After blowing down, it does not matter which valve is closed first.  
+
+358. All blow-off pipes, valves and fittings must be:
+    1)     Painted to prevent corrosion.
+    2)     Of heavy construction corresponding to the boiler pressure.
+    3)     Installed without sharp bends.
+    4)     Able to expand and contract without being restricted. 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 3, 4 
+*d. 2, 3, 4 
+e. 1, 2, 4  
+
+359. The purpose of the blow-off tank:
+    1)     Is to measure the amount of water being blown down from the boiler.
+    2)     Is to prevent steam and hot water from going directly to the sewer.
+    3)     Is to reduce the pressure and the temperature of the water entering the sewer.
+    4)     Is to prevent damage to the sewer system. 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+360. What are drum internals? 
+a. The riser tubes 
+b. The downcomer 
+*c. The fittings located within the boiler drum 
+d. The internal shell 
+e. The fittings attached to the boiler drum or shell  
+
+361. The removal of impurities from the steam is extremely important because:
+    1)     The boiler uses too much fuel
+    2)     They will form deposits in the superheater tubes
+    3)     The over heating of the tubes will result
+    4)     Deposits will be formed on the turbine blades 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 2, 4 
+d. 1, 3, 4 
+*e. 2, 3, 4  
+
+362. The purpose of removing moisture from steam:
+    1)     Is to lower the solids concentration of the steam
+    2)     Is to lower the erosion effect on turbines
+    3)     Is to save water make up to the boiler
+    4)     Is to save money on the operation of the boiler system 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 2, 4 
+d. 1, 3, 4 
+e. 2, 3, 4  
+
+363. The purpose of the steam washer is:
+    1)     To scrub the incoming water
+    2)     To absorb any gaseous impurities in the steam
+    3)     To prevent excessive water make up to the boiler
+    4)     To prevent silica build up in the superheater tubes 
+a. 2, 3, 4 
+*b. 2, 4 
+c. 2, 3 
+d. 1, 3 
+e. 1, 4  
+
+364. The internal feed pipe:
+    1)     Serves to distribute the incoming feedwater uniformly along the length of the drum
+    2)     Helps prevent scale build up
+    3)     Prevents temperature shock
+    4)     Help prevents turbulence 
+*a. 1, 3, 4 
+b. 2, 3, 4 
+c. 1, 2, 3 
+d. 2, 3 
+e. 1, 2, 4  
+
+365. The purpose of the continuous blow-down connection is to ______. 
+*a. lower the concentration of dissolved solids in the boiler water 
+b. keep the water at the correct level in the gauge glass 
+c. keep the steam pressure correct 
+d. blow the sludge out of the mud drum 
+e. lower the boiler feed water flow to the boiler  
+
+366. The advantage of the continuous blow down compared to the bottom blow off:
+    1)     Is that the valve is smaller to operate
+    2)     Is that it is much more accurate to control the water concentration
+    3)     Is that it can be used with a heat exchanger for economy
+    4)     Is that it replaces the bottom blow-off completely 
+a. 1, 2 
+*b. 2, 3 
+c. 1, 2, 3 
+d. 2, 3, 4 
+e. 1, 2, 4  
+
+367. A gat  e valve:
+    1)     Has less restriction in a line than a globe valve
+    2)     Should be operated either fully opened or fully closed
+    3)     Is used to throttle flow
+    4)     Is used for different applications than a globe valve 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 3, 4 
+*d. 1, 2, 4 
+e. 2, 3, 4  
+
+Chapter 6
+
+368. The gas pilot pressure regulator ____ the incoming header gas pressure, ensuring a satisfactory pilot flame. 
+*a. reduces 
+b. increases 
+c. controls 
+d. samples  
+
+369. The main gas pressure regulator ________ the gas pressure at a higher setting than the pilot regulator. 
+a. reduces 
+b. increases 
+*c. controls 
+d. samples  
+
+370. A low gas pressure cutoff switch _______ the burner from operating when the gas pressure in the supply line drops below the pressure necessary to maintain a stable flame at the burner. 
+a. promotes 
+*b. prevents 
+c. opens 
+d. raises 
+
+371. The high gas pressure switch contacts are normally _______ whenever the main gas line pressure is below a preset pressure. 
+a. open 
+b. stable 
+c. frozen 
+*d. closed 
+
+372. The main gas valves are ON/OFF, normally open, single-seated gas valves, when the electric motors on the valves are energized. 
+a. True 
+*b. False 
+
+373. Most burners have the fuel entering the combustion air stream at or near a __ angle to promote good mixing. 
+a. cross 
+*b. right 
+c. upward 
+d. down 
+
+374. The multi-spud burner has ______ spuds or jets connected to a circular manifold. 
+a. two 
+b. five 
+c. six 
+*d. eight 
+
+375. In a multi-spud burner, each spud is equipped with a ______ valve so that it may be removed for cleaning. 
+a. cleaning 
+*b. shutoff 
+c. globe 
+d. regulating 
+
+376. The nitrogen and oxygen in the combustion air ______ at high temperatures to form NOx. 
+*a. react 
+b. unite 
+c. combine 
+d. mix  
+
+377. The thermal NOx reaction occurs rapidly above _____ °C. 
+a. 1000 
+b. 2500 
+c. 15000 
+*d. 1535 
+
+378. To achieve lower NOx the flame temperature must be kept as low as possible. This is achieved by: 
+a. Flue gas recirculation 
+b. Adding more 02 to the main flame 
+c. Air staging 
+d. Fuel conditioning 
+*e. A & C 
+f. B & D 
+g. C & D  
+
+379. The main function of a gas burner is to: 
+*a. Provide for intimate mixing of gas and combustion air 
+b. Admit the gas into the furnace 
+c. Regulate the gas flow into the furnace 
+d. Assist in the control of air flow to the furnace 
+e. Admit combustion air into the furnace  
+
+380. The above-ground storage tanks must have an earth or concrete dyke around the tank of such a size as to contain the total volume of oil stored plus one _____. 
+a. quarter 
+*b. third 
+c. half 
+d. meter  
+
+381. An oil storage tank must not have galvanized pipe, as sulphur in the oil will react with the galvanizing zinc causing _______. 
+*a. sludge 
+b. corrosion 
+c. water 
+d. ignition 
+
+382. The tank steam smothering line is used in the event of ____. 
+a. freezing 
+b. spills 
+*c. fire 
+d. entry  
+
+383. The heating of heavy fuel oil takes place in ___ stages. 
+a. three 
+b. five 
+c. many 
+*d. two 
+
+384. The second stage of heating, to allow atomization of the oil, involves heating the oil to between _____ °C. 
+a. 5 and 25 
+b. 30 and 50 
+*c. 70 and 100 
+d. 200 and 300  
+
+385. The steam atomizer type burners operate on the principle of producing a steam-fuel emulsion that atomizes the oil through the rapid _______ of the steam when released into the furnace. 
+*a. expansion 
+b. velocity 
+c. temperature 
+d. movement 
+
+386. Failure to burn a fuel oil at the correct pressure and temperature and with the correct atomizer will result in:
+    1)     Flame sputtering
+    2)     Carbon formation
+    3)     Flash back
+    4)     Soot 
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 3, 4  
+
+387. Which of the following burners supplies oil under high pressure: 
+a. Air atomizing 
+b. Rotary cup burner 
+c. Steam atomizing 
+*d. Mechanical atomizing 
+e. Rotary atomizing  
+
+388. In steam atomizing the steam supply pressure is: 
+a. The same as the oil pressure 
+*b. Slightly higher than the oil pressure 
+c. Slightly lower than the oil pressure 
+d. Must be twice as high as the oil pressure 
+e. Must be half as high as the oil pressure  
+
+389. The advantages of steam atomizing is:
+    1)     A low turn down ratio is possible
+    2)     A high turn down ratio is possible
+    3)     Low pressure may be used
+    4)     A constant pressure may be maintained from low to high firing condition 
+a. 1, 3 
+b. 1, 4 
+*c. 2, 3 
+d. 2, 4 
+e. 1, 2,  
+
+390. Steam atomizing burners require cleaning: 
+a. More often than the air atomizer 
+b. More often than mechanical atomizers 
+*c. Less often than mechanical atomizers 
+d. Usually only about twice a year 
+e. Just as often as mechanical atomizers  
+
+391. In an air atomizing oil burner the air is called: 
+a. Tertiary air 
+b. Combustion air 
+c. Secondary air 
+*d. Primary air 
+e. Excess air  
+
+392. The cup of a rotary cup oil burner rotates at: 
+a. 3 200 rpm 
+b. 3 400 rpm 
+*c. 3 500 rpm 
+d. 3 800 rpm 
+e. 4000 rpm  
+
+393. The purpose served by the coal ______ is to receive the incoming coal supply, place it on stock, and then transport it from stock to boilers at the time and in the form required. 
+a. pulverizer 
+*b. plant 
+c. scale 
+d. hopper 
+
+394. The coal is fed to the surge bin, where in-line ______ remove any metal. 
+a. filters 
+b. screens 
+*c. magnets 
+d. shovels 
+
+395. A belt scale operates by measuring the speed of the belt and the weight on a suspended section of the carrying run. An ________ relates running weights to belt travel and records the tonnage of coal handled. 
+*a. integrator 
+b. controller 
+c. electromagnetic 
+d. elevator  
+
+396. Screens are fitted in the coal route to the bunkers to remove timber, stone, and oversize coal so that the supply to the ________ mills is kept free. 
+a. supply 
+*b. pulverizing 
+c. storage 
+d. grading 
+
+397. Reserve Storage coal, stocked for extended periods in the open air it will __________ by weathering and also there is an ever-present danger of spontaneous combustion. 
+a. mature 
+b. vaporize 
+*c. deteriorate 
+d. solidify 
+
+398. The temperature of the stock should be monitored as temps of ___ °C and above indicate the threat of fire. 
+a. 100 
+b. 50 
+c. 200 
+*d. 70  
+
+399. There are three general firing arrangements: 
+a. Horizontal firing 
+b. Vertical firing 
+c. Tangential firing 
+d. Cross firing 
+e. Multi firing 
+*f. A, B, C 
+g. C, D, E  
+
+400. The secondary air is admitted to the burner housing surrounding the central nozzle through adjustable _____. 
+*a. vanes 
+b. orifices 
+c. louvers 
+d. openings 
+
+401. In a vertical firing arrangement the burners are located in the furnace arch (top) and fire vertically ________. 
+a. upward 
+*b. downward 
+c. inside 
+d. left 
+
+402. The tangential firing arrangement has burners installed in each of the ______ of the furnace. 
+a. walls 
+b. sides 
+*c. corners 
+d. arches 
+
+403. The cyclone furnace, is an arrangement whereby crushed coal of __ mm size, rather than pulverized coal, is burned. 
+a. 50 
+b. 10 
+c. 25 
+*d. 6 
+
+404. A tube (or ball) mill is a hollow cylindrical shell, filled, approximately half full, with forged steel or cast alloy balls, ranging in diameter from ___ mm to ___ mm. 
+a. 1 , 25 
+*b. 25, 51 
+c. 30 , 40 
+d. 50, 100 
+
+405. High-speed impact pulverizers (turning at 1200 to 1800 r/min) consist of a series of hinged or fixed _______ revolving in a chamber. 
+a. balls 
+b. weights 
+*c. hammers 
+d. wheels 
+
+406. The ball race pulverizer is used for grinding all grades of coal. 
+*a. True 
+b. False 
+
+407. The bowl mill has ______ to grind the coal between themselves and a slowly rotating horizontal table. 
+*a. rollers 
+b. balls 
+c. hammers 
+d. grinders  
+
+408. An overfeed stoker uses the _______ flow of fuel and air, with fuel flowing downward and air flowing upward. 
+a. concurrent 
+b. crosscurrent 
+*c. countercurrent 
+d. undercurrent  
+
+409. A spreader stoker distributes the coal onto the surface of a traveling grate with ash discharged at the ______ of the furnace. 
+a. back 
+*b. front 
+c. side 
+d. bottom 
+
+410. In a ________ stoker, altering the position of the spill plate or the speed of the rotor changes the distance the coal is thrown. 
+a. overfeed 
+b. crossfeed 
+c. traveling 
+*d. spreader 
+
+411. In a ________ stoker, air for combustion is supplied by a forced draft fan and passes up through openings in the grate to the fuel. 
+a. overfeed 
+*b. crossfeed 
+c. traveling 
+d. spreader 
+
+412. Using preheated air with pulverized coal: 
+*a. Dries the coal 
+b. Helps reduce ash build up 
+c. Reduces air pollution 
+d. Allows lower grades of fuel to be used 
+e. Increases the heating value of the coal  
+
+413. In an underfeed stoker, air for combustion is supplied to a chamber below the grates, then it passes through the grates via: 
+a. Varying the ram stroke 
+b. Variable veins 
+*c. Tuyeres 
+d. Dampers 
+e. Nozzles  
+
+414. The types of grates used on a crossfeed stoker are:
+    1)     Roller grate type
+    2)     Chain grate type
+    3)     Bar grate type
+    4)     Mesh 
+a. 1, 2 
+*b. 1, 3 
+c. 2, 3 
+d. 2, 4 
+e. 1,4  
+
+Chapter 7
+
+415. When furnace draft is maintained at atmospheric pressure (or just below), the draft is referred to as: 
+a. Natural draft 
+b. Forced draft 
+c. Induced draft 
+*d. Balanced draft 
+e. Negative draft  
+
+416. Natural draft is the difference in pressure caused by: 
+a. The height of the furnace 
+b. The temperature in the furnace 
+c. The diameter of the stack 
+d. The atmospheric air conditions 
+*e. The height of the stack  
+
+417. Advantages of mechanical draft are:
+    1)     Better purging of boiler
+    2)     Less expensive stack can be used
+    3)     Less supervision during operation
+    4)     Increases unit efficiency 
+a. 1, 2 
+b. 1, 2, 3 
+*c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 4  
+
+418. Disadvantages of mechanical draft are:
+    1)     Higher initial cost
+    2)     Closer supervision is required
+    3)     More expensive stack must be used
+    4)     Draft is dependent on atmospheric conditions 
+a. 1, 4 
+b. 1, 3 
+c. 2, 3 
+d. 3, 4 
+*e. 1, 2  
+
+419. Draft is a term that indicates: 
+a. Atmospheric pressure 
+*b. Static pressure 
+c. Absolute pressure 
+d. Friction pressure 
+e. Gauge pressure  
+
+420. In a boiler duct, pressure drop through a restriction is used to: 
+a. Measure the draft 
+*b. Measure the air flow 
+c. Measure the density 
+d. Measure the secondary air pressure 
+e. Measure air temperature  
+
+421. The instruments used to monitor the air and flue gas system in a boiler consist of instruments that measure:
+    1)     Pressure
+    2)     Temperature
+    3)     Density
+    4)     Flow 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 1, 2, 3, 4 
+e. 2, 3, 4  
+
+422. Draft is measured in: 
+a. mm of wg 
+b. mm of mercury 
+c. cm of mercury 
+*d. cm of wg 
+e. kPa 
+
+423. A simple gauge for measuring draft consists of a glass U-tube containing water. This type of gauge is known as a _________. 
+*a. manometer 
+b. orsat 
+c. pressure tube 
+d. diaphragm  
+
+424. A type of gauge that has superseded the U-tube for measuring boiler draft is the ________ gauge. 
+a. manometer 
+b. orsat 
+c. pressure tube 
+*d. diaphragm  
+
+425. The __________ fan provides the volume of combustion air to the boiler. 
+a. induced draft 
+*b. forced draft 
+c. cross draft 
+d. balanced draft 
+
+426. The __________ fan is used to remove the hot flue gases from the boiler. 
+*a. induced draft 
+b. forced draft 
+c. cross draft 
+d. balanced draft 
+
+427. Draft in a furnace depends on:
+    1)     The temperature of atmospheric air
+    2)     The height of the stack
+    3)     The pressure in the furnace chamber
+    4)     The temperature of the gases in the stack 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 2, 3, 4 
+d. 1, 2, 3, 4 
+e. 1, , 4  
+
+428. Draft fans can be divided into the following types:
+    1)     Backward curved blade
+    2)     Air foil curved blade
+    3)     Straight blade
+    4)     Forward curved blade 
+a. 1, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 3, 4  
+
+429. Draft fan output is controlled by:
+    1)     Variable speed
+    2)     Inlet damper control
+    3)     Outlet damper control
+    4)     Variable area for blades 
+*a. 1, 2, 3 
+b. 1, 3, 4 
+c. 2, 3, 4 
+d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+430. One advantage of inlet vanes to control the output of an I.D. fan is: 
+a. Less resistance is produced 
+b. Less control mechanisms are required 
+*c. Air entering the fan receives a spin in the direction of wheel rotation 
+d. Less maintenance is required 
+
+431. The most efficient method of controlling an I.D. or F.D. fan on output is: 
+a. Inlet damper control 
+b. Outlet damper control 
+c. Inlet and outlet damper control 
+*d. Variable speed control 
+e. Constant speed control  
+
+432. Which of the following types of fan blades would have the lowest tip velocities? 
+a. Straight blades 
+b. Backward curved blades 
+*c. Forward curved blades 
+d. Round blades 
+e. Axial blades  
+
+433. When a boiler is burning solid fuels, the secondary air is usually admitted: 
+a. Under the fuel bed 
+b. Through the fuel bed 
+*c. Over the fuel bed 
+d. With the primary air 
+e. Around the fuel bed  
+
+434. When a boiler is burning solid fuels, the primary air is usually admitted: 
+*a. Under the fuel bed 
+b. By the I.D. fan 
+c. Over the fuel bed 
+d. With the secondary air 
+e. Around the fuel bed  
+
+435. The most commonly used acid in boiler cleaning is: 
+a. 5% inhibited sulfuric 
+b. 5% inhibited citrus 
+*c. 5% inhibited hydrochloric 
+d. 5% inhibited carbonic 
+e. 5% inhibited nitric 
+
+436. Mechanical cleaning tools used in cleaning boilers are driven by:
+    1)     Air
+    2)     Steam
+    3)     Water
+    4)     Electricity 
+a. 1, 2, 3 
+b. 1, 3, 4 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+437. The windbox is an extension of the air ducts and serves as a __________ chamber for the air. 
+a. stilling 
+*b. distributing 
+c. expansion 
+d. cooling 
+
+438. Louvers are installed in the ________ to direct the air to the base of the flame. 
+a. fan 
+b. burner 
+*c. windbox 
+d. ducts 
+
+439. Solid pollutants are dust particles known as ash, consisting mainly of the __________ parts of the fuel. 
+a. combustible 
+b. solid 
+c. metal 
+*d. non-combustible 
+
+440. In modern pulverized coal firing facilities, the high __________ between the coal and the combustion air stream causes most of the ash to be carried over with the stack effluents. 
+*a. turbulence 
+b. temperatures 
+c. quality 
+d. flow 
+
+441. The theory of particle precipitation is based on the fact that, when a moving particle changes its ________, a force is generated as a consequence. 
+a. direction 
+*b. velocity 
+c. humidity 
+d. charge  
+
+442. In a cyclone precipitator a spray of water turns the individual dust particles into heavy mud particles. 
+*a. True 
+b. False 
+
+443. Dust laden flue gas from the boiler enters the _________ precipitator that contains a charging electrode. The dust particles receive a charge of electricity and become electrified. 
+*a. electrostatic 
+b. electric 
+c. cyclone 
+d. mist 
+
+444. The __________ use several filter bags, in parallel, and the principle is the same as that of the domestic vacuum cleaner. The fabric of the bags is large enough to allow the flue gas molecules to pass through but small enough to catch the dust particles. 
+a. electrostatic 
+b. electric 
+c. cyclone 
+*d. bag houses 
+
+445. The type of _____ _____ system used at a plant depends upon the method of firing and the size of the plant. 
+a. partical percipitator 
+*b. ash handling 
+c. distributed control 
+d. water washing 
+
+446. A small plant firing with ______ may be arranged so that trucks can be driven into the basement and the ash from the ash pit dumped directly into them. 
+*a. stokers 
+b. burners 
+c. coal 
+d. methane 
+
+447. __________ systems often use jet pumps to move a mixture of water and ash to the disposal area, via a closed pipeline. 
+a. Ash 
+b. Mechanical 
+c. Pneumatic 
+*d. Hydro  
+
+448. A __________ system moves the ash in a stream of air, or flue gas. 
+a. ash 
+b. mechanical 
+*c. pneumatic 
+d. hydro  
+
+449. A __________ system moves the ash in a stream of air, or flue gas. 
+a. ash 
+b. mechanical 
+*c. pneumatic 
+d. hydro  
+
+450. The __________ system involves the use of solids handling equipment, such as scraper conveyors, bucket elevators, and conveyor belts. 
+a. ash 
+*b. mechanical 
+c. pneumatic 
+d. hydro  
+
+451. Recovery systems, for the removal of SO2 can be classified into two major types the ______ and the ______. 
+a. solid, liquid 
+*b. wet, dry 
+c. large, small 
+d. adsorption, absorption  
+
+452. In the ____ scrubbing system, a solution of lime/limestone slurry contacts the sulphur dioxide laden flue gas. 
+a. dry 
+*b. wet 
+c. liquid 
+d. absorption 
+
+453. In the ____ scrubbing process, the heat of the flue gas is used to dry finely atomized slurry of alkaline reactants. 
+*a. dry 
+b. wet 
+c. liquid 
+d. absorption 
+
+Chapter 8
+
+454. A single element feedwater system compensates for variations in: 
+a. Level and pressure 
+b. Shrinkage and swell 
+*c. Level only 
+d. Pressure only 
+e. Flow only  
+
+455. With On - Off boiler feed water control, water is supplied _____________ to the boiler, either by fully opening or fully closing a valve in the feedwater line. 
+a. partially 
+*b. intermittently 
+c. fully 
+d. steadily  
+
+456. In ______ control, a change in drum level causes a proportional change in output from the transmitter to reposition the feedwater control valve to correct the drum level setpoint. 
+a. proportional 
+b. reset 
+*c. feedback 
+d. water 
+
+457. A rapid increase in boiler load causes an immediate increase in steam flow from the boiler, which creates a sudden _____ in the boiler steam drum pressure. 
+*a. drop 
+b. increase 
+c. change 
+d. temperature 
+
+458. A sudden increase in load, a decrease in drum pressure, & an immediate increase in heat release, is called__. 
+a. rate 	
+*b. swell 
+c. shrinkage 
+d. condensing 
+
+459. The two-element feedwater control system, is similar to the single element type, only with a ______ flow transmitter added. 
+a. fuel 
+b. feedwater 
+c. air 
+*d. steam 
+
+460. A two-element control system may be called a _________ system as it anticipates what will happen to the drum level with a change in load and acts accordingly to avoid large level fluctuations. 
+a. reverse feed 
+*b. feed-forward 
+c. good 
+d. smart 
+
+461. Two-element system in feedwater regulation will compensate for: 
+a. Feedwater pressure and level variations 
+b. Shrinkage and swell 
+c. Steam flow variations 
+*d. Level, shrinkage and swell variations 
+e. Level and steam flow variations  
+
+462. Shrinkage may be the result of:
+    1)     A reduction in boiler output
+    2)     An increase in firing rate
+    3)     A decrease in firing rate
+    4)     An increase in steam drum pressure 
+*a. 1, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 2, 4 
+e. 1,2,3,4  
+
+463. A steam generator usually has a greater water volume in the tube section than drum section. Consequently: 
+a. Fuel flow control is most critical 
+*b. Feedwater control is most critical 
+c. Feedwater pressure is most critical 
+d. Air flow control is most critical 
+e. Steam drum pressure is most critical  
+
+464. Three-element feedwater control compensates for:
+    1)     Level variation
+    2)     Steam flow variation
+    3)     Feedwater flow variation
+    4)     Shrinkage and swell 
+a. 2, 3, 4 
+b. 1, 3, 4 
+c. 1, 2, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 3  
+
+465. The three-element feedwater control system overcomes the effects of swell and shrinkage and also responds to _________ flow. 
+a. fuel 
+b. steam 
+*c. feedwater 
+d. blowdown 
+
+466. A square root extractor is used to produce an _______ that is proportional to the steam flow. 
+*a. output 
+b. input 
+c. setpoint 
+d. result 
+
+467. An increase in boiler load or steam flow causes a proportional increase in the steam flow signal and an increase in output of the computing relay which becomes the set point in the controller. 
+*a. True 
+b. False 
+
+468. A direct pressure combustion control system, may be used on boilers where the fuel flow is ____ to measure. 
+a. easy 
+*b. difficult 
+c. necessary 
+d. important 
+
+469. An oxygen analyzer can also be provided to indicate the excess oxygen in the flue gas, assisting the operator to control the excess air and increasing boiler _______. 
+a. load 
+b. firing 
+c. temperature 
+*d. efficiency 
+
+470. Combustion regulation is a function of: 
+*a. Steam drum pressure 
+b. Fuel flow 
+c. Air flow 
+d. Fuel-air ratio 
+e. Feed water flow 
+
+471. A pressure modulating control (pressuretrol): 
+a. Maintains a constant firing rate 
+*b. Will vary fuel and air supply according to steam pressure 
+c. Cannot be adjusted 
+d. Can vary fuel and air supply separately 
+e. Starts and stops the burner at predetermined settings 
+
+472. Direct combustion control measures and responds to: 
+a. Air flow and steam pressure 
+b. Air flow and fuel flow 
+*c. Steam pressure only 
+d. Steam pressure and fuel flow 
+e. Steam pressure and steam flow 
+
+473. On a coal fired unit using a stoker and obtaining good combustion efficiency we would probably use: 
+*a. Steam flow-air flow control 
+b. Fuel flow-air flow control 
+c. Air flow-fuel flow control 
+d. Direct control 
+e. Positioning control 
+
+474. By measuring and comparing the steam and the ________, it is possible to obtain efficient combustion in a boiler by maintaining a proper steam to airflow ratio. 
+a. feedwater 
+b. fuel 
+*c. airflow 
+d. drum level 
+
+475. In coal fed to furnaces, the airflow is measured and maintained in a predetermined ratio with the steam flow. 
+*a. True 
+b. False 
+
+476. The furnace pressure controller will adjust the boiler ______ dampers to keep the pressure constant at all boiler loads. 
+*a. outlet 
+b. inlet 
+c. air 
+d. burner 
+
+477. In a fuel flow-airflow combustion control system, the fuel and airflows are measured directly and are converted to _________ signals by means of square root extractors. 
+a. digital 
+b. parallel 
+*c. proportional 
+d. output  
+
+478. In a fuel flow-airflow combustion control system, the fuel flow signal makes the final adjustment to the ____. 
+a. feedwater 
+b. fuel 
+*c. airflow 
+d. drum level  
+
+479. When increasing the firing rate manually it is best to: 
+*a. Increase air flow before fuel flow 
+b. Increase fuel flow before air flow 
+c. Increase air and fuel together 
+d. It really doesn't matter 
+e. Decrease fuel flow before increasing air flow 
+
+480. Before making adjustments or altering the fuel-air ratio of a combustion control system, we would: 
+a. Measure fuel flow 
+*b. Analyze flue gas 
+c. Increase air flow 
+d. Decrease firing rate 
+e. Measure steam flow 
+
+481. When master controller output goes directly to a fuel valve and a modulating relay we have: 
+a. Multi-element control 
+b. Air flow-fuel flow control 
+*c. Fuel flow-air flow control 
+d. Steam flow-air flow control 
+e. Positioning Control 
+
+482. In a airflow-fuel flow combustion control, airflow signal becomes the set point of the ____ controller. 
+a. feedwater 
+*b. fuel 
+c. airflow 
+d. drum level 
+
+483. List the main components of a multi-element combustion system:
+    1)     Hand/automatic transfer station 
+    2)     Square root extractor 
+    3)     Digital conditioner 
+    4)     Low select signal relay 
+    5)     Signal coupler 
+    6)     High select signal relay 
+    7)     Local controller 
+    8)     Master pressure controller 
+a. 1, 2, 3, 4, 5 
+b. 4, 5, 6, 7, 8 
+*c. 1, 2, 4, 6, 8 
+d. 3, 5, 7, 8 
+e. 2, 3, 6, 7  
+
+484. An increase in boiler load will cause the airflow to increase first and the increase in gas flow will follow. 
+*a. True 
+b. False 
+
+485. When flue gas is analyzed continuously and the result transmitted into the combustion control loop we have: 
+*a. Multi-element control 
+b. Flue gas-fuel flow control 
+c. Fuel flow-air flow control 
+d. Air flow-fuel flow control 
+e. Steam flow - air flow control  
+
+486. The attemperator is used to control the temperature of feedwater from the economizer. 
+a. True 
+*b. False  
+
+487. To maintain turbine __________ and avoid fluctuations in the turbine metal temperatures, it is necessary to hold the superheated steam temperature and the reheated steam temperature, at a constant value. 
+a. life 
+b. integrity 
+*c. efficiency 
+d. operation 
+
+488. There are two types of attemperators used: 
+a. Surface type 
+b. Spray type 
+c. Direct contact type 
+d. Cross flow type 
+e. A, D 
+*f. A, C  
+
+489. The direct contact attemperator, which is also referred to as the ______ type desuperheater, introduces feedwater into the superheated steam, through a spray nozzle. 
+a. shell 
+*b. spray 
+c. drum 
+d. condenser 
+
+490. The ______ ,used in the spray desuperheater, must be of the highest quality since any solids carried over will cause deposits in superheater tubes and on turbine blades. 
+a. steam 
+b. metal 
+*c. water 
+d. internals 
+
+491. The Gas Recirculation method is used to maintain the desired steam temperature at ________ loads. 
+a. high 
+*b. partial 
+c. over 
+d. no 
+
+492. Gas bypass method involves the separation of the convection section of the boiler into two, or more, _________ gas passes. 
+a. reverse 
+b. crossing 
+*c. parallel 
+d. counter 
+
+493. At high loads when steam temperature tends to go above the desired value, the tilting burners are tilted ___. 
+*a. downwards 
+b. upwards 
+c. tangents 
+d. sideways 
+
+494. At low loads when the steam temperature drops, the tilting burners are tilted _________. 
+a. downwards 
+*b. upwards 
+c. tangents 
+d. sideways 
+
+495. Programming controls: 
+a. Function during operation 
+*b. Function during start up and shut down 
+c. Function during start up 
+d. Function during shut down 
+e. Function during emergency situations 
+
+496. On a semi-automatic boiler the programming controls are activated by: 
+a. Pressure 
+*b. The operator 
+c. Temperature 
+d. Water level 
+e. Temperature and pressure 
+
+497. Purging a furnace means: 
+a. Ensuring the furnace is pressurized with air 
+*b. Ensuring air is flowing through the furnace 
+c. Ensuring fuel is entering the furnace 
+d. Causing air to flow for no more than five seconds 
+e. Ensuring the air flow to the furnace has stopped 
+
+498. Pilot gas valve and ignition transformer should be energized: 
+a. Before pre purge 
+b. During post purge 
+*c. After pre purge 
+d. On program start 
+e. After the pilot burner is lit  
+
+499. A small automatic oil-fired boiler may light:
+    1)     From an interrupted pilot
+    2)     Directly from the igniter
+    3)     Without a pilot flame
+    4)     From a hand held torch 
+*a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+500. All programmers have: 
+a. Purge times for post-purging 
+b. Pre-purge timers 
+c. Lead sulphide cells 
+*d. Flame relays 
+e. Mercury switch  
+
+501. Limit switches of a programmed circuit tend to be: 
+a. In parallel 
+b. Normally closed 
+*c. In series 
+d. Activated by the programmer 
+e. Supervise the pilot flame  
+
+502. When we manually close the start switch we: 
+a. Close the fan circuit 
+b. Energize the programmer 
+*c. Close the timer circuit 
+d. Initiate the purge dampers 
+e. Energize the spark igniter  
+
+503. At the end of the pre-purge the timer: 
+a. Opens the fuel valve 
+b. Opens the pilot valve 
+c. Goes through an ignition trial 
+*d. Energizes the ignition transformer 
+e. Shuts off the igniter and the pilot  
+
+504. When steam pressure reaches cut-out value: 
+a. The timer stops 
+b. The master relay becomes energized 
+*c. The coil of the burner valve is de-energized 
+d. The timer causes the fuel valve to close 
+e. The flame scanner becomes de-energized  
+
+Chapter 9
+
+505. All new boilers, and boilers which have been repaired on their pressure parts, require a ___________ to be performed upon them. 
+a. acidizing 
+b. de-scaling 
+*c. hydrostatic test 
+d. refractory dry out 
+e. soot blowing  
+
+506. On small boilers, a hydrostatic test is done with: 
+a. Compressed nitrogen 
+*b. Water pressure 
+c. Steam pressure 
+d. Compressed air 
+e. Acetic acid  
+
+507. When a hydrostatic pressure test is done on a boiler, the pressure shall be under control at all times, so that the required test pressure is never exceeded by more than: 
+a. 0.1 
+b. 0.06 
+*c. 0.05 
+d. 0.04 
+e. 0 
+
+508. All traces of oil or grease must be removed from a boiler by boiling out with: 
+a. A suitable acid 
+b. Hot water 
+*c. A suitable alkali 
+d. A suitable solvent 
+e. Sodium sulphite and hydrazine  
+
+509. After construction of the boiler setting, the refractories will contain a considerable amount of moisture. Referring to this situation, which of the following statements are correct?
+    1)     The refractories should be dried out as fast as possible
+    2)     The refractories should be dried slowly
+    3)     If the refractories are dried too slowly, large cracks will appear
+    4)     If the refractories are dried too quickly, the refractories will crack 
+a. 1, 3 
+*b. 2, 4 
+c. 1 
+d. 2 
+e. 3  
+
+510. An alkaline boil out is used on a boiler: 
+*a. When the boiler has had oil contamination 
+b. Before overhauls 
+c. After an acid clean 
+d. Before returning the boiler to service after an overhaul 
+e. After an acid clean  
+
+511. _____ storage is preferable for boilers that are out of service for an extended period of time or in locations where freezing temperatures. 
+*a. Dry 
+b. Short 
+c. Wet 
+d. Long 
+
+512. Moisture absorbing material should be placed on trays inside the drums to absorb moisture from the _____. 
+a. metal 
+b. tubes 
+*c. air 
+d. fuel 
+
+513. Inert gas, such as nitrogen, is connected to the drum vent to maintain approximately ___ kPa. positive pressure. 
+a. 100 
+*b. 35 
+c. 325 
+d. 500 
+
+514. Wet storage is used if the stand by boiler may be required for service at ______ notice. 
+a. dry 
+*b. short 
+c. wet 
+d. long  
+
+515. Oxygen scavengers are added to water to increase the __ and to absorb any oxygen present in the feedwater. 
+a. pH 
+b. solids 
+*c. alkalinity 
+d. conductivity 
+
+516. The ______ valve on the shutdown boiler will close when the boiler pressure drops below the header pressure 
+a. fuel 
+b. feedwater 
+c. header 
+*d. nonreturn 
+
+517. When the pressure in the boiler steam drum drops to ____ kPa, the drum vents are to be opened to avoid the formation of a vacuum within the boiler. 
+*a. 170 
+b. 500 
+c. 5 
+d. 1000 
+
+518. The fireside of the boiler is cleaned of all dust and soot by washing with a hot __________ solution of water. 
+a. acidic 
+*b. alkaline 
+c. caustic 
+d. soapy 
+
+519. The waterside of the boiler is not washed until the ________ has examined and determined the amount of sludge and scale present. 
+a. manager 
+b. worker 
+*c. inspector 
+d. owner 
+
+520. During the high-pressure flush, the blowdown valves should be disconnected, if possible, to prevent them from getting plugged with _____. 
+a. water 
+b. rust 
+c. dirt 
+*d. scale 
+
+521. When examining waterside surfaces, the inspector looks for signs of corrosion, pitting, and ____ of the metal. 
+a. bulging 
+b. blisters 
+*c. cracking 
+d. wearing 
+
+522. ________ is the result of dissolved air or oxygen in the feedwater. 
+a. Scale 
+*b. Pitting 
+c. Cracking 
+d. Bulging 
+
+523. When inspecting the fire side of the boiler, the tube and drum surfaces are examined for bulges or blisters, which indicate _____________ . 
+a. drying 
+b. drafting 
+*c. overheating 
+d. underheating  
+
+524. Refractory and brickwork of the burners, baffles, and furnace walls are checked for__________. 
+a. cracks 
+b. discoloring 
+c. melting 
+*d. deterioration 
+
+525. The dampers and air registers are checked for ________ and to ensure they move freely. 
+a. holes 
+b. dust 
+*c. warpage 
+d. design 
+
+526. When performing an internal inspection of a boiler, examine the waterside through all the handhole doors for: 
+*a. Tube pitting 
+b. Carbon deposits 
+c. Moisture 
+d. Process contamination 
+e. Small salt traces  
+
+527. After an acid clean on a boiler the boiler is flushed with an alkaline solution such as: 
+a. Lime 
+b. Citrus 
+c. Molybdenum 
+*d. Soda ash 
+e. Caustic soda  
+
+528. Internal boiler cleaning is usually preceded by: 
+a. A hydrostatic test 
+*b. An internal inspection 
+c. An external inspection 
+d. An overhaul 
+e. Retubing  
+
+529. The frequency of internal boiler cleaning depends on:
+    1)     Feedwater quality
+    2)     Operating schedule
+    3)     Operating condition
+    4)     Water treatment control 
+a. 1, 2, 3 
+b. 1, 3, 4 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+530. When mechanically cleaning a boiler, the boiler must be: 
+a. At full load 
+b. At half load 
+c. At minimum load 
+*d. Off the line 
+e. At 60% load  
+
+531. ____________ is carried out to remove scale that has been allowed to build up on the waterside of boilers. 
+a. Soot blowing 
+b. Swaging 
+c. Pressure rolling 
+*d. Acidizing 
+e. Expanding  
+
+532. The main concern of the ________ ________ is to operate the boiler safely and efficiently. 
+*a. power engineer 
+b. maintenance manager 
+c. boiler inspector 
+d. plant manager 
+
+533. Heating surfaces must be _____ to ensure maximum heat transfer to the water and steam in the boiler. 
+a. large 
+*b. clean 
+c. contacted 
+d. free 
+
+534. In order for the gauge glass to show the correct level, all connections to the gauge glass and the water column, must be _________ to ensure they are clear and free from obstructions. 
+a. tight 
+b. purged 
+*c. blown down 
+d. unblocked  
+
+535. If the water column is fitted with high and low water alarms, then their operation is checked at regular intervals. 
+*a. True 
+b. False 
+
+536. The boiler operators must be familiar with the __________ for starting up the standby feed pump and stopping the in service pump. 
+*a. procedure 
+b. schedule 
+c. boiler 
+d. deaerator 
+
+537. In order to avoid scale formation and corrosion in the _____, the make-up water for the feedwater supply must be properly treated. 
+a. deaerator 
+*b. boiler 
+c. furnace 
+d. tank 
+
+538. The operator must be familiar with manual operation of the _______ system, in case of a system failure. 
+a. generator 
+b. water 
+*c. control 
+d. air 
+
+539. All boilers should be bottom blown, at least once a day. This is done to remove ________ that has accumulated in the bottom drum. 
+a. scale 
+b. water 
+c. alkanlinity 
+*d. sludge 
+
+540. The operator should make a general inspection of the entire plant every _____ hours. 
+*a. two 
+b. three 
+c. four 
+d. six 
+
+541. Furnace explosions, occur when an accumulation of combustible gases ignite and explode within the furnace, or gas passes of the boiler 
+*a. True 
+b. False 
+
+542. _________ explosions, occur when a pressure part of the boiler, such as the steam drum, fails due to steam pressure, or a structural weakening of the metal. 
+a. Furnace 
+*b. Pressure 
+c. Gas 
+d. Water 
+
+543. List five of the most common causes of furnace explosions:
+    1)     Failure to purge the furnace adequately before start-up 
+    2)     Admission of fuel to main burner before pilot flame or other ignition source is established. 
+    3)     Loss of ID fan 
+    4)     The main flame in the furnace may get blown out. 
+    5)     Loss of FD fan 
+    6)     Attempting to light one burner off other burners, in operation. 
+    7)     Incorrect amount of air supplied to the burner can resulting in incomplete combustion. 
+a. 3, 4, 5, 6, 7 
+b. 1, 2, 3, 6, 7 
+c. 1, 2, 3, 4, 5 
+*d. 1, 2, 4, 6, 7 
+e. 1, 3, 4, 6, 7  
+
+544. List the two major causes of pressure explosions:
+    1)     Pressure in excess of that for which the boiler was designed 
+    2)     Poor quality feedwater 
+    3)     Weakening of the material to an extent that the pressure part fails 
+    4)     Poor fuel quality 
+    5)     Non specification boiler materials 
+a. 1, 5 
+*b. 1, 3 
+c. 1, 2 
+d. 1, 4 
+e. 3 , 5  
+
+545. Furnace explosions are caused by:
+    1)     Failing to supply sufficient air to the furnace when boiler is lit
+    2)     Failing to purge furnace properly
+    3)     Relighting burners off hot refractory
+    4)     Maintaining efficient ignitors and pilots
+    5)     Installing flame sensing devices 
+*a. 1, 2, 3 
+b. 2, 3, 4 
+c. 3, 4, 5 
+d. 1, 2, 5 
+e. 1, 4, 5  
+
+546. Which of the following boilers would most likely have soot blowers?
+    1)     Gas fired boilers
+    2)     Electric boilers
+    3)     Coal fired boilers
+    4)     Oil fired boilers 
+a. 1, 2 
+*b. 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+547. During the operation of a boiler, the heating surfaces exposed to the combustion gases tend to become coated with soot and ash, which:
+    1)     Lowers the steam pressure in the boiler
+    2)     Acts as an insulation and reduces heat transfer
+    3)     Lowers the efficiency and capacity of the boiler
+    4)     Increases the draft power required 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 3, 4 
+d. 1, 2, 4 
+*e. 2, 3, 4  
+
+548. The method most commonly used to remove soot and ash from boiler heating surfaces, is to blast away these deposits by means of:
+    1)     A natural gas jet
+    2)     A steam jet
+    3)     A water jet
+    4)     An air jet 
+a. 1, 3 
+b. 1, 2 
+c. 2, 3 
+*d. 2, 4 
+e. 3, 4  
+
+549. Soot blowers can be classified as:
+    1)     Manual operation
+    2)     Automatic operation
+    3)     Stationary operation
+    4)     Movable operation 
+*a. 1, 2, 3, 4 
+b. 1, 2 
+c. 3, 4 
+d. 1, 2, 4 
+e. 1, 3, 4  
+
+550. Stationary type soot blowers are located in the:
+    1)     Secondary super heater section
+    2)     Air heater section
+    3)     Economizer section
+    4)     Furnace walls 
+*a. 2, 3 
+b. 1, 2 
+c. 2, 4 
+d. 1, 3 
+e. 3, 4  
+
+551. The reason for having retractable soot blowers is because they:
+    1)     Are cheaper than stationary soot blowers
+    2)     Are used in the high temperature zones of a boiler
+    3)     Use different cleaning mediums than stationary types
+    4)     They are protected from high temperatures when withdrawn from the boiler 
+a. 1, 2, 3, 4 
+b. 1, 2 
+c. 3, 4 
+*d. 2, 4 
+e. 1, 2, 3  
+
+552. Which of the following procedures are correct during soot blowing periods:
+    1)     The firing should be switched from coal to gas
+    2)     The boiler should be firing at least 30% rate
+    3)     The boiler should be firing at least 70% rate
+    4)     The furnace pressure should be below atmospheric pressure 
+a. 1, 2, 4 
+b. 1, 3, 4 
+*c. 2, 4 
+d. 3, 4 
+e. 1, 2, 3  
+
+553. It is important that soot blowers be adjusted, so that they do not impinge directly upon tubes or baffles because: 
+a. They cause too much smoke coming out of the smoke stack 
+*b. Erosion of these parts will take place 
+c. It is hard on the soot blower due to too much back pressure 
+d. They would not clean the surface very well in this position 
+e. The soot blower nozzles will plug up 
+
+554. Which of the following conditions would indicate that the soot blowers should be operated?
+    1)     The steam pressure is low in the boiler drum
+    2)     High draft loss through the boiler
+    3)     Uneconomical steam temperature
+    4)     Uneconomical gas temperature 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 3, 4 
+*d. 2, 3, 4 
+e. 1, 2, 4 
+
+555. Which of the following is caused from scale buildup on boiler tubes:
+    1)     Increased boiler efficiency
+    2)     Weakening of tube metal
+    3)     Decreased boiler efficiency
+    4)     Increased flue gas temperature
+    5)     Cracks in boiler tubes 
+a. 1, 2, 3, 4 
+b. 1, 3, 4, 5 
+*c. 2, 3, 4, 5 
+d. 1, 2, 4, 5 
+e. 1, 2, 3, 5
+
+Chapter 10
+
+556. When adding phosphate to the boiler water, the chemical may:
+    1)     Combine with dissolved solids in the boiler water
+    2)     Decrease the dissolved solids in the boiler water
+    3)     Increase the suspended solids in the boiler water
+    4)     Increase the pH of the boiler water 
+a. 1, 2, 3 
+b. 1, 2, 4 
+*c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+557. Chelating agents fed to the boiler water:
+    1)     Require close control to prevent corrosion
+    2)     Reduce scale build up within high-pressure boilers
+    3)     Protects against corrosion within the boiler
+    4)     Obtains best results with soft water 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+558. Organics, such as tannins, lignins and starches are used to:
+    1)     Control silica in boiler water
+    2)     Reduce corrosion within the boiler
+    3)     Coat suspended solids in the boiler water
+    4)     Produce a non-sticky sludge in the boiler water 
+a. 1, 2, 3 
+*b. 1, 3, 4 
+c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+559. To reduce scale and mud formation within the boiler, we:
+    1)     Force the hardness in the water to come out of solution by feeding sulphite to the boiler water
+    2)     Treat the suspended solids in the boiler water with lignins
+    3)     Remove suspended solids from the boiler water through blow off
+    4)     Feed soda ash, caustic soda or sodium phosphate to precipitate solids in the boiler water 
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+*d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+560. Certain chemicals introduced into the boiler water to prevent scale may:
+    1)     Form a mud or sludge
+    2)     Cause foaming or priming
+    3)     Result in corrosion attack on the metal
+    4)     Result in reduced boiler blow-off 
+*a. 1, 2, 3 
+b. 1, 3, 4 
+c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+561. Carbon dioxide dissolved in boiler feed water causes:
+    1)     A reduced pH value in the water
+    2)     Metal loss in the condensate piping
+    3)     An increase in the water alkalinity
+    4)     Damage to the feed pump 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+562. Water which has been mechanically aerated: 
+a. Is suitable to feed directly to the boiler without further treatment 
+b. Will be low in dissolved oxygen 
+c. Will be free of dissolved gases 
+*d. May cause pitting in the boiler metal 
+e. Will be high in dissolved CO2   
+
+563. Contributors to corrosion within a steam boiler are:
+    1)     Oxygen
+    2)     Carbon dioxide
+    3)     A low pH
+    4)     High chelate concentrations 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 4 
+*e. 1, 2, 3, 4  
+
+564. An amine, which is fed to the boiler for protection of the condensate return lines against corrosion may:
+    1)     Raise the pH of the condensate
+    2)     Coat the surfaces of the return piping
+    3)     Neutralize the acid in the condensate
+    4)     Cause the condensate to become acidic 
+*a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+565. Hydrazine is used in some high-pressure boilers: 
+a. To control the dissolved solids 
+b. To prevent foaming 
+c. To eliminate erosion 
+*d. To reduce oxygen pitting 
+e. To condition the sludge  
+
+566. In some boilers, caustic soda (sodium hydroxide) is injected into the boiler water. As a result:
+    1)     The pH of the boiler water is increased
+    2)     Foaming could occur at high concentration
+    3)     Caustic embrittlement could occur
+    4)     Boiler water acidity is increased 
+*a. 1, 2, 3 
+b. 1, 3, 4 
+c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+567. Factors required to produce caustic embrittlement are:
+    1)     A high pH in the boiler water
+    2)     Stress of the boiler pressure parts
+    3)     A riveted joint in the boiler
+    4)     A leak of boiler water 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+*d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+568. The most undesirable feature of impurities in boiler feedwater is: 
+a. Scale 
+b. Caustic embrittlement 
+*c. Corrosion 
+d. Carry over 
+e. Sludge  
+
+569. Corrosion of metal in a boiler system is caused by:
+    1)     A low pH of the boiler water
+    2)     Oxygen being absorbed by the boiler water
+    3)     Maintaining an OH- ions concentration higher than that of the H+ ions in the boiler water
+    4)     Carbon dioxide being allowed into the return condensate 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+570. Failure to filter surface water before using it in a boiler may result in:
+    1)     A hard, tight scale forming on the water surfaces of the boiler metal
+    2)     Foaming within the boiler
+    3)     A sludge collecting in the drums
+    4)     Boiler water carryover with the steam 
+a. 1, 2, 3 
+b. 1, 3, 4 
+c. 1, 2, 4 
+*d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+571. Boiler blow-off is an important factor in feed water control because it:
+    1)     Should be completed before the boiler water is tested
+    2)     Allows removal of sludge thus assists in the prevention of scale
+    3)     Increases scale formation
+    4)     Should be completed after the boiler water is tested
+    5)     Will help control dissolved solids within the boiler 
+*a. 2, 4, 5 
+b. 3, 4, 5 
+c. 2, 3, 5 
+d. 1, 2, 3 
+e. 2, 3, 4, 5  
+
+572. The prime purpose of a continuous blow-off line from the steam drum of a water tube boiler is to: 
+a. Heat the make-up water supplying a deaerator 
+b. Reduce the solids level of the boiler water by intermittent operation of the blow-off valves 
+c. Control the dissolved oxygen in the boiler water 
+*d. Control the quantity of scale forming salts within the boiler water 
+e. Reduce the water level in the boiler  
+
+573. _________ is any solid, liquid or vaporous contaminants that leaves the boiler with the steam. 
+*a. Carryover 
+b. Blowdown 
+c. Feedwater 
+d. Mist 
+
+574. ______ is particularly harmful as it forms a very hard deposit on turbine blades. 
+a. Carryover 
+b. Mist 
+*c. Silica 
+d. Phosphate 
+
+575. The causes of carryover can be divided into two broad categories, namely mechanical and _______. 
+a. virtual 
+b. carryover 
+c. upset 
+*d. chemical 
+
+576. Chemical carryover is primarily caused by _________. 
+*a. foaming 
+b. misting 
+c. water 
+d. load 
+
+577. Mechanical carryover can be prevented by careful boiler design and by operating the boiler within the design parameters for _______ level and firing rates. 
+a. chemical 
+*b. water 
+c. blowdown 
+d. impurities  
+
+578. Chemical carryover can be prevented by chemical injection, mud drum blowdown, and _____ ____. 
+a. pure water 
+b. boiler load 
+*c. continuous blowdown 
+d. more chemicals 
+
+579. Efficient control of boiler blowdown is an important objective in the operation of most boilers. 
+*a. True 
+b. False 
+
+580. A simple blowdown system involves control that is totally reliant on the _______ . 
+a. effluent 
+b. chemicals 
+c. conductivity 
+*d. operator 
+
+581. Control of the continuous blowdown flow, is ________ adjusted by the operator. 
+*a. manually 
+b. automatically 
+c. quickly 
+d. slowly 
+
+582. Erratic solids levels in the boiler result in erratic residuals of phosphate, sulphite, and so on, which leads to confusion over the amounts of chemicals that are added. 
+*a. True 
+b. False 
+
+583. A significant improvement in _________ can be accomplished by recovering heat from the blowdown water and from its flash steam. 
+a. control 
+*b. efficiency 
+c. recovery 
+d. chemical 
+
+584. The phenolphthalein alkalinity test is carried out on boiler water:
+    1)     To indicate the amount of bicarbonates in the boiler water
+    2)     To indicate the amount of dissolved hydroxides in the boiler water
+    3)     To determine the "P" alkalinity value of the boiler water
+    4)     To indicate the amount of carbonates in the boiler water 
+a. 1, 3, 4 
+b. 1, 2, 4 
+c. 1, 2, 3 
+*d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+585. To determine the amounts of all the dissolved materials, which cause alkalinity of the water, you should: 
+a. Complete a pH test 
+*b. Complete a methyl orange test 
+c. Complete a phosphate test 
+d. Complete a phenolphthalein alkalinity test 
+e. Complete a conductivity test 
+
+586. An accurate pH reading of boiler water may be obtained by: 
+a. Using litmus paper in the water sample 
+*b. Measuring the hydrogen ion concentration in the water sample 
+c. The total alkalinity test 
+d. Completing the hardness test 
+e. Completing a phosphate test 
+
+587. The test used to determine the ppm of phosphate in the boiler water: 
+*a. Has a sample with an end colour of blue 
+b. Requires the addition of potassium-iodide-iodate solution be added to the sample 
+c. Uses an indicator which causes the water sample to turn yellow at the end point of the test 
+d. Requires sulphuric acid be titrated into the sample until a faint pink colour develops 
+e. Requires the addition of a methyl orange indicator 
+
+588. The sodium sulphite test on boiler water: 
+*a. Requires an amount of starch be added to the sample 
+b. Should be filtered prior to adding test chemicals 
+c. Should produce an end reading of 20 ppm or less 
+d. Indicates the acidity of the boiler water 
+e. The total dissolved solids in the boiler water measures  
+
+589. When testing boiler water for dissolved solids: 
+*a. We measure the amount of electrical current the sample will conduct 
+b. We must neutralize the oxide ion first 
+c. Phenolphthalein is added to the sample to cause a blue colour to appear, neutralizing the water 
+d. Filter the sample, then add sulphuric acid to neutralize the water 
+e. Measure the "m" and "P" alkalinities 
+
+590. When using a meter to determine the pH of boiler water: 
+a. The dissolved salts in the sample should first be neutralized 
+*b. The voltage between the electrodes will vary according to the hydrogen ion concentration of the sample 
+c. The hydrogen ion concentration generates a current in the solution, which is measured and read in pH numbers 
+d. The voltage between the electrodes will vary inversely to the concentration of hydrogen ions 
+e. The voltage between the electrodes is not effected by the concentration of hydrogen ions  
+
+591. Shot feeding involves the injection of chemicals over a relatively ______ period of time. 
+a. long 
+b. intermittent 
+*c. short 
+d. measured  
+
+592. A _________ feed system. This involves feeding the chemicals to the boiler system at the most efficient injection points and at a steady and continuous rate. 
+a. closed bypass 
+b. shot 
+c. slug 
+*d. continuous 
+
+593. With the _________ feed system, it is common practice to mix one batch of chemicals per day. 
+a. closed bypass 
+b. shot 
+c. slug 
+*d. continuous 
+
+594. One method of controlling chemical concentrations, is to prepare chemical batches using a table of tank level vs. ________ _________. 
+*a. chemical addition 
+b. pump stroke 
+c. steam flow 
+d. feedwater addition 
+
+595. The two most common designs of chemical feed pumps are the___________, plunger-type and the electronic impulse-type. 
+a. electric 
+b. electronic 
+*c. reciprocating 
+d. vibrating 
+
+Chapter 11
+
+1. Subsidence is accomplished by passing water through a basin or tank of such design that the velocity of the water is reduced to a point, to permit ___________. 
+*a. subsidence 
+b. coagulation 
+c. flocculation 
+d. filtering 
+
+2. __________ are chemicals, which cause the fine particles to gather together into a larger mass, which will settle out much more readily. 
+a. Caustic 
+*b. Coagulants 
+c. Acids 
+d. Zeolite 
+
+3. ___________ is the further increase in size and volume of the precipitating particles and is done by gentle agitation of the water. 
+a. Subsidence 
+b. Coagulation 
+*c. Flocculation 
+d. Filtering 
+
+4. The coagulant, when added to the water, will produce a spongy substance known as _____. 
+a. mud 
+*b. floc 
+c. sand 
+d. waste 
+
+5. A water _______ allows the coagulation and settling of suspended solids contained in water, to take place. 
+a. softener 
+b. exchanger 
+*c. clarifier 
+d. filter 
+
+6. The clarified water is drawn off through a submerged collector pipe at the ______ of the upflow zone. 
+a. bottom 
+*b. top 
+c. side 
+d. middle 
+
+7. External water treatment using continuous methods of subsidence allows:
+    1)     Clarified water to be drawn continuously from the tank
+    2)     Continuous removal of solids from the tank
+    3)     Complete removal of turbidity
+    4)     Removal of colloidal particles without coagulation 
+a. 1, 2, 3 
+b. 1, 3, 4 
+*c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+8. A _____ consists of a bed of porous material through which water is passed, either by gravity or under pressure. 
+a. softener 
+b. exchanger 
+c. clarifier 
+*d. filter 
+
+9. When filtering water, which will be used for boiler feedwater, __________ is preferred as the use of sand may result in the water picking up silica, which could deposit as scale, in the boiler. 
+a. resin 
+b. gravel 
+*c. anthracite 
+d. Zeolite 
+
+10. Pressure gauges, are installed on the inlet and outlet lines and when the pressure difference between them reaches a certain value, usually from ___ to ___ kPa, it means that backwashing is required. 
+a. 5 , 10 
+*b. 35 , 55 
+c. 100 , 200 
+d. 1 , 10000 
+
+11. If filters are used alone, then _________ are usually fed to the filter in order that the finer impurities are formed into larger particles that can be trapped by the filter bed. 
+a. caustic 
+*b. coagulants 
+c. acids 
+d. zeolite  
+
+12. Filters are required to remove the following impurities from feedwater:
+    1)     Dissolved oxygen
+    2)     Suspended matter
+    3)     Dissolved solids
+    4)     Sand and silt
+    5)     Turbidity 
+a. 1, 3, 4 
+*b. 2, 4, 5 
+c. 2, 3, 4 
+d. 3, 4, 5 
+e. 1, 2, 3,4  
+
+13. Chemical external water treatment is accomplished using:
+    1)     Zeolite softeners
+    2)     Demineralizers
+    3)     Hot lime soda softeners
+    4)     Deaerators 
+a. 1, 2, 3, 4 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+*e. 1, 2, 3  
+
+14. The sludge blanket aids in the removal of any ________ not already precipitated from the water. 
+*a. impurities 
+b. chemicals 
+c. anthracite 
+d. resins 
+
+15. Calcium sulphate, in particular, is the main scale forming constituent found in boiler water and when ___________ out of solution on a hot metal surface, forms a hard dense scale. 
+a. coagulated 
+b. flocculated 
+c. filtered 
+*d. precipitated  
+
+16. Chemical analysis has shown that the chief constituents of hard scales are ________ sulphate and calcium and magnesium silicates. 
+*a. calcium 
+b. sodium 
+c. magnesium 
+d. water 
+
+17. The hot lime-soda process is most suitable for the softening of _____ hardness supplies. 
+a. low 
+*b. high 
+c. medium 
+d. average 
+
+18. The hot process softener is used in conjunction with _______ filters, which are usually necessary to filter out any carryover of sludge particles from the softener. 
+a. side-stream 
+b. gravity 
+*c. pressure 
+d. charcoal 
+
+19. Natural, untreated water contains dissolved mineral salts. 
+*a. True 
+b. False 
+
+20. The mineral compound's ______ contribute to deposits of scale and sludge. 
+a. cations 
+*b. anions 
+c. composition 
+d. size 
+
+21. The mineral compound's _____ contribute to acidity/alkalinity (pH), corrosion and other problems. 
+*a. cations 
+b. anions 
+c. composition 
+d. size 
+
+22. The sodium zeolite softener uses the principle of _________ exchange to convert scale-forming salts, in the water, into non-scale forming salts. 
+a. chemical 
+*b. ion 
+c. composition 
+d. size 
+
+23. The softener contains a granular material called ______ , which has the ability, to remove the calcium and magnesium cations from the water and to replace them with sodium cations. 
+a. caustic 
+b. coagulants 
+c. acids 
+*d. zeolite  
+
+24. When the zeolite material has given up all its Na+ cations in exchange for the Ca2+ and Mg2+ cations, it has to be _________ before it can resume the softening process. 
+a. exchanged 
+b. replaced 
+*c. regenerated 
+d. flushed 
+
+25. The regeneration is done by removing the zeolite softener from service and filling it with a solution of ______ . 
+a. acid 
+*b. brine 
+c. caustic 
+d. chlorine 
+
+26. The sodium hydroxide may cause _________ of the boiler metal. 
+a. scaling 
+*b. embrittlement 
+c. cracking 
+d. weakening 
+
+27. A hydrogen zeolite softener is used to remove the scale forming _____ , without the formation of sodium bicarbonate. 
+*a. salts 
+b. carbonic 
+c. magnesium 
+d. sulphates 
+
+28. When the resin becomes exhausted of_____ ions, it is regenerated. Sulphuric acid is passed through the resin. 
+a. calcium 
+b. sodium 
+*c. hydrogen 
+d. positive 
+
+29. The de-gasifier tower used in some external water treatment programs: 
+a. Removes oxygen from the make up water 
+*b. Removes carbon dioxide from the effluent of hydrogen Zeolite unit 
+c. Adds oxygen to the make up water to aid deaeration 
+d. Is installed in the system before the softeners 
+e. Removes carbon dioxide from the effluent of the anion unit  
+
+30. Dealkalization processes reduce ________, principally carbonate and bicarbonate anions. 
+a. salts 
+b. carbonic 
+c. magnesium 
+*d. alkalinity 
+
+31. The weak acid cation dealkalizer uses cation exchange resin that is _________ with either hydrochloric or sulphuric acid, leaving hydrogen ions on the exchange sites. 
+a. exchanged 
+b. replaced 
+*c. regenerated 
+d. flushed 
+
+32. The _______ process, and the associated chemical reactions of a weak acid cation dealkalizer, is similar to a hydrogen zeolite softener. 
+a. exchanging 
+b. replacement 
+*c. regeneration 
+d. flushing 
+
+33. The water coming out of the weak acid cation dealkalizer contains the residual (non-exchanged) hardness ions and carbon dioxide. This carbon dioxide, due to its potential to cause corrosion problems on the piping systems and downstream equipment, is degasified. 
+*a. True 
+b. False 
+
+34. In water treatment, demineralization refers to the removal of all mineral salts, using ______ exchangers. 
+a. chemical 
+*b. ion 
+c. composition 
+d. size 
+
+35. All demineralization systems consist of a minimum of one cation exchange process and one anion exchange process. 
+*a. True 
+b. False 
+
+36. Strong ______ exchangers are required for silica removal. 
+a. cation 
+*b. anion 
+c. acid 
+d. caustic 
+
+37. If allowed to remain in the water, _______ acid will break down into carbon dioxide, which causes corrosion. 
+a. sulphuric 
+b. hydrochloric 
+*c. carbonic 
+d. silicic  
+
+38. Each ion exchanger, in a demineralization system, must be regenerated when its _____ becomes exhausted. 
+a. chemical 
+b. ion 
+c. composition 
+*d. resin 
+
+39. The mixed bed exchanger is a mixture of strong acid cation and strong base anion _____. 
+a. chemical 
+b. ion 
+c. composition 
+*d. resin 
+
+40. When a mixed-bed ion exchange softener is exhausted and backwashed the anion resin will: 
+a. Separate and drop to the bottom 
+*b. Separate and rise to the top 
+c. Mix uniformly throughout the bed 
+d. Remain unchanged in the vessel 
+e. Change to cation resin in the vessel  
+
+41. Water, with a high concentration of suspended solids, is pressurized and forced through a number of membrane modules connected in parallel is called osmosis. 
+a. True 
+*b. False 
+
+42. Reverse osmosis can achieve a __ % removal of dissolved salts, in water. 
+a. 100 
+b. 55 
+*c. 99 
+d. 80 
+
+43. In a ______ type deaerator, the entering water passes through spray nozzles, which divide it into a fine state. 
+*a. spray 
+b. tray 
+c. bubbler 
+d. combination  
+
+44. The spring-loaded valve maintains even distribution of water spray through a ____ range of flow variation. 
+a. narrow 
+*b. wide 
+c. large 
+d. small 
+
+45. In a _____ deaerator, the water flow is broken up by trickling down over a series of trays. 
+a. spray 
+*b. tray 
+c. bubbler 
+d. combination  
+
+46. In a _______ deaerator, steam is forced up through perforated panels as the water flows along the top surface of the panel. 
+a. spray 
+b. tray 
+*c. bubbler 
+d. combination 
+
+47. In periods of low flow, steam may condense and the level will creep up. In this case, an __________ valve will open to prevent the water from rising above the level where proper deaeration can occur. 
+a. level 
+*b. overflow 
+c. steam 
+d. water 
+
+48. To reduce corrosion caused by oxygen, it is desirable to keep the level of dissolved oxygen in the water, at about _____ ppb (parts per billion). 
+a. 10/20/2006 
+b. 50-100 
+*c. 5/7/2006 
+d. 0-3 
+
+Chapter 12
+
+49. According to their method of operation, pumps can be divided into three main classes. These are: 
+a. Direct acting, power driven, plunger type 
+b. Single acting, double acting, triplex 
+*c. Centrifugal, rotary, reciprocating 
+d. Three lobe, two screw, internal gear 
+e. Centrifugal, centripedal, impulse  
+
+50. Reciprocating pumps:
+    1)     Are high-pressure pumps
+    2)     Are always single acting
+    3)     Use mechanical seals
+    4)     Should be started with the suction and discharge valve open 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 2, 4 
+d. 2, 4 
+*e. 1, 4  
+
+51. A direct acting, reciprocating pump means that: 
+a. The pump has a crank shaft driven by a separate power source 
+*b. The piston rods of steam and of water pistons are directly connected together 
+c. The liquid acts directly on the piston head 
+d. The pump is operated by an electric motor coupled directly 
+e. A diaphragm acts as the liquid displacing components  
+
+52. The amount of liquid pumped by a reciprocating pump is determined by:
+    1)     The area of the piston, plunger or diaphragm
+    2)     The length of the stroke
+    3)     The discharge pressure
+    4)     The number of pumping strokes per minute 
+a. 1, 2 
+b. 3, 4 
+*c. 1, 2, 4 
+d. 1, 2, 3, 4 
+e. 1, 2, 3  
+
+53. Relief valves are used on:
+    1)     Power driven, reciprocating pumps
+    2)     The suction side of a reciprocating pump
+    3)     Reciprocating pumps to prevent over pressuring
+    4)     Direct-acting steam driven pumps 
+a. 1, 2 
+b. 2, 3 
+c. 3, 4 
+*d. 1, 3 
+e. 1, 4  
+
+54. The following are examples of rotary pumps:
+    1)     Sliding vane
+    2)     Double acting
+    3)     Internal gear pump
+    4)     Two screw 
+a. 1, 2, 3 
+*b. 1, 3, 4 
+c. 2, 3, 4 
+d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+55. The name "rotary pump" is given to those pumps, which consist of a closed casing in which gears; lobes, vanes or screws rotate with a _______ of clearance. 
+*a. minimum 
+b. maximum 
+c. standard 
+d. large 
+
+56. The external gear pump: 
+*a. Have two gears, which rotate in opposite directions inside the casing. 
+b. Have an externally-cut gear which meshes with an internally-cut gear on one side and is separated from this gear on the other side by a crescent-shaped partition which prevents liquid from passing back from discharge to suction side. 
+c. Have a rotor containing vanes within slots. 
+d. Have two rotors each with three lobes. 
+e. Have two rotors each with two opposing spirals or screw threads.  
+
+57. The internal gear pump: 
+a. Have two gears, which rotate in opposite directions inside the casing. 
+*b. Have an externally-cut gear which meshes with an internally-cut gear on one side and is separated from this gear on the other side by a crescent-shaped partition which prevents liquid from passing back from discharge to suction side. 
+c. Have a rotor containing vanes within slots. 
+d. Have two rotors each with three lobes. 
+e. Have two rotors each with two opposing spirals or screw threads.  
+
+58. The sliding-vane pump: 
+a. Have two gears, which rotate in opposite directions inside the casing. 
+b. Have an externally-cut gear which meshes with an internally-cut gear on one side and is separated from this gear on the other side by a crescent-shaped partition which prevents liquid from passing back from discharge to suction side. 
+*c. Have a rotor containing vanes within slots. 
+d. Have two rotors each with three lobes. 
+e. Have two rotors each with two opposing spirals or screw threads.  
+
+59. The three-lobe pump: 
+a. Have two gears, which rotate in opposite directions inside the casing. 
+b. Have an externally-cut gear which meshes with an internally-cut gear on one side and is separated from this gear on the other side by a crescent-shaped partition which prevents liquid from passing back from discharge to suction side. 
+c. Have a rotor containing vanes within slots. 
+*d. Have two rotors each with three lobes. 
+e. Have two rotors each with two opposing spirals or screw threads.  
+
+60. The two-screw pump: 
+a. Have two gears, which rotate in opposite directions inside the casing. 
+b. Have an externally-cut gear which meshes with an internally-cut gear on one side and is separated from this gear on the other side by a crescent-shaped partition which prevents liquid from passing back from discharge to suction side. 
+c. Have a rotor containing vanes within slots. 
+d. Have two rotors each with three lobes. 
+*e. Have two rotors each with two opposing spirals or screw threads.  
+
+61. A centrifugal pump may be defined as a pump, which uses _________ force to impart energy to a fluid by giving the fluid high velocity and then converting this velocity into pressure. 
+a. work 
+*b. centrifugal 
+c. pressure 
+d. suction 
+
+62. The term "volute" refers to the gradually increasing cross-sectional area of the spiral impeller. 
+a. True 
+*b. False 
+
+63. As the liquid travels through the volute casing to the discharge, its ______ energy is converted into pressure or potential energy. 
+a. rotation 
+b. fluids 
+*c. kinetic 
+d. electrical 
+
+64. A centrifugal pump lifts water by: 
+a. Running the pump fast 
+*b. Creating a vacuum and atmospheric pressure forcing water into the pump 
+c. Means of a primer to increase the valve travel 
+d. Hydro-pneumatic methods 
+e. Giving the fluid high velocity  
+
+65. To pump a heavy viscous liquid you would use:
+    1)     A centrifugal pump
+    2)     A rotary pump
+    3)     A reciprocating pump
+    4)     A sliding vane pump 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+66. To transfer large amounts of liquid you would use: 
+*a. A centrifugal pump 
+b. A rotary pump 
+c. A reciprocating pump 
+d. A sliding vane pump 
+e. An external gear pump  
+
+67. A multistage pump would be used: 
+a. When the lift is high 
+b. When a greater volume must be pumped 
+*c. When the head is high 
+d. When the temperature of the water being pumped is high 
+e. When pumping a liquid containing an abrasive  
+
+68. The following are types of centrifugal pumps:
+    1)     Volute
+    2)     Axial flow
+    3)     Regenerative
+    4)     Triplex 
+*a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+69. The vertical pump assembly often is ________ in the fluid being pumped. 
+a. suspended 
+*b. immersed 
+c. above 
+d. floating 
+
+70. The single suction pump has an imbalance of thrust, this is taken care of by mechanical means, such as a ________ ________. 
+a. balance disc 
+b. double seal 
+*c. thrust bearing 
+d. double bearings 
+
+71. Multi-stage pumps are equipped with two or more impellers operating in ______. 
+a. parallel 
+*b. series 
+c. opposition 
+d. together 
+
+72. Multi-stage pumps of the volute or diffuser type with discharge pressures above 10 000 kPa ______ casings are used. 
+a. split 
+b. volute 
+*c. barrel 
+d. high-pressure 
+
+73. The axial flow pump, often called a ______ pump, uses an impeller with vanes similar to a ship's propeller. 
+a. ships 
+b. mates 
+c. lift 
+*d. propeller 
+
+74. As compared to a radial flow pump, the axial pump has a low suction lift and develops a relatively low discharge head, but it has a ______ flow capacity. 
+a. small 
+*b. large 
+c. minimum 
+d. select 
+
+75. The mixed flow pump has a single inlet impeller with the flow entering the pump in an axial direction and leaving the pump in a direction between axial and __________. 
+a. centrifugal 
+*b. radial 
+c. series 
+d. parallel 
+
+76. A stuffing box:
+    1)     Stops air leaking into the casing when the pressure is below atmospheric pressure
+    2)     Prevents leakage out of the casing when the pressure is above atmospheric pressure
+    3)     Is always supplied with a lantern ring
+    4)     Is filled with packing 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 3, 4  
+
+77. Mechanical seals:
+    1)     Are used where leakage is objectionable
+    2)     Replace stuffing boxes
+    3)     Are used for volatile liquids
+    4)     Are less costly than stuffing boxes 
+a. 1, 2, 3, 4 
+*b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+78. Shaft sleeves:
+    1)     Will prevent air from entering the pump
+    2)     Reduce the maintenance cost on pumps
+    3)     Protect the shaft from scoring and corrosion
+    4)     Are used with all mechanical seals 
+a. 1, 2, 3, 4 
+b. 1, 2 
+*c. 2, 3 
+d. 2, 4 
+e. 1, 4 
+
+79. Wearing rings:
+    1)     Are used on impellers
+    2)     Are used in the casing
+    3)     Give protection to the shaft
+    4)     Reduce the maintenance cost of the pump 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 2, 4 
+d. 2, 3, 4 
+e. 1, 3, 4 
+
+80. When a wearing ring is mounted only on the impeller, it is made of a ______ material than that of the casing so that practically all wear is on the ring. 
+a. harder 
+*b. softer 
+c. stiffer 
+d. different 
+
+81. Wearing rings are often made of _______ or cast iron since these materials tend to wear in a smooth manner. 
+*a. bronze 
+b. copper 
+c. nickel 
+d. brass 
+
+82. Axial thrust:
+    1)     Is caused by hydraulic force
+    2)     Is found in reciprocating pumps
+    3)     Is found in centrifugal pumps
+    4)     Tends to move the impeller out of its proper position 
+a. 1, 2, 3, 4 
+b. 2, 3, 4 
+*c. 1, 3, 4 
+d. 1, 2, 3 
+e. 1, 2, 4 
+
+83. Axial thrust: 
+a. Tends to move the shaft in the direction of discharge 
+b. Has no effect on the shaft 
+*c. Tends to move the shaft in the direction of suction 
+d. Is not a serious problem and, therefore, requires no action to remedy the situation 
+e. Act radially on the casing  
+
+84. Thrust bearings:
+    1)     Are located on the pump shaft
+    2)     Are located on low capacity pumps
+    3)     Are located on single stage pumps only
+    4)     Prevents axial movement 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 1, 2, 4 
+*d. 1, 3, 4 
+e. 2, 3, 4 
+
+85. When using a double inlet impeller pump:
+    1)     The forces on the impeller are theoretically balanced
+    2)     The flow to each eye is not always equal
+    3)     The speed of the pump must be higher than the single inlet type
+    4)     A light thrust bearing is still required 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+*e. 1, 2, 4  
+
+86. When using opposing single inlet impeller type pumps:
+    1)     The axial thrust can be eliminated by the use of opposed impellers
+    2)     The impellers must all face in one direction
+    3)     No wearing rings are used
+    4)     The inlet of one half of the impeller face in one direction and the other half in the opposite direction 
+a. 1, 2, 3, 4 
+*b. 1, 4 
+c. 2, 3, 4 
+d. 3, 4 
+e. 1, 2, 4  
+
+87. A balancing drum:
+    1)     Is installed on the shaft between the first impeller and the suction of the pump
+    2)     Has a balancing chamber, which is connected to the suction of the pump
+    3)     Rotates inside the stationary member of the balancing device
+    4)     Is installed on the shaft between the last impeller and the balancing chamber 
+a. 1, 2, 3 
+*b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+88. A balancing disc:
+    1)     Consists of a disc mounted on the rotating shaft at the suction end of pump
+    2)     Has a restricting orifice located in the balancing chamber
+    3)     Has no disadvantages
+    4)     Consists of a disc mounted on the rotating shaft at the discharge of pump 
+a. 1, 2 
+*b. 2, 4 
+c. 3, 4 
+d. 1, 4 
+e. 1, 3  
+
+89. The purposes of the restricting orifice when used with the balancing disc is to: 
+a. Restrict the speed of the pump 
+*b. Normally keep the pressure in the balancing chamber well above the suction pressure 
+c. Normally keep the pressure in the balancing chamber well below the suction pressure 
+d. Help run the pump at a faster speed 
+e. Prevents any leakage from the high pressure side of the pump into the balancing chamber  
+
+90. Balancing drum and disc combination:
+    1)     Has some disadvantages
+    2)     Is seldom used on multi-stage pumps
+    3)     Is used on most multi-stage pumps
+    4)     Has all the advantages of both hydraulic devices without any of their disadvantages 
+a. 1, 2 
+b. 2, 3 
+*c. 3, 4 
+d. 2, 4 
+e. 1, 3  
+
+91. It is imperative that the flow through a multistage pump be kept above a ________ flow rate. 
+a. maximum 
+b. manufactures 
+*c. minimum 
+d. safe  
+
+92. The standard method to meet ________ flow is to have a separate recirculation control valve, which allows for liquid to flow back to the pump suction drum. 
+a. maximum 
+b. manufactures 
+*c. minimum 
+d. safe 
+
+93. An ______ valve is a combination check valve and minimum flow valve in one unit. 
+a. discharge 
+*b. ARC 
+c. recirc 
+d. check 
+
+94. The priming of a pump means: 
+a. Getting the pump ready to pump hot water 
+*b. Filling the pump with liquid and venting off air 
+c. Starting the pump with the discharge valve closed and the suction valve open 
+d. Starting the pump with the suction valve closed and the discharge valve open 
+e. Regulating the length of the stroke  
+
+95. Which of the following pumps are self-priming?
+    1)     Centrifugal pump
+    2)     Positive displacement pump
+    3)     Reciprocating pump
+    4)     Rotary pump 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 2, 3, 4 
+d. 1, 2, 4 
+e. 1, 3, 4  
+
+96. The capacity of a reciprocating pump and rotary pump is adjusted by: 
+*a. Regulating the discharge pressure 
+b. Regulating the suction valve to the pump 
+c. Regulating the speed 
+d. Regulating the discharge valve opening 
+e. Regulating the length of the stroke  
+
+97. The capacity of a centrifugal pump:
+    1)     Can be controlled by the suction valve opening
+    2)     Increases when the discharge head increases
+    3)     Increases when the discharge head decreases
+    4)     Can be controlled by speed regulation 
+a. 1, 2, 3 
+b. 1, 2 
+c. 2, 3 
+*d. 3, 4 
+e. 1, 4  
+
+98. Running a centrifugal pump with the suction valve throttled could:
+    1)     Cause the pump to speed up
+    2)     Starve the impeller of liquid supply
+    3)     Result in excessive vibrations, which may ruin the bearings
+    4)     Damage the mechanical seals and stuffing boxes 
+a. 1, 2, 3, 4 
+b. 1, 2, 3 
+*c. 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+99. Starting an electric driven centrifugal pump with the discharge closed: 
+a. Helps to prime the pump 
+b. Helps to prevent excessive vibrations 
+*c. Helps to protect the electric motor 
+d. Helps keep air from entering the pump 
+e. Helps reduce the flow resistance  
+
+Chapter 13
+
+100. An open, cylindrical tank contains a liquid to a height of 7.5 metres. If the density of the liquid is 4.5 x 103 kg/m3, what is the pressure exerted by the liquid at the bottom of the tank in kPa? 
+*a. 331 
+b. 352 
+c. 250 
+d. 400  
+
+101. An open, cylindrical tank contains a liquid to a height of 10 metres. If the density of the liquid is 4.0 x 103 kg/m3, what is the pressure exerted by the liquid at the bottom of the tank in kPa? 
+a. 331 
+*b. 392 
+c. 259 
+d. 400  
+
+102. A pressure gauge is located in the side of a tank at 2 m up from the bottom, which is the minimum tank level to ensure suction to the pumps. If the gauge reads 260 kPa and the level in the tank is 8 m, what is the density of the liquid in the tank? 
+a. 3.225 X 103 
+b. 4.022 X 103 
+*c. 4.417 X 103 
+d. 5.332 X 103  
+
+103. A pressure gauge is located in the side of a tank at 3.5 m up from the bottom, which is the minimum tank level to ensure suction to the pumps. If the gauge reads 300 kPa and the level in the tank is 12 m, what is the density of the liquid in the tank? 
+a. 3.225 X 103 
+b. 4.022 X 103 
+c. 4.417 X 103 
+*d. 3.6 X 103  
+
+104. A process solution has a density of 3.4 x 103 kg/m3 and is held in a rubber-lined tank that is 9 metres high. If the tank is exactly 2/3 full, what reading, in kPa, would the operator see on a level-indicating pressure gauge, located at the base of the tank in kPa? 
+*a. 200 
+b. 235 
+c. 250 
+d. 300  
+
+105. What height of water is necessary to exert a pressure of 1 kPa at a temp of 150°C (note Vf = 1.0905 cm3/g) 
+a. 0.189 m 
+b. 0.234 m 
+*c. 0.1112 m 
+d. 0.0034 m  
+
+106. The pressure at the discharge of a water pump is 150 kPa and the temperature of the water is 80°C. Find the equivalent head in metres. 
+a. 20.21 m 
+b. 12.55 m 
+c. 18m 
+*d. 15.73 m 
+
+107. If a column of mercury has an equivalent head of 50 cm., calculate the pressure produced at the bottom of the column in kPa. Relative density of mercury is 13.6. 
+*a. 66.7 
+b. 73.4 
+c. 81.24 
+d. 55 
+
+108. A raw water supply pump is sitting idle with its discharge valve open. The equivalent discharge head is known to be 35 metres and the water is at 70°C. What pressure, in kPa, should be indicating on the pump discharge gauge? (Given vf at 70°C = 1.0228) 
+a. 350 
+*b. 336 
+c. 380 
+d. 320 
+
+109. A chemical in a storage tank has a relative density of 7.60. What is the equivalent head at the outlet of the tank where a pressure gauge reads 250 kPa? 
+a. 4.0 m 
+b. 5.2 m 
+*c. 3.35 m 
+d. 4.55 m 
+
+110. A rotary pump draws oil from a waste collection sump and delivers it into a storage tank. The level in the sump is 2 m below the base of the storage tank and the level in the tank is 4.5 m. If the pump sits 1m above the tank base and discharges into the side of the tank at a height of 3 m, what is the total static head on the pump? 
+*a. 6.5 m 
+b. 7.2 m 
+c. 5.2 m 
+d. 6.0 m 
+
+111. A deaerator has a pressure of 100 kPa and supplies feedwater to a boiler which operates at 1200 kPa. If the standby feedwater pump is located 7 meters below the water level in the dearator and 6 m below the water level in the boiler, what is the total head on the pump. Ignore the feedwater temperature. 
+a. 112.2 m 
+*b. 111.2 m 
+c. 110.2 m 
+d. 1 m  
+e. 13 m 
+
+112. Static suction lift means: 
+a. Static that builds up due to liquid moving in a pipe 
+*b. The vertical distance from the liquid supply level to the pump center line when the pump is above the supply level 
+c. The vertical distance from the liquid supply level to the pump center line when the pump is below the supply level 
+d. The method by which the pump lifts water 
+e. The vertical distance form the liquid supply level to the pump discharge point  
+
+113. Friction head means: 
+a. Friction due to the head of water in the pipe 
+*b. The pressure expressed in metres of head required to overcome friction caused by liquid flow through piping, valves and fittings in the system 
+c. The sum of dynamic suction lift and dynamic discharge head 
+d. Friction caused by the impeller moving in the casing 
+e. The difference between the dynamic discharge head and the dynamic suction lift  
+
+114. Velocity head means: 
+*a. The pressure, in metres of liquid head, required to give the liquid its motion through the system at a given velocity 
+b. The speed at which the water leaves the pump 
+c. The speed at which the water enters the pump 
+d. The distance the liquid must travel in a given amount of time 
+e. The speed at which the pump impeller is turning  
+
+115. Pressure head means: 
+a. The sum of static lift and suction friction and velocity head 
+b. Static head minus suction friction and velocity head 
+c. The pressure acting in the impeller of a volute type pump 
+*d. The pressure, in metres of liquid head, in a closed vessel from which the pump takes its suction or against which the pump discharges 
+e. The sum of the dynamic suction lift and the dynamic discharge head  
+
+116. If a centrifugal pump is required to move 20 000 kg of water per hour at a velocity of 12 m/s through a 4 cm diameter line, what velocity head must be considered in the system design? 
+*a. 7.34 m 
+b. 6.25 m 
+c. 8.1 m 
+d. 15 m 
+
+117. What is the velocity in the discharge of a centrifugal pump if the velocity head is 12 m? 
+a. 7.34 m 
+b. 6.25 m 
+c. 8.1 m 
+*d. 15.34 m 
+
+118. Schedule 40, steel pipe 50.8 mm in diameter is used to construct a piping system. The length of the piping is 60 meters and contains 4 standard elbows, 1 tee and 1 globe valve. The equivalent meters of pipe is 87.47 m. The flow thru the pipe is 25L/sec with a frictional loss of 36.5 meters per 25 meters of pipe. What is the frictional head of the system? 
+a. 36.5 m 
+b. 27.47 m 
+c. 60 m 
+d. 87.47 m  
+*e. 127.7 m 
+
+119. A 152.4 mm diameter piping system is 50 m long and contains 3 elbows, 2 gate valves, one globe valve, and 2 tees. The equivalent meters of pipe in the system is 135.58 meters. If the flow is 84 L/s and the frictional losses are 3.25 per 25 meters of pipe. What is the friction head? 
+a. 135.58 m 
+b. 50 m 
+c. 3.25 m 
+*d. 17.63 m  
+e. 132.58 m 
+
+120. A vacuum evaporator has an absolute pressure of 25 kPa. The level in the evaporator is 10 m above the centerline of the pump. The pump discharges into a storage tank, located 20 m above the pump. This tank has a level of 6 m and a pressure blanket of 100 kPa. The liquid velocity is 3m/sec in the suction piping a 4m/s in the discharge line. Friction loss in the discharge line is 1.8 m. What is the discharge velocity head? 
+*a. 0.815 m 
+b. 0.459 m 
+c. 0.076 m 
+d. 0.101 m  
+e. 1.258 m 
+
+121. What is the dynamic suction head for a pump that has static suction head = 8 m, suction pressure head = 12 m, suction friction head = 2 m, and suction velocity head = 3 m? 
+*a. 15 m 
+b. 22 m 
+c. 17 m 
+d. 12 m 
+
+122. Dynamic suction lift refers to: 
+a. Static head minus suction friction and velocity head 
+b. Static discharge head plus discharge friction and velocity head 
+*c. The sum of static suction lift and suction friction and velocity head 
+d. The vertical distance in metres 
+e. The pressure in a closed vessel from which a pump takes its suction  
+
+123. Dynamic suction head refers to: 
+a. The sum of static friction lift and suction friction and velocity head 
+*b. Static head minus suction friction and velocity head 
+c. Static discharge head plus static friction and velocity head 
+d. The sum of dynamic suction lift and dynamic discharge head 
+e. The vertical distance form the liquid supply level to the center line of the pump  
+
+124. Dynamic discharge head refers to: 
+a. Static head minus suction friction and velocity head 
+b. The sum of static suction lift and suction friction and velocity head 
+*c. Static discharge head plus discharge friction and velocity head 
+d. The pressure, in metres of liquid head, required to give the liquid its motion 
+e. The distance the liquid must travel from the pump to the discharge point  
+
+125. Net positive suction head helps to:
+    1)     Prevent cavitation
+    2)     Ensure maximum flow through a pump
+    3)     Keep the pump speed constant
+    4)     Prevent vapor binding 
+a. 2, 3, 4 
+b. 1, 3 
+c. 1, 2, 3, 4 
+*d. 1, 2, 4 
+e. 1, 2, 3  
+
+126. In a closed system completely filled with liquid, no vapours will form as long as the liquid is subjected to a pressure that is greater than the ______ pressure of the liquid. 
+*a. vapour 
+b. total 
+c. relative 
+d. density 
+
+127. ________ happens when the pressure, at any point inside a centrifugal pump, drops below the vapour pressure of the liquid, vapour bubbles will form, creating cavities in the liquid flow. 
+*a. Cavitation 
+b. Surging 
+c. Priming 
+d. Chirping 
+
+128. A manufacturer specifies a required NPSH of 5 m for a certain pump. To satisfy this requirement, what must the minimum press. be at the suction of the pump if the liquid being moved is water at 120°C? (note Vf = 1.0603) 
+a. 253.55 kPa 
+*b. 244.8 kPa 
+c. 232.52 kPa 
+d. 100 kPa 
+
+129. A boiler feedwater pump is to supply water from a boiler at 110°C. According to the manufacturer, this pump must have a minimum suction pressure of 210 kPa to ensure the required NPSH is maintained. What value of NPSH has been specified by the manufacturer? 
+a. 10 m 
+b. 8 m 
+*c. 7.15 m 
+d. 6.25 m  
+
+130. A liquid with a vapour pressure of 110 kPa and density of 840 kg/m3 is moved by a pump that has an NPSH of 6 m. How much pressure must exist at the pump suction? 
+a. 134.45 kPa 
+b. 125.87 kPa 
+c. 145.23 kPa 
+*d. 159.44 kPa  
+
+Chapter 14
+
+131. During welding the electrode covering extends beyond the metal core and serves: 
+*a. To insulate the molten metal against the air 
+b. To spread out the arc stream 
+c. As the filler metal for the weld 
+d. To direct and concentrate the arc stream 
+e. To prevent slag formation  
+
+132. A typical low hydrogen rod is: 
+a. E-7014 
+b. E-6010 
+*c. E-7018 
+d. E-6011 
+e. E-6013 
+
+133. According to the AWS Classification system for low carbon steel electrodes, and using E7018 as the example. What does the 'E' signify? 
+a. Electric Arc welding 
+*b. Electrode 
+c. Every use 
+d. Current and polarity  
+
+134. According to the AWS Classification system for low carbon steel electrodes, and using E7018 as the example. What does the '70' signify? 
+a. Welding position 
+*b. Tensile strength 
+c. Electrode coating, current and polarity 
+d. Metal thickness  
+
+135. According to the AWS Classification system for low carbon steel electrodes, and using E7018 as the example. What does the '1' signify? 
+*a. Welding position 
+b. Tensile strength 
+c. Electrode coating, current and polarity 
+d. Metal thickness  
+
+136. According to the AWS Classification system for low carbon steel electrodes, and using E7018 as the example. What does the '8' signify? 
+a. Welding position 
+b. Tensile strength 
+*c. Electrode coating, current and polarity 
+d. Metal thickness  
+
+137. The submerged arc welding process (SAW) is a high deposition, high quality welding process widely used to join _____ sections in the flat, horizontal position. 
+a. thin 
+*b. thick 
+c. butt 
+d. beveled 
+
+138. In submerged arc welding the arc is not visible to the operator since it: 
+a. Produces an excessive amount of slag 
+b. Takes place in the flux feeder tube 
+c. Requires a full helmet be worn 
+*d. Takes place below the flux 
+e. Must be done in the dark  
+
+139. In submerged arc welding the electrode is: 
+*a. Fed continuously from a coiled spool 
+b. Covered with a cellulose coating 
+c. Covered with iron powder 
+d. Made of finely crushed mineral 
+e. Known as flux  
+
+140. Flux is: 
+a. A substance to decrease the applied voltage 
+*b. A substance to remove oxides and impurities 
+c. A substance on the electrode to protect it from moisture and rusting 
+d. A substance applied to the inside of a pipe joint to aid alignment 
+e. A substance to shield the weld from the atmosphere 
+
+141. ________ welding keeps the atmosphere from the weld bead by a blanket of granular flux. 
+a. Fusion 
+b. Shielded metal arc 
+c. Machine 
+*d. Submerged arc 
+e. Manual  
+
+142. The ___________________ joins metal by the heat of an arc between a nonconsumable tungsten electrode and the work piece, with or without the addition of a filler metal. 
+a. Submerged Arc Welding process (SAW) 
+*b. Gas Tungsten Arc Welding process (GTAW) 
+c. Gas Metal-Arc Welding process (GMAW) 
+d. Reverse Metal-Arc Welding process (RMCW)  
+
+143. GTAW is particularly suited to the welding of _________ metals. 
+a. similar 
+b. exotic 
+*c. dissimilar 
+d. cast 
+
+144. The __________________ is an arc-welding process, which produces the fusion of metals by heating them with an arc between a continuous filler metal (consumable) electrode and the work. 
+a. Submerged Arc Welding process (SAW) 
+b. Gas Tungsten Arc Welding process (GTAW) 
+*c. Gas Metal-Arc Welding process (GMAW) 
+d. Reverse Metal-Arc Welding process (RMCW) 
+
+145. _______________ is the only arc welding process capable of welding all commercial ferrous and non-ferrous alloys. 
+a. Submerged Arc Welding process (SAW) 
+b. Gas Tungsten Arc Welding process (GTAW) 
+*c. Gas Metal-Arc Welding process (GMAW) 
+d. Reverse Metal-Arc Welding process (RMCW) 
+
+146. The arc and molten weld metal is protected, from the atmosphere, by a flow of _____ or reactive gas.
+a. air 
+*b. inert 
+c. non-inert 
+d. hydrogen  
+
+147. The GMAW process is well suited to the _____ passes, on pipe welding. 
+a. final 
+b. mid 
+*c. root 
+d. under 
+
+148. On pipe, larger than 51 mm, the ends are normally ______ welded together. 
+a. lap 
+*b. butt 
+c. electrode 
+d. fit 
+
+149. During the process of welding, ______ are set up in both the weld metal and in the base metal, adjacent to the weld. 
+*a. stresses 
+b. cracks 
+c. inclusions 
+d. checks 
+
+150. One of the ways to minimize ________ in the welded joint is to preheat the parts to be welded. 
+a. cracks 
+*b. stresses 
+c. inclusions 
+d. checks 
+
+151. Postweld heat treatment, often called ________ relieving, consists of uniformly heating the welded parts to a temperature sufficient to relieve most of the stresses created by the welding process. 
+a. cracks 
+b. stresses 
+*c. inclusions 
+d. checks 
+
+152. __________ is a melting away of the parent metal which can alter reduce the thickness of the welded joint. 
+a. Fusion 
+*b. Undercut 
+c. Overlap 
+d. Underfill 
+
+153. Lack of _______, or more precisely, incomplete joint penetration, is a group of weld discontinuities where fusion did not occur between weld metal and the base metal or between overlapping weld beads. 
+*a. fusion 
+b. undercut 
+c. overlap 
+d. underfill  
+
+154. _________ is an excess of deposit metal, which is not fused to the base metal. 
+a. Fusion 
+b. Undercut 
+*c. Overlap 
+d. Underfill 
+
+155. ____________ is insufficient weld deposit, resulting in a reduction in the thickness of the groove. 
+a. Fusion 
+b. Undercut 
+c. Overlap 
+*d. Underfill 
+
+156. __________ is spherical or tube like defects, cavities, or voids caused by gases trapped inside the weld or gases that have evolved to the surface. 
+*a. Porosity 
+b. Slag inclusions 
+c. Cracks 
+d. Checks 
+
+157. _________________ are solid non-metallic inclusions entrapped below the surface in the weld metal or more often, between deposited weld metal and the base metal.
+a. Porosity 
+*b. Slag inclusions 
+c. Cracks 
+d. Checks 
+
+158. Planar type defects, such as _______ and lack of fusion, are sharp and pointed in shape and create severe notching and high potential for failure. 
+a. porosity 
+b. slag inclusions 
+*c. cracks 
+d. checks  
+
+159. To ensure the electrodes function as designed, they must be kept in baking ovens to remove any _________ content. 
+a. hydrogen 
+*b. moisture 
+c. carbon 
+d. inert 
+
+160. A ______ is a non-destructive test method that shows defects in the interiors of the welds that would not be visible to the eye.
+a. dye penetrant test 
+b. tensile test 
+c. bending test 
+*d. radiographic inspection 
+e. ultrasonic Inspection  
+
+161. _______ makes use of short wave length radiations such as x-rays and gamma rays to penetrate the weld. 
+a. Ultrasonic inspection 
+*b. Radiographic inspection 
+c. Tensile testing 
+d. Dye penetrant testing 
+e. Binding testing  
+
+162. A dye penetrant test will show up: 
+a. Porosity 
+b. Interior defects 
+c. Inclusions 
+*d. Cracks and faults 
+e. Undercutting  
+
+163. ___________ involves directing high-frequency sound waves into the metal to detect fine cracks and defects. 
+a. Dye penetrant testing 
+b. Radiographic inspection 
+c. Gamma ray inspection 
+d. Tensile testing 
+*e. Ultrasonic inspection  
+
+164. Magnetic particle testing (MT) is an _________ technique for detecting flaws that are either surface, or subsurface.
+*a. nondestructive 
+b. destructive 
+c. radiographic 
+d. ultrasonic 
+
+165. Where a person intends to construct, alter or repair any boiler, pressure vessel, fitting or pressure piping system by welding, he shall comply with the requirements of the ASME Boiler and Pressure Vessel Code, Section IX Welding and Brazing Qualifications, as adopted in section 5(1)(d) of this Regulation." 
+*a. True 
+b. False 
+
+166. The ________ must present a Pressure Welder's Certificate of Competency, as proof of eligibility to take the performance qualification test. 
+*a. welder 
+b. manufacturer 
+c. owner 
+d. operator  
+
+167. ____________ are intended to determine the ability of welders and welding operators to make sound welds. 
+a. Tensile tests 
+b. Bending tests 
+c. Usual inspections 
+d. Hydrostatic tests 
+*e. Performance qualification tests  
+
+168. Procedure qualification destructive tests are laid out in: 
+a. Section I of the ASME code 
+b. Section VII of the ASME code 
+*c. Section IX of the ASME code 
+d. Section IV if the ASME code d. section IV of the ASME code 
+e. The CSA B51  
+
+169. When a welder passes the required test, as set out in the ASME Code, he is issued with a: 
+a. Journey man's welding ticket 
+b. Power Engineering certificate 
+*c. Performance qualification card 
+d. Pressure welder's certificate 
+e. Manufacturer's license  
+
+Chapter 15
+
+170. __________ _______ are leak proof containers that have an internal or external operating pressure. 
+*a. Pressure vessels 
+b. Fired boilers 
+c. Fractionation towers 
+d. Milk cartons 
+
+171. An unfired pressure vessel is a container having a design pressure between ____ kPa and 20 685 kPa and does not contain an integral source of heat. 
+*a. 103 
+b. 1000 
+c. 1500 
+
+172. The ____________ is responsible for performing the design calculations and making them available to the inspectors for the jurisdiction and owner. 
+a. designer 
+b. operator 
+*c. manufacturer 
+d. welder 
+
+173. In accordance with provincial regulations, the _____ is generally responsible for ensuring that equipment has been inspected by a jurisdiction inspector before it is placed into service. 
+a. designer 
+b. operator 
+c. manufacturer 
+*d. owner 
+
+174. The ___________ standard takes precedence over the ASME Code, if a conflict exists. 
+*a. CSA B-51 
+b. CSA B-52 
+c. Inspectors 
+d. Owners 
+
+175. Once the construction of the pressure vessel has been completed, the manufacturer attaches a ___________ to the vessel and completes and certifies the vessel data report. 
+a. pressure 
+*b. nameplate 
+c. seal 
+d. signature 
+
+176. The official Code "U" symbol can only be applied to vessels that have been _________. 
+a. manufactured 
+*b. inspected 
+c. hydro-tested 
+d. purchased 
+
+177. The Code symbol, and the __________ serial number, shall be stamped on the nameplate. 
+a. vessel's 
+b. Owner's 
+*c. manufacturer's 
+d. welder's 
+
+178. The ___________ must be permanently applied to the vessel. 
+a. pressure 
+*b. nameplate 
+c. seal 
+d. signature 
+
+179. Pressure welders, following a qualified ________ procedure that has been accepted by the jurisdiction, must do the welding. 
+a. testing 
+*b. welding 
+c. design 
+d. erecting 
+
+180. Loads caused by piping and equipment attached to the pressure vessel is transferred to the vessel by nozzles. 
+*a. True 
+b. False  
+
+181. In order for the nozzle to support the applied loads, _____________ may be required. 
+a. retesting 
+*b. reinforcement 
+c. supports 
+d. welding 
+
+182. The _____ Code uses area replacement as the basis for reinforcement calculations. 
+a. CSA B51 
+b. CSA B52 
+*c. ASME 
+d. Welders  
+
+183. Area replacement means that, to adequately reinforce the vessel to compensate for the area of material removed, an equal amount of material must be attached to the vessel near the opening. 
+*a. True 
+b. False 
+
+184. It is standard practice to ________ an opening with the same cross-sectional area that was removed. 
+a. make 
+*b. reinforce 
+c. cut 
+d. replace 
+
+185. The ASME Code specifies that the size of an elliptical manhole must not be less than ____ mm x ____ mm. 
+a. 200, 800 
+b. 100, 1000 
+*c. 305, 406 
+d. 500, 1000 
+
+186. Circular manholes must not be less than ____ mm, inside diameter. 
+a. 560 
+*b. 406 
+c. 1000 
+d. 350 
+
+187. Design pressure is: 
+*a. A higher pressure than the operating pressure and is used to determine the minimum required thickness for the pressure vessel 
+b. The minimum required pressure 
+c. Equal to the operating pressure 
+d. 1.5 times the maximum working pressure 
+
+188. Design thickness is: 
+a. Design thickness that is commercially available in the material chosen to build the vessel 
+*b. The minimum required thickness plus the corrosion allowance 
+c. Thickness of the vessel heads 
+d. Thickness around the manholes  
+
+189. "Maximum allowable working pressure" (MAWP) is determined by the ________ element in the pressure vessel and its corresponding loading. 
+a. strongest 
+*b. weakest 
+c. largest 
+d. smallest 
+
+190. Thermo loads are: 
+a. Loads, caused by piping and equipment attached to the pressure vessel are transferred to the vessel, by nozzles. 
+b. loads are transient and, when they occur, can result in the production of vibratory forces. 
+*c. The design temperature for a vessel is the expected normal operating temperature, with some factor of safety included. 
+d. Pressure vessels located outdoors have additional stresses imposed by wind. 
+
+191. Attachment loads are: 
+*a. Loads, caused by piping and equipment attached to the pressure vessel are transferred to the vessel, by nozzles. 
+b. Loads are transient and, when they occur, can result in the production of vibratory forces. 
+c. The design temperature for a vessel is the expected normal operating temperature, with some factor of safety included. 
+d. Pressure vessels located outdoors have additional stresses imposed by wind. 
+
+192. Wind loads are: 
+a. Loads, caused by piping and equipment attached to the pressure vessel are transferred to the vessel, by nozzles. 
+b. Loads are transient and, when they occur, can result in the production of vibratory forces. 
+c. The design temperature for a vessel is the expected normal operating temperature, with some factor of safety included. 
+*d. Pressure vessels located outdoors have additional stresses imposed by wind. 
+
+193. Seismic loads are: 
+a. Loads, caused by piping and equipment attached to the pressure vessel are transferred to the vessel, by nozzles. 
+*b. Loads are transient and, when they occur, can result in the production of vibratory forces. 
+c. The design temperature for a vessel is the expected normal operating temperature, with some factor of safety included. 
+d. Pressure vessels located outdoors have additional stresses imposed by wind. 
+
+194. To be prepared for all situations that may arise, an _________ must have a complete knowledge of all components, their design, purpose, limitations and relationship to the other components. 
+a. inspector 
+*b. operator 
+c. owner 
+d. manufacturer  
+
+195. Routine _________ is the key to maximizing the production and life of pressure vessel(s). 
+a. testing 
+b. operations 
+c. shutdowns 
+*d. maintenance 
+
+196. Large vessels that normally contain a gas may not be designed to hold water. In such cases, additional supports may be required for the vessel and the foundation should be inspected to ensure that it will be able to carry the additional weight. 
+*a. True 
+b. False 
+
+197. _________ testing involves the pressurization of a vessel with a compressible gas, such as air or nitrogen, to determine if any leaks are present. 
+a. Hydrostatic 
+b. Pneumatic 
+*c. Radiography 
+d. Magparticle  
+
+198. The primary hazard in _______ testing is the amount of energy stored in the compressed gas during the test. 
+a. hydrostatic 
+*b. pneumatic 
+c. radiography 
+d. magparticle  

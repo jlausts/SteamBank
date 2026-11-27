@@ -1,0 +1,4918 @@
+
+Chapter 1
+
+1. A 50.8 mm superheater tube is made from SA 182-F12 material. The allowable working pressure is 3800 kPa and the mean tube temperature is 400°C. What is the maximum allowable stress value in kPa?
+a. 106800
+b. 103400
+c. 96500
+d. 95140
+*e. 121000
+
+2. A 63.5 mm superheater tube, material SA 213-T12 has an allowable working pressure of 4500 kPa. The mean tube temperature is 425°C. What is the maximum allowable stress value in kPa?
+a. 106800
+b. 96500
+*c. 102030
+d. 95140
+e. 10000
+
+3. A 70 mm superheater tube material SA 335-P12 has an allowable working pressure of 4000 kPa. The mean temperature is 400°C. What is the maximum allowable stress value in kPa?
+a. 102030
+*b. 103400
+c. 95140
+d. 96500
+e. 11000
+
+4. A blind flange is to be installed on a feedwater pipe as shown in FIG PG 31(p). How thick would the blind have to be given the following:
+ - material is plate SA 302 B
+ - feed pump pressure and water temperature are 5515 kPa and 260°C
+ - d = 273.05 mm
+ - C = 0..25
+a. 57.62 mm
+b. 33.41 mm
+*c. 25.5 mm
+d. 38.43 mm
+e. 38.8 mm
+
+5. A drum is drilled for tubes in a series of rows parallel to its axis. The tube holes are circumferentially in alignment. The tube holes are 102.4 mm in diameter and the pitch is unequal as they are pitched alternately at 190.5 mm and 152.4 mm. What is the longitudinal ligament efficiency?
+a. 27.70%
+b. 33.30%
+*c. 40.30%
+d. 37.60%
+e. 50.00%
+
+6. A firetube boiler, designed for 1450 kPa maximum working pressure has a corrugated furnace of the Morison type. If the least inside diameter is 752 mm, calculate the minimum required thickness.
+a. 12.7 mm
+b. 12.04 mm
+c. 11.12 mm
+*d. 10.1 mm
+e. 9.0 mm
+
+7. A seamless steam pipe with plain ends has an outside diameter of 286 mm. The pipe material is SA 335-P2 and the temperature doesn't exceed 343°C. The operating pressure is 8237 kPa. The steam piping is to be installed between boiler stop and check and manifold valve on steam header. What is the required thickness of the pipe?
+a. 15.4 mm
+b. 12.1 mm
+c. 11.8 mm
+d. 9.65 mm
+*e. 12.00 mm
+
+8. A shell plate is grade SA 204 A and is 2.54 cm thick. The drum inside diameter is 152.4 cm and the weld reinforcement has been removed flush with the plate. The drum has no ligaments and does not require staying and the metal temperature does not exceed 260°C. What is the maximum allowable working pressure?
+a. 3640 kPa
+b. 3765 kPa
+c. 5500 kPa
+d. 4700 kPa
+*e. 3660 kPa
+
+9. A superheater outlet header has tube holes 41.275 mm in diameter with 153 mm longitudinal and 76.2 mm circumferential pitch (in alignment circumferentially.) What are the longitudinal and circumferential ligament efficiencies?
+a. 72.9 %, 43.6 %
+b. 63.7 %, 45.8 %
+c. 63.7 %, 43.6 %
+d. 72.9 %, 45.8 %
+*e. none of the above
+
+10. An independently fired superheater which can be shut off from the boiler permitting the superheater to become a fired pressure vessel shall have one or more safety valves having a discharge capacity of:
+a. 6 kg/m^2
+b. 15 kg/m^2
+*c. 29 kg/m^2
+d. 95 kg/m^2
+e. 99 kg/m^2
+
+11. Any cylindrical pressure vessel can safely sustain __________ the stress in a longitudinal direction than it can in a circumferential direction.
+a. above
+b. below
+*c. twice
+d. half
+e. 90%
+
+12. As stated in PG 52.3 the strength of those ligaments between the tube holes which are subjected to longitudinal stress shall be at least __________ the required strength of those ligaments which come between the tube holes which are subjected to circumferential stress.
+a. equal
+b. three quarters
+*c. one half
+d. 1.5 times
+e. 2 times
+
+13. Calculate the allowable working pressure of a blank dished head of a water tube boiler steam drum given:
+ - thickness 14.3 mm
+ - material SA 285 grade A
+ - maximum temperature is 316°C
+ - concave dished radius is 991 mm
+a. 1015 kPa
+b. 1010 kPa
+*c. 1079 kPa
+d. 1045 kPa
+e. 1000 kPa
+
+14. Calculate the maximum allowable working pressure for a corrugated furnace of the Brown type. The plain ends are 216 mm in length, corrugations are 222 mm center to center and 41.275 mm deep. The furnace mean diameter is 1372 mm. Furnace sections are 444.5 mm long and plate thickness is 12.7 mm.
+*a. 893.5 kPa
+b. 904.6 kPa
+c. 899.2 kPa
+d. 871.7 kPa
+e. 850.5 kPa
+
+15. Calculate the required thickness for a dished seamless head with a flanged in manhole given the following:
+ - SA 285 grade C material
+ - shell inside diameter is 1140 mm
+ - radius to which head is dished is 80 % shell diameter
+ - maximum pressure is 1850 kPa
+ - maximum temperature is 260°C
+*a. 18.55 mm
+b. 21.25 mm
+c. 16.41 mm
+d. 19.85 mm
+e. 20.00 mm
+
+16. Calculate the thickness of a seamless spherically dished boiler head having a flanged-in manhole 279.4 mm by 381 mm. The method is SA 515-65, metal temperature does not exceed 260°C, and the working pressure is 2760 kPa. The head is dished to a radius of 762 mm.
+a. 19.48 mm
+b. 27.61 mm
+c. 22.65 mm
+d. 19.10 mm
+*e. 22.50 mm
+
+17. Calculate the thickness required for a Purves furnace with the following:
+ - mean diameter 1225 mm
+ - rib projections 215 mm center to center and 41 mm deep
+ - sections 435 mm long
+ - maximum pressure is 1075 kPa
+*a. 13.6 mm
+b. 12.6 mm
+c. 13.06 mm
+d. 14.2 mm
+e. 15.6 mm
+
+18. For a dished head the dish radius (L) must be at least what percent of the shell diameter as stated in PG 29.5.
+a. 75%
+*b. 80%
+c. 60%
+d. 90%
+e. 100%
+
+19. Formulae for finding allowable working pressures and plate thicknesses for __________ combustion chambers and furnaces are found in paragraphs PFT 13 to PFT 19.
+a. electric boiler
+b. straight tube drumless boiler
+c. watertube boiler
+*d. firetube boiler
+e. watertube with superheater
+
+20. It is good design practice to size the superheater safety valve to handle __________ percent of the total capacity and the drum valves to handle __________ percent.
+*a. 20 and 80
+b. 80 and 20
+c. 10 and 90
+d. 90 and 10
+e. 6 and 3
+
+21. Changing the setting of a safety valve from 2400 kPa to 1900 kPa may involve:
+a. replacing the spring and adjusting screw assembly
+b. contacting the boiler inspector
+c. contacting the manufacturer
+d. a new name plate
+*e. all of the above
+
+22. It is stated in PFT 14 that if the 300-460 mm diameter furnace has a length of over 4.5 diameter then the maximum allowable pressure shall be determined by:
+a. PFT 14.4.3
+b. PFT 14.5
+c. PFT 15
+d. PFT 16
+*e. PFT 14.2.2
+
+23. Maximum allowable stress values for ferrous and non ferrous materials are found in ASME Section I:
+a. PG 23.1
+b. PG 22.1 & PG 22.2
+*c. PG 23.1, Appendix A-24 & A-26
+d. PG 25.2.1.1
+e. PG 23.1 Table 1A
+
+24. Paragraph PG-31 of ASME Section I covers:
+a. stay dished heads
+b. openings in shells, headers & heads
+*c. unstayed flat heads & covers
+d. dished heads
+e. flat heads and covers
+
+25. PG 29.2 states that the radius to which a head is dished shall be not __________ than the outside diameter of flanged portion of the head.
+a. less
+b. equal or less
+c. more or less
+d. smaller
+*e. greater
+
+26. PG 29.6 states that no head, except a full-hemispherical head, shall be of a lesser __________ than that required for a seamless shell of the same diameter.
+a. pressure
+b. diameter
+*c. thickness
+d. pressure and diameter
+e. radius
+
+27. PG 52 deals with:
+a. stay bolts
+*b. ligaments
+c. inspection openings
+d. stayed surfaces
+e. longitudinal
+
+28. PG 68.1 states that boilers having attached superheaters must have at least one __________ on the superheater.
+a. discharge vent pipe
+b. drain on the superheater outlet
+c. isolation valve
+d. vent valve
+*e. safety valve
+
+29. PG 72.1 states safety valves shall be designed and constructed to operate without chattering and attain full lift at a pressure no greater than __________ above their set pressure.
+a. 5%
+b. 10%
+*c. 3%
+d. 6%
+e. 7%
+
+30. PG 72.3 states that the spring in a safety valve in service for pressures greater than 1720 kPa shall not be used for any pressure more than __________ percent above or below for which the safety valve is marked.
+a. 1.5
+b. 3 to 6
+c. 6 to 15
+d. 10
+*e. 5
+
+31. PG 72.3 states the spring in a safety valve in service for pressures up to and including 1700 kPa shall not be used for any pressure more than __________ percent above or below for which the safety valve is marked.
+a. 6
+b. 15
+c. more than 6 but less than 15
+d. between 3 and 6
+*e. 10
+
+32. PG-72.3 states the spring in a safety valve in service for pressure up to and including __________ kPa shall not be used for any pressure more than 10 % above or below for which the safety valve is marked.
+a. 1750 kPa
+b. 1800 kPa
+*c. 1700 kPa
+d. 1900 kPa
+e. 2000 kPa
+
+33. Relations between the pressure, temperature and the stress value of the metal are:
+a. stress will decrease if pressure increases
+b. stress will increase if pressure increases
+c. temperature will decrease if pressure increases
+*d. stress will increase if temperature increases
+e. no changes in stress due to temperature
+
+34. Requirements for firetube boilers is covered under part __________.
+a. PET
+b. PG
+c. A-12
+*d. PFT
+e. PMB
+
+35. Shell plate is grade SA-202B. The metal temperature in the vessel does not exceed 360°C. What is the maximum allowable stress?
+a. 120 MPa
+*b. 147 MPa
+c. 130 MPa
+d. 23 MPa
+e. 147 kPa
+
+36. Strength of compensation is found in:
+a. PG 27
+b. PG 36
+c. PG 35
+*d. PG 37
+e. PG 31.2 Table
+
+37. Superheater safety valve requirements are found under:
+a. PG 67
+b. PG 64
+*c. PG 68
+d. PG 52
+e. SH60
+
+38. The feedwater piping from check valve to a boiler is seamless and has the following specifications. What thickness should it be?
+ - material is SA 335-P5
+ - O.D. = 273.5 mm
+ - feed pump pressure and water temperature are 5515 kPa and 260°C
+a. 29.01 mm
+b. 8.64 mm
+c. 7.37 mm
+d. 6.27 mm
+*e. 7.48 mm
+
+39. The formula t = 5PL/4.8SE is the formula given for:
+*a. thickness of a blank unstayed disked head that is a segment of a sphere with pressure on the concave side.
+b. thickness of unstayed flat heads, cover plates and blank flanges
+c. tubing up to and including 127 mm
+d. thickness of piping, tubes, drums and headers
+e. thickness of the drum less than 1000mm
+
+40. The formula to calculate the thickness of a blank unstayed dished head with pressure on the concave side, is found in:
+a. PFT 19
+*b. PG 29.1
+c. PG 29.8
+d. PG 27.1
+e. PG 29.2
+
+41. The formula to determine maximum allowable working pressure of a shell when the thickness exceeds one-half of the inside radius is found in:
+a. PG 27.2.1
+b. PG 27.2.2
+c. PG 27.3
+*d. A-125
+e. A-130
+
+42. The maximum allowable working pressure of steel tubes of firetube boilers is given in:
+a. PG 27.2.2
+b. PG 27.3
+*c. PFT 12.1-Table
+d. PFT 12.2
+e. 12.1.2
+
+43. The maximum allowable working pressure on corrugated firetube furnaces is calculated using the formula found in:
+a. PG 27.2.1
+b. PG 27.3.1
+c. PFT 18
+*d. PFT 19
+e. PET 17
+
+44. The minimum safety valve relieving capacity for electric boilers shall be how many kg/hr/kW input as stated in PG 70.1
+*a. 1.6
+b. 1.7
+c. 2.2
+d. 3.2
+e. 3.5
+
+45. The minimum thickness for a blank dished head of a water tube boiler steam drum is 15 mm. The concave dished radius is 950 mm. The plate material is SA 285 grade B, with maximum operating temperature of 343 degrees C. What is the allowable working pressure?
+*a. 1306 kPa
+b. 1200 kPa
+c. 2210 kPa
+d. 2206 kPa
+e. 1304 kPa
+
+46. The minimum thickness for a blank dished head of a water tube boiler steam drum is 16 mm. The plate material is SA 240 grade TP405 and a maximum operating temperature of 343°C. The radius to which the head is dished equals 978 mm. What is the allowable working pressure?
+a. 1332 kPa
+b. 1390 kPa
+c. 1310 kPa
+d. 1225 kPa
+*e. 1335 kPa
+
+47. The minimum thickness for a blank dished head of a water tube boiler steam drum is 15 mm. The material is SA 240 grade 405 operating at maximum temperature of 315°C. What is the allowable working pressure? L = 925 mm
+a. 1280 kPa
+b. 1345 kPa
+c. 1330 kPa
+d. 1295 kPa
+*e. 1333 kPa
+
+48. The minimum thickness of any boiler plate under pressure is __________ mm.
+a. 6.4 mm
+*b. 6.0 mm
+c. 3 mm
+d. 7.5 mm
+e. 10 mm
+
+49. The superheater can be fitted with what percentage of the total safety valve capacity for a boiler?
+a. 75%
+b. up to 70 %
+*c. up to 25 %
+d. up to 50 %
+e. 25%
+
+50. The superheater safety should be set so that it opens before the lowest set __________ safety valve.
+a. pressure
+b. superheater
+*c. drum
+d. total capacity
+e. maximum capacity
+
+51. The term “maximum allowable working pressure” as used in the ASME Section I PG-21 refers to:
+*a. gauge pressure
+b. absolute pressure
+c. boiler pressure
+d. boiler house pressure
+e. safety valve pressure setting
+
+52. The thickness of flat unstayed heads, covers and blank flanges is found in:
+a. PG 29.1
+b. PFT 19.1
+c. PG 27.2
+*d. PG 31.3
+e. PG 29.8
+
+53. To calculate the required minimum thickness or the maximum allowable working pressure of ferrous piping, drums and headers the formula is given in ASME Section I:
+a. PG 27.2.1
+b. PG 31.2
+c. PG 29.1
+*d. PG 27.2.2
+e. PG 27.0.0
+
+54. To calculate the required minimum wall thickness or the maximum working pressure of ferrous tubing up to and including 127 mm O.D. the formula is found in ASME Section I in:
+a. PG 52.4
+b. PET 14.4.3
+c. PG 27.2.1
+d. GP 27.2.2
+*e. PFT 14.4.3
+
+55. Tube holes are drilled in a water drum of a steam boiler in a pattern similar to FIG PG 52.4. The tube holes are 57.15 mm diameter and are spaced at 95.25, 95.25, 127, 95.25 and 127 mm, and this pattern then repeats. What is its ligament efficiency?
+a. 40.20%
+*b. 47.06%
+c. 44.21%
+d. 41.03%
+e. 50.00%
+
+56. Unstayed dished heads with the pressure on the convex side shall have a maximum allowable working pressure equal to what percent of that for heads of the same dimensions with the pressure on the concave side as stated in PG 29.9?
+a. 90%
+b. 80%
+c. 75%
+d. 65%
+*e. 60%
+
+57. Using table PG 23.1, ASME Section I, what is the maximum stress value for a plate material SA-285 Grade B used at a maximum temperature of 400°C.
+a. 112 MPa
+b. 71 MPa
+c. 100 MPa
+d. 120 MPa
+*e. 76 MPa
+
+58. What is the allowable working pressure of a steam drum of a water tube boiler with blank dished head and the following:
+ - minimum thickness = 14.3 mm
+ - concave dished radius = 991 mm
+ - operating temp. max.= 315°C
+ - material is SA 285 grade A
+a. 23000 kPa
+*b. 1080 kPa
+c. 1980 kPa
+d. 2200 kPa
+e. 1080 MPa
+
+59. What is the maximum allowable working pressure of a header with the following specifications:
+ - S = 109 MPa
+ - maximum temperature is 427°C
+ - header thickness is 67.31 mm
+ - header inside radius is 127 mm
+a. 36700 kPa
+b. 29700 kPa
+*c. 44000 kPa
+d. 21050 kPa
+e. 45000 MPa
+
+60. What is the maximum allowable working pressure of a flue 406.4 mm O.D. having a wall thickness of 12.7 mm?
+a. 1831 kPa
+b. 1886 kPa
+c. 1941 kPa
+d. 1894 kPa
+*e. 1800 kPa
+
+61. What is the maximum allowable working pressure of a flue 450 mm O.D. having a wall thickness of 12.5 mm?
+a. 1886 kPa
+*b. 1417 kPa
+c. 1427 kPa
+d. 1830 kPa
+e. 1800 kPa
+
+62. What is the minimum allowable working pressure for a watertube boiler tube which is strength welded into place and has the following specifications:
+ - material is SA 209-T1b
+ - maximum tube temperature is 400°C
+ - 63.5 O.D.
+ - 4.191 mm minimum tube thickness
+a. 11820 kPa
+b. 10308 kPa
+c. 11350 kPa
+d. 9851 kPa
+*e. 11563 kPa
+
+63. What is the minimum required wall thickness of a 70 mm O.D. superheater tube connected to a header by strength welding when the maximum allowable working pressure is 4100 kPa and the maximum tube temperature is 400°C? The tube material is SA 335-P11.
+a. 1.87 mm
+b. 2.21 mm
+*c. 1.71 mm
+d. 1.66 mm
+e. 1.77 mm
+
+64. What is the minimum thickness of any boiler plate under pressure as stated in ASME Section I PG 16.3?
+a. 1 mm
+b. 3 mm
+c. 4 mm
+d. 6 mm
+*e. 6.4 mm
+
+65. What is the relief valve relieving capacity of an electric boiler with an input of 2000 kW?
+*a. 3200 kg steam/hour
+b. 7000 kg steam/hour
+c. 3500 kg steam/hour
+d. 2900 kg steam/hour
+e. 6000 kg steam/hour
+
+66. What is the required minimum thickness of a welded boiler drum having an inside radius of 787.4 mm and a maximum working pressure of 7032 kPa (which includes hydrostatic head loading). The weld reinforcements on the longitudinal joints has been removed flush with the plate surface. Material is SA 516, grade 70, maximum metal temperature is 315.5°C.
+a. 55.2 mm
+b. 49.2 mm
+c. 57.6 mm
+*d. 47.5 mm
+e. 75.4 mm
+
+67. What is the required thickness for a dished seamless head with a flanged-in manhole. The head is attached to a boiler having a shell inside diameter of 1219 mm. The radius to which the head is dished is 80 % of the shell diameter. The material is SA 285 grade C, with a maximum working pressure of 1930 kPa and a maximum operating temperature of 260°C. The pressure is on the concave side of the head. (HINT: reread PG 29.3)
+a. 20.6 mm
+b. 21.2 mm
+c. 19.4 mm
+*d. 23.7 mm
+e. 25.0 mm
+
+68. What is the safety valve relieving capacity for an oil fired heater water tube boiler with a heating surface of 418 square metres and a water wall heating surface of 930 square metres?
+a. 20000 kg steam/hour
+*b. 93182 kg steam/hour
+c. 99500 kg steam/hour
+d. 84685 kg steam/hour
+e. 10000 kg steam/hour
+
+69. When a head dished to a segment of a sphere has a flanged-on manhole that is greater than 152 mm in any dimension the thickness shall be increased by a minimum 3.2 mm or the following whichever is greater:
+a. 25 % of the required thickness computed from the formula
+*b. 15 % of the required thickness computed from the formula
+c. 10 % of the required thickness computed from the formula
+d. 20 % of the required thickness computed from the formula
+e. 30 % of the required thickness computed from the formula
+
+70. When using one of the formula under ASME Section I, Power Boilers, paragraph PG-27.2.2, P represents:
+a. maximum required pressure
+b. minimum required pressure
+c. time required to heat the metal
+d. maximum temperature and pressure
+*e. maximum working pressure
+
+71. When using one of the formulas under ASME Section I, Power boilers, paragraph PG 27.2.2, t represents:
+a. maximum required thickness of metal
+*b. minimum required thickness of metal
+c. time required to heat the metal
+d. maximum temperature for a particular metal
+e. stress time
+
+72. When using one of the formulas under ASME Section I, Power boilers, paragraph PG 27.2.2, D represents:
+a. depth of thread
+b. distance to the end of the thread
+c. inside diameter
+*d. outside diameter
+e. radius
+
+73. Boiler safety valve requirements are found under:
+*a. PG 67
+b. PG 52
+c. PG 27
+d. PG 29
+e. PFT 67
+
+
+Chapter 2
+
+1. A blind flange is to be installed on a feedwater pipe as shown in FIG PG 31(j). How thick would the blind have to be, given the following:
+ - material is plate SA 302 B
+ - hg = 3.81 mm
+ - feed pump pressure and water temperature are 5515 kPa and 260°C
+ - O.D. pipe = 273.05 mm
+ - C = 0.3
+a. 57.62 mm
+b. 33.41 mm
+c. 25.6 mm
+d. 38.43 mm
+*e. 38.8 mm
+
+2. A drum is drilled for tubes in a series of rows parallel to its axis. The tube holes are circumferentially in alignment. The tube holes are 102.4 mm in diameter and the pitch is unequal as they are pitched alternately at 190.5 mm and 152.4 mm. What is the horizontal ligament efficiency?
+a. 27.70%
+b. 33.30%
+*c. 40.30%
+d. 37.60%
+e. 50.00%
+
+3. A firetube boiler, designed for 1450 kPa maximum working pressure has a corrugated furnace of the Morrison type. If the least inside diameter is 752 mm, calculate the minimum required thickness.
+a. 12.7 mm
+b. 12.04 mm
+c. 10.12 mm
+*d. 10.8 mm
+e. 10.0 mm
+
+4. A superheater outlet header has tube holes 41.275 mm in diameter with 153 mm longitudinal and 76.2 mm circumferential pitch (in alignment circumferentially.) What are the longitudinal and circumferential ligament efficiencies?
+a. 72.9 %, 43.6 %
+b. 63.7 %, 45.8 %
+c. 63.7 %, 43.6 %
+d. 72.9 %, 45.8 %
+*e. none of the above
+
+5. An independently fired superheater which can be shut off from the boiler permitting the superheater to become a fired pressure vessel shall have one or more safety valves having a discharge capacity of:
+a. 6 kg/m^2
+b. 15 kg/m^2
+*c. 29 kg/m^2
+d. 95 kg/m^2
+e. 99 kg/m^2
+
+6. As stated in PG 52.3 the strength of those ligaments between the tube holes which are subjected to longitudinal stress shall be at least __________ the required strength of those ligaments which come between the tube holes which are subjected to circumferential stress.
+a. equal
+b. 3/4
+*c. 1/2
+d. 1.5 times
+e. 2 times
+
+7. Calculate the maximum allowable working pressure for a corrugated furnace of the Brown type. The plain ends are 216 mm in length, corrugations are 222 mm center to center and 41.275 mm deep. The furnace mean diameter is 1372 mm. Furnace sections are 444.5 mm long and plate thickness is 12.7 mm.
+*a. 893.5 kPa
+b. 904.6 kPa
+c. 899.2 kPa
+d. 871.7 kPa
+e. 850.5 kPa
+
+8. How thick must a superheater header be with the following specifications:
+ - seamless pipe of material SA 312-TP304
+ - O.D. = 292 mm
+ - steam pressure and temperature are 5515 kPa and 400°C
+ - ligament efficiency is 45 %
+a. 22.05 mm
+b. 12.62 mm
+c. 17.33 mm
+d. 15.92 mm
+*e. 16.00 mm
+
+9. If a new spring is installed in a safety valve then a new __________ is required.
+a. gasket
+b. adjusting screw and nut
+c. paint job
+*d. name plate
+e. valve body
+
+10. It is good design practice to size the superheater safety valve to handle __________ percent of the total capacity and the drum valves to handle __________ percent.
+*a. 20, 80
+b. 80, 20
+c. 10, 90
+d. 90, 10
+e. 6, 3
+
+11. It is not necessary to change the spring if a safety valve is set at 2400 kPa and has to be reset to 1900 kPa.
+a. 2496 kPa
+b. 2640 kPa
+c. 2304 kPa
+d. 1760 kPa
+*e. 2520 kPa
+
+12. It is stated in PFT 14 that if the 300-460 mm diameter furnace has a length of over 4.5 diameter then the maximum allowable pressure shall be determined by:
+a. PFT 14.4.3
+b. PFT 14.5
+c. PFT 15
+d. PFT 16
+*e. PFT 14.2.2
+
+13. In cylindrical vessel shells the stress set up by internal pressure longitudinally is approximately equal to how many times the stress set up circumferentially?
+a. one
+*b. two
+c. three
+d. four
+e. five
+
+14. When calculating the minimum area of a stay, what value is used in the equation and is found in Table 1A of Section II, Part D of the ASME code?
+*a. maximum allowable stress
+b. minimum allowable stress
+c. maximum allowable working pressure
+d. minimum allowable working pressure
+e. internal design pressure
+
+15. Fill in the blank on this sentence.  The pitch of firetubes used as stays shall not exceed _____ times the diameter of the tubes.
+a. 10
+*b. 15
+c. 2
+d. 12.5
+e. 10.85
+
+16. Fill in the blank on this sentence.  Firetubes welded to tubesheets and used as stays in heating boilers, must meet the requirements of HW-_____
+a. 662
+b. 300.1
+*c. 713
+d. 300.2
+e. 346
+
+17. What is the purpose of stays when used in pressure vessels?
+a. To eliminate vibration between components
+b. To reduce movement between superheater sections so they stay in position
+*c. To carry part or all of the pressure loading
+d. To support the lower section of a bottom supported boiler
+e. To hold the cladding in place and reduce heat loss from the pressure vessel
+
+18. With reference to stayed surfaces versus non stayed surfaces, which characteristic of the surface is impacted when stays are added?
+a. width
+b. height
+c. temperature
+*d. thickness
+e. tensile strength
+
+19. According to Paragraph PG-46.2, what is the minimum thickness of plates to which stays may be applied, in other than cylindrical or spherical outer shell plates? (except for welded construction covered by PW-19)
+a. 10 mm
+b. 11 mm
+c. 14 mm
+*d. 8 mm
+e. 6 mm
+
+20. Calculate the maximum allowable working pressure (in kPa) on stayed flat plates 8.5 mm thick, with staybolts attached by fusion welding and pitched 144 mm horizontally and vertically. The plate material is SA-516-55. The average temperature is 200º C
+a. 1565
+b. 128
+c. 108
+d. 650.22
+*e. 790.23
+
+21. In ASME Section I, Paragraph PG-47 states specific requirements for staybolts or stays. What size and type of stay needs to be drilled with telltale holes?
+a. Solid stay of 300 mm or less in length
+b. Solid stay of 200 mm or more in length
+*c. Solid stay of 200 mm or less in length
+d. Hollow stay of 200 mm or more in length
+e. Hollow stay of 100 mm or less in length
+
+22. Why are telltale holes drilled in a certain type of stay described in ASME Section I, Paragraph PG-47?
+a. Detect stress fractures
+b. Detect pressure leaks
+*c. Detect corrosion leaks
+d. Relieve stress
+e. Remove moisture build-up
+
+23. Which formula listed here describes the load carried by a stay?
+a. Internal design pressure minus cross-sectional area of the stay times pitch area
+b. Internal design pressure times pitch area plus cross-sectional area of the stay
+*c. Internal design pressure times pitch area minus cross-sectional area of the stay
+d. Internal design pressure divided by the pitch area plus cross-sectional area of the stay
+e. Internal design pressure divided by the pitch area minus cross-sectional area of the stay
+
+24. Which definition best describes ligaments as it applies to boilers?
+a. The thickness of metal adjacent to the holes in a tubesheet.
+b. The area of metal on the stays of a tubesheet.
+c. The thickness of metal between the holes in a tubesheet.
+*d. The area of metal between the holes in a tubesheet.
+e. The potential hole diameter in the metal between the tubes in a tubesheet.
+
+25. Which type of ligament is defined as located between the front and lengthwise holes along the drum?
+a. Diagonal
+b. Circumferential
+c. Volumetric
+*d. Longitudinal
+e. Diametric
+
+26. Which type of ligament is defined as located between the holes and encircles the drum?
+a. Diagonal
+*b. Circumferential
+c. Volumetric
+d. Longitudinal
+e. Diametric
+
+27. Which type of ligament is defined as a special case because they are located between the holes and are offset at an angle to each other?
+*a. Diagonal
+b. Circumferential
+c. Volumetric
+d. Longitudinal
+e. Diametric
+
+28. According to the ASME code, what is the maximum bare tube heating surface area (in square metres) on which one safety valve is acceptable?
+a. 41
+b. 45
+*c. 47
+d. 52
+e. 74
+
+29. Who determines the maximum design capacity of the safety valve?
+*a. Safety valve manufacturer
+b. Boiler inspector
+c. Certified safety valve installation company
+d. Boiler manufacturer
+e. Boiler purchaser
+
+30. Who decides the number of safety valves required by Paragraph PG-67.1?
+a. Safety valve manufacturer
+b. Boiler inspector
+c. Certified safety valve installation company
+*d. Boiler manufacturer
+e. Boiler purchaser
+
+31. Who determines the minimum required relieving capacity for a waste heat boiler?
+a. Safety valve manufacturer
+b. Boiler inspector
+c. Certified safety valve installation company
+*d. Boiler manufacturer
+e. Boiler purchaser
+
+32. How is the minimum required relieving capacity for a waste heat boiler determined?
+a. Based on the heat produced by the auxiliary firing or the waste heat recovery whichever is lesser.
+*b. Based on the heat produced by the auxiliary firing or the waste heat recovery whichever is greater.
+c. Based on the heat produced by the auxiliary firing subtracted from the waste heat recovery.
+d. Based on the heat produced by the auxiliary firing plus the waste heat recovery.
+e. Always based on the heat produced by the waste recovery.
+
+33. How is the minimum required relieving capacity for a duel fuel firing boiler determined?
+a. Based on the heat produced by the auxiliary firing or the alternate fuel whichever is lesser.
+*b. Based on the heat produced by the auxiliary firing or the alternate fuel whichever is greater.
+c. Based on the heat produced by the auxiliary firing subtracted from the alternate fuel.
+d. Based on the heat produced by the auxiliary firing plus the alternate fuel.
+e. Always based on the primary fuel.
+
+34. Where, in Section 1 of the ASME code, are the estimates for minimum safety valve relieving capacity in kilograms of steam generated per hour per square metre of heating surface found?
+a. Table A-46
+b. Table A-17
+*c. Table A-44
+d. Table A-46
+e. Table A-12
+
+35. With reference to furnaces and external pressure, what can occur below the elastic limit if the wrong material or wrong wall thickness is chosen for a specific service?
+a. priming
+*b. buckling
+c. overheating
+d. exploding
+e. imploding
+
+36. The equations developed for determining external pressure on a furnace are similar to those developed for what theory?
+a. Young's Modulus
+*b. Column
+c. Relativity
+d. Maximum Temperature
+e. Flash Point
+
+37. The ASME graphical charts used in calculation of the maximum allowable working pressure of tubes, flues, plain circular, Adamson and ring reinforced furnaces of firetube boilers representing the geometric properties of the cylinder are found in which of the listed locations.
+a. Section II, Part D, Subpart 2, Figure G
+*b. Section II, Part D, Subpart 3, Figure G
+c. Section II, Part D, Subpart 3, Figure CS-7
+d. Section II, Part D, Subpart 3, Figures CS-1 to CS-6
+e. Section II, Part D, Subpart 2, Figures CS-1 to CS-6
+
+38. The ASME graphical charts used in calculation of the maximum allowable working pressure of tubes, flues, plain circular, Adamson and ring reinforced furnaces of firetube boilers representing the material properties for carbon steels.
+a. Section II, Part D, Subpart 2, Figure G
+b. Section II, Part D, Subpart 3, Figure G
+c. Section II, Part D, Subpart 3, Figure CS-7
+*d. Section II, Part D, Subpart 3, Figures CS-1 to CS-6
+e. Section II, Part D, Subpart 2, Figures CS-1 to CS-6
+
+39. In the procedure for determining the maximum allowable working pressure of tubes and furnaces that is outlined in ASMS Section 1, Paragraph PFT-51, what does Do symbolize?
+a. inside diameter of cylindrical furnace or tube (mm)
+*b. outside diameter of cylindrical furnace or tube (mm)
+c. outside diameter of cylindrical furnace or tube (m)
+d. inside diameter of cylindrical furnace or tube (m)
+e. outside diameter of cylindrical furnace or tube (cm)
+
+40. In the procedure for determining the maximum allowable working pressure of tubes and furnaces that is outlined in ASMS Section 1, Paragraph PFT-51, what does Pa symbolize?
+a. external design pressure (kPa)
+b. internal design pressure (kPa)
+*c. maximum allowable design pressure (kPa)
+d. minimum allowable design pressure (kPa)
+e. minimum buckling pressure (MPa)
+
+41. In the procedure for determining the maximum allowable working pressure of tubes and furnaces that is outlined in ASMS Section 1, Paragraph PFT-51, what does t symbolize?
+a. maximum allowable furnace wall thickness (mm)
+b. minimum required tube thickness (mm)
+c. maximum required furnace wall thickness (mm)
+*d. minimum required furnace wall thickness (mm)
+e. minimum required furnace tube diameter (mm)
+
+42. In the procedure for determining the maximum allowable working pressure of tubes and furnaces that is outlined in ASMS Section 1, Paragraph PFT-51, what is found on the x-axis of Fig.G (Section II, Part D, Subpart 3)?
+a. Factor B
+*b. Factor A
+c. Outside diameter of cylindrical furnace or tube (mm)
+d. External design pressure (kPa)
+e. Total length of the plain furnace taken as the distance from centre to centre of weld attachments (mm)
+
+43. In the procedure for determining the maximum allowable working pressure of tubes and furnaces that is outlined in ASMS Section 1, Paragraph PFT-51, what is found on the applicable material chart in Section II, Part D when you move horizontally to the right from the intersection with the material-temperature line?
+*a. Factor B
+b. Factor A
+c. Outside diameter of cylindrical furnace or tube (mm)
+d. External design pressure (kPa)
+e. Total length of the plain furnace taken as the distance from centre to centre of weld attachments (mm)
+
+44. ASME Section I, paragraph PFT-18 contains the rule for determining the maximum allowable working pressure for the most common types of corrugated furnaces.  What is the maximum allowable length in mm, of the plain portions at each end for these rules to apply?
+a. 210
+*b. 230
+c. 250
+d. 270
+e. 290
+
+45. A Leeds corrugated furnace of 1200 mm mean diameter, fitted with plain end, 216 mm in length is required to operate at a pressure of 900 kPa. The corrugations are 190 mm from centre to centre and 58 mm deep. What is the required thickness of the furnace wall in mm?
+a. 8.086
+b. 9.552
+*c. 9.076
+d. 8.076
+e. 7.096
+
+46. Which of the listed corrugated furnace types must have a furnace wall thickness of no less than 11 mm?
+a. Leeds
+b. Morison
+c. Fox
+d. Brown
+*e. Purves
+
+47. What is the minimum thickness in mm, of a plain circular furnace used as a heating boiler?
+*a. 6
+b. 8
+c. 10
+d. 12
+e. 14
+
+48. What is the minimum thickness in mm, of a plain circular furnace as stated in Section I of the ASME code?
+a. 6
+*b. 8
+c. 10
+d. 12
+e. 14
+
+49. PG 52 deals with:
+a. stay bolts
+*b. ligaments
+c. inspection openings
+d. stayed surfaces
+e. longitudinal
+
+50. PG 68.1 states that boilers having attached superheaters must have at least one __________ on the superheater.
+a. discharge vent pipe
+b. drain on the superheater outlet
+c. isolation valve
+d. vent valve
+*e. safety valve
+
+51. PG 72.1 states safety valves shall be designed and constructed to operate without chattering and attain full lift at a pressure no greater than __________ above their set pressure.
+a. 5%
+b. 10%
+*c. 3%
+d. 6%
+e. 7%
+
+52. PG 72.3 states that the spring in a safety valve in service for pressures greater than 1720 kPa shall not be used for any pressure more than __________ percent above or below for which the safety valve is marked.
+a. 1.5
+b. 3 to 6
+c. 6 to 15
+d. 10
+*e. 5
+
+53. PG 72.3 states the spring in a safety valve in service for pressures up to and including 1700 kPa shall not be used for any pressure more than __________ percent above or below for which the safety valve is marked.
+a. 6
+b. 15
+c. more than 6 but less than 15
+d. between 3 and 6
+*e. 10
+
+54. PG-70 states that the minimum safety valve relieving capacity for other than electric, waste heat and force flow steam generators shall be determined on the basis of:
+*a. the kilograms of steam generated per hour per square meter of boiler heating surface and water wall heating surface.
+b. the kilograms of steam generated per hour per square meter of boiler surface.
+c. the steam generated per hour per square meter of boiler heating surface and water wall heating surface.
+d. the square metre of boiler heater and water wall heating suface.
+e. the kilograms of steam generated per hour in boiler heating surface and water wall heating surface.
+
+55. PG-72.3 states the spring in a safety valve in service for pressure up to and including __________ kPa shall not be used for any pressure more than 10 % above or below for which the safety valve is marked.
+a. 1750 kPa
+b. 1800 kPa
+*c. 1700 kPa
+d. 1900 kPa
+e. 2000 kPa
+
+56. Strength of compensation is found in:
+a. PG 27
+b. PG 36
+c. PG 35
+*d. PG 37
+e. PG 31.2 Table
+
+57. Superheater safety valve requirements are found under:
+a. PG 67
+b. PG 64
+*c. PG 68
+d. PG 52
+e. SH60
+
+58. The feedwater piping from check valve to a boiler is seamless and has the following specifications. What thickness should it be?
+ - material is SA 335-P5
+ - O.D. = 273.5 mm
+ - feed pump pressure and water temperature are 5515 kPa and 260°C
+a. 29.01 mm
+b. 8.64 mm
+c. 7.37 mm
+d. 6.27 mm
+*e. 7.48 mm
+
+59. The minimum safety valve relieving capacity for electric boilers shall be how many kg/hr/kW input as stated in PG 70.1
+*a. 1.6
+b. 1.7
+c. 2.2
+d. 3.2
+e. 3.5
+
+60. The superheater can be fitted with what percentage of the total safety valve capacity for a boiler?
+a. 75%
+b. up to 70 %
+*c. up to 25 %
+d. up to 50 %
+e. 25%
+
+61. The superheater safety should be set so that it opens before the lowest set __________ safety valve.
+a. pressure
+b. superheater
+*c. drum
+d. total capacity
+e. maximum capacity
+
+62. The term “maximum allowable working pressure” as used in the ASME Section I PG-21 refers to:
+*a. gauge pressure
+b. absolute pressure
+c. boiler pressure
+d. boiler house pressure
+e. safety valve pressure setting
+
+63. Tube holes are drilled in a water drum of a steam boiler in a pattern similar to FIG PG 52.4. The tube holes are 57.15 mm diameter and are spaced at 95.25, 95.25, 127, 95.25 and 127 mm, and this pattern then repeats. What is its ligament efficiency?
+a. 40.20%
+*b. 47.06%
+c. 44.21%
+d. 41.03%
+e. 50.00%
+
+64. What is the maximum allowable working pressure of a flue 406.4 mm O.D. having a wall thickness of 12.7 mm?
+a. 1831 kPa
+b. 1886 kPa
+c. 1941 kPa
+d. 1894 kPa
+*e. 1800 kPa
+
+65. What is the maximum allowable working pressure of a flue 450 mm O.D. having a wall thickness of 12.5 mm?
+a. 1886 kPa
+*b. 1417 kPa
+c. 1427 kPa
+d. 1830 kPa
+e. 1800 kPa
+
+66. What is the relief valve relieving capacity of an electric boiler with an input of 2000 kW?
+*a. 3200 kg steam/hour
+b. 7000 kg steam/hour
+c. 3500 kg steam/hour
+d. 2900 kg steam/hour
+e. 6000 kg steam/hour
+
+67. What is the safety valve relieving capacity for an oil fired heater water tube boiler with a heating surface of 418 m2 and a water wall heating surface of 930 m2.
+a. 20000 kg steam/hour
+*b. 93182 kg steam/hour
+c. 99500 kg steam/hour
+d. 84685 kg steam/hour
+e. 10000 kg steam/hour
+
+68. Boiler safety valve requirements are found under:
+*a. PG 67
+b. PG 52
+c. PG 27
+d. PG 29
+e. PFT 67
+
+
+Chapter 3
+
+1. Every welding or brazing procedure, procedure qualification, and performance test shall conform to, or be the equivalent of those specified in:
+a. CSA B-51
+b. ASME Section VII
+*c. ASME Section IX
+d. Welding and brazing certification code
+e. Welders
+
+2. Which of the listed regulations are usually specific to a province or jurisdiction?
+a. ASME Section I
+*b. Boilers and Pressure Vessels Act
+c. CSA B51
+d. ASME Section II
+e. CSA B52
+
+3. There are four main types of law that are of interest to safety services and Power Engineering personnel.  Which of these is the law as it relates to relationships between the various legal components that exist in Canada?
+a. Civil law
+b. Administrative law
+*c. Constitutional law
+d. Criminal law
+e. Municipal law
+
+4. What type of legislation is governing enabling legislation referred to?
+a. Subordinate
+b. Tertiary
+*c. Primary
+d. Secondary
+e. Common
+
+5. What type of legislation is delegated to an inferior body?
+*a. Subordinate
+b. Tertiary
+c. Primary
+d. Secondary
+e. Common
+
+6. What type of legislation is enacted by a body with the requisite expertise to do so under governing enabling legislation?
+*a. Subordinate
+b. Tertiary
+c. Primary
+d. Secondary
+e. Common
+
+7. Which level of government usually enacts municipal bylaws?
+a. Provincial
+b. Territorial
+*c. Local
+d. Federal
+e. International
+
+8. When was the Canadian Charter of Rights and Freedoms introduced into the Canadian Constitution?
+*a. 1982
+b. 1892
+c. 1992
+d. 1882
+e. 1492
+
+9. According to the Supreme Court of Canada, what does the Canadian Charter of Rights and Freedoms apply to?
+a. Private sector affairs
+b. Private and public sector affairs
+*c. Government affairs
+d. International affairs
+e. Private and International affairs
+
+10. When reading legislation how do you know how to interpret it?
+a. Get a review from the Crown Printers
+b. Go to the local community college and get the translated version
+c. Review case law to determine how the government have interpreted it
+*d. Review case law to determine how the courts have interpreted it
+e. Review municipal by-laws to see if they over-ride the legislation
+
+11. What type of law is created by the courts where legislation does not exist?
+a. Subordinate
+b. Tertiary
+c. Primary
+d. Secondary
+*e. Common
+
+12. Where will the legal right for a person to sue a government officer for actions taken by the officer during his or her employment be found?
+a. Boiler and Pressure Vessels Act
+*b. Tort Law
+c. Crosstort Law
+d. Canadian Charter of Rights and Freedoms
+e. Safety Codes Act
+
+13. There are four main types of law that are of interest to safety services and Power Engineering personnel.  Which of these is defined as private law which exists between parties?
+*a. Civil law
+b. Administrative law
+c. Constitutional law
+d. Criminal law
+e. Quasicriminal/regulatory law
+
+14. Which type is defined as the law prescribing the exercise of power by the organs of a State?
+a. Civil law
+b. Administrative law
+*c. Constitutional law
+d. Common law
+e. Statute law
+
+15. Which is the Act of the Parliament of Canada, which assumed the power previously held by the Parliament of the United Kingdom to legislate for Canada?
+a. Acts and Orders referred to in the schedule of the Canada Act
+b. Federal Charter Act, 1982
+c. Constitutional Amendments Act 1976
+d. Constitution Act, 1982
+*e. Canada Act 1982
+
+16. Which is the document that distributes power between the federal Parliament and provincial legislatures?
+a. Constitution Act, 1982
+b. Federal Charter Act, 1982
+c. Constitutional Amendments Act 1976
+*d. Constitution Act, 1867
+e. Canada Act 1982
+
+17. Which Act contains the Canadian Charter of Rights and Freedoms?
+*a. Constitution Act, 1982
+b. Federal Charter Act, 1982
+c. Constitutional Amendments Act 1976
+d. Constitution Act, 1867
+e. Canada Act 1982
+
+18. In the Act that recognizes two levels of government in Canada, which Section describes the powers of the Federal Parliament?
+a. 90
+*b. 91
+c. 92
+d. 93
+e. 94
+
+19. In the Act that recognizes two levels of government in Canada, which Section describes the authority for provincial jurisdiction of fire, emergency, and safety services?
+a. 90
+b. 91
+*c. 92
+d. 93
+e. 94
+
+20. In reference to powers being given to the federal Parliament, what does POGG stand for?
+a. Principles, Order and Good Governance in Canada
+*b. Peace, Order and Good Government of Canada
+c. Peace, Order and Good Governance in Canada
+d. Principles, Order and Good Government in Canada
+e. Peace, Order and Government Governance in Canada
+
+21. Which test, giving the federal government POGG power in a matter was used in deciding about jurisdiction with respect to incorporation of companies with federal objects?
+*a. Gap Test
+b. Fiscal Responsibility Test
+c. National Concerns Test
+d. Freedom of Information Test
+e. Emergency Test
+
+22. Which test, giving the federal government POGG power in a matter was used in deciding about jurisdiction with respect to aeronautics (air travel)?
+a. Gap Test
+b. Fiscal Responsibility Test
+*c. National Concerns Test
+d. Freedom of Information Test
+e. Emergency Test
+
+23. There are four main types of law that are of interest to safety services and Power Engineering personnel.  Which of these is concerned with the rights and duties enjoyed by the subject in connection with the state? (Gall, 25)"
+a. Civil law
+b. Administrative law
+c. Constitutional law
+*d. Criminal law
+e. Quasicriminal/regulatory law
+
+24. Which test, giving the federal government POGG power in a matter was used in deciding to give federal jurisdiction to produce the Anti-Inflation Act?
+a. Gap Test
+b. Fiscal Responsibility Test
+c. National Concerns Test
+d. Freedom of Information Test
+*e. Emergency Test
+
+25. The structure of the Canadian Legal System is established by what body?
+a. Federal agency
+b. Federal government
+*c. Constitution
+d. Provincial government
+e. Provincial crown corporation
+
+26. The power over the administration of justice in the provinces is given to the provinces by what authority?
+a. Constitution Act, 1982
+*b. Constitution Act, 1867
+c. Canada Act, 1984
+d. Canada Act, 1867
+e. Canadian Charter of Rights and Freedoms
+
+27. Who has the power to appoint the judges of the superior courts in each province?
+a. Prime Minister or appointee
+b. Provincial Premier of appointee
+*c. Governor General
+d. Lead Superior Judge
+e. Superior Judge Federal Selection Committee
+
+28. Who has the power to establish the Supreme Court of Canada?
+*a. Parliament of Canada
+b. Provincial Premier of appointee
+c. Governor General
+d. Lead Superior Judge
+e. Superior Judge Federal Selection Committee
+
+29. There are four main types of law that are of interest to safety services and Power Engineering personnel.  Which of these includes a variety of laws ranging from the federal Narcotics Control Act to provincial acts, such as the Boilers and Pressure Vessels Act, Alberta's Safety Codes Act, and B.C.'s Safety Standards Act?
+a. Civil law
+b. Administrative law
+c. Constitutional law
+d. Criminal law
+*e. Quasicriminal/regulatory law
+
+30. There are four main types of law that are of interest to safety services and Power Engineering personnel.  Which of these deals with the legal limitations on the actions of governmental officials, and on the remedies available to anyone affected by a transgression of these limits?
+a. Civil law
+*b. Administrative law
+c. Constitutional law
+d. Criminal law
+e. Quasicriminal/regulatory law
+
+31. What does the legal term Ultra vires mean?
+a. Outside the scope of the indictment
+b. Within a person's power or authority
+*c. Beyond a person's power or authority
+d. Within the scope of the charges
+e. Beyond the court's level of power or authority
+
+32. Which body of law is derived from legislation?
+a. Civil law
+b. Administrative law
+c. Constitutional law
+d. Criminal law
+*e. Statute law
+
+33. The "Boiler and Pressure Vessels Act" is what type of legislation?
+a. Subordinate
+b. Tertiary
+*c. Primary
+d. Secondary
+e. Common
+
+34. The statement “Innovation and experimentation in solving social problems may not be possible if legislation is required” is rationale for what?
+*a. Statutory Delegates
+b. Due Diligence
+c. Power Engineering Experts
+d. Provincial Government Legislation
+e. Federal Government Legislation
+
+35. The statement “Many government activities are technical in nature, and legislation should contain only broad principles” is rationale for what?
+*a. Statutory Delegates
+b. Due Diligence
+c. Power Engineering Experts
+d. Provincial Government Legislation
+e. Federal Government Legislation
+
+36. The statement “When a person or persons are required to apply legislation, then they must have legal authority to do so” is rationale for what?
+*a. Statutory Delegates
+b. Due Diligence
+c. Power Engineering Experts
+d. Provincial Government Legislation
+e. Federal Government Legislation
+
+37. What is the power to enact subordinate legislation, including the enactment of regulations by the federal, provincial, and territorial governments, and the enactment of bylaws by municipal governments referred to?
+a. Delegated legalization functions
+*b. Delegated legislative functions
+c. Delegated judicial functions
+d. Delegated administrative functions
+e. Delegated primary functions
+
+38. What are the powers that the federal, provincial, and territorial governments have given to the courts referred to?
+a. Delegated legalization functions
+b. Delegated legislative functions
+*c. Delegated judicial functions
+d. Delegated administrative functions
+e. Delegated primary functions
+
+39. What are functions involving the application and enforcement of the legislation, for example, auditing responsibilities, etc referred to?
+a. Delegated legalization functions
+b. Delegated legislative functions
+c. Delegated judicial functions
+*d. Delegated administrative functions
+e. Delegated primary functions
+
+40. An organization that has discretionary power and responsibility also has the imposition of the neighbourhood principle referred to as what?
+a. Duty of liability
+b. Duty of negligence
+c. Liability for negligence
+*d. Duty of care
+e. Duty for damages
+
+41. In reference to a civil action, the relationship between a safety officer (inspector) and a permit holder is considered an example of what?
+*a. Duty of Care
+b. Standard of Damages
+c. Standard of Care
+d. Damages
+e. Due Diligence
+
+42. In reference to a civil action, the reasonable man principle is considered an example of what?
+a. Duty of Care
+b. Standard of Damages
+*c. Standard of Care
+d. Damages
+e. Due Diligence
+
+43. In reference to a civil action, emotional distress is considered an example of what?
+a. Duty of Care
+b. Standard of Damages
+c. Standard of Care
+*d. Damages
+e. Due diligence
+
+44. In civil law, what is the burden of proof?
+a. Beyond a shadow of a doubt
+b. Beyond a reasonable doubt
+*c. 51% or more of the evidence proves the plaintiff's claim
+d. 100% of the evidence proves the plaintiff's claim
+e. 75% or more of the evidence proves the plaintiff's claim
+
+45. The authority provided to safety officers (inspectors) and their employers under the Boilers and Pressure Vessels Act is considered an establishment of which of these?
+*a. Duty of Care
+b. Standard of Damages
+c. Standard of Care
+d. Damages
+e. Due Diligence
+
+46. The level of skill that is shown by a reasonable safety officer (inspector) with similar experience and training is considered an example of which of these?
+a. Duty of Care
+b. Standard of Damages
+*c. Standard of Care
+d. Damages
+e. Due Diligence
+
+47. If the appropriate factors can be determined to link a safety officer (inspector) under the Boiler and Pressure Vessels Act to a case of negligence, who would be held liable?
+a. The safety officer (inspector) and the employer and equipment supplier
+b. The safety officer (inspector) only
+c. The safety officer (inspector) employer only
+*d. The safety officer (inspector) and the employer
+e. The equipment supplier only as a government agency is immune to prosecution.
+
+48. A safety officer (inspector) has the power to enforce the Boilers and Pressure Vessels Act by laying charges against someone under which condition stated here?
+a. Only after an order has been issued three times
+b. Any time after the 2^nd order has been issued but not before
+c. Any time after the 1^st order has been issued but not before
+d. Before an order has been written and then the order must be immediately written as part of the charge
+*e. Immediately to penalize unsafe behaviour with or without an order being written
+
+49. Which phrase correctly finishes this statement?  A person who interferes with or in any manner hinders a safety officer (inspector) in the exercise of his or her powers and duties under this Act, __________.
+a. may be guilty of an offence
+b. should be guilty of an offence
+c. could be guilty of an offence
+*d. is guilty of an offence
+e. would be guilty of an offence
+
+50. Which phrase fully finishes this statement?  A person who knowingly makes a false or misleading statement _____________is guilty of an offence.
+a. in written form only
+*b. either orally or in writing
+c. orally to a safety officer
+d. orally and then in writing
+e. only if they are aware that the statement is misleading and it is done in writing
+
+51. The Boilers and Pressure Vessels Act sets out the penalties that may be imposed on a person who is guilty of an offence under an act.  How are the penalties set?
+*a. Each jurisdiction has different penalties
+b. Penalties are set by provincial legislation
+c. Penalties are set federally
+d. Penalties are not set but are dynamic
+e. Penalties are set at management / board cross industry workshops
+
+52. What are typical penalty sections from a Boilers and Pressure Vessels Act?
+a. First offence always has a term of imprisonment included
+*b. First offence may have a term of imprisonment included
+c. Second offence always has a term of imprisonment included
+d. Second offence always has a fine included
+e. Second offence always requires compliance with the original order or orders
+
+53. Where is the final appeal of an order generated under the Boilers and Pressure Vessels Act on a technical point?
+a. Chief Inspector
+b. Court of Queen's Bench
+*c. Appointed Technical Council
+d. Area Lead Inspector
+e. Provincial Legislative Body
+
+54. Where is the final appeal of an order generated under the Boilers and Pressure Vessels Act on a question of law or jurisdiction?
+a. Chief Inspector
+*b. Court of Queen's Bench
+c. Appointed Technical Council
+d. Area Lead Inspector
+e. Provincial Legislative Body
+
+55. Regulations are a form of law and are often referred to as what?
+*a. Subordinate legislation
+b. Secondary legislation
+c. Enabling legislation
+d. Distributed legislation
+e. Administrative legislation
+
+56. The "Boiler and Pressure Vessels Act" is what kind of act?
+a. Subordinate act
+b. Secondary act
+*c. Enabling act
+d. Distributed act
+e. Administrative act
+
+57. Which phrase correctly finishes this statement?  Regulations are a form of _______.
+a. political interference with business
+b. government and business cooperation
+*c. government intervention in the economy
+d. review generation for the agency
+e. government interference in business management
+
+58. Which of the listed items would be considered an enabler for the Boiler and Pressure Vessels Regulations?
+a. Canadian Charter of Rights and Freedoms
+*b. Boilers and Pressure Vessels Act
+c. Canadian Internal Revenue Act
+d. Goods and Services Tax Act
+e. Provincial Roads and Highways Acct
+
+59. Which of the listed items would be considered a legal constraint for the Boiler and Pressure Vessels Regulations?
+*a. Canadian Charter of Rights and Freedoms
+b. Boilers and Pressure Vessels Act
+c. Canadian Internal Revenue Act
+d. Goods and Services Tax Act
+e. Provincial Roads and Highways Acct
+
+60. The definitions of the limits of what is regulated are included in which set of regulations listed here?
+a. Design, Construction, and Installation of Boilers and Pressure Vessels Regulations
+*b. Boiler and Pressure Vessels Regulations
+c. Power Engineer Regulations
+d. Pressure Welder's Regulations
+e. Boiler Effective Operation Regulations
+
+61. The requirements for registration of the design of a boiler, pressure vessel, fitting or pressure piping system is included in which of the following regulations?
+a. ASME Pressure Vessel Regulation
+*b. Boiler and Pressure Vessels Regulations
+c. Power Engineer Regulations
+d. Pressure Welder's Regulations
+e. Boiler Effective Operation Regulations
+
+62. With reference to welding methods, what does SMAW stand for?
+a. Shielded metal opening welding
+b. Side-angled metal arc welding
+*c. Shielded metal arc welding
+d. Suffused metal arc welding
+e. Subfusion metal opening welding
+
+63. ASME B31.1 covers which piping identified below?
+a. Steam and water piping upstream of the supplier's metering system
+b. Steam and water piping downstream of the main supply and upstream of the supplier's metering system
+*c. Steam and water piping downstream of the supplier's metering system
+d. Maximum design requirements for fuel gas and fuel oil systems downstream of the supplier's metering system
+e. Maximum design requirements for steam and water piping downstream of the main supply and upstream of the supplier's metering system
+
+64. Which paragraph of ASME B31.1 covers boiler external piping with specific design requirements?
+a. 122.3
+b. 122.2
+c. 121.1
+*d. 122.1
+e. 120.1
+
+65. What is covered in ASME B31.1 Sections 120 and 121?
+a. Piping supports and temporary piping systems
+*b. Piping supports and restraints requirements
+c. District heating and steam distribution systems
+d. Pump discharge piping
+e. Piping requirements for systems handling flammable or combustible liquids
+
+66. How many chapters are there in the ASME B31.1 code?
+a. 8
+*b. 9
+c. 10
+d. 11
+e. 12
+
+67. What is the purpose of the National Board Inspection Code (NBIC) ANSI/NB-23?
+a. To ensure the integrity of pressure –retaining items before they are placed into service.
+*b. To maintain the integrity of pressure-retaining items after they have been placed into service.
+c. To maintain the integrity of non-pressure retaining items before they have been placed into service
+d. To maintain the integrity of non-pressure-retaining items after they have been placed into service.
+e. To provide guidance to the courts in application of law related to pressure retaining items after the have been placed into service.
+
+68. Which part of the National Board Inspection Code (NBIC) ANSI/NB-23 sets out repair and alteration methods?
+a. Part RA
+b. Part RB
+c. Part RC
+*d. Part RD
+e. Part RE
+
+69. Which ASME code Section is referred to in Section I, Paragraph PW-11.1?
+a. Section II
+b. Section IV
+*c. Section V
+d. Section VI
+e. Section VII
+
+70. Which Paragraph is referred to in Section I, Paragraph PW-11.1?
+a. PW-50
+*b. PW-51
+c. PW-53
+d. PW-54
+e. PW-55.5
+
+71. Which part of the ASME code that covers welding and brazing qualifications covers welding?
+a. QB
+*b. QW
+c. QC
+d. QM
+e. QA
+
+72. Which part of the ASME code that covers welding and brazing qualifications covers brazing?
+*a. QB
+b. QW
+c. QC
+d. QM
+e. QA
+
+73. With reference to welding methods, what does LBW stand for?
+a. Lateral beam welding
+b. Laser belt welding
+*c. Laser beam welding
+d. Lateral belt welding
+e. Loaded belt welding
+
+74. With reference to welding methods, what does GMAW stand for?
+a. Gas metal opening welding
+*b. Gas metal arc welding
+c. Gas metal arterial welding
+d. Governed metal arc welding
+e. Guarded metal opening welding
+
+75. The adoption of codes and standards is the responsibility of:
+*a. each province
+b. the Federal government
+c. the CSA B-51
+d. the ASME
+e. the CSA B-51 and ASME
+
+76. The purpose of the CSA B-51 is to ensure:
+a. efficiency
+b. safety
+c. uniformity
+*d. safety and uniformity
+e. efficiency, safety, and uniformity
+
+
+Chapter 4
+
+1. At what point in a construction project are construction companies expected to make competitive bids?
+a. Before approval so detailed costs can be identified
+b. After approval and before detailed design so options can be reviewed
+c. Before detailed drawings are produced so options can be reviewed
+*d. After drawings a specification are produced
+e. Before permits are issued to ensure the companies are all up to code in their techniques
+
+2. During which phase of a project is the air blowing and purging of piping carried out?
+a. Construction
+*b. Pre-commissioning
+c. Commissioning
+d. Post-commissioning
+e. Performance testing
+
+3. During which phase of a project is the checking the operation of control loops from control room to field devices carried out?
+a. Construction
+*b. Pre-commissioning
+c. Commissioning
+d. Post-commissioning
+e. Performance testing
+
+4. During which phase of a project is the hydrostatic testing and leak testing of flanges and piping carried out?
+a. Construction
+*b. Pre-commissioning
+c. Commissioning
+d. Post-commissioning
+e. Performance testing
+
+5. During which phase of a project is the test running of pumps and motors carried out?
+a. Construction
+*b. Pre-commissioning
+c. Commissioning
+d. Post-commissioning
+e. Performance testing
+
+6. How are large process areas of the plant often purchased?
+a. Designs specific to the plant location and situation with drawings and specification produced by the primary engineering firm
+b. Designs from larger vendors with all drawings and specification sheets produced by the primary engineering firm
+c. Designs from larger vendors with all drawings and specification sheets including interconnections done by the vendors
+*d. Large areas supplied by specific vendors including drawings and primary engineers design interconnectivity
+e. Smaller subsystems by outside vendors and all larger pieces and interconnectivity by primary engineering firm
+
+7. How would you find out the detailed design and operating pressure and temperature for a specific pipe?
+a. Refer to P&ID sheet to find the details
+b. Refer to PFD sheet to find the details
+c. Refer to the P&ID for pipe specification number and refer to vendor manual
+d. Refer to the PFD for pipe specification number and refer to vendor catalogue
+*e. Refer to the P&ID for pipe specification number and refer to specification sheet
+
+8. In a construction project, when would a scale model of the plant equipment be produced?
+a. Engineering Study
+b. Detailed Design
+*c. Drawings and Specifications
+d. Construction Bidding
+e. Performance Specifications
+
+9. In a construction project, when would a Three-dimensional (3-D) image of the plant equipment be produced?
+a. Engineering Study
+b. Detailed Design
+*c. Drawings and Specifications
+d. Construction Bidding
+e. Performance Specifications
+
+10. In a construction project, when would Isometric piping drawings and mass balances be produced?
+a. Engineering Study
+*b. Detailed Design
+c. Drawings and Specifications
+d. Construction Bidding
+e. Performance Specifications
+
+11. In a construction project, when would pump, fan and turbine outputs be identified?
+a. Engineering Study
+b. Detailed Design
+c. Drawings and Specifications
+d. Construction Bidding
+*e. Performance Specifications
+
+12. What information is usually necessary to gain various government initial approvals for the construction of a plant?
+a. General plant design and detailed drawings
+*b. General plant design and physical size
+c. Detailed plant design and detailed drawings
+d. General plant design and detailed Hazops
+e. Detailed plant design and detailed costs
+
+13. What is generally one role of the engineering staff during the construction phase of a project?
+a. Drawing design
+b. Performance specification development
+c. Cost analysis
+*d. Quality assurance
+e. Drawing and model production
+
+14. What is the primary emphasis of the engineering feasibility study for an industrial plant construction?
+a. Environmental assessment
+b. Safety assessment
+*c. Economics
+d. Noise evaluation
+e. Pollution monitoring requirements
+
+15. What is usually the primary consideration when analyzing bids competing for a construction project?
+a. Lowest manpower requirements
+*b. Lowest cost
+c. Highest safety record
+d. Highest environmental safety record
+e. Lowest deviation from timelines
+
+16. When are PFD's produced during a construction project?
+a. After the P&ID's are produced
+b. After the feasibility study is completed
+*c. Before the feasibility study
+d. After the construction bidding is completed
+e. In conjunction with the construction phase
+
+17. When would existing specifications be used during addition of new equipment?
+a. When the equipment is similar in flow but with different specifications
+b. When the equipment is different and the specifications are different
+*c. When the equipment is similar and the specifications are similar
+d. When the equipment is different in flow and the specifications are similar
+e. Existing specifications would never be used as there are always some differences
+
+18. Which ASME standard contains requirements for the installation of boiler external piping, and makes reference to ASME Code, Section I?
+a. Boiler and Pressure Vessel Code Section VII
+b. Boiler and Pressure Vessel Code Section VIII
+c. Boiler and Pressure Vessel Code Section IX
+*d. B31.1
+e. B31.3
+
+19. Which ASME standard covers Process Piping?
+a. Boiler and Pressure Vessel Code Section VII
+b. Boiler and Pressure Vessel Code  Section VIII
+c. Boiler and Pressure Vessel Code Section IX
+d. B31.1
+*e. B31.3
+
+20. Which ASME standard covers recommended Guidelines for the care of Power Boilers?
+*a. Boiler and Pressure Vessel Code Section VII
+b. Boiler and Pressure Vessel Code Section VIII
+c. Boiler and Pressure Vessel Code Section IX
+d. B31.1
+e. B31.3
+
+21. Which ASME standard covers requirements for Unfired Pressure Vessels?
+a. Boiler and Pressure Vessel Code; Section VII
+*b. Boiler and Pressure Vessel Code; Section VIII
+c. Boiler and Pressure Vessel Code ; Section IX
+d. B31.1
+e. B31.3
+
+22. Which ASME standard covers Specifications for Welding Rods, Electrodes and Filler Metals?
+a. Boiler and Pressure Vessel Code; Section I
+*b. Boiler and Pressure Vessel Code ; Section II
+c. Boiler and Pressure Vessel Code; Section VI
+d. Boiler and Pressure Vessel Code; Section IV
+e. Boiler and Pressure Vessel Code; Section V
+
+23. Which ASME standard covers the recommended Rules for the Care and Operation of Heating Boilers?
+a. Boiler and Pressure Vessel Code; Section I
+b. Boiler and Pressure Vessel Code; Section II
+*c. Boiler and Pressure Vessel Code; Section VI
+d. Boiler and Pressure Vessel Code; Section IV
+e. Boiler and Pressure Vessel Code; Section V
+
+24. Which ASME standard covers the requirements for Nondestructive Examination?
+a. Boiler and Pressure Vessel Code; Section I
+b. Boiler and Pressure Vessel Code; Section II
+c. Boiler and Pressure Vessel Code; Section VI
+d. Boiler and Pressure Vessel Code; Section IV
+*e. Boiler and Pressure Vessel Code; Section V
+
+25. Which ASME standard covers the requirements for the field assembly of power boilers and external piping?
+*a. Boiler and Pressure Vessel Code; Section I
+b. Boiler and Pressure Vessel Code; Section II
+c. Boiler and Pressure Vessel Code; Section VI
+d. Boiler and Pressure Vessel Code; Section IV
+e. Boiler and Pressure Vessel Code; Section V
+
+26. Which ASME standard covers the requirements Heating Boilers?
+a. Boiler and Pressure Vessel Code; Section I
+b. Boiler and Pressure Vessel Code; Section II
+c. Boiler and Pressure Vessel Code; Section VI
+*d. Boiler and Pressure Vessel Code; Section IV
+e. Boiler and Pressure Vessel Code; Section V
+
+27. Which ASME standard covers Transportation Systems for Hydrocarbons?
+a. Boiler and Pressure Vessel Code; Section VII
+b. Boiler and Pressure Vessel Code; Section VIII
+*c. B31.4
+d. B31.1
+e. B31.3
+
+28. Which ASME standard covers Welding and Brazing Qualifications?
+a. Boiler and Pressure Vessel Code Section VII
+b. Boiler and Pressure Vessel Code Section VIII
+*c. Boiler and Pressure Vessel Code Section IX
+d. B31.1
+e. B31.3
+
+29. Which CSA standard covers Boiler, Pressure Vessel, and Pressure Piping Code including Appendix I Automotive Propane Vessel Standards?
+*a. CSA B51 Part 1
+b. CSA B51 Part 2
+c. CSA B51 Part 3
+d. CSA B52
+e. CSA Z662
+
+30. Which CSA standard covers High-Pressure Cylinders for the Onboard Storage of Natural Gas as a Fuel for Automotive Vehicles?
+a. CSA B51 Part 1
+*b. CSA B51 Part 2
+c. CSA B51 Part 3
+d. CSA B52
+e. CSA Z662
+
+31. Which CSA standard covers Mechanical Refrigeration?
+a. CSA B51 Part 1
+b. CSA B51 Part 2
+c. CSA B51 Part 3
+*d. CSA B52
+e. CSA Z662
+
+32. Which CSA standard covers Oil and Gas Pipeline Systems?
+a. CSA B51 Part 1
+b. CSA B51 Part 2
+c. CSA B51 Part 3
+d. CSA B52
+*e. CSA Z662
+
+33. Which CSA standard covers Requirements for Compressed Natural Gas (CNG), Refuelling Station Pressure Piping Systems and Ground Storage Vessels?
+a. CSA B51 Part 1
+b. CSA B51 Part 2
+*c. CSA B51 Part 3
+d. CSA B52
+e. CSA Z662
+
+34. Which of the listed standards or codes covers Liquefied Petroleum Gas Code?
+a. B31.5
+b. ANSI K61.1
+*c. NFPA 58
+d. MSS SP-25
+e. TEMA 8th Edition Standards
+
+35. Which of the listed standards or codes covers Refrigeration Piping?
+*a. B31.5
+b. ANSI K61.1
+c. NFPA 58
+d. MSS SP-25
+e. TEMA 8th Edition Standards
+
+36. Which of the listed standards or codes covers Safety Requirements for the Storage and Handling of Anhydrous Ammonia?
+a. B31.5
+*b. ANSI K61.1
+c. NFPA 58
+d. MSS SP-25
+e. TEMA 8th Edition Standards
+
+37. Which of the listed standards or codes covers Standard Marking System for Valves, Fittings, Flanges and Unions?
+a. B31.5
+b. ANSI K61.1
+c. NFPA 58
+*d. MSS SP-25
+e. TEMA 8th Edition Standards
+
+38. Which of the listed standards or codes covers Standards of Tubular Exchanger Manufacturers Association?
+a. B31.5
+b. ANSI K61.1
+c. NFPA 58
+d. MSS SP-25
+*e. TEMA 8th Edition Standards
+
+39. Which of the project organization types has a contractor selected for each phase of the project?
+a. Design / Bid / Build
+b. EPC
+c. Design / Build
+*d. Lump Sum EPC
+e. WPC
+
+40. Which of the project organization types has an engineering company selected to do design, procurement and construction and paid cost plus a fee for each phase?
+a. Design / Bid / Build
+*b. EPC
+c. Design / Build
+d. Lump Sum EPC
+e. WPC
+
+41. Which of the project organization types has the entire project done based on a final lump sum payment often made after performance runs?
+a. Design / Bid / Build Option
+b. EPC Option
+*c. Design / Build Option
+d. Lump Sum EPC Option
+e. WPC Option
+
+42. Which of the project organization types has the plant scope not finalized until late in the project with cost not finalized until all changes in scope completed?
+*a. Design / Bid / Build
+b. EPC
+c. Design / Build
+d. Lump Sum EPC
+e. WPC
+
+43. With regards to pressure equipment standards and codes, what does CSA standard for?
+a. Collective Standards Association
+*b. Canadian Standards Association
+c. Collective Safety Association
+d. Canadian Safety Association
+e. Canadian Standards Administration
+
+44. With regards to pressure equipment standards and codes, what does ASME standard for?
+a. Amalgamated Standards for Mechanical Engineers
+b. Amalgamated Standards for Maintenance Engineers
+*c. American Society of Mechanical Engineers
+d. American Standards for Mechanical Edifices
+e. American Standards for Mechanical Engineers
+
+45. A plant installed in Canada must be built to standards and codes used by?
+a. The municipality
+*b. The province
+c. The country
+d. The region
+e. The industrial sector
+
+
+Chapter 5
+
+1. A formalized process of performance reviews is generally carried out how often?
+a. Weekly
+b. Monthly
+c. Quarterly
+d. As needed
+*e. Yearly
+
+2. At what point are reference and background checks done on a candidate for a job?
+a. When the application is completed
+b. When testing is complete
+c. Before interview
+d. After interview
+*e. After selection
+
+3. At what point should Human Resources personnel begin the task of identifying the number of employment candidates and skill sets needed?
+a. After reviewing the structure
+b. After reviewing current staffing levels
+c. After job descriptions are drafted
+*d. After job descriptions are upgraded to match current roles and responsibilities
+e. After efficiency audits have been completed
+
+4. At what step in the decision making process do you assign weighting?
+a. Decision Criteria Identification
+b. Problem Identification
+c. Alternative Weighting
+*d. Criteria Weighting
+e. Alternative Development
+
+5. At what step in the decision making process do you assign resources to rectify a problem?
+a. Decision Criteria Identification
+*b. Problem Identification
+c. Alternative Implementation
+d. Criteria Weighting
+e. Alternative Development
+
+6. At what step in the decision making process do you review un-weighted factors?
+a. Decision Criteria Identification
+b. Problem Identification
+c. Alternative Weighting
+d. Criteria Weighting
+*e. Alternative Selection
+
+7. Goal-Setting Theory is based on the observation that …?
+a. Setting goals motivates some employees
+b. Having goals set for them motivates some employees
+c. Have goals measured for them motivates some employees
+*d. Working towards goals motivates some employees
+e. Working towards goals limits some employees to stop achieving at that level
+
+8. How are good training programs developed?
+a. Driven by supervisor requirements
+b. Driven by job description and level of responsibility
+c. Driven by pre-determined schedule of content and time
+*d. Driven by the gap between required skills and knowledge and evaluated abilities
+e. Driven by the training budget and available manpower
+
+9. Identifying and selecting people, ensuring competence, retaining and rewarding performance are all part of what area of managing?
+a. Industrial relations
+b. Plant optimization
+c. Organizational effectiveness
+*d. Human Resources Management
+e. Man management and tracking
+
+10. In some circles, what is a person’s attitude considered an indicator of?
+a. Past behaviour
+*b. Future behaviour
+c. Current performance (measurable outputs)
+d. Past performance (measurable outputs)
+e. Future performance (measurable outputs)
+
+
+Chapter 6
+
+1. At which step of the planning and scheduling process are parts and materials obtained?
+a. Plan work
+b. Schedule work
+*c. Acquire and mobilize resources
+d. Perform work
+e. Finalize work
+
+2. At which step of the planning and scheduling process is documentation completed?
+a. Plan work
+b. Schedule work
+c. Acquire and mobilize resources
+d. Perform work
+*e. Finalize work
+
+3. At which step of the planning and scheduling process are parts and materials obtained?
+a. Plan work
+b. Schedule work
+*c. Acquire and mobilize resources
+d. Perform work
+e. Finalize work
+
+4. At which step of the planning and scheduling process is documentation completed?
+a. Plan work
+b. Schedule work
+c. Acquire and mobilize resources
+d. Perform work
+*e. Finalize work
+
+5. How is required function defined for the purpose of maintenance activities?
+a. Design capabilities only
+b. Operating functionality only
+c. Interaction with process flows only
+d. Interaction with process flows and operating functionality
+*e. Design capabilities and operating functionality
+
+6. How many tasks can be scheduled in parallel if you have 4 people available?
+a. 8
+b. 6
+c. 7
+d. 5
+*e. 4
+
+7. How much can effective planning and scheduling of maintenance often save in costs?
+a. 40 – 50%
+b. 10 – 40%
+*c. 10 – 30%
+d. 20 – 50%
+e. 20 – 60%
+
+8. How much slack time is normally built into the critical path?
+a. 10%
+*b. 0%
+c. 15%
+d. 5%
+e. 2%
+
+9. In scheduling dependencies, what is it called when Task C cannot be started until Task B has been completed?
+a. Parallel
+*b. Finish to start
+c. Finish to finish
+d. Start to start
+e. Start to finish
+
+10. In scheduling dependencies, what is it called when Task B cannot be finished until after a delay following the finish of Task A?
+a. Parallel with delay
+b. Finish to start with delay
+*c. Finish to finish with delay
+d. Start to start with delay
+e. Start to finish with delay
+
+11. In scheduling dependencies, what is it called when Task B cannot be started until after a delay following the start of Task A?
+a. Parallel with delay
+b. Finish to start with delay
+c. Finish to finish with delay
+*d. Start to start with delay
+e. Start to finish with delay
+
+12. In scheduling, what is the amount of time a task can be delayed after the early start time without impacting overall completion time called?
+a. Early Start Slack
+b. Early Finish Slack
+c. Late Start Slack
+d. Late Finish Slack
+*e. Slack
+
+13. In scheduling, what is the time that the task can be started that may depend on the timing of related tasks called?
+*a. Early Start
+b. Early Finish
+c. Late Start
+d. Late Finish
+e. Start Slack
+
+14. In scheduling, what is the time that the task can be completed without impacting overall completion time called?
+a. Early Start
+b. Early Finish
+c. Late Start
+*d. Late Finish
+e. Finish Slack
+
+15. In scheduling, what is the time that the task can be started that may depend on the timing of related tasks called?
+*a. Early Start
+b. Early Finish
+c. Late Start
+d. Late Finish
+e. Start Slack
+
+16. In scheduling, what is the time that the task can be completed without impacting overall completion time called?
+a. Early Start
+b. Early Finish
+c. Late Start
+*d. Late Finish
+e. Finish Slack
+
+17. In the diagram, on what date is there a milestone scheduled? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A1_06_02.jpg]
+a. 2nd
+b. 3rd
+c. 6th
+d. 7th
+*e. 8th
+
+18. In the typical CMMS, what happens to a work request before it is converted to a work order?
+a. Planned
+b. Scheduled
+c. Managed
+d. Documented
+*e. Approved
+
+19. On average, how much work is usually included in the total list of maintenance work to be done in the system?
+a. 2 days
+b. 3 days
+c. 3 months
+d. 2 weeks
+*e. 3 weeks
+
+
+Chapter 7
+
+1. All plants regardless of size should have a:
+a. safety department
+b. safety inspector
+c. weekly safety meeting
+d. safety bulletin board
+*e. safety training program
+
+2. Assisting management and workers in promoting understanding of safety problems that may arise, bringing safety concerns to the attention of management, and instilling confidence in the workers on the safety of the plant is the obligation of:
+*a. safety committee
+b. safety supervisors
+c. safety officers
+d. Occupational Health and Safety
+e. Security
+
+3. Implementation of a comprehensive health and safety program requires the commitment of what?
+a. Human resources only
+b. Financial resources only
+*c. Human and financial resources
+d. No resources other than the development of a policy and people will adopt it.
+e. No resources other than the development of procedures to guide the workforce
+
+4. Maintaining and improving workplace health and safety requires a process and a commitment to action by who?
+a. Management
+b. The Health and Safety Department
+*c. All employees
+d. The Union if there is one or the employee representative body
+e. The Joint Health and Safety Committee
+
+5. The best safety process in the world is no good if there is unwillingness to do what?
+a. On the part of the company to pay more money
+b. On the part of the company to put prizes in place
+c. On the part of employees and the company to put something at risk if they do not use them
+*d. On the part of employees to follow it through personal action
+e. On the part of the government to enforce the rules
+
+6. With reference to safety systems, what does CCOHS stand for?
+a. Control Centre for Occupational Health & Safety
+*b. Canadian Centre for Occupational Health & Safety
+c. Canadian Centre for Organizational Health & Safety
+d. Canadian Centre for Overall Health & Safety
+e. Canadian Centre for Occupational Health & Standards
+
+7. The British Standards Institute (BSI) has taken the initiative to adopt a worldwide health and safety management system that is similar in process and functionality to what system?
+*a. ISO
+b. CSA
+c. ASME
+d. OSHA
+e. CCOHS
+
+8. For a company or facility to develop, implement and maintain a fully functional safety program that adds real value to all onsite individuals requires which of the following?
+a. Detailed work procedures
+*b. Commitment from top management
+c. An open training system that is voluntary but encouraged
+d. Effective document control system
+e. Informal incident investigation system
+
+9. The complexity of the safety processes used to identify and manage the risks may vary depending on what factors?
+a. Size of facility, number of buildings and level of risk
+b. Size of workforce, number of buildings and level of risk
+c. Size of facility, number of employees and level of capital investment
+d. Number of facilities, number of buildings and level of risk
+*e. Size of facility, number of employees and level of risk
+
+10. Who is responsible to establish the health and safety policy for the power plant?
+a. All employees
+*b. The management
+c. The Health and Safety Committee
+d. The Union / Management Committee
+e. The owners
+
+11. When considering improvement or changes to a power plant's health and safety program, what normally would be done if an effective audit system in not already in place?
+a. Corrective action report
+*b. Current status review
+c. Workplace skills study
+d. Work compensation review
+e. Collective agreement review
+
+12. A risk based management system has three major elements.  What are they?
+a. Hazard mitigation, risk assessment and risk control
+*b. Hazard identification, risk assessment and risk control
+c. Hazard identification, potential problem analysis and risk control
+d. Hazard identification, risk assessment and risk analysis
+e. Hazard correction, risk assessment and risk control
+
+13. What is a source or situation with a potential for harm in terms of human injury, damage to property or environment the definition of?
+a. Risk
+*b. Hazard
+c. Issue
+d. Mitigated liability
+e. Danger
+
+14. What does HAZOP stand for as it relates to risk management?
+*a. Hazard and Operability
+b. History and Operability
+c. Health and Operations
+d. Hazard and Operations
+e. Health and Operability
+
+15. The combination of the consequence(s) and likelihood of a specified hazardous event occurring is the definition of what?
+*a. Risk
+b. Hazard
+c. Issue
+d. Mitigated liability
+e. Danger
+
+16. When measuring severity as it relates to risk management, what is something that is considered a serious, temporary disabling injury or illness?
+a. Class C
+b. Class E
+c. Class A
+*d. Class B
+e. Class D
+
+17. Which of the listed scenarios would be considered to be at an unacceptable risk level on a risk matrix?
+a. Likely / Class A
+b. Likely / Class B
+c. Unlikely / Class C
+d. Unlikely / Class B
+*e. Likely / Class C
+
+18. Which of the listed risk controls are considered the most desirable?
+a. Developing appropriate procedures to reduce the consequences
+b. Utilizing personal protective equipment
+c. Developing appropriate procedures to reduce the likelihood
+*d. Attempting to eliminate or remove the risk
+e. Education the workforce to the danger so they can work around it
+
+19. When milestones identified for a risk reduction plan are not met, what is the normal course of action?
+*a. Develop corrective actions
+b. Carry on as it will work out with time
+c. Change the program for a new one
+d. Discipline those who are the cause of the problem
+e. Make the negative consequences of not complying more severe
+
+20. To continually improve health and safety performance requires the establishment of measurable health and safety objectives that should be reviewed at least how often?
+a. Monthly
+b. Semi-annually
+*c. Annually
+d. Bi-annually
+e. Tri-annually
+
+21. Finish this statement.  Personnel must be _____ to perform tasks that may impact on health and safety in the workplace.
+a. ready
+b. willing
+c. prepared
+*d. competent
+e. wanting
+
+22. What is one typical function of a health and safety committee?
+a. Enforce regulations to ensure compliance with safety policy
+*b. Promote health and safety programs that educate and inform team members
+c. Hire company safety officers
+d. Develop health and safety programs for the company
+e. Manage the safety programs and take responsibility for the work programs
+
+23. When thinking of the Safety Program Pyramid, what type of documentation are purchasing procedures considered to be?
+a. Health and Safety Policy Statement
+b. Health and Safety Program Element
+*c. Operational Control
+d. Work Instruction
+e. Work Practice
+
+24. When thinking of the Safety Program Pyramid, what type of documentation are hazardous material handling procedures considered to be?
+a. Health and Safety Policy Statement
+b. Health and Safety Program Element
+*c. Operational Control
+d. Work Instruction
+e. Work Practice
+
+25. Who needs to have access to the health and safety program documentation?
+a. Senior managers only
+b. Board of Directors only
+c. Front line leaders only
+d. Front line leaders and middle management
+*e. All employees
+
+26. The action persons not involved in an emergency should take would be part of?
+a. An evaluation program
+*b. An emergency response plan
+c. A site safety audit
+d. A site insurance program
+e. A plant insurance audit
+
+27. In the triangle showing the relationship of the underlying causes of non-conformances and incidents, which item is at the base of the triangle?
+a. Serious injuries
+b. Fatalities
+c. Minor injuries
+d. Incidents
+*e. Non-conformances
+
+28. Which of the items listed is a health and safety system performance monitoring reactive measure.
+a. Monitoring the progress being made on achieving the overall plant health and safety objectives.
+b. Monitoring the frequency and effectiveness of plant safety meetings.
+*c. Reported unsafe acts and conditions.
+d. Workplace environmental measurements e.g. noise and dust.
+e. Observing and recording compliance with procedures e.g. wearing of protective equipment.
+
+29. Which of the items listed is a health and safety system performance monitoring reactive measure.
+a. Observing and recording compliance with procedures e.g. wearing of protective equipment.
+*b. Tracking the number of lost time injuries and near misses.
+c. Auditing the effectiveness of incident and non-compliance investigations and follow-up.
+d. Workplace environmental measurements e.g. noise and dust.
+e. Monitoring the frequency and effectiveness of plant safety meetings.
+
+30. Which of the items listed is a health and safety system performance monitoring reactive measure.
+a. Monitoring the frequency and effectiveness of plant safety initiatives.
+*b. Regulatory agency enforcement action.
+c. Workplace environmental measurements e.g. noise and dust.
+d. Auditing the effectiveness of incident and non-compliance investigations and follow-up.
+e. Monitoring the progress being made on achieving the overall department health and safety objectives.
+
+31. Which of the items listed is a health and safety system performance monitoring proactive measure.
+a. Reported unsafe acts and conditions.
+b. Regulatory agency enforcement action.
+*c. Checklists, plant inspections, and health and safety audits
+d. Tracking the number of lost time injuries and near misses.
+e. Monitoring the number of environmental excursions.
+
+32. Who is legally responsible to make sure that everything reasonable is done to protect the health and safety of the workers?
+a. Health and Safety Committee
+b. Union Executive
+c. The Workers
+d. The Board of Directors
+*e. Supervisors
+
+33. What is used to evaluate the effectiveness of each element of the overall health and safety program?
+a. Inspections
+*b. Audits
+c. Checklists
+d. Incentive Programs
+e. Management Safety Meetings
+
+34. What is the preferable method of performing audits?
+a. Annually
+b. Every two years
+*c. Numerous times throughout the year
+d. Every four years
+e. Every three years
+
+35. What role does documented proof of compliance play in an audit?
+a. Not required.
+b. It is OK if you have it, but will not make a large difference in the overall scoring.
+*c. It is a key component of the audit process.
+d. The plant will be shut down if the documentation is not in place.
+e. As long as there is some documentation it will be OK and you will score well.
+
+36. How far ahead of an audit should you establish and provide the scope of the audit?
+a. Two weeks
+*b. A few days
+c. A few months
+d. Six months
+e. The day of the audit
+
+37. What should you do with the results of a safety audit?
+a. Discuss them in general terms with the senior management but keep it at a broad level.
+b. Do a detailed report for the Board of Directors only.
+*c. Address each program requirement, note deficiencies, and recommend improvements in writing.
+d. Do an informal presentation to the workers.
+e. Do an informal presentation to the supervisors only.
+
+38. Which process examines the adequacy, effectiveness and suitability of the program taking into account the organization's overall business objectives and external as well as internal factors.
+a. Weekly inspections
+b. Monthly audits
+c. Monthly inspections
+d. Quarterly reviews
+*e. Annual safety review
+
+39. Which process establishes new or updated objectives for continuous improvement appropriate for the upcoming period.
+a. Weekly inspections
+b. Monthly audits
+c. Monthly inspections
+d. Quarterly reviews
+*e. Annual safety review
+
+40. A health and safety program, however well designed and documented, is only effective if
+a. There is lots of money spent on it
+b. The government develops strict laws
+*c. All employees are aware and understand the need for it
+d. All employees are financially rewarded for it
+e. It is part of the manager bonus scheme
+
+41. With reference to an occupational health and safety program, every plant should have a training program that recognizes the training needs of
+a. Only the managers as they need to drive the program implementation
+b. Only the front line supervisors as they need to apply the program
+c. Only the workers as they need to buy into the program
+*d. All persons and all levels in the organization
+e. Only the board of directors as they need to sponsor the program and the costs
+
+42. What is the number one safety competency in a plant?
+a. Company safety regulations knowledge
+b. Government safety regulations knowledge
+*c. Plant operation competence
+d. Product testing competence
+e. Safety and environmental procedures skills
+
+43. Which of the following is sometimes identified as a risk control?
+a. Teaching
+*b. Training
+c. Task analysis
+d. Skill observation
+e. Regulation review
+
+44. Who is entitled to know as much as possible about the health and safety hazards to which they are exposed?
+a. Only the contractors and contractor contacts within the company
+b. Only the front line supervisors
+*c. All employees
+d. Only the senior managers
+e. Only the labour pool
+
+45. The highest priority for training is where the highest areas of _____ occur and where training has been identified as a control.
+a. Cost
+b. Work population
+c. Production
+*d. Risk
+e. Pollution
+
+46. Finish this sentence.  Training programs need to have
+a. Clear cost targets identified before development
+*b. Clear objectives before development
+c. All possible scenarios discussed before development
+d. 100% support of the front line foreman
+e. 100% support of the OH&S agency
+
+47. What is the best way to use off the shelf training programs?
+a. As a stand alone program because people will be able to see the connection to your situation.
+b. In combination with other off the shelf programs to keep the cost down.
+c. Not at all because they do not usually relate to real world situations
+d. Only for experience workers as they will figure out how it ties into their real world situation
+*e. In all cases, off the shelf material must be followed up by a discussion that uses specific plant examples to reinforce the learning.
+
+48. Which of the listed training delivery methods requires an effective facilitator?
+a. On-the-job
+b. Computer based
+*c. Classroom
+d. Simulator
+e. Traditional home study distance education
+
+49. In cases where it is impossible to avoid a gap in knowledge in a classroom setting, what is a good technique to use?
+a. Separate out the weaker learners so they do not hold up the stronger ones
+b. Use the computer based training system instead
+*c. Use the personal experience of the knowledgeable if possible
+d. Ask the weaker learners to come to another class
+e. Go at your pace as an instructor and hope the weaker learners catch enough to pass
+
+50. In on-the-job training, how do you ensure that the trainee has properly performed the task?
+a. Observe using your experience but a written standard is not necessary if you are a qualified coach
+b. Ensure they write a test
+c. Ask them
+*d. Use a check off system.
+e. Have their fellow worker tell you if they are doing OK
+
+51. Where does the majority of the stimulus come from in CBT type training?
+a. The senior leader
+b. The front line supervisor
+c. The learner themselves
+d. The coach
+*e. A computer
+
+52. Which type of training is the most cost- effective way to train for companies that have facilities on a national or even international scale?
+a. Classroom
+b. On-the-job
+*c. CBT
+d. TSX
+e. CLM
+
+53. Which setting is most effective for reinforcing learning?
+a. Large group work a minimum of six months after the initial exposure
+b. Small group work a minimum of 9 months after the initial exposure
+c. Small familiar group a minimum of 12 months after the initial exposure
+d. Large group work very soon after the initial exposure
+*e. Small familiar group very soon after the initial exposure
+
+54. What is a suitable completion of this sentence?  A trainee may be authorized to perform a task on their own when
+a. the trainer has spent the allotted time watching the trainee.
+*b. proper and safe performance of the task is demonstrated.
+c. the trainee feels that are OK to give is a go.
+d. the manager says so.
+e. the training department says so.
+
+55. Which of the follow statements is true with respect to using one on one training?
+a. Is very seldom the most effective training method.
+b. One-on-one training is most effective when applied to only the employees under supervision that have performance problems.
+*c. One-on-one training is most effective when applied to all employees under supervision
+d. Positive feedback given for safe work practices is seen as weak leadership.
+e. Negative feedback given for unsafe work practices is a powerful tool and breeds strong commitment to performance.
+
+56. What is a useful way of evaluating the effectiveness of employee safety training?
+a. Look at the cost of delivery.
+b. Look at the cost of development.
+*c. Compare pre and post training injury and incident rates.
+d. Determine the number of hours the training took from productive work.
+e. Review the perceptions of the senior managers with regards to the cost of the programs.
+
+
+Chapter 8
+
+1. A constant force of 2200 N is exerted to move a steel block a distance of 2 km in 55 seconds. What will be the power expended?
+a. 80 W
+b. 80 kW
+c. 4400 W
+d. 80 kJ
+*e. 8000 W
+
+2. A flywheel of mass 250 kg rotates at 300 rpm. If the radius of gyration is 0.9 m, what will be the kinetic energy of the flywheel?
+*a. 99.96 kJ
+b. 31.81 kJ
+c. 78.98 kJ
+d. 199.91 kJ
+e. 111.07 kJ
+
+3. A mass of 150 kg is raised a vertical height of 3 m. What is the work done?
+a. 450 J
+b. 4414.5 J
+c. 45.87 J
+d. 4400 J
+*e. 4414.5 J
+
+4. A mass of 200 kg is dropped from a height of 10 m. What will be the velocity on hitting the ground?
+a. 196.2 m/s
+b. 21 m/s^2
+*c. 14 m/s
+d. 60 m/s
+e. 44.7 m/s
+
+5. A pulley is driven by a belt at a speed of 275 RPM. The tension in the tight side of the belt is 2000 N and in the slack side is 1000 N. If the power transmitted is kW, find the diameter of the driven pulley. (ignore the thickness of the belt).
+a. 156 mm
+b. 222.92 mm
+*c. 312 mm
+d. 468 mm
+e. 624 mm
+
+6. A pump lifts fresh water from one tank to another through an effective height of 12 m. If the mass flow of the water is 40 tonnes/hr, find the output power of the pump.
+*a. 1308 W
+b. 1398 W
+c. 4708 W
+d. 7848 W
+e. 1728 W
+
+7. Compressed air stored in a reservoir or a wound up spring are both examples of:
+a. kinetic energy
+*b. potential energy
+c. rotary power
+d. work done
+e. indicated power
+
+8. Find the joules of work to pull a roller of mass 50 kg a distance of 8 m up a gradient inclined at 6 degrees to the horizontal neglecting frictional resistance.
+a. 39.24 J
+b. 410 J
+*c. 3924 J
+d. 240 J
+e. 1962 J
+
+9. If a bullet was fired from a gun into a block of wood, the work done in joules to stop the bullet, (loss of kinetic energy) is equal to:
+a. average force applied by wood x velocity of the bullet
+*b. average force applied by wood x distance through which force acts
+c. average force applied by wood x loss of potential energy
+d. average force applied by wood x gain of potential energy
+e. gain of potential energy x distance through which the force acts
+
+10. If a graph was plotted to represent force and distance, the area under the graph would represent:
+a. force expended
+b. average force
+*c. work done
+d. distance moved
+e. work done
+
+11. If the velocity of a body is reduced by the application of a retarding force, the __________ of the body is also reduced.
+*a. kinetic energy
+b. mass
+c. efficiency
+d. potential energy
+e. weight
+
+12. In problems dealing with lifting loads, the mass of the load in kg must be converted to force in __________ before proceeding with calculations.
+a. kiloPascals
+b. Newton-metres
+c. Joules
+*d. Newtons
+e. Watts
+
+13. Kinetic energy depends upon the:
+*a. mass of a body and the square of its linear velocity
+b. mass of a body and its acceleration
+c. mass of a body and the square of its acceleration
+d. mass of a body and its acceleration due to gravity
+e. linear velocity of a body and the square of its mass
+
+14. Kinetic energy varies as ___________ and ____________ squared.
+a. mass; acceleration
+*b. mass; velocity
+c. mass; work done
+d. velocity; mass
+e. acceleration; weight
+
+15. Mechanical efficiency of a machine is __________ and is usually expressed as a percent.
+a. the ratio of the power put into a machine to the power gotten out of it
+*b. the ratio of the power gotten out of a machine to the power put in
+c. the ratio of the output power to the pressure per unit area
+d. the quantity of work done in a given time
+e. the ratio of the output power to the work done
+
+16. One Joule of work is equal to one:
+*a. Newton-metre
+b. Newton of force
+c. Watt per second
+d. Newton per second
+e. Joule per second
+
+17. Power is defined as the rate of ___________ and the unit of power is the __________.
+a. doing work; Joule
+b. applying force; Watt
+*c. doing work; Watt
+d. applying force; kiloWatt
+e. doing work; Newton
+
+18. The gravitational force on a mass of 2.25 kilograms is:
+a. 54.14 kiloNewtons
+*b. 22.07 Newtons
+c. 9.81 Newtons
+d. 22.07 kiloNewtons
+e. Newtons
+
+19. The kinetic energy of a body is increased by:
+a. increasing the potential energy
+b. decreasing the velocity
+c. increasing the velocity
+d. decreasing the mass
+*e. increasing the velocity
+
+20. The law of conservation of energy states "Energy can neither be created nor destroyed;  it can only be transformed from one form to another." Which of the following is based on this statement? 
+  1. gain in potential energy = loss in kinetic energy 
+  2. loss in potential energy = gain in kinetic energy 
+  3.loss in (mgh) = gain in (1/2mv^2)"
+a. 1 only
+b. 2 only
+c. 1 and 2
+*d. 1, 2, 3
+e. 1 and 3
+
+21. The mass of a flywheel is 300 kg and its radius of gyration is 500 mm. Calculate the kinetic energy stored in the flywheel when it is rotating at 175 RPM.
+a. 6.3 kJ
+b. 1375 J
+c. 25.2 kJ
+d. 2750 J
+*e. 12.6 kJ
+
+22. The unit of energy is the:
+*a. Joule
+b. Newton
+c. kiloNewton
+d. Pascal
+e. Watt
+
+23. The unit of power is the watt(W) which is equal to: 
+  1) Force (N) x velocity (m/s) 
+  2) Joule of work (J) x velocity (m/s) 
+  3) Average velocity (m/s) x time (s) 
+  4) Joule of work (J) / time (s)
+a. 1, 3
+*b. 1, 4
+c. 3, 4
+d. 2, 3
+e. 2, 4
+
+24. To find the indicated power of a reciprocating engine, you would use the following formula:
+a. P. = T.W.
+b. P = ½ mv^2
+c. P = J/s
+d. P = Ialpha
+*e. Pi = pLAN
+
+25. What is the kinetic energy of a motorcycle of mass 100 kg travelling at 98 kph?
+a. 960 kJ
+b. 133.3 kJ
+c. 533.1 kJ
+*d. 37.05 kJ
+e. 98 kJ
+
+26. When a body is being moved, the force applied may vary while it is moved from one position to another. To cover all cases, the general rule for work done is therefore:
+a. work done = force x acceleration
+*b. work done = average force x distance moved
+c. work done = force x distance moved
+d. work done = mass x distance moved
+e. work done = average force x acceleration
+
+27. __________ is the energy stored up in a moving body.
+a. Potential energy
+b. Power
+c. Velocity
+*d. Kinetic energy
+e. Effective pressure
+
+28. __________ is the work stored up in a stationary body by virtue of its position or condition.
+a. Kinetic energy
+*b. Potential energy
+c. Torque
+d. Indicated power
+e. Frictional force
+
+29. Work is measured by the product of:
+*a. force x distance
+b. force x area
+c. force x mass
+d. mass x acceleration
+e. mass x distance
+
+
+Chapter 9
+
+1. A flywheel has a mass of 500 kg and a radius of gyration equal to 325 mm. Find the accelerating torque required to increase its speed from 300 RPM to 600 RPM in 10 seconds.
+a. 5.1 kNm
+b. 31.42 Nm
+c. 510 Nm
+*d. 166 Nm
+e. 1.66 kNm
+
+2. A flywheel of mass 275-kg and a radius of gyration equal to 600 mm is rotating at a constant speed of 400 RPM. Find the moment of inertia.
+a. 69.11 kgm^2
+b. 165 kgm^2
+c. 115.2 kgm^2
+*d. 99 kgm^2
+e. 6911 kgm^2
+
+3. A flywheel of mass 350 kg possesses 35 kJ of kinetic energy when rotating at 400 RPM. Determine its radius of gyration.
+a. 114 mm
+b. 228 mm
+c. 262 mm
+*d. 338 mm
+e. 675 mm
+
+4. A flywheel rotating at 250 RPM is sped up at 600 RPM over a period of 8 seconds. Determine the average angular velocity during the 8 seconds
+a. 47.12 rad/s
+b. 26.18 rad/s
+*c. 44.51 rad/s
+d. 52.36 rad/s
+e. 62.8 rad/s
+
+5. A flywheel with mass of 250 kg is slowed from 500 RPM to 300 RPM in 25 seconds. If the radius of gyration for the flywheel is 600 mm, what torque will be required?
+a. 45.24 Nm
+*b. 75.4 Nm
+c. 63.0 Nm
+d. 1260 Nm
+e. 150.8 Nm
+
+6. A flywheel with radius of 0.6 m is slowed from 300 RPM to 100 RPM. What is the change in linear velocity.
+a. 2.0 m/s
+b. 75.4 m/s
+c. 18.85 m/s
+d. 6.3 m/s
+*e. 12.6 m/s
+
+7. A flywheel with a mass of 300 kg is sped up from 100 RPM to 500 RPM in 25 seconds. What is the angular acceleration?
+a. 20.95 rad/s^2
+b. 26.18 rad/s^2
+*c. 41.9 rad/s^2
+d. 52.36 rad/s^2
+e. 251.3 rad/s^2
+
+8. A flywheel with a mass of 350 kg and moment of inertia of 80 kgm^2 is increased in speed from 400 rpm to 600 rpm in 40 seconds. What torque is required?
+a. 50.00 kNm
+b. 41.90 kNm
+c. 50.00 Nm
+d. 25.14 Nm
+*e. 41.90 Nm
+
+9. A flywheel with a mass of 400 kg and a radius of gyration of 500 mm is rotating at 500 RPM. Determine the torque required to bring the flywheel to a standstill in 35 seconds.
+a. 50 Nm
+b. 75 Nm
+c. 100 Nm
+*d. 150 Nm
+e. 300 Nm
+
+10. A flywheel with a mass of 450 kg has a radius of gyration of 650 mm. If the kinetic energy of the flywheel is 2750 kJ, what is its speed of rotation.
+a. 8.28 rad/s
+b. 14.47 rad/s
+*c. 5.38 rad/s
+d. 10.76 rad/s
+e. 28.93 rad/s
+
+11. A flywheel with a mass of 500 kg and a radius of gyration 0.5 m rotates at 200 rpm. The kinetic energy of rotation of the flywheel is:
+a. 15.43 kJ
+b. 2500 kJ
+c. 15245.3 J
+d. 54.82 kJ
+*e. 27.41 kJ
+
+12. A flywheel, having a mass of 400 kg, rotates at 325 RPM. If the kinetic energy of the rotating flywheel is 250 kJ, find the radius of gyration.
+a. 260 mm
+b. 520 mm
+c. 735 mm
+d. 370 mm
+*e. 1040 mm
+
+13. A force is applied to a shaft at a radius of 140 mm. If the shaft rotates at 500 RPM and 3000 kW of power are being transmitted, find the magnitude of the force.
+a. 204.6 kN
+b. 321.43 kN
+*c. 409.25 kN
+d. 642.86 kN
+e. 818.5 kN
+
+14. A force of 125 kN is applied to a shaft at a radius of 150 mm. If the shaft rotates at 400 RPM, find the work done is 30 seconds.
+a. 23.6 MJ
+b. 78.54 MJ
+c. 157.1 MJ
+*d. 23.6 kJ
+e. 47.1 kJ
+
+15. A force of 160 kN is applied to a shaft at a radius (r). If the shaft rotates at 750 RPM and 2000 kW of power are being transmitted, find the radius of the shaft.
+a. 318 mm
+*b. 159 mm
+c. 79.5 mm
+d. 249.76 mm
+e. 16.67 mm
+
+16. A force of 200 kN is applied to a shaft at a radius of 150 mm. Calculate the work done per revolution.
+*a. 188.5 kJ
+b. 296.09 kJ
+c. 592.18 kJ
+d. 930.2 kJ
+e. 465.1 kJ
+
+17. A force of 800 N is applied at a radius of 750 mm to turn a shaft. The power transmitted is 25 kW. Find the RPM of the shaft.
+a. 42 RPM
+b. 84 RPM
+c. 132 RPM
+d. 200 RPM
+*e. 399 RPM
+
+18. A governor is a rotating mechanism where __________ __________ is used to create vertical movement, which can be transmitted directly through mechanisms for control purposes.
+a. torque
+b. centripetal force
+c. mass
+d. velocity
+*e. centrifugal force
+
+19. A mass of 10 kg is rotating at 200 rpm at a radius of 500 mm. What will be the centrifugal force in Newtons?
+*a. 2193.25 N
+b. 1097.5 N
+c. 104.7 N
+d. 20.95 N
+e. 219.3 N
+
+20. A mass of 10 kg rotates at 500 RPM at a radius of 650 mm. What will be the centrifugal force on the mass?
+a. 3403 N
+*b. 17820 N
+c. 340.3 N
+d. 221.2 N
+e. 178.2 kN
+
+21. A propeller shaft, having a mean torque of 3.1 x 105 NM, transmits 5000 kW of power. Find the propeller's running speed.
+a. 6.2 rad/s
+*b. 16.13 rad/s
+c. 15.5 rad/s
+d. 1.6 rad/s
+e. 62 rad/s
+
+22. A pulley 250 mm in diameter is driven at 280 RPM by a belt with a thickness of 18 mm. The tension in the tight side of the belt is 2175 N and in the slack side is 900 N. Calculate the power transmitted.
+a. 234.1 W
+b. 374.1 W
+*c. 2506.5 W
+d. 5013 W
+e. 10026 W
+
+23. A pulley 275 mm in diameter is driven at 400 RPM by a belt. The tension in the tight side of the belt is 2000 N and in the slack side is 650 N. Ignoring the thickness of the belt, calculate the power transmitted to the pulley.
+a. 3887.77 W
+b. 3745.6 W
+*c. 7775.46 W
+d. 1152.47 W
+e. 155.5 kW
+
+24. A pulley 300 mm in diameter is driven by a belt. The tension in the tight side of the belt is 2150 N and in the slack side is 700 N. If the power transmitted is kW, calculate the speed of the driven pulley. (Ignore the thickness of the belt).
+*a. 360 RPM
+b. 745 RPM
+c. 240 RPM
+d. 720 RPM
+e. 480 RPM
+
+25. A pulley 325 mm in diameter is driven at 350 RPM. The tension in the slack side of the belt is 825 N and the power transmitted is kW. Calculate the tension in the tight side of the belt. (Ignore the belt thickness).
+a. 948.67 N
+b. 3794.68 N
+c. 825.35 N
+d. 2722.69 N
+*e. 1897.34 N
+
+26. A pulley 330 mm in diameter is driven at 330 RPM. The tension in the tight side of the belt is 2050 N and the power transmitted is kW. Calculate the tension in the slack side of the belt. (Ignore the belt thickness).
+a. 205.0 N
+b. 411.16 N
+c. 1227.6 N
+*d. 822.36 N
+e. 1644.72 N
+
+27. A pulley 350 mm in diameter is driven at 300 RPM by belt with a thickness of 20 mm. The tension in the belt is 2250 N and in the slack side is 800 N. Calculate the power transmitted.
+a. 4.65 kW
+b. 13.1 kW
+c. 4.2 kW
+*d. 8.43 kW
+e. 42.14 kW
+
+28. A pulley 610 mm diameter is driven at 300 rpm by a belt, the tension in the tight and slack sides of the belt being 670 N and 270 N respectively. Find the power transmitted.
+*a. 3833 W
+b. 6092 W
+c. 3000 W
+d. 19600 W
+e. 9007 W
+
+29. A pulley 700 mm diameter is driven at 400 rpm by a belt, the tensions in the tight and slack sides of the belt being 710 N and 300 N respectively. Find the power transmitted.
+a. 5.800 kW
+*b. 6.005 kW
+c. 6.200 kW
+d. 4.100 kW
+e. 3.607 kW
+
+30. A rotating mechanism where centrifugal forces are used to create vertical movement, which can be transmitted directly for control purposes, is:
+a. an unbalanced couple
+b. an electronic governor
+c. a Fletcher's trolley
+d. bell-crank lever
+*e. a mechanical governor
+
+31. A shaft having a diameter of 160 mm rotates at 600 RPM. If the power being transmitted by the shaft is 600 kW, find the force being applied to the shaft.
+a. 95.5 kN
+b. 76.4 kN
+c. 375 kN
+*d. 119.4 kN
+e. 75.0 kN
+
+32. A shaft is found to have an out-of-balance mass of 0.4 kg at a radius of 15 mm from the center of rotation. At what radius should a mass of 0.25 kg be placed to balance the system?
+a. 9.4 mm
+b. 1.5 mm
+c. 6.0 mm
+d. 16 mm
+*e. 24 mm
+
+33. A shaft runs at 240 RPM. Find the constant torque if the power transmitted is 250 kW.
+a. 4.95 kN
+b. 1042 N
+*c. 9.95 kN
+d. 31.25 kN
+e. 62.5 kN
+
+34. A valve box casting of mass 27 kg is secured to the faceplate of a lathe in such a position that its center of gravity is 90 mm radially from the center of rotation and 114 mm axially from the surface of the faceplate. Calculate the radius at which to fix a counter-balance of 12.75 kg.
+a. 2430 mm
+b. 42.5 mm
+c. 380 mm
+d. 162.7 mm
+*e. 190.5 mm
+
+35. A ventilation fan, 500 mm diameter rotates at 200 rpm. Calculate the centripetal acceleration of the fan blade tips.
+a. 162.8 m/s^2
+b. 105.5 m/s^2
+*c. 109.6 m/s^2
+d. 20.94 m/s^2
+e. 219.3 m/s^2
+
+36. A Watt governor is rotating at 200 RPM. What will be its height?
+a. 2.24 mm
+*b. 22.38 mm
+c. 46.85 mm
+d. 4.68 mm
+e. 44.69 mm
+
+37. A Watt governor is rotating at a speed of 250 rpm. What will be its height?
+a. 89.5 mm
+*b. 14.3 mm
+c. 374.7 mm
+d. 18.2 mm
+e. 37.4 mm
+
+38. Calculate the pull on the root of a turbine blade due to centrifugal force when the rotor is rotating at 4000 rpm, the mass of the blade is 0.2 kg and the radius from the axis of the rotor to the center of gravity of the blade is 500 mm.
+a. 17546 kN
+*b. 17.55 kN
+c. 175.46 kN
+d. 418.88 kN
+e. 41.89 kN
+
+39. Centripetal acceleration and centripetal force are the result of the change in direction of the:
+a. centrifugal force
+b. accelerating torque
+*c. uniform angular velocity
+d. linear velocity
+e. uniform angular motion
+
+40. Centripetal acceleration is due to a:
+a. change in the torque
+b. change in the angular velocity
+*c. change in direction of the uniform angular velocity
+d. constantly changing force being applied
+e. change in the speed
+
+41. Centripetal acceleration is the:
+a. acceleration due to rapid velocity changes
+*b. special acceleration due to change in direction of velocity, with its direction being towards the center of rotation.
+c. special acceleration due to change of velocity, with its direction being away from the center of rotation
+d. acceleration due to gradual changes in velocity
+e. special acceleration when a body is travelling at varying speed.
+
+42. Centripetal force is equal in magnitude and opposite in direction to
+a. inertia
+*b. centrifugal force
+c. torque
+d. accelerating force
+e. tangential velocity
+
+43. Considering a force of F Newtons acting at a radius of r metres for n revolutions, work done by torque equals:
+*a. 2πnT Nm
+b. πT Nm
+c. 2πT Nm
+d. Fr Nm
+e. TΩ kW
+
+44. Considering a rotating solid wheel or disk, the whole rotating mass can be considered as being concentrated into a heavy thin rim at the:
+a. outer radius
+b. center of the wheel
+*c. radius of gyration
+d. an unknown point outside the rim
+e. an unknown point between the center and the outer rim.
+
+45. For a rotating mass, the product of the angular velocity and the radius of the body is:
+a. torque
+b. angular acceleration
+c. kinetic energy
+d. linear acceleration
+*e. linear velocity
+
+46. For rotating bodies, it is normal to assume that the mass is:
+a. concentrated at the center
+b. concentrated at the rim
+*c. concentrated at some radius other than r
+d. negligible
+e. unevenly distributed throughout the body
+
+47. For rotating wheels, it is normal to assume that the mass is concentrated at:
+*a. the center
+b. a point somewhere between the center and the rim
+c. several points on the wheel
+d. a point on the outer rim
+e. a point exactly half way between the center and the outer rim.
+
+48. In practice, for rotating bodies, the moment of inertia (I) is found using the formula:
+a. mr^2
+b. mr^2Α
+c. FL
+d. Αr
+*e. mk^2
+
+49. In the formula to find accelerating torque (T = IΑ), I is the _______________ and Α is the _________________.
+a. angular acceleration; moment of inertia
+b. mass; angular acceleration
+c. moment of inertia; mass
+*d. moment of inertia; angular acceleration
+e. moment of inertia; change of velocity
+
+50. In the formula to find the power transmitted by belt drives, the linear belt speed in m/s is found by using which formula:
+a. 2πr
+*b. 2πrN
+c. 2n
+d. 2π / n
+e. 2rn
+
+51. In the formula use to find the power transmitted by belt drives, the term F1 stands for the:
+a. diameter of the drive pulley
+b. average tension in the belt
+*c. tension in the tight side of the belt
+d. length of the belt
+e. tension in the slack side of the belt
+
+52. Referring to a Watt governor, as the shaft driven from the machine rotates faster, increased centrifugal force will:
+a. push the bobs outward and the sliding sleeve will drop
+*b. push the bobs outward and the sliding sleeve will rise
+c. push the bobs inward and the slide will drop
+d. push the bobs inward and the slide will rise
+e. have no affect.
+
+53. Rotary power in watts is equal to:
+a. torque (Nm) * I (kgm^2)
+b. torque (Nm) * alpha (rad/s)
+c. torque (Nm) * π
+d. I (kgm^2) * ω(rad/s)
+*e. torque (Nm) * ω(rad/s)
+
+54. The centrifugal force on a compressor blade having a mass of 0.2 kg and a center of gravity 0.5 m from the center of rotation is 22.5 kN. What is the speed of the machine?
+a. 475 RPM
+b. 2250 RPM
+*c. 4530 RPM
+d. 1400 RPM
+e. 14000 RPM
+
+55. The concept related to the counteracting forces on an object travelling in a circular path is based on:
+*a. Newton's 3rd law of motion
+b. Newton's 1st law of motion
+c. the law of relativity
+d. Newton's 2nd law of motion
+e. Newton's 4th law of motion
+
+56. The formula to find the kinetic energy of rotation is: 
+ 1) K.E. = 1/2mk^2^w^2^ 
+ 2) K.E. = 1/2mv^2 
+ 3) K.E. = 1/2Iw^2^ 
+ 4) K.E. = mgh
+a. 1 and 2
+*b. 1 and 3
+c. 2 and 3
+d. 2 and 4
+e. 1, 2, and 4
+
+57. The height of a Watt governor is inversely proportional to the __________.
+a. square of the radius (r^2)
+b. Speed
+*c. square of the speed (?^2)
+d. mass
+e. the radius
+
+58. The inward pull applied to counteract centrifugal force and keep an object travelling in a circular path is termed:
+a. inertia
+b. centrifugal acceleration
+c. torque
+*d. centripetal force
+e. centripetal acceleration
+
+59. The mass of a body multiplied by the square of its distance from a given point is the __________ of the mass about that point.
+*a. moment of inertia
+b. radius of gyration
+c. torque
+d. angular acceleration
+e. accelerating torque
+
+60. The mass of a flywheel is 175 kg and its radius of gyration is 380 mm. Find the torque required to attain a speed of 500 rpm from rest in 30 seconds.
+a. 50 Nm
+*b. 44.12 Nm
+c. 49.72 Nm
+d. 78.55 Nm
+e. 210.58 Nm
+
+61. The moment of a force about a given point is the product of the:
+a. turning moment and the perpendicular distance from the line of action of the force to that point.
+*b. force and the perpendicular distance from the line of action of the force to that point.
+c. force and the mean radius of the rotating body.
+d. force and the angular momentum of the body.
+e. force and the linear acceleration of the body.
+
+62. The moment of inertia (I) of a rotating mass about the center is equal to:
+*a. mass * radius of gyration^2 (m * k^2)
+b. mass * angular velocity * radius (m * w * r)
+c. 1/2 mass * velocity^2 (1/2mv^2)
+d. mass * velocity^2/radius (mv^2/r)
+e. Mass * angular acceleration * radius of gyration (m * a *k^2)
+
+63. The output power at the shaft of an engine is referred to as __________ power.
+a. torque
+b. indicated power
+c. kinetic energy
+*d. brake power
+e. turning moment
+
+64. The outward radial centrifugal force set up in a flywheel rim is balanced by:
+*a. circumferential tensile force in the rim
+b. density of the material
+c. centripetal acceleration of the rim
+d. mass of the flywheel rim
+e. axial thickness of the rim
+
+65. The power transmitted by a shaft rotating at 450 RPM is 4200 kW. If the radius of gyration of the shaft is 80 mm, what is the magnitude of the force being applied at the outer edge of the shaft?
+a. 66.8 kN
+b. 557.1 kN
+*c. 1114.1 kN
+d. 1680 kN
+e. 3360 kN
+
+66. The simplest way to balance on out-of-balance mass is to place an:
+*a. equal mass exactly opposite the unbalanced mass at the same distance from the center of rotation.
+b. unequal mass exactly opposite the unbalanced mass at the same distance from the center of rotation.
+c. equal mass exactly right beside the unbalanced mass.
+d. equal mass exactly opposite the unbalanced mass at twice the distance from the center of rotation.
+e. equal mass exactly opposite the unbalanced mass at half the distance from the center of rotation.
+
+67. The special acceleration due to changing direction of the velocity of a body, which is rotating in a circular path, is called:
+a. the moment of inertia
+b. centrifugal acceleration
+c. angular velocity
+*d. centripetal acceleration
+e. centripetal force
+
+68. The units of torque are:
+a. Nm or Joules
+*b. Nm and not called Joules
+c. kgm^2
+d. Watts
+e. Rad/s
+
+69. The velocity diagram for tangential velocities show that a body moving at constant speed around a circle will still change it velocity because there is a change in:
+a. velocity
+b. speed
+c. tension
+d. mass
+*e. direction
+
+70. The velocity diagram for tangential velocities shows that a body moving at constant speed around a circle will change its velocity and if there is a change in velocity, there must also be:
+a. speed
+b. torque
+c. inertia
+*d. acceleration
+e. mass
+
+71. The Watt governor has a height of 39.75 mm. At what speed is it rotating?
+a. 397.5 RPM
+b. 39.75 RPM
+c. 15 RPM
+*d. 150 RPM
+e. 300 RPM
+
+72. The height of the governor" is measured center line of the:"
+a. bob to center line of the governor
+b. bobs to the base of the governor
+*c. bobs to the suspension point on the governor
+d. bob to center line of the other
+e. bob to the rotating part of the engine or turbine.
+
+73. To balance an eccentric load in its own plane, it can be done by placing a counter-balance:
+a. of different mass exactly opposite the unbalanced mass at the same distance from the center of rotation
+b. of the same mass and same distance from center of rotation directly beside the unbalanced mass
+*c. diametrically opposite of such mass and radius from the center so it creates a centrifugal force equal in magnitude and opposite in direction of the unbalanced mass
+d. of different mass at the center of rotation.
+e. of the same mass at the center of rotation.
+
+74. When a force (F) is applied at a radius (r), the torque produced is equal to:
+a. F*r^2
+b. F/r^2
+c. F/r
+*d. F*r
+e. F*2πr
+
+75. When a force is applied at a radius, a ___________ or ___________ is produced
+a. moment or inertia; torque
+b. turning moment; gyration
+*c. turning moment; torque
+d. gyration; torque
+e. turning moment
+
+76. When a force is applied to a shaft, the power transmitted can be found by the formula:
+a. 2πnT Nm
+b. πT Nm
+c. 2πT Nm
+d. Fr Nm
+*e. TΩ kW
+
+77. When a mass is rotated in a circular path at a constant velocity, the force being produced, which is towards the center of rotation, is called:
+a. centrifugal force
+b. torque
+*c. centripetal force
+d. frictional force
+e. accelerating force
+
+78. When balancing masses, the product of the ____________ and their ____________ are taken:
+a. forces; radii
+b. forces; diameters
+*c. masses; radii
+d. counterbalances; radii
+e. velocity; radii
+
+79. When considering rotating masses, it is usual to consider the rather than the linear velocity.
+a. radius of gyration
+*b. angular velocity
+c. kinetic energy
+d. circumferential velocity
+e. linear acceleration
+
+80. When considering rotating masses, the mass of the body multiplied by the radius of gyration is the:
+a. accelerating torque
+b. angular acceleration
+c. turning moment
+d. angular velocity
+*e. moment of inertia
+
+81. When considering rotating masses, the radius at which the total mass is assumed to be concentrated is known as:
+a. moment of inertia (I)
+b. angular velocity (w)
+*c. radius of gyration (k)
+d. wheel radius (r)
+e. linear velocity (v)
+
+82. When considering the operation of belt drives, if the thickness of the belt is taken into account, the effective radius of the pulley would be the radius:
+a. at the outer edge of the belt.
+b. at the inner edge of the belt.
+c. of the pulley MINUS the thickness of the belt.
+*d. at the midpoint of the belt.
+e. of the pulley MINUS 2 times the thickness of the belt.
+
+83. When considering the operation of belt drives, the position of the tight and slack sides of the belt are determined from the:
+a. length of the belt.
+b. width of the belt.
+c. speed of the belt.
+d. ratio of the radii of the pulleys.
+*e. direction of rotation.
+
+84. When considering the operation of belt drives, the power transmitted is dependent upon the:
+a. length of the belt.
+b. size of the driver pulley.
+c. size of the driven pulley.
+d. thickness of the belt.
+*e. friction between the belt and the pulleys.
+
+85. When dealing with rotating masses, the angular velocity is usually expressed in
+a. metres per second
+b. degrees per second
+*c. radians per second
+d. radians per square second
+e. Newton-metres
+
+86. When dealing with work done by torque for 1 revolution, Work Done = F * 2πr and F * r = Torque. Therefore:
+a. Work Done = Force * Torque
+*b. Work Done = Torque * 2π
+c. Work Done = Torque * Α
+d. Work Done = Force * Α
+e. Work Done = Torque * Moment of inertia
+
+87. For a rotating mass, the radius at which the whole mass is assumed to be concentrated, is known as the:
+a. moment of inertia
+*b. radius of gyration
+c. radius of the rim
+d. torque
+e. momentum
+
+
+Chapter 10
+
+1. A body in being pulled up an inclined slope, which is inclined at 23 degrees to the horizontal. The force required to overcome friction is 225 N and the coefficient of friction between the body and the sloped surface is 0.23. Find the weight of the body.
+a. 978.26 N
+*b. 1062.75 N
+c. 244.43 N
+d. 900.49 N
+e. 530.07 N
+
+2. A body is being pulled along a horizontal plane at a steady speed by force of N. If the line of action of the applied force is 22 degrees and the coefficient of friction between the body and the plane is 0.28, Find the mass of the body.
+a. 412.82 N
+b. 535.14 N
+*c. 1474.4 N
+d. 1324.5 N
+e. 370.87 N
+
+3. A body is being pulled up an 24 degree inclined slope at steady speed by a force of N. If the coefficient of friction between the body and the surface is 0.31, find the mass of the body.
+*a. 529.66 N
+b. 249.64 N
+c. 483.87 N
+d. 733.51 N
+e. 506.77 N
+
+4. A body of 300 N weight is to be pulled up a slope which is inclined at 30 degrees to the horizontal, the coefficient of friction between the body and the plane being 0.2. Find the force required to pull it up.
+a. 30 N
+b. 670.85 N
+c. 134.64 N
+*d. 201.96 N
+e. 100.98 N
+
+5. A body of 300 N weight rests on a horizontal plane, the coefficient of friction between the body and the plane is 0.25. Find the force inclined upwards at 30 degrees to the horizontal which will just cause motion.
+*a. 75.69 N
+b. 50.44 N
+c. 75.69 kN
+d. 50.44 kN
+e. 60 kN
+
+6. A body of 40 kg mass is held on top of a plane inclined at 28 degrees, the coefficient of friction between the body and surface is 0.2. Find the time taken to slide down the incline a distance of 10 m after it was released from rest.
+a. 4.00 seconds
+*b. 2.64 seconds
+c. 7.36 seconds
+d. 3.17 seconds
+e. 1.25 seconds
+
+7. A body of weight 40 N is to be pulled along a horizontal plane, the coefficient of friction between the body and the plane being 0.3. If the line of action of the applied force is inclined upwards at 26 degrees to the horizontal, find the magnitude of the force to slide the body at a steady speed.
+a. 99.18 N
+b. 40.53 N
+*c. 11.65 N
+d. 116.5 kN
+e. 133.3
+
+8. A body with a mss of 8 kg is pulled along a horizontal surface at a constant speed. If the line of action of the applied force is inclined upwards at 20 degrees to the horizontal, find the coefficient of friction between the body and the surface.
+a. 0.363
+b. 0.319
+c. 0.358
+d. 0.32
+*e. 0.336
+
+9. A body, with a mass of 25 kg, is to be pulled down an inclined slope, which is at 18 degrees to the horizontal. If the coefficient of friction between the body and the surface is 0.35, find the force required.
+a. 8.12 N
+b. 7.69 N
+c. 75.79 N
+*d. 5.85 N
+e. 7.54 N
+
+10. A box, weighing 1000 N is to be slid up an inclined ramp 10 metres long onto a truck bed which is 2.25 metres off the ground. If the coefficient of friction between the box and the ramp is 0.27, find the force required.
+a. 263 N
+*b. 488 N
+c. 1035 N
+d. 270 N
+e. 277 N
+
+11. A mass of 160 kg is sliding along a horizontal surface at uniform velocity by a force, which is being applied horizontally to the surface. The coefficient of friction between the mass and the surface is 0.26. Find the additional force, which would be required, if the applied force was being applied along a line of action 30 degrees above the horizontal.
+a. 235.6 N
+b. 471.2 N
+c. 160 N
+d. 784.8 N
+*e. 63 N
+
+12. A screw jack has a pitch of 16 mm, If the device has single-start threads, find the lead of the screw thread.
+a. 8 mm
+*b. 16 mm
+c. 24 mm
+d. 32 mm
+e. 48 mm
+
+13. A screw jack has a pitch of 18 mm. If the length of the toggle bar is 1.1 m, calculate the velocity ratio of the device.
+a. 15.85
+b. 27.78
+c. 43.63
+d. 55.56
+*e. 87.28
+
+14. A screw jack in which the screw is threaded through the centre of a worm-wheel, which meshes with a worm on the spindle to which the effort wheel is fitted, is called:
+a. a single-start screw jack
+b. a warwick screw
+c. a crab winch
+d. hydraulic jack
+*e. a worm-driven screw jack.
+
+15. A screw jack with a pitch of 17 mm is used to lift a load of 2 tonnes. If the velocity ratio of the jack is 8.5, find the length of the toggle bar.
+*a. 50.0 mm
+b. 59.2 mm
+c. 68.4 mm
+d. 100.0 mm
+e. 116.0 mm
+
+16. A worm-driven screw jack is used to lift a load. There are 28 teeth in the worm-wheel and the worm is single-start. The pitch of the screw is 14 mm. If the diameter of the worm-wheel is 20 mm, calculate the velocity ration of the device.
+a. 125.7
+*b. 251.1
+c. 392
+d. 502.2
+e. 78.4
+
+17. A worm-driven screw jack, with a single-start worm, has a worm-wheel with 12 teeth. When the load moves a distance equal of the pitch of the screw threads, the worm and effort will turn:
+a. 6 revolutions
+*b. 12 revolutions
+c. 18 revolutions
+d. 24 revolutions
+e. 30 revolutions
+
+18. Approximately what percentage of the power of an automobile is used to counteract friction?
+a. 5
+b. 10
+c. 15
+*d. 20
+e. 25
+
+19. Coefficient of friction (μ) = __________
+a. friction force/friction angle
+*b. friction force/normal pressure between surfaces
+c. friction force/coefficient of friction
+d. friction force/tangent of the friction angle
+e. friction force/the force parallel to the plane
+
+20. For a screw jack with single-start threads the:
+a. pitch is twice the lead.
+b. lead is twice the pitch.
+c. lead is three times the pitch.
+*d. pitch and lead are equal.
+e. pitch is three times the lead.
+
+21. Friction at rest is referred to as:
+a. kinetic friction
+b. fluid friction
+c. coefficient of friction
+d. rolling friction
+*e. static friction
+
+22. Frictional resistance: 
+  1) is independent of the areas in contact 
+  2) depends upon the roughness of the surfaces in contact 
+  3) always opposes motion
+a. 1 only
+b. 2 only
+c. 1 and 2
+*d. 1, 2, and 3
+e. 1 and 3
+
+23. If a plane is inclined at an angle so a body on the plane is in a critical state just on the verge of sliding, the angle of the plane at this point is called the:
+a. critical angle
+b. reaction angle
+*c. angle of repose
+d. friction angle
+e. primary angle
+
+24. If movement up an inclined plane is to occur, a force must be applied in order to overcome both:
+a. friction and torque
+b. friction and momentum
+*c. friction and gravity
+d. acceleration and friction
+e. torque and gravity
+
+25. In the operation of a worm-driven screw jack, the screw is:
+a. prevented from moving up or down.
+*b. prevented from rotating but can move up or down.
+c. able to move up and down as it rotates.
+d. not able to move in any direction
+e. prevented from moving axially
+
+26. In the operation of a worm-driven screw jack, the worm-wheel:
+a. is prevented from rotating.
+b. can move up, but not down.
+*c. rotates but is prevented from moving axially.
+d. can move down, but not up.
+e. moves up and down as it rotates.
+
+27. tan theta = F/N; μ = F/N; thus tan theta = μ
+The above statement shows that:
+a. the tangent of the friction angle is equal to the friction force
+b. the tangent of the friction angle is equal to the normal pressure between surfaces
+*c. the tangent of the friction angle is equal to the coefficient of friction
+d. the tangent of the friction angle is equal to the reaction of the plane
+e. the tangent of the friction angle is equal to the frictional resistance
+
+28. The force required to overcome the force opposing motion when two surfaces move relative to one another is:
+a. static friction
+*b. frictional force
+c. frictional resistance
+d. sliding friction
+e. reaction of the plane
+
+29. The force required too hold a body from moving on an inclined plane is equal to:
+a. force of gravity + friction force
+*b. force of gravity - friction force
+c. friction force - force of gravity
+d. friction force – force normal to the plane
+e. force normal to the plane – friction force
+
+30. The force to pull a body down a plane is equal to:
+a. force to overcome gravity + friction force
+b. force of gravity - friction force
+*c. friction force - force of gravity
+d. force to hold + force of gravity
+e. friction force + force of gravity
+
+31. The ratio of the force required to overcome friction to the normal pressure between surfaces is known as the:
+a. friction force
+*b. coefficient of friction
+c. angle of repose
+d. reaction of the plane
+e. frictional resistance
+
+32. The tangent of the angle of repose is equal to the:
+a. angle of reaction
+*b. frictional resistance
+c. force normal to plane
+d. friction force
+e. coefficient of friction
+
+33. The tangent of the friction angle is equal to the coefficient of friction, thus the angle of repose is then equal:
+a. coefficient of friction
+*b. angle of friction
+c. tangent of the angle of repose
+d. friction force
+e. force of gravity
+
+34. The total force to pull a body up an inclined plane is equal to:
+*a. force to overcome gravity + friction force
+b. force of gravity - friction force
+c. friction force - force of gravity
+d. force to hold + force of gravity
+e. force of gravity – force to hold
+
+35. The vector that results from the friction force and normal force produces an angle that is called?
+a. Angle of resistance
+b. Angle of coefficient
+c. Angle of balance
+d. Angle of normalization
+*e. Angle of friction
+
+36. What are the units used when calculating the coefficient of static friction?
+a. Kilograms
+b. Newton-meters
+c. Grams per second
+d. Meters per second
+*e. Newtons
+
+37. What can occur in solids, such as rubber, that is easily deformable and cause an increase in the temperature of the object?
+a. Stressed friction
+b. Kinetic friction
+c. Limiting friction
+d. Rolling friction
+*e. internal friction
+
+38. What force is required to move a 90 kg object at a constant velocity up a 10 m incline that is 5 m high and has a coefficient of friction of 0.3?
+a. 103.1 N
+b. 511.0 N
+c. 981.0 N
+d. 882.9 N
+*e. 670.83 N
+
+39. What force is required to start a 100 kg object moving on a horizontal plane if the coefficient of static friction is 0.4 and of sliding friction is 0.3?
+a. 388.4 N
+b. 294.3 N
+c. 196.2 N
+*d. 392.4 N
+e. 423.6 N
+
+40. What is an impactor on the force of friction?
+a. Type and weight of the two objects
+b. Weight and roughness of the two objects
+c. Weight and density of the two objects
+*d. Type and roughness of the two surfaces
+e. Area of contact of the two surfaces
+
+41. What is it called when an object is placed on an incline and the incline is increased until the object starts to slide?
+a. Point of repositioning
+b. Angle of limited friction
+c. Angle of sliding friction
+*d. Angle of repose
+e. Coefficient of sliding friction
+
+42. What is the angle of incline in a situation where a 90 kg object is moving at a constant velocity up a 10 m incline that is 5 m high and has a coefficient of friction of 0.3?
+a. 22°
+b. 32°
+c. 25°
+d. 34°
+*e. 33°
+
+43. What is the angle of repose in a situation where a 100 kg object with a coefficient of friction of 0.32 that is resting on an inclined plane at 12° to the horizontal?
+a. 15.75°
+b. 23.75°
+c. 16.75°
+*d. 17.75°
+e. 29.75°
+
+44. What is the force acting against the direction of motion and parallel to the two surfaces while they are moving relative to each other?
+a. Static friction
+*b. Kinetic friction
+c. Limiting friction
+d. Rolling friction
+e. Fluid friction
+
+45. What is the force exerted between two bodies that are not moving relative to each other?
+*a. Static friction
+b. Kinetic friction
+c. Limiting friction
+d. Rolling friction
+e. Fluid friction
+
+46. What force does gravity impose on a 50 kg object that is resting on a plane inclined at 15° to the horizontal, if the coefficient of friction is 0.25?
+a. 103.1 N
+b. 511.0 N
+*c. 490.5 N
+d. 981.0 N
+e. 670.83 N
+
+47. What is the force gravity imposes on a 90 kg object that is moving at a constant velocity up a 10 m incline that is 5 m high and has a coefficient of friction of 0.3?
+a. 103.1 N
+b. 511.0 N
+c. 981.0 N
+*d. 882.9 N
+e. 670.83 N
+
+48. What is the force of gravity acting on a 50 kg object with a coefficient of friction of 0.25 that is resting on a plane inclined at 15° to the horizontal?
+a. 103.1 N
+*b. 126.94 N
+c. 490.5 N
+d. 981.0 N
+e. 118.45 N
+
+49. What is the force required to keep an object sliding at a constant velocity when a downward force at a 30° angle, is applied to a 40 kg object with a coefficient of sliding friction of 0.5?
+a. 175.8 N
+b. 234.9 N
+c. 392.4 N
+*d. 318.5 N
+e. 354.6 N
+
+50. What is the force required to keep an object sliding at a constant velocity when an upward force at a 30° angle, is applied to a 40 kg object with a coefficient of sliding friction of 0.5?
+*a. 175.8 N
+b. 234.9 N
+c. 392.4 N
+d. 318.5 N
+e. 354.6 N
+
+51. What is the force required to move a 100 kg object with a coefficient of friction of 0.32 that is resting on an inclined plane at 12° to the horizontal up the plane at constant velocity?
+a. 103.1 N
+*b. 511.0 N
+c. 981.0 N
+d. 882.9 N
+e. 670.83 N
+
+52. What is the force required to move a 100 kg object with a coefficient of friction of 0.32 that is resting on an inclined plane at 12° to the horizontal down the plane at constant velocity?
+*a. 103.1 N
+b. 511.0 N
+c. 981.0 N
+d. 882.9 N
+e. 670.83 N
+
+53. What is the force required to move a 50 kg object as it slides along a horizontal plane at a uniform velocity with a coefficient of friction of 0.2?
+a. 38.4 N
+b. 29.3 N
+c. 49.5 N
+*d. 98.1 N
+e. 42.6 N
+
+54. What is the force that gravity imposes on a 100 kg object with a coefficient of friction of 0.32 that is resting on an inclined plane at 12° to the horizontal?
+a. 103.1 N
+b. 511.0 N
+*c. 981.0 N
+d. 882.9 N
+e. 670.83 N
+
+55. What is the friction angle for a force required to move a 50 kg object as it slides along a horizontal plane at a uniform velocity with a coefficient of friction of 0.2?
+a. 13.33°
+b. 12.31°
+*c. 11.31°
+d. 14.41°
+e. 10.03°
+
+56. What is the friction force acting on a 50 kg object with a coefficient of friction of 0.25 that is resting on a plane inclined at 15° to the horizontal?
+a. 103.1 N
+b. 126.94 N
+c. 490.5 N
+d. 981.0 N
+*e. 118.45 N
+
+57. What is the maximum force that must be applied to overcome static friction and to cause sliding motion?
+a. Stressed friction
+b. Kinetic friction
+*c. Limiting friction
+d. Rolling friction
+e. Fluid friction
+
+58. What is the normal force due to mass an object sliding at a constant velocity when a downward force at a 30° angle, is applied to a 40 kg object with a coefficient of sliding friction of 0.5?
+a. 175.8 N
+b. 234.9 N
+*c. 392.4 N
+d. 318.5 N
+e. 354.6 N
+
+59. What is the normal force due to mass an object sliding at a constant velocity when an upward force at a 30° angle, is applied to a 40 kg object with a coefficient of sliding friction of 0.5?
+a. 175.8 N
+b. 234.9 N
+*c. 392.4 N
+d. 318.5 N
+e. 354.6 N
+
+60. What is the normal force for a 100 kg object moving on a horizontal plane if the coefficient of static friction is 0.4 and of sliding friction is 0.3?
+a. 988.4 N
+b. 994.3 N
+c. 896.2 N
+d. 892.4 N
+*e. 981.0 N
+
+61. What is the normal force on a 50 kg object as it slides along a horizontal plane at a uniform velocity?
+a. 388.4 N
+b. 294.3 N
+*c. 490.5 N
+d. 392.4 N
+e. 423.6 N
+
+62. What is the relationship between rolling friction and sliding friction?
+a. Rolling friction is about 1/1000th that of sliding friction
+*b. Rolling friction is about 1/100th that of sliding friction
+c. Sliding friction is about 1/1000th that of rolling friction
+d. Sliding friction is about 1/100th that of rolling friction
+e. Rolling friction is about 1/10th that of sliding friction
+
+63. What is the resistance to motion when a wheel rolls along a surface?
+a. Stressed friction
+b. Kinetic friction
+c. Limiting friction
+*d. Rolling friction
+e. Fluid friction
+
+64. What occurs when there is resistance to motion in a lubricant?
+a. Stressed friction
+b. Kinetic friction
+c. Limiting friction
+d. Rolling friction
+*e. Fluid friction
+
+65. What would be the force required to restrain a 50 kg object with a coefficient of friction of 0.25 that is resting on a plane inclined at 15° to the horizontal from sliding downwards?
+a. 18.22 N
+b. 6.33 N
+c. 9.65 N
+*d. 8.49 N
+e. 7.49 N
+
+66. When a non parallel force is applied downward on an object, which component must be included as part of the normal force?
+a. Horizontal component
+*b. Vertical component
+c. Angular component
+d. Sum of the Vertical and Horizontal components
+e. Product of the Vertical and Horizontal components
+
+67. When a non parallel force is applied downward on an object, which component is part of the force available to overcome friction?
+*a. Horizontal component
+b. Vertical component
+c. Angular component
+d. Sum of the Vertical and Horizontal components
+e. Product of the Vertical and Horizontal components
+
+68. When a non parallel force is applied upward on an object, which component must be included as part of the normal force?
+a. Horizontal component
+*b. Vertical component
+c. Angular component
+d. Sum of the Vertical and Horizontal components
+e. Product of the Vertical and Horizontal components
+
+69. When a non parallel force is applied upward on an object, which component is part of the force available to overcome friction?
+*a. Horizontal component
+b. Vertical component
+c. Angular component
+d. Sum of the Vertical and Horizontal components
+e. Product of the Vertical and Horizontal components
+
+70. When considering an inclined plane, the force normal to the plane is __________ to the force of gravity.
+a. equal
+*b. not equal
+c. inversely proportional
+d. added
+e. in opposition
+
+71. When dealing with a screw jack, the lead of the screw thread is:
+*a. the axial distance the screw moves when turned one complete revolution.
+b. twice the axial distance the screw moves when turned one complete revolution.
+c. the length of the toggle bar.
+d. the axial distance from a point on one thread to the corresponding point on the next thread.
+e. twice the axial distance from a point on one thread to the corresponding point on the next thread
+
+72. When dealing with a screw jack, the pitch of the screw thread is:
+a. the axial distance the screw moves when turned one complete revolution.
+b. twice the axial distance the screw moves when turned one complete revolution.
+c. the length of the toggle bar.
+*d. the axial distance from a point on one thread to the corresponding point on the next thread.
+e. twice the axial distance from a point on one thread to the corresponding point on the next thread
+
+73. When dealing with screw jacks (single start threads), the velocity ratio of the screw jack is found by:
+*a. distance moved by effort (2πL)/distance moved by load (pitch)
+b. distance moved by load (pitch)/distance moved by effort (2πL)
+c. Actual effort/ideal effort
+d. pitch of thread/distance moved by load
+e. pitch of thread /length of jack handle
+
+74. When two surfaces move relative to one another, _____________ is set up between the surfaces in contact, which tends to oppose motion.
+*a. frictional resistance
+b. momentum tension
+c. tension
+d. sliding force
+e. accelerating
+
+75. When using a screw jack, the velocity ratio is found using the formula:
+a. pitch/2πL
+b. πL/pitch
+*c. 2πL/pitch
+d. pitch/2π
+e. L/pitch
+
+76. Which form of friction is proportional to the normal force that presses the two surfaces together?
+a. Stressed friction
+b. Kinetic friction
+*c. Limiting friction
+d. Rolling friction
+e. Fluid friction
+
+77. Which formula would be used to calculate the force required to move an object up an inclined plan?
+*a. F=Wsina+μWcosa
+b. F=μWcosa-Wsina
+c. F=Wsina-μWcosa
+d. F=μWsina-Wcosa
+e. F=Wcosa-μWsina
+
+78. Which formula would be used to calculate the force required to keep an object from sliding down an inclined plan?
+a. F = Wsina+μWcosa
+b. F = μWcosa-Wsina
+*c. F = Wsina-μWcosa
+d. F = μWsina-Wcosa
+e. F = Wcosa-μWsina
+
+79. What is friction?
+a. Force that encourages relative motion
+*b. A force that acts in a direction opposite to motion and parallel to the contacting surfaces
+c. A forces that is normally dissipated as hydrocarbons
+d. A force that ensures that an object will keep moving in the direction it is going
+e. Exists only when the surfaces are moving relative to each other
+
+
+Chapter 11
+
+1. A 10 m cantilever beam caries a uniformly distributed load of 90N/m. Calculate the bending moment at the centre of the beam.
+a. 450 Nm
+b. 900 Nm
+*c. 1125 Nm
+d. 2250 Nm
+e. 3375 Nm
+
+2. A 10 m cantilever beam carries a load of 600 N at the centre and 1000 N at the free end. Calculate the shearing force at the wall.
+a. 600 N
+b. 1000 N
+c. 400 N
+*d. 1600 N
+e. 700 N
+
+3. A 12 m cantilever beam carries concentrated loads of 800 N, 3m from the wall, and 600 N, 2m from the free end. Calculate the bending moment at the wall.
+a. 2400 Nm
+b. 6000 Nm
+c. 3600 Nm
+d. 4200 Nm
+*e. 8400 Nm
+
+4. A 15 m simply supported beam carries an evenly distributed load of 1800 N/m. Calculate the shear force at a point 5 m from the left support.
+a. 900 N
+*b. 1350 N
+c. 5400 N
+d. 1800 N
+e. 2700 N
+
+5. A 16 m simply supported beam carries 2 concentrated loads. A load of 2000 N is located 4 m from the left support and a load of 1500 N is located 6 m from the right support. Calculate the shear force at the centre of the beam.
+*a. 62.5 N
+b. 8000 N
+c. 1437.5 N
+d. 2062.5 N
+e. 15000 N
+
+6. A 16 m simply supported beam carries an evenly distributed load of 150 N/m. Calculate the bending moment at a point 4 m from the left end.
+a. 9600 Nm
+b. 28800 Nm
+*c. 14400 Nm
+d. 19200 Nm
+e. 96000 Nm
+
+7. A 18 m simply supported beam carries a concentrated load of 3000 N, located 8 m from the right support. Calculate the bending moment at the concentrated load.
+*a. 13333.33 Nm
+b. 3000 Nm
+c. 16666.67 Nm
+d. 1666.67 Nm
+e. 24000 Nm
+
+8. A 20 m simply supported beam carries a concentrated load of 3500 N, located 6 metres from the right support. Calculate the shear force at the middle of the beam.
+a. 14700 N
+b. 2450 N
+c. 3500 N
+d. 21000 N
+*e. 1050 N
+
+9. A 20 m simply supported beam carries concentrated loads of 2300 N, 6 m from the left support, and 1800 N, 4 m from the right support. Calculate the bending moment at the centre of the beam.
+a. 18000 Nm
+b. 13800 Nm
+c. 23000 Nm
+d. 28800 Nm
+*e. 10500 Nm
+
+10. A cantilever beam refers to a beam supported:
+a. at either end
+b. by a single support in the middle
+*c. securely at one end only
+d. by being built into a wall at each end
+e. at both ends
+
+11. A copper bar is 3 m long at 20 degrees C. The coefficient of linear expansion for copper is 18 x 10^-6 per degree C. Find the increase in length of the bar when heated to 30 degrees C.
+a. 4.95 mm
+b. 0.670 mm
+c. 0.495 mm
+d. 1.08 mm
+*e. 0.540 mm
+
+12. A force of 100 kN is applied to a shaft at a radius of 75 mm. If the shaft rotates at 500 rpm, what is the power being transmitted?
+a. 628.41 kW
+*b. 392.55 kW
+c. 562.55 kN/m
+d. 400 W
+e. 235.5 kW
+
+13. A pair of parallel forces of equal magnitude which act in opposite directions and constitute a turning moment are known as:
+a. turning moment
+b. fulcrum
+*c. couple
+d. centroid
+e. second moment
+
+14. A simply supported beam 10 m long rests on a support at each end. Neglecting the weight of the beam, determine the reactions at R1 and R2 when the beam carries downward loads of 100 kN and 200 kN at distances of 2 m and 5 m from the left support (R1).
+*a. 180 kN; 120 kN
+b. 100 kN; 200 kN
+c. 300 kN; 100 kN
+d. 120 kN; 180 kN
+e. 200 kN; 100 kN
+
+15. A steel bar with a tensile strength of 462 MN/m^2 is to carry a tensile load of 12.11 kN. If the factor of safety is 14, find its diameter.
+a. 19.17 m
+b. 25.91 mm
+c. 467.24 mm
+*d. 21.62 mm
+e. 46.7 mm
+
+16. A steel bolt of 2-cm diameter is connecting two metal pieces in such a way that the bolt is in double shear. If the load carried by the metal piece is 100 kN, what is the shear stress in the bolt?
+*a. 159.24 MN/m^2
+b. 141.00 MN/m^2
+c. 141.00 MPa
+d. 151.64 MN/m^2
+e. 318.3 MN/m^2
+
+17. An 8 m cantilever beam carries a uniformly distributed load of 150 N/m. Calculate the shearing force at a point 3 m from the free end.
+a. 150 N
+b. 300 N
+*c. 450 N
+d. 750 N
+e. 1200 N
+
+18. Considering a lever safety valve and taking the moments about the fulcrum, the valve will just be on the point of lifting when:
+a. first moments of area equal second moments of area
+b. boiler pressure equals the load
+*c. clockwise moments equal anticlockwise moments
+d. the summation of moments of weights equal the summation of weights
+e. upward forces equal clockwise moments.
+
+19. Find the centroid of a triangle whose base is 240 mm and perpendicular height is 360 mm.
+a. 130 mm from the base
+b. 24 mm from the base
+*c. 12 cm from the base
+d. 40 cm from the base
+e. 180 mm from the base
+
+20. Find the factor of safety allowed in a piston rod 200-mm diameter if the maximum tensile pull in the rod under working condition is one MN and the tensile strength of the material is 600 MN/m^2.
+a. 24
+*b. 18.85
+c. 10
+d. 12.63
+e. 4.71
+
+21. First moments of a force, area, or volume are so named because:
+a. we calculate each moment individually
+*b. the force, area and volume are multiplied by the first power of the perpendicular distance from the axis
+c. the force, area and volume are applied to only one design calculation
+d. the first moment must be calculated before calculating the second moment
+e. the perpendicular distance from a given point or axis is measured in only one direction.
+
+22. For a hollow circular section, the second moment of area is found by the formula;
+a. (BD³)/12
+b. (BD³)/3
+c. π/(64D⁴)
+*d. (π/64)(D⁴ – D⁴)
+e. π/[4(D⁴ – D⁴)]
+
+23. For a solid rectangular beam, the 2nd moment of area about the neutral axis is found by the formula:
+a. I = (BD³ – bd³)/12
+b. I = E/R
+c. I = M/R
+*d. I = BD³/12
+e. I = BD³/M
+
+24. For a solid round bar, the 2nd moment of area about the neutral axis is found by the formula:
+a. I = BD³/12
+b. I = (BD³ – bd³)/12
+*c. I = πD⁴/64
+d. I = (π/64)D⁴ – D⁴)
+e. I = D/y
+
+25. For symmetrical solid bodies, the center of gravity can be found by:
+*a. C of G = summation of moments of area/summation of areas
+b. C of G = 1/2 height from the base
+c. C of G = area * distance squared
+d. C of G = summation of area/summation of volumes
+e. C of G = summation of weights/summation of areas.
+
+26. Graphs are drawn in the study of bending of beams to:
+a. represent the stress and strain in the beam
+b. make it easier for the design of the beam
+*c. represent the shearing force and bending moment variations over the length of the beam
+d. increase your mechanical drawing knowledge and ability
+e. help calculate the reactions at the supports
+
+27. Hooke's Law states that within elastic limits the strain is:
+a. directly inversely to the stress
+b. directly proportional to the load
+c. two times the stress
+*d. directly proportional to the stress
+e. less than the stress
+
+28. If a beam is at rest then:
+a. there are no forces acting on the beam
+b. the distributed loads equal the concentrated loads
+c. all the moments are equal to zero
+d. R1 is equal to R2
+*e. the rules of equilibrium are met
+
+29. If an area is divided into small elements, the second moment of the whole area is given by:
+a. sum of each element of area
+b. sum of the distance of each element of area from a given axis
+c. products of each element of area
+*d. summation of the products of each element of area and their distance from a given axis squared
+e. products of the distance of each element of area from the given axis.
+
+30. If the expansion of a material is restricted, the material will:
+a. expand and snap
+*b. be strained due to the restriction and a stress will result
+c. carry an equivalent load as the restricting force
+d. be stretched and a stress will result
+e. will be compressed due to a suddenly applied load.
+
+31. In a reciprocating engine the torque __________ throughout a revolution.
+a. remains steady
+*b. varies
+c. decreases
+d. increases
+e. fluctuates
+
+32. In shearing force and bending moment diagrams the base line represents the:
+a. weight of the beam
+b. thickness of the beam
+c. positive and negative forces
+d. reactions of the support
+*e. length of the beam
+
+33. In shearing force and bending moment diagrams:
+*a. the graphs may be plotted above or below the base line
+b. the graphs are plotted above the baseline
+c. the graphs are plotted below the baseline
+d. the upward forces are always negative and the downward forces are positive
+e. the upward forces are always positive and the downward forces are always negative
+
+34. In the case of direct tensile or compressive forces, the area carrying the force is the:
+a. area to be sheared through in the direction of the line of action of the force
+*b. cross section in the plane of the material, normal to the direction of the force
+c. area that tends to be lengthened or stretched
+d. cross-section in the plane of the material parallel to the direction of the force
+e. area that tends to be compressed or shortened
+
+35. In the drawing of bending moment and shearing force diagrams it is advisable to:
+a. have them side by side
+b. draw the shearing force first then the bending moment diagram then the load diagram
+c. use an extremely sharp #2 pencil
+*d. align all diagrams vertically (under each other) with the load diagram at the top followed by the shearing force and bending moment diagrams
+e. draw all diagrams on separate sheets of paper
+
+36. In the torsion equation the symbol ? (theta) is:
+a. modulus of rigidity
+b. polar second moment of area
+c. shear stress at outer fibres
+d. the angle of twist in degrees
+*e. the angle of twist in radians
+
+37. In torsion calculations at the center of the shaft the stress is __________, __________ uniformly to a __________ at the outer skin.
+*a. nil, increasing, maximum
+b. greatest, decreasing, minimum
+c. nil, decreasing, minimum
+d. greatest, increasing, maximum
+e. maximum, decreasing, increasing
+
+38. In torsion calculations the shear stress divided by the shear strain is a constant for any given material and is called:
+a. general torsion equation
+b. modulus of elasticity
+c. the second moment
+d. the first moments
+*e. modulus of rigidity
+
+39. In turbines the mean torque is __________ the maximum torque.
+*a. equal to
+b. less than
+c. inversely proportional to
+d. one half of
+e. more than
+
+40. Poisson's Ratio (u) is equal to:
+a. ultimate stress / working stress
+b. load / area
+c. shear stress / shear strain
+*d. lateral strain / axial strain
+e. ultimate stress/working stress.
+
+41. Provided a material is strained within its elastic limit, _____________ states that stress is proportional to strain.
+a. Poisson's ratio
+*b. Hooke's law
+c. Newton's 1st law
+d. Newton's 2nd law
+e. Modulus of elasticity
+
+42. Second moments of a force, area or volume are so named because:
+*a. the force, area or volume are multiplied by the second power of the perpendicular distance from a given point or axis
+b. we calculate each moment twice
+c. the force, area and volume are applied to two design calculation
+d. the first moment must be calculated before calculating the second moment
+e. the perpendicular distance from a given point or axis is measured in two directions.
+
+43. Second moments of area are used in designing shafts and beams and indicate the capacity of the section to:
+a. resist horizontal forces
+*b. resist bending and buckling or torsion about a certain axis
+c. counterbalance vertical forces
+d. resist unequal upward and downward forces
+e. counterbalance the first moment about an axis parallel to and at some distance from the axis passing through the centroid of the area.
+
+44. Shear strain is measured by the _____________ caused by shear stress.
+a. change in length
+*b. angle of distortion
+c. torque
+d. linear strain
+e. change in area
+
+45. Shear strain is most commonly encountered when dealing with:
+a. stress calculations in beams
+b. load calculations in beams
+c. strain calculations in shafts
+*d. torsion calculations in shafts
+e. ultimate tensile strength calculations
+
+46. Shear stress of a material results when the force applied:
+a. tends to shorten the material
+b. tends to stretch the material, until it breaks
+*c. tends to cause the particles of the material to slide over each other.
+d. punctures the material
+e. is linear
+
+47. Strain can be defined as the:
+a. tenacity of a material
+*b. change of shape that takes place in a material due to it being stressed
+c. force that tends to lengthen a material
+d. change in the factor of safety of a material due to it being stressed
+e. loading at which a material will not return to its original shape.
+
+48. Stress is measured in terms of:
+a. load/effort
+b. force per unit distance (Nm)
+*c. force or load per unit area (N/m^2)
+d. change of length/original length
+e. load/change in length
+
+49. Stress is the:
+*a. internal resistance set up in a material when an external force is applied
+b. maximum force required to break a material
+c. change of shape that takes place in a material due to it being strained
+d. external resistance set up in a material when an internal force is applied
+e. deformation which occurs when a material is subjected to an external force
+
+50. The amount of expansion of a metal when heated depends upon:
+*a. temperature difference x original length x coefficient of linear expansion
+b. temperature difference x increase in length x modulus of elasticity
+c. temperature difference x original length x compressive strain
+d. temperature difference x increase in length x coefficient of thermal expansion
+e. temperature difference x original length x modulus of elasticity.
+
+51. The basic units of __________ are Newton per metre squared.
+a. force
+b. strain
+c. elasticity
+d. rigidity
+*e. stress
+
+52. The bending moment at any section of a beam is the algebraic sum of all the:
+a. external forces perpendicular to the beam
+*b. moments of the forces on one side of that section
+c. moments of the forces
+d. forces of the reactions from the supports
+e. moments of the force on both sides of that section
+
+53. The center of a plane area is called the:
+a. couple
+*b. centroid
+c. second moment of area
+d. polar second moment
+e. first moment of area
+
+54. The center of gravity of a mass is:
+a. the highest point on any regular body
+*b. the point through which the entire weight of the mass may be considered to be acting
+c. also referred to as the moment of inertia
+d. the algebraic sum of all moments of force about a given point
+e. the midpoint between the base and the apex of a triangle.
+
+55. The centroid of a hemisphere is:
+a. 0.424r from diameter
+b. 1/4 height from base
+c. 1/3 height from base
+*d. 3/8r from diameter
+e. 4r/3π
+
+56. The centroid or center of an area may be found by taking the:
+*a. first moments of area
+b. second moments of area
+c. algebraic sum of horizontal forces
+d. algebraic sum of vertical forces
+e. algebraic sum of upward forces
+
+57. The centroid or center of gravity of a parallelogram is at:
+a. 3/8r from diameter
+*b. intersection of diagonals
+c. 1/3 height from base
+d. 1/4 height from base
+e. 4r/3π
+
+58. The centroid or center of gravity of a pyramid or cone is at:
+*a. 1/4 height from base
+b. 1/3 height from base
+c. intersection of diagonals
+d. 0.424r from diameter
+e. 38r from the center
+
+59. The centroid or center of gravity of a triangle is at:
+a. 4r/3π
+b. 1/4 height from base
+*c. 1/3 height from base
+d. 1/2 height from the base
+e. 3/8 r from the center
+
+60. The coefficient of linear expansion for a metal is:
+a. unit expansion for each degree decrease in temperature
+b. energy stored in a material strained within the elastic limit
+*c. unit expansion lengthwise for each degree increase in temperature
+d. expansion widthwise for each degree increase in temperature
+e. unit compression for each degree increase in temperature.
+
+61. The elastic limit of a material is:
+a. the limit of loading at which a material will not return to its original size and shape when the loading is removed
+*b. the limit of loading at which a material will return to its original shape and size after the force or loading is removed
+c. states that within the elastic limit, stress is proportional to strain
+d. the ratio of the increase or decrease in length to the original length
+e. the ratio of ultimate stress to working stress.
+
+62. The factor of safety of a material is the:
+a. ratio of the working load to the area of cross section
+b. ratio of its change in length to its original length
+*c. ratio of the elastic limit to the working stress
+d. maximum force required to break the material divided by its area of cross section
+e. ratio of direct stress to direct strain.
+
+63. The graphs drawn in the study of the moments of beams are called:
+a. mechanical drawings
+b. reaction graphs
+c. parabola diagram
+*d. shearing force and bending moment diagrams
+e. freehand sketches
+
+64. The mean torque in a propeller shaft is 2.26 x 105 Nm when running at 140 rpm. Find the power transmitted.
+a. 3313 W
+b. 313 kW
+c. 4000 kW
+d. 198.7 kW
+*e. 3313 kW
+
+65. The modulus of rigidity of a material is equal to:
+a. the direct stress divided by the direct strain
+b. the direct stress divided by the shear strain
+*c. the shear stress divided by the shear strain
+d. linear stress divided by linear strain
+e. ultimate stress divided by working stress
+
+66. The moment of a force applied to a shaft which tends to twist or turn is termed: 
+  1. a turning moment 
+  2. a twisting moment 
+  3. torque 
+  4. torsion
+a. 1 and 3
+b. 2 and 4
+c. 2, 3 and 4
+*d. 1, 2, 3 and 4
+e. 1, 2, and 3
+
+67. The moment of a force is:
+a. the product of two equal but opposite parallel forces, not in line but acting together
+*b. the product of the force and the perpendicular distance from the point about which moments are taken
+c. second moment of area multiplied by the distance squared
+d. the product of the perpendicular distance from the point about which moments are taken
+e. the force divided by the perpendicular distance from the point about which the moments are taken.
+
+68. The perpendicular distance L, between the two forces of a couple is known as the:
+a. length of couple
+b. first moment of areas
+c. centroid
+d. axis
+*e. arm of the couple
+
+69. The phrase a simply supported beam" refers to a beam:"
+a. supported in the middle
+b. with more than 3 supports
+c. supported at only one end
+d. supported from above
+*e. supported at both ends
+
+70. The phrase concentrated loads" refers to:"
+*a. loads concentrated at definite points along the beam
+b. one load concentrated at one end of the beam
+c. the same load per metre of the beam
+d. loads concentrated at each end of the beam
+e. a load distributed along the length of the beam
+
+71. The phrase distributed loads" refers to:"
+a. loads at a definite point
+*b. loads which are spread over the whole or part of the beam
+c. loads at both ends of the beam
+d. one load concentrated at one end of the beam
+e. any of the above could be called a distributed load
+
+72. The second moment of a circular disk of diameter “D” is found by the formula:
+a. π/(64D^2)
+*b. (π/64)(D⁴)
+c. π/(32D⁴)
+d. π/(12D⁴)
+e. (BD⁴)/12
+
+73. The second moment of a triangle about an axis passing through it centroid and parallel to the base is found by the formula
+a. (BD³)/12
+b. (BH³)/18
+*c. (BH³)/36
+d. (BH³)/12
+e. (BH³>)/3
+
+74. The second moment of area is called the:
+a. Centroid" of the area"
+*b. Moment of Inertia" of the area"
+c. Summation" of the area"
+d. Parallel axis" of the area"
+e. center of the area
+
+75. The second moment of area is equal to the:
+*a. area multiplied by the distance squared
+b. area multiplied by the distance
+c. summation of moments of area divided by the area
+d. area divided by the distance squared
+e. first moment multiplied by the distance squared.
+
+76. The second moment of area of a solid rectangular section is found by the formula:
+a. (BD^3)/3
+b. (BD^3 – bd^3)/12
+c. (B^3D)/12
+d. (B^3D)/3
+*e. (BD^3)/12
+
+77. The stress allowed in any piece of machinery under working conditions is known as __________ .
+a. factor of safety
+b. Poisson's ratio
+c. modulus of elasticity
+*d. working stress
+e. shear stress
+
+78. The term shearing forces at any section of a beam refers to the:
+*a. algebraic sum of all the external forces perpendicular to the beam on one side of that section
+b. algebraic sum of all the moments of the forces on one side of that section
+c. sum of the reactions from R1 and R2
+d. algebraic sum of all the external forces
+e. algebraic sum of all external forces perpendicular to the beam on both sides of that section
+
+79. The term “second polar moment” refers to:
+*a. a second moment taken about an axis at right angles to both the vertical axis (yy) and horizontal axis (xx)
+b. a second moment taken about an axis through the center of gravity of any regular object
+c. a second moment taken through an axis through the center of gravity of any irregular object
+d. the second moment of a hollow circular section
+e. the second moment of a solid circular section
+
+80. The torque in the bolts connecting two shafts is __________ the torque transmitted from shaft to another.
+a. twice
+b. greater than
+c. less than
+d. one-half
+*e. equal to
+
+81. The types of beams are distinguished by:
+*a. the method in which they are supported
+b. the material they are made from
+c. the amount of load they carry
+d. if they are in a horizontal or vertical position
+e. the position of the loads they carry
+
+82. The ultimate tensile strength of a material is:
+a. the maximum shear load / thickness
+*b. maximum breaking force / original area of cross section
+c. shear strength * original area of cross section
+d. shear strength * maximum shear load
+e. maximum shear load/area resisting the load.
+
+83. The _________ at any section of a beam is the algebraic sum of all the external forces perpendicular to the beam on one side of that section.
+a. torque
+b. bending moment
+c. reaction force
+*d. shearing force
+e. concentrated force
+
+84. The __________ at any section of a beam is the algebraic sum of all the moments of the forces on one side of that section.
+*a. bending moment
+b. evenly distributed force
+c. torque
+d. shearing force
+e. concentrated force
+
+85. To convert degrees to radians:
+a. divide by 76.2
+*b. divide by 57.3
+c. divide by 360
+d. divide by 180
+e. divide by 90
+
+86. To find the centroid of a regular figure, the procedure is to:
+*a. divide the figure into areas whose centroids are known and take moments of these areas about some plane and then calculate their algebrain cum
+b. add together the first ordinate, last ordinate, four times the even ordinates and twice the odd ordinates, and multiply by the area whose centroids are known
+c. find the moment of the volumes of areas
+d. divide the figure into areas whose centroids are unknown and take moments of these areas about some plane and then equate to the moment of the total area of the plane
+e. divide the figure into areas whose centroids are unknown and then equate the algebraic sum of the vertical forces
+
+87. We can state that a system is in equilibrium if:
+*a. the resultant of all the forces and moments in the system is zero
+b. the resultant of all forces and moments in the system is a negative number
+c. if clockwise moments equal total downward forces
+d. if the clockwise moments equal the total upward forces
+e. if the anticlockwise moments equal the total downward moments
+
+88. What is the effect of bending a beam?
+a. the beam will tend to hog
+b. the beam will tend to sag
+c. the beam tends to elongate
+*d. the bending causes tensile and compressive strains in it
+e. the bending causes no tensile or compressive strains
+
+89. When a force tends to lengthen a material, or tear it apart, the stress is referred to as:
+a. compressive stress
+*b. tensile stress
+c. shear stress
+d. ultimate tensile strength
+e. linear strain
+
+90. When a moment of force has a tendency to twist or rotate a body, such as turning a shaft in its bearings, it is called:
+*a. torque or turning moment
+b. rotary power
+c. moment of inertia
+d. brake power
+e. radius of gyration
+
+91. When an applied force tends to shorten or crush a material, it is known as:
+a. linear strain
+b. ultimate tensile strength
+c. shear stress
+*d. compressive stress
+e. tensile stress
+
+92. When dealing with rotary power, such as brake power, the power is calculated using the following formula:
+*a. power (W) = torque (Nm) x w (rad/s)
+b. power (W) = torque (Nm) x w (rad/s^2)
+c. power (W) = force (N) x alpha (rad/s^2)
+d. power (kW) = torque (N) x w (radians)
+e. power (kW) = radius of gyration (m) x w (radians)
+
+93. When direct (tensile or compressive) stress is divided by direct strain, the constant is termed:
+a. Poisson's ratio
+b. modulus of rigidity
+c. factor of safety
+d. Hooke's constant
+*e. modulus of elasticity
+
+94. When finding the centroid of a figure that is not symmetrical about the vertical center line:
+a. moments are taken about a horizontal plane to find the centroid in that direction
+*b. moments are taken about a vertical plane to find the centroid in that direction
+c. moments are taken about a diagonal plane to find the centroid in that direction
+d. second moments of area are used to find the centroid in that direction
+e. moments are taken about the horizontal bas line of the figure to find the centroid in that direction.
+
+95. When loads are not perpendicular to a beam, which of the following methods or method can be used to take moments: 
+  1) by finding the perpendicular distance from the line of action of each inclined load to the chosen point 
+  2) by taking the reactions and determining them as loads 
+  3) by resolving the inclined loads into their vertical and horizontal components and treating these components as actual loads 
+  4) by resolving the inclined loads into their horizontal components and dealing with these as true loads
+a. 1, 2
+b. 2, 4
+c. 3, 4
+*d. 1, 3
+e. 2, 3
+
+96. When measuring the first moment of a force, the basic units are:
+*a. Newton-metre
+b. Newton/metre square
+c. Newton
+d. kiloNewton
+e. metres to the fourth power
+
+97. When two or more bars of equal length carry a load between them, as each is compressed by the same amount their: 
+  1) stresses must be equal 
+  2) load carried by each bar must be the same 
+  3) strains must be equal 
+  4) sum of the loads carried by each bar must equal the total load carried
+a. 1, 4
+*b. 3, 4
+c. 2, 3
+d. 1, 2
+e. 1, 3
+
+98. Which of the following formulas represents the maximum bending moment of a simply supported beam carrying a concentrated load of W at midlength?
+a. M max = WL/8 at midlength
+b. M max = WL/2 at midlength
+c. M max = 2WL
+d. M max = WL at midlength
+*e. M max = WL/4 at midlength
+
+99. Which of the following formulas represents the maximum bending moment of simply supported beam carrying a uniformly distributed load of W per unit length over the entire length, the total load on the beam being W = WL?
+a. M max = WL at midlength
+b. M max = WL/2 at midlength
+c. M max = WL/4 at midlength
+*d. M max = WL/8 at midlength
+e. M max = 2WL
+
+100. Which of the following formulas represents the maximum bending moment of a cantilever with a concentrated load (W) at the free end?
+*a. M max = WL at the wall
+b. M max = WL/2 at the wall
+c. M max = WL/4 at midlength
+d. M max = WL/8 at midlength
+e. M max = WL at the mid length
+
+101. Which of the following formulas represents the maximum bending moment of a cantilever with a uniformly distributed load of W per unit length over the entire length, total load on beam being W = WL?
+a. M max = WL at the wall
+*b. M max = WL/2 at the wall
+c. M max = WL/4 at midlength
+d. M max = WL/8 at midlength
+e. M max = WL/2 at the mid length
+
+102. ____________ is measured as the change of length per unit length which occurs when a tensile or compressive force is applied.
+*a. Linear strain
+b. Shear stress
+c. Ultimate stress
+d. Poisson's ratio
+e. Modulus of rigidity
+
+103. ______________ are used in design calculations in the work on strengths of beams and shafts.
+a. First moments of areas
+b. Centroids
+c. Parallel axes
+d. Polar second moments
+*e. Second moments of areas.
+
+104. _______________ is equal to the change of length of a material divided by the original length of the material.
+a. Poisson's ratio
+b. Shear strain
+*c. Lateral strain
+d. Modulus of rigidity
+e. Modulus of elasticity
+
+105. The theory of bending is studied to enable: 
+  1. the design of beams to carry loads within safe limits 
+  2. calculations to determine stresses to be made 
+  3. to determine the reactions of the supports
+a. 1 only
+*b. 1 and 2
+c. 2 only
+d. 3 only
+e. 2 and 3
+
+
+Chapter 12
+
+1. A measure of the mass per unit volume is called:
+a. the specific heat of the substance
+*b. the density of the substance
+c. the viscosity of the substance
+d. the specific weight of the substance
+e. none of the above
+
+2. A short length of pipe which tapers from full bore at each end to a smaller (throat) bore in the middle is known as:
+a. a U-tube manometer
+b. a barometer
+c. a psychrometer
+d. an orifice plate
+*e. a venturi
+
+3. A venturi meter consists of:
+*a. a short length of pipe which is full bore at each end, a smaller bore in the middle
+b. two pipes at right angles to each other
+c. a length of pipe with a moveable restriction
+d. a length of pipe with a stationary mechanical restriction
+e. a nipple and an elbow screwed together
+
+4. A venturi meter is used to measure:
+a. chemicals used in a boiler
+b. amount of salt in a brine tank
+*c. the rate of flow of liquid in a pipe
+d. the alkalinity of liquids
+e. the conductivity of liquids
+
+5. A venturi meter is usually installed:
+a. adjacent to the brushes of a DC machine
+b. in a vertical position
+c. at an angle to the flow
+*d. in a horizontal position
+e. with duct tape
+
+6. According to Bernoulli's equation, if the velocity head and the elevation head both decrease, then the pressure head must:
+*a. increase
+b. decrease proportionately
+c. have a high kinetic energy
+d. remain constant
+e. be equal to zero
+
+7. Bernoulli's Principle implies that if no energy is added or subtracted from an incompressible liquid as it flows then:
+a. the flow will decrease
+b. the total head will change
+c. the pressure will increase
+*d. the total head remains unchanged
+e. the flow will increase
+
+8. Bernoulli's equation is used in:
+a. measuring the pressure in a pipe
+b. measuring the pressure in a tank
+*c. measuring the flow of liquid through a pipe
+d. measuring the amount of liquid in a tank
+e. the temperature of the flowing liquid
+
+9. Bernoulli's equation applies to a section of pipe, which must contain:
+a. several different liquids
+*b. an incompressible fluid
+c. steam or compressible gasses
+d. liquid at its boiling point
+e. non-condensable gases
+
+10. Bernoulli's theorem implies that the total energy contained in a given quantity of water is due to:
+a. mechanical energy, solar energy and electrical energy
+*b. potential energy, kinetic energy, and flow energy
+c. thermal energy, mechanical energy, and nuclear energy
+d. its height, viscosity and enthalpy
+e. its net positive suction head
+
+11. Calculations of the flow of a liquid through an orifice are:
+a. calculated from the mass flow and density
+b. based on Bernoulli's theory
+c. calculated from the specific gravity and pressure due to head
+d. calculated in Imperial units only
+*e. based upon the theory of conservation of energy
+
+12. Density of a substance is measured in:
+a. Newtons per cubic meter
+b. Joules per cubic meter
+*c. kilograms per cubic meter
+d. kilogram per square meter
+e. kilogram per kN
+
+13. Expansion of a fluid takes place on a (an):
+a. linear basis only
+b. superficial basis only
+*c. volumetric basis
+d. two dimensional basis only
+e. imaginary plane
+
+14. Fluid mechanics represents that branch of applied mechanics dealing with:
+a. the amount of fluid in a tank or vessel
+*b. the behavior of fluids, at rest and in motion
+c. the flow of water to a boiler
+d. the amount of steam leaving a boiler
+e. the amount of condensate in a hotwell
+
+15. Fluids are:
+*a. substances capable of flowing which conform to the shape of containing vessels
+b. any substance which will flow when heated
+c. any substance heated above its boiling point
+d. any substance which have a definite rigid shapes
+e. substances which always cause rusting
+
+16. Hydraulics is a branch of mechanics which deals with:
+*a. liquids
+b. measurement of oil
+c. hydraulic machines only
+d. oil viscosity only
+e. pneumatic controllers and valves
+
+17. If two cylindrical tanks (resting vertically on their ends) have diameters of 1.2 m and 20 m respectively and each tank contains a 6.0 m height of glycol, the total force that the liquid exerts on each tank bottom is equal to:
+a. column height x pH of the glycol x 9.81 x bottom area
+b. volume of glycol x viscosity of the glycol
+*c. column height x specific weight glycol x bottom area
+d. mass of the glycol x its viscosity
+e. is independent of the tank diameters
+
+18. If two cylindrical water tanks (resting vertically on their ends) have diameters of 1.2 m and 20 m respectively and each tank contains a 6.0 m height of glycol. The total force of the liquid on each tank bottom is:
+a. independent of the density of the glycol
+b. independent of the height of liquid in each tank
+c. identical
+d. dependent on the mass of the empty tank
+*e. dependent on the area of each tank bottom
+
+19. In a laminar flow the fluid particles move along:
+a. in a haphazard fashion in all directions
+b. in eddy currents through the piping system
+*c. straight parallel paths in layers
+d. so slowly that the flow is not noticeable
+e. set migration route
+
+20. In Bernoulli's equation, because we assume that no energy is lost or gained, the total head:
+a. varies as the relative density of the liquid changes
+b. depends on the number of pumps in the system
+*c. remains at a constant level
+d. will always be equal to zero meters
+e. can never reach 2.5 meters
+
+21. Kinetic energy is energy that a fluid possesses:
+a. due to its static friction
+b. due to its height
+c. due to its pressure
+d. due to its pH value
+*e. due to its velocity
+
+22. Mass flowing per unit time is termed the:
+a. center of mass
+*b. mass flow rate
+c. flow velocity
+d. coefficient of reduction area
+e. All of the above
+
+23. Potential energy is energy that a fluid possesses:
+a. due to its mass flow
+b. due to its pressure
+*c. due to its height
+d. due to its velocity
+e. due to its viscosity
+
+24. Pressure energy is energy that a liquid possesses:
+a. due to its mass flow
+b. due to its compression ratio
+c. due to its velocity
+*d. due to its pressure
+e. due to its misdibility
+
+25. The center of pressure on an immersed area is the:
+a. geometric center of the immersed area
+b. point at which a change in load will cause it to rise or sink
+*c. location of the average pressure on that area
+d. point at which the pressure is equal in all directions
+e. centroid of the area
+
+26. The coefficient of volumetric expansion is:
+a. the same as the coefficient of linear expansion
+b. 2 times the coefficient of linear expansion
+c. also known as the superficial coefficient of expansion
+d. has nothing to do with the coefficient of linear expansion
+*e. 3 times the coefficient of linear expansion
+
+27. The fluid pressures exerted on a submerged body:
+*a. act perpendicularly on the body's surface
+b. are equal at all depths
+c. are dependent on the pH of the fluid
+d. are independent of the fluid's density
+e. are dependent on the body's density
+
+28. The height of a column of liquid which will produce a given pressure intensity represents its:
+a. head
+*b. pressure head
+c. relative density
+d. negative temperature coefficient
+e. density
+
+29. The measure of a fluid's resistance to shear is known as the:
+*a. coefficient of absolute viscosity of the fluid
+b. tensile stress of the fluid
+c. pH of the fluid
+d. conductivity of the fluid
+e. density of the fluid
+
+30. The ratio of the mass of a substance to the mass of an equal volume of water is its:
+a. viscosity
+b. specific weight
+c. coefficient of volumetric expansion
+d. density
+*e. relative density
+
+31. The relative density of a substance is:
+a. a measure of the mass per unit volume of a substance
+b. a measure of the mass of that substance to that of oil
+c. the ratio of the mass of that substance to the mass of an equal volume of mercury
+*d. the ratio of the mass of that substance to the mass of an equal volume of a pure water
+e. all of the above
+
+32. The specific gravity of fresh water and gold are respectively:
+a. 0.99 and 13.6
+b. 1.03 and 19.0
+c. 1.01 and 11.4
+d. 1.00 and 15.1
+*e. 1.00 and 19.3
+
+33. The “total head” in Bernoulli's equation is the sum of the:
+a. net positive suction head, the suction lift and the lift of the valve
+b. specific weight of water plus the specific weight of mercury
+c. liquid levels in the two legs of the u-tube manometer
+*d. pressure head, the elevation head and the velocity head
+e. head above sea level
+
+34. To apply Bernoulli's equation properly: 
+  1) it is valid only for incompressible fluids 
+  2) there can be no mechanical devices between the two sections of interest in the system 
+  3) there can be no heat transferred into or out of the fluid 
+  4) imperial units must be used 
+  5) the piping system must be made of mild steel
+a. 1, 2, 5
+b. 1, 3, 5
+*c. 1, 2, 3
+d. 3, 4, 5
+e. 2, 3, 4
+
+35. Volume flowing per unit time is calculated by multiplying:
+a. fluid density by the acceleration of gravity
+b. the mass flow by the flow area
+*c. flow velocity times the flow area
+d. the mass by the acceleration of gravity
+e. the flow velocity (m/s) by the volume (m^3)
+
+36. Weirs are classified according to:
+a. the size of the opening
+b. the type of material
+*c. the shape of the opening
+d. the distance to the bottom
+e. the cost of the material
+
+37. When solids are heated they will expand in:
+a. length
+b. width
+c. thickness
+d. length and width
+*e. length, width, and thickness
+
+38. When the pipe section size expands in a piping system:
+a. the pressure head decreases because the velocity head increases
+*b. the pressure head increases because the velocity head decreases
+c. the pressure head equals the velocity head
+d. the pressure head decreases because the velocity increases
+e. the elevation head, pressure head and velocity are identical
+
+39. In the study of the behavior of fluids the critical velocity" depends on:"
+*a. the viscosity for the fluid and the size of the pipe
+b. the uniformity of the fluid and the size of the pipe
+c. the steadiness of the fluid and the size of the pipe
+d. the type of the fluid and its resistance to shear
+e. only the size of the pipe

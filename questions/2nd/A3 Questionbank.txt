@@ -1,0 +1,3666 @@
+
+Chapter 1
+
+1. A bar is welded between adjacent tubes:
+a. in tangent tube walls
+*b. in membrane walls
+c. in stud tube walls
+d. in order to attach thermocouples
+e. so that they can be welded to the outside wall
+
+2. A completely drainable type of superheater features the tubes looping __________ from the headers.
+a. downward
+b. horizontally
+c. inversely
+*d. upward
+e. vertically
+
+3. A decrease in the output temperature of a convection superheater will result when:
+a. there is an increase in the amount of excess air
+b. there is an increase in gas recirculation
+c. the burners are tilted upwards
+d. less combustion gas is by-passed around them
+*e. there is a decrease in steam load
+
+4. A flat stud tube wall has:
+a. a steel casing as an outer coating
+*b. tubes that are backed by castable refractory
+c. a surface layer of plastic insulation
+d. tubes backed by plastic refractory
+e. an air tight form
+
+5. A non-tight casing:
+*a. only serves to protect the insulation
+b. is usually constructed of flanged panels
+c. is formed when using membrane walls
+d. fails to improve the appearance of the boiler
+e. is suitable for induced draft systems
+
+6. A quick acting and sensitive control for regulating steam temperature is:
+a. adjusting the furnace temperature
+b. using baffles
+c. using any type of attemperator
+d. using surface to surface attemperators
+*e. using spray attemperators
+
+7. A tangent tube wall has:
+a. two layers of insulation
+b. tubes spaced apart with fire brick filling the spaces
+c. studs on the tubes to protect the brick
+*d. tubes backed by plastic refractory
+e. is similar to a block and tube wall
+
+8. Advantages of locating the superheater attemperator between superheater stages instead of at the superheater outlet is that:  
+  1. control is more direct  
+  2. the spray helps to protect the superheater metals from overheating  
+  3. there is less danger of water carrying over into the turbine  
+  4. steam enters the second stage superheater at a uniform temperature  
+  5. the second stage superheater can be cut out if desired
+a. 1, 2, 3
+b. 1, 2, 3, 4
+*c. 2, 3, 4
+d. 2, 3, 4, 5
+e. 3, 4, 5
+
+9. Air heaters may be classed in regard to their:
+a. location
+b. method of heat transfer
+*c. principle of operation
+d. heat recovery efficiency
+e. orientation
+
+10. Airtight casings are usually constructed of:
+a. corrugated steel
+b. metal lath
+*c. flanged panels
+d. fabricated walls
+e. tubes
+
+11. Attemperation is a method of controlling steam temperature by:
+a. changing the amount of gas flow across the tubes
+*b. removing heat from the steam
+c. bypassing a portion of steam around the superheater
+d. mixing steam with feedwater
+e. reducing the saturation temperature
+
+12. Design considerations for the reheater are the same as those for the superheater except:
+a. reheaters require the use of high alloy steel tubing
+*b. the pressure drop is more critical
+c. corrosion of the outside tube surfaces is accelerated
+d. the steam outlet temperature must be higher
+e. the reheater uses a separate furnace
+
+13. Due to its advantages, ___________ wall construction is used extensively in central station units and in industrial boilers.
+a. brick and tube
+b. flat stud tube
+c. banked
+*d. membrane
+e. tangent tube
+
+14. Economizers may be classed in regard to their:
+a. principle of operation
+*b. location
+c. method of heat transfer
+d. heat recovery efficiency
+e. size
+
+15. Generally the economizer is arranged for:
+*a. downward flow of gas and upward flow of water
+b. upward flow of gas and downward flow of water
+c. parallel flow of gas and water
+d. angential flow of gas and water
+e. vertical flow
+
+16. In flat studded tube walls, the tubes are backed by __________ held in place by metal lath.
+*a. castable refractory
+b. insulation
+c. a casing
+d. studs
+e. a wire mesh
+
+17. In modern steam generating units, about _______ percent of the economically recoverable heat is transferred to the boiler waterwalls, superheater and reheater, the other ______ percent of the recoverable heat is absorbed in the economizer and air heater.
+a. 95, 5
+b. 90, 10
+c. 85, 15
+*d. 80, 20
+e. 70, 30
+
+18. It is often necessary to de-superheat steam because:
+*a. overheating of tubes could occur due to high temperatures
+b. superheaters are generally located in high temperature gas zones
+c. turbines are not designed to handle steam above 210°C superheat
+d. superheat steam provides the best source of feed heating
+e. of high saturation temperatures
+
+19. Large boilers are top supported by means of:
+a. welded stays
+*b. hangers
+c. steel framework
+d. channel beams
+e. the roof
+
+20. Large boilers are __________ supported by means of steel columns which require massive foundation piers.
+a. bottom
+b. horizontally
+c. individually
+d. separately
+*e. top
+
+21. Major support for pendant reheaters:
+a. comes from lugs attached to the tube walls
+b. is made with stringer tubes
+*c. comes from points located outside the gas stream
+d. have the tubes supporting themselves
+e. are from the furnace flooring
+
+22. Membrane walls are advantageous in that they eliminate __________ maintenance in the furnace.
+a. tube
+b. structural
+c. outer casing
+d. leakage
+*e. refractory
+
+23. Mineral wool may be comprised of molten __________, blown into fibers by steam or air jets.
+  1. asbestos  
+  2. ceramics  
+  3. glass  
+  4. rock  
+  5. slag
+a. 1, 2, 3
+b. 1, 3, 5
+c. 2, 3, 5
+d. 2, 4, 5
+*e. 3, 4, 5
+
+24. Plastic insulation is made up of:
+*a. mineral wool fibres and clay
+b. diatomaceous earth
+c. magnesia
+d. kaolin clay
+e. sand
+
+25. Pressure casings must be airtight and are therefore:
+a. sealed with plastic insulation
+*b. always welded
+c. painted up with asbestos cement
+d. covered with expanded metal lath
+e. glued and reveted
+
+26. Radiant superheaters may be made into the form of non drainable __________ which hang in the furnace where they are exposed to radiation from the fire.
+a. headers
+*b. panels
+c. blowdown
+d. convection sections
+e. drums
+
+27. Radiant superheaters:
+a. have a rising steam temperature-load characteristic
+b. are always placed above the boiler convection banks
+c. are generally used for the primary stage of superheating
+*d. are most often of the pendant type
+e. are separately fired
+
+28. Recuperative designed air heaters:
+a. are the primary source for air heating
+b. utilize segmented baskets for heat transfer
+*c. may use steam to increase tube temperature
+d. have gas and air come into direct contact
+e. are placed between the secondary superheater and economizer
+
+29. Superheat improves the efficiency of a steam generator because:
+*a. the energy in the superheat is essentially all recoverable in a turbine
+b. the pressure is greater
+c. there is more latent heat in the steam at higher temperatures
+d. it allows a reheater to be used
+e. all steam turbines required superheated steam
+
+30. The amount of economizer surface required varies with the incoming __________ temperature.
+a. air
+b. combustion gas
+*c. feedwater
+d. furnace
+e. steam
+
+31. The attemperator may be located:
+a. between the saturated steam outlet and the superheater
+b. between two sections of the superheater
+c. at the superheater outlet
+*d. between or after the superheaters
+e. next to the economizer
+
+32. The economizer is generally located __________ of the air heater in the gas stream.
+a. after
+*b. ahead of
+c. parallel with
+d. to keep the air heater above the gas dew point
+e. within
+
+33. The most common method of attaching tubes to drums in low pressure boilers is:
+*a. by expansion
+b. by expansion and seal welding
+c. butt welded and shop attached
+d. rolling and flaring
+e. flaring
+
+34. The operation of a convection superheater:
+a. produces a relatively constant steam outlet temperature
+*b. has a rising characteristic of temperature vs. load
+c. requires that it be of the pendant type
+d. does not require draining during short shut downs
+e. is best when located fully in the radiant section of the furnace
+
+35. The purpose of a superheater is to raise the temperature of the steam generated in the boiler:
+*a. above the saturation temperature
+b. above the reheat temperature
+c. to make the steam less dense
+d. to produce dry condensate
+e. to reduce the amount of heat required to reach the saturation temperature
+
+36. The refractory often used around inspection and burner openings is:
+a. castable asbestos
+*b. plastic chrome ore
+c. diatomaceous magnesia
+d. kaolin clay
+e. glass
+
+37. The steam drum can be raised into position at the top of the boiler after the:
+a. pressure parts support level is tied in
+b. permanent catheads are attached
+c. drum hangers have been positioned
+*d. main girder steel has been erected
+e. crane are on sites
+
+38. The temperature limit of material-wool blanket insulation is normally:
+a. 560°C
+b. 580°C
+c. 625°C
+*d. 650°C
+e. 750°C
+
+39. The term boiler setting originally applied to the brick walls enclosing the furnace and heat transfer surfaces of the boiler. Today, boiler settings are comprised of:  
+  1. superheaters  
+  2. economizers  
+  3. water cooled walls  
+  4. casing  
+  5. insulation
+a. 1, 2, 3
+b. 1, 3, 4
+c. 2, 3, 4
+d. 2, 3, 4, 5
+*e. 3, 4, 5
+
+40. The total solids concentration in the spray water of a spray attemperator should not exceed:
+a. 40 ppb
+*b. 2.5 ppm
+c. 120 ppm
+d. 1000 ppm
+e. 10 000 ppm
+
+41. The two types of attemperators used are the __________ and the______________ type.
+a. conduction, convergent
+b. convection, radiant
+c. radiant, surface
+d. recirculation, temperation
+*e. surface, direct contact
+
+42. The type of insulation that would be suitable for temperatures around 1400 C would be:
+a. asbestos
+b. calcium silicate block
+*c. ceramic fiber
+d. mineral wool
+e. plastic
+
+43. The upper header and links are hung just below the:
+a. main girder steel
+b. boiler steam drum
+*c. pressure parts support steel
+d. boiler cavity
+e. roof level
+
+44. The usual location of the attemperator is:
+a. between the saturated steam outlet and the superheater
+*b. between two sections of the superheater
+c. at the superheater outlet
+d. at the inlet and outlet of the superheater
+e. after the air heater
+
+45. Tube ends are usually prepared for welding:
+a. after arriving on site
+*b. in the manufacturer's shop
+c. once the tubes are in place
+d. after being cleaned and buffed
+e. by on site specialists
+
+46. Tubes are attached to drums or headers by:
+a. threads and flanges
+b. flanges and welding
+c. welding and threading
+*d. welding and expanding
+e. threading and expanding
+
+47. Two basic types of superheaters are radiant and convection. With a decrease in load the temperature of the radiant superheater will ________ and the convection superhteater temperature will ________.
+a. decrease, decrease
+b. decrease, increase
+*c. increase, decrease
+d. increase, increase
+e. remain the same, remain the same
+
+48. Types of recuperative air heaters would be: 
+ 1. tubular 
+ 2. cast iron 
+ 3. plate 
+ 4. steam coil 
+ 5. heat pipe
+a. 1, 2, 3
+b. 1, 2, 4
+c. 1, 2, 4, 5
+*d. 1, 3, 4
+e. 2, 3, 4
+
+49. Water cooled membrane walls are __________ and require no inner casing to contain the products of combustion.
+*a. air tight
+b. are not used in the furnace proper
+c. similar to flat studded tubes
+d. used only in firetube boilers
+e. self supporting
+
+50. When the steam drum of a large steam generator is lifted into place it will be supported in place by:
+a. concrete pads
+b. furnace girders
+c. buck stays
+d. welding
+*e. U-bolts
+
+51. Where steel is specifically required for blowdown flanges and flanged or screwed fittings, it is permissible to substitute:
+a. 86% pure brass
+b. 86% pure bronze
+c. 100% pure brass
+d. 99.8% pure bronze
+*e. no substitution can be made
+
+52. With an increase in load the temperature of a radiant superheater will ___________ and the temperature of a convection superheater will _____________.
+a. decrease, decrease
+*b. decrease, increase
+c. increase, decrease
+d. increase, increase
+e. remain the same, remain the same
+
+
+Chapter 2
+
+1. At what pressure or above in kPa is it typical to have forced circulation in a boiler?
+*a. 12,400
+b. 25,212
+c. 7,000
+d. 21,106
+e. 18,636
+
+2. How are controlled circulation HRSGs usually configured?
+a. Vertical exhaust gas path with the heat exchanger tube banks arranged vertically
+b. Horizontal exhaust gas path with the heat exchanger tube banks arranged vertically
+c. Horizontal exhaust gas path with the heat exchanger tube banks arranged horizontally
+*d. Vertical exhaust gas path with the heat exchanger tube banks arranged horizontally
+e. Vertical exhaust gas path with the heat exchanger tube banks bottom supported
+
+3. How are natural circulation HRSGs usually configured?
+a. Vertical exhaust gas path with the heat exchanger tube banks arranged vertically
+*b. Horizontal exhaust gas path with the heat exchanger tube banks arranged vertically
+c. Horizontal exhaust gas path with the heat exchanger tube banks arranged horizontally
+d. Vertical exhaust gas path with the heat exchanger tube banks arranged horizontally
+e. Vertical exhaust gas path with the heat exchanger tube banks bottom supported
+
+4. How are tube deposits avoided in one-through boilers?
+a. Steam is kept at low pressure
+b. Steam is kept superheated
+c. Steam is kept at saturation level
+*d. Steam is kept at 20% moisture
+e. Water is kept at high quality
+
+5. How is a fluidized bed boiler initial ignition accomplished?
+a. High temperature air and fluidized bed material
+b. The fuel lights from the fluidized bed material
+c. Solid fuel particles
+*d. Auxiliary burners
+e. Secondary source of main fuel supply
+
+6. How is bed temperature controlled in a deep fluidized bed design?
+a. Economizer tubes
+b. Air distribution
+c. Air tubes
+*d. Evaporator tubes
+e. CO2 injection
+
+7. How is black liquor fed into the Black Liquor Recovery furnace?
+a. As a fine mist
+b. As a liquid spray onto the walls
+c. As a semi solid brick
+d. As a semi solid which is then pulverized
+*e. As a course droplet
+
+8. How much oil by weight as a percentage is in a typical sample of oil sands?
+a. 8
+*b. 12
+c. 16
+d. 22
+e. 26
+
+9. In this HRSG boiler, what pressure in kPa would you expect to find at the letter L? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_02_05.jpg]
+a. 2400
+*b. 7000
+c. 1200
+d. 350
+e. 6300
+
+10. In this HRSG boiler, what pressure in kPa would you expect to find at the letter J? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_02_05.jpg]
+a. 2400
+b. 7000
+c. 1200
+*d. 350
+e. 6300
+
+11. In this HRSG boiler, what pressure in kPa would you expect to find at the letter A? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_02_05.jpg]
+*a. 2400
+b. 7000
+c. 1200
+d. 350
+e. 6300
+
+12. What are oil sands made up of?
+a. Bitumen, Light Crude, water, clay
+b. Bitumen, steam, shale, clay
+*c. Bitumen, water, sand, clay
+d. Bitumen, sand, clay, granite mud
+e. Bitumen, Light Crude, Gas, shale, clay
+
+13. What are steam-flood boilers used for?
+a. Increase temperature of gas wells
+b. Increase viscosity of oil wells
+*c. Increase recovery of oil wells
+d. Increase water content of gas wells
+e. Increase water level of water basin in oil rich areas
+
+14. What are typical circulation ratios (water to steam) for a controlled circulation HRSG?
+a. 12:1 to 15:1
+b. 15:1 to 20:1
+c. 6:1 to 8:1
+*d. 3:1 to 5:1
+e. 8:1 to 10:1
+
+15. What chemicals make up white liquor used in the Kraft Process?
+a. Sodium Sulphite and Sodium Hydroxide
+b. Sodium Sulphate and Sodium Hydroxide
+*c. Sodium Hydroxide and Sodium Sulphide
+d. Calcium Carbonate and Sodium Hydroxide
+e. Calcium Triphosphate and Sodium Hydroxide
+
+16. What corrosion causing chemical is present in municipal waste that is not normally present in oil or coal fired boilers?
+a. Nitrogen Oxides
+b. Carbon Monoxide
+c. Carbon Dioxide
+*d. Chlorine
+e. Sulphur
+
+17. What does SAGD stand for?
+a. Straight Access Gas Delivery
+*b. Steam Assisted Gravity Drainage
+c. Storage Access through Gravity Drainage
+d. Steam Associated Gas Drainage
+e. Straight Access Gravity Drainage
+
+18. What efficiency levels as a percentage can a cogeneration plant reach?
+a. 60
+b. 70
+*c. 80
+d. 90
+e. 50
+
+19. What efficiency levels as a percentage can a combined cycle power generation plant reach?
+a. 60
+b. 70
+c. 80
+d. 90
+*e. 50
+
+20. What is a distinguishing characteristic of the Dutch Oven style of biomass boiler?
+*a. Air is fed around the sides through rows of nozzles
+b. Use water cooled grates that are clamped to the floor tubes
+c. Use chain driven by a slow moving sprocket drive system
+d. Have grate bars attached to a frame that moves to remove the ash
+e. Have stationary grate segments that are fabricated from heat resistant castings
+
+21. What is a distinguishing characteristic of the pinhole grate stoker style of biomass boiler?
+a. Air is fed around the sides through rows of nozzles
+*b. Use water cooled grates that are clamped to the floor tubes
+c. Use chain driven by a slow moving sprocket drive system
+d. Have grate bars attached to a frame that moves to remove the ash
+e. Have stationary grate segments that are fabricated from heat resistant castings
+
+22. What is a distinguishing characteristic of the travelling grate style of biomass boiler?
+a. Air is fed around the sides through rows of nozzles
+b. Use water cooled grates that are clamped to the floor tubes
+*c. Use chain driven by a slow moving sprocket drive system
+d. Have grate bars attached to a frame that moves to remove the ash
+e. Have stationary grate segments that are fabricated from heat resistant castings
+
+23. What is a distinguishing characteristic of the vibrating grate style of biomass boiler?
+a. Air is fed around the sides through rows of nozzles
+b. Use water cooled grates that are clamped to the floor tubes
+c. Use chain driven by a slow moving sprocket drive system
+*d. Have grate bars attached to a frame that moves to remove the ash
+e. Have stationary grate segments that are fabricated from heat resistant castings
+
+24. What is a distinguishing characteristic of the water-cooled grate style of biomass boiler suitable for burning cellulose fuels?
+a. Air is fed around the sides through rows of nozzles
+b. Use water cooled grates that are clamped to the floor tubes
+c. Use chain driven by a slow moving sprocket drive system
+d. Have grate bars attached to a frame that moves to remove the ash
+*e. Have stationary grate segments that are fabricated from heat resistant castings
+
+25. What is a reason for using a sliding pressure design on a once through boiler?
+a. To allow the boiler to operate more efficiently at low loads
+b. To protect the superheater tubes from overheating
+c. To protect the economizer from low flow
+*d. To protect the wall tubes from overheating at low loads
+e. To increase the amount of steam produced at high loads
+
+26. What is a typical heat source for a firetube waste heat boiler?
+a. Gas burners
+b. Oil burners
+c. Hot flue gas from a process
+*d. Hot fluid from a process
+e. Biomass fuel supply
+
+27. What is a typical heat source for a watertube waste heat boiler?
+a. Gas burners
+b. Oil burners
+*c. Hot flue gas from a process
+d. Hot fluid from a process
+e. Biomass fuel supply
+
+28. What is a typical plant thermal efficiency with a super-critical cycle?
+*a. 45 - 48%
+b. 42 - 45%
+c. 40 - 42%
+d. 35 - 38%
+e. 38 - 40%
+
+29. What is a typical plant thermal efficiency with a super-critical cycle?
+*a. 45 - 48%
+b. 42 - 45%
+c. 40 - 42%
+d. 35 - 38%
+e. 38 - 40%
+
+30. What is classified as biomass fuel?
+a. All hydrocarbons
+b. Anything that is not living
+*c. Anything that was or is alive
+d. Anything with no hydrocarbons
+e. All waste type fuels that contain plastics and other synthetics
+
+31. What is the difference in the number of tubes required for a vertical wall furnace and a spiral wound furnace with the tubes at a 30º angle?
+a. 50% less in the vertical design
+*b. 50% less in the spiral wound design
+c. No difference in the number of tubes
+d. 40% less in the vertical design
+e. 40% less in the spiral wound design
+
+32. What is the inorganic material called that is left after burning in the Black Liquor Recovery furnace?
+a. Smolt
+b. Green Liquor
+c. Backwash
+*d. Smelt
+e. Strong Black Liquor
+
+33. What is the lower combustion air used for in a Black Liquor Recovery furnace?
+*a. Reduction
+b. Drying
+c. Combustion primary
+d. Combustion completion
+e. Chemical transformation
+
+34. What is the main factor to consider in natural circulation boilers?
+a. Pressure differential
+b. Temperature differential
+*c. Density differential
+d. Pressure / Temperature differential
+e. Pressure / Flow rate differentials
+
+35. What is the middle combustion air used for in a Black Liquor Recovery furnace?
+a. Reduction
+*b. Drying
+c. Combustion primary
+d. Combustion completion
+e. Chemical transformation
+
+36. What is the normal concentration of weak black liquor in the Kraft Process?
+a. 8 to 23%
+b. 25 to 34%
+*c. 13 to 17%
+d. 17 to 25%
+e. 8 to 13%
+
+37. What is the optimum temperature for recovery at the bottom of an oil well in ºC?
+a. 190
+*b. 178
+c. 156
+d. 202
+e. 208
+
+38. What is the primary purpose of a Black Liquor Recovery furnace?
+a. To recover black liquor
+b. To produce process steam from burning organics
+c. To produce process steam from burning inorganics
+*d. To process black liquor
+e. To recover white liquor
+
+39. What is the single point of control for an OTSG?
+a. Steam drum valve
+*b. Feedwater control valve
+c. Superheated steam outlet valve
+d. Economizer outlet control valve
+e. Flue gas inlet and bypass damper
+
+40. What is the steam quality typically produced from a steam-flood boiler?
+a. 90 – 95%
+b. 80 – 85%
+*c. 75 – 80%
+d. 70 – 75%
+e. 65 – 70%
+
+41. What is the upper combustion air used for in a Black Liquor Recovery furnace?
+a. Reduction
+b. Drying
+c. Combustion primary
+*d. Combustion completion
+e. Chemical transformation
+
+42. What is used to maintain furnace cooling in a constant pressure once through boiler at low loads?
+a. Recycle of water from boiler outlet back to feedwater pump
+b. Bypass of steam and water to a dump condenser
+*c. Recycle of steam and water from the boiler outlet to the feedwater pump
+d. Bypass of steam after the superheater back to the main furnace section
+e. Throttling valves at the outlet of the boiler
+
+43. What is used to maintain furnace tube cooling in a full sliding pressure once through supercritical boiler at low loads and start up?
+a. Recycle of water from boiler outlet back to feedwater storage tank
+b. Bypass of steam and water to a dump condenser
+*c. A pumped recirculation system
+d. Bypass of steam after the superheater back to the main furnace section
+e. Throttling valves at the outlet of the boiler
+
+44. What is used to maintain furnace tube wall pressure at design in a partial sliding pressure once through boiler for most of the load range?
+a. Recycle of water from boiler outlet back to feedwater storage tank
+b. Bypass of steam and water to a dump condenser
+c. A pumped recirculation system
+d. Bypass of steam after the superheater back to the main furnace section
+*e. Throttling valves at the outlet of the boiler
+
+45. What make up chemical is used in the Kraft Pulping Process?
+a. Sodium Sulphite
+*b. Sodium Sulphate
+c. Sodium Hydroxide
+d. Calcium Carbonate
+e. Calcium Triphosphate
+
+46. What pressure in kPa is required for a supercritical boiler?
+a. 12,400
+b. 25,212
+c. 7,000
+*d. 22,106
+e. 18,636
+
+47. What pressure in kPa is the density of water and steam the same?
+a. 12 400
+b. 25 212
+c. 7000
+*d. 22 106
+e. 18 636
+
+48. What process in overview is shown in this diagram? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_02_01.jpg]
+a. SAGC
+b. HRSG
+*c. SAGD
+d. OTSG
+e. BLTT
+
+49. What temperature range, in ºC, does fluidized bed combustion take place for pulverized coal?
+a. 1600 to 1900
+*b. 800 to 900
+c. 1200 to 1500
+d. 1100 to 1600
+e. 700 to 1000
+
+50. What temperature range, in ºC, does standard combustion take place for pulverized coal?
+*a. 1600 to 1900
+b. 800 to 900
+c. 1200 to 1500
+d. 1100 to 1600
+e. 700 to 1000
+
+51. Which of the items is a characteristic of a spiral wound design furnace?
+a. Relatively easy to construct
+b. Relatively simple to support
+*c. Minimizes the temperature difference of steam exiting the tubes
+d. Pressure drop through each tube is lower
+e. Boiler feedwater pump power requirements are lower
+
+52. Which type of fluidized bed boiler has no distinctly defined bed level?
+a. Secondary
+*b. Circulating
+c. Bubbling
+d. Cyclonic
+e. Submerged
+
+53. What is a steam-flood boiler an application of?
+a. Twice-through boiler
+b. Co-generation boiler
+*c. Once-through boiler
+d. Recovery boiler
+e. Utilities boiler
+
+
+Chapter 3
+
+1. An effective boil out for drum type boilers can be attained using:  
+  1. caustic soda  
+  2. hydrogen sulfide  
+  3. soda ash  
+  4. sodium phosphate  
+  5. sulfur dioxide
+a. 1, 2, 3
+*b. 1, 3, 4
+c. 1, 3, 5
+d. 2, 1, 4
+e. 2, 3, 5
+
+2. As a general rule, flue gas temperatures in the superheater section on start up should be kept below __________ when the tubes are manufactured from carbon steel.
+a. 450°C
+*b. 480°C
+c. 510°C
+d. 540°C
+e. 600°C
+
+3. Boil out is considered complete when:
+*a. samples show that the water is becoming clear
+b. chemical residuals are below 1000 ppm
+c. the total dissolved solids are less than 1000 ppm
+d. the pH drops to below 10
+e. no sulphite is left in the water samples
+
+4. Control of flue gas temperatures on start up is generally achieved by:
+a. increasing the amount of excess  air
+b. utilizing gas recirculation
+*c. regulating the firing rate
+d. selecting burners located higher in the furnace
+e. controlling the temperature of the combustion air supply
+
+5. Drum vents should be opened when pressure falls to:
+a. 150 kPa
+*b. 175 kPa
+c. 200 kPa
+d. 250 kPa
+e. 500 kPa
+
+6. Due to the caustic nature of the boil out chemicals, a __________ gauge glass should be used during the boiling and drying out period.
+a. plastic lined
+b. quartz lined
+c. iron cased
+d. steel cased
+*e. temporary
+
+7. During boil out operations, it is important to:
+*a. install a temporary sight glass
+b. maintain a constant firing rate
+c. keep drum vents open at all times
+d. remove the normal pressure gauge
+e. maintain maximum steam flow to prevent overheating
+
+8. During dry lay up, __________ is placed in the drum at a rate of 3 kg/m^3 boiler volume.
+a. carbon dioxide
+b. hydrazine
+*c. silica gel
+d. soap
+e. sulphite
+
+9. During shutdown, the unit should not be drained until it has cooled sufficiently:
+*a. in order to prevent baking on of the sludge
+b. to allow for proper shrinkage
+c. in order to avoid a reversal of pressure on hand hole caps
+d. to prevent the possibility of a pressure explosion
+e. to prevent the possibility of an explosion
+
+10. During start up the __________ should be under direct view by the boiler attendant.
+*a. gauge glass
+b. log book
+c. steam pressure
+d. steam flow
+e. water column
+
+11. If a boiler is to be stored with treated boiler water at a normal operating level in the drum, a:
+a. wet lay up may be used
+b. sodium sulphite cap may be used
+c. vacuum may be maintained above the water level
+*d. nitrogen cap may be maintained at atmospheric pressure
+e. nitrogen cap may be maintained at 35 kPa
+
+12. If the boiler is laid up partially filled and nitrogen is supplied only to the steam drum:
+*a. the nitrogen pressure should be greater than the hydrostatic head of the longest vertical column of condensate in the superheater
+b. all partially filled steam drums, superheater and reheater headers should be hooked up in series with the nitrogen supply
+c. it is necessary to supply nitrogen at the vents as soon as the boiler pressure falls to zero
+d. superheaters and reheaters should be filled with condensate
+e. the vent must be open
+
+13. If the superheater is non-drainable, during wet lay up it should be filled with:
+a. condensate containing caustic soda and sodium sulphite
+b. feedwater containing a volatile alkali
+c. demineralized water containing soda ash and sodium sulphite
+*d. demineralized water mixed with hydrazine and a volatile alkali
+e. soft water
+
+14. If the superheater is of the drainable type, it can be filled with __________ during a wet layup:
+*a. condensate containing caustic soda and sodium sulphite
+b. caustic soda
+c. sodium sulphate
+d. hydrazine
+e. it should be left dry
+
+15. If the wet storage period of a boiler is expected to exceed three months, the concentration of hydrazine should be:
+a. one half
+b. the same
+*c. doubled
+d. tripled
+e. should not be used
+
+16. In order to prevent the baking on of __________, a boiler should not be drained until it is cool enough that personnel can safely enter the furnace.
+a. carbon dioxide
+b. foam
+c. oxygen
+d. scale
+*e. sludge
+
+17. In order to protect the superheater and reheater during startup, flue gas temperatures should be kept below __________°C in the case of alloy tubes.
+a. 250
+b. 300
+c. 480
+*d. 540
+e. 1000
+
+18. On multiple burner units the amount of purge air necessary for start up is:
+a. 50 % full load air until 5 volume changes are made
+b. 25 % full load air until 7 volume changes are made
+c. 70 % full load air until 8 volume changes are made
+*d. 25 % full load air until 5 volume changes are made
+e. 80 % full load air until 8volume changes are made
+
+19. Once the refractory is dry, the firing rate is increased to raise the pressure in stages to one half the design __________ pressure.
+a. hydrostatic
+*b. working
+c. fuel
+d. feedwater
+e. dry out
+
+20. Safety valve gags should not be applied until the hydrostatic pressure has reached __________ % of the set pressure.
+a. 40
+b. 50
+c. 60
+d. 70
+*e. 80
+
+21. Single burner boiler units are usually purged with:
+a. 25 % full load air until 5 volume changes are made
+b. 50 % full load air until 7 volume changes are made
+*c. 70 % full load air until 8 volume changes are made
+d. 75 % full load air until 5 volume changes are made
+e. 80 % full load air until 5 volume changes are made
+
+22. The firing rate during drying out should be:
+a. low enough that boiling does not occur
+*b. such that a slight vapor is produced from the drum vents
+c. maintained at a constant level
+d. low enough that a boil out can take place at the same time
+e. maximum
+
+23. The pressure to which a hydrostatic test is to be taken will not be more than:
+*a. 1.5 times the design pressure
+b. 2 times the design pressure
+c. 1.5 times the working pressure
+d. 2 times the working pressure
+e. 2.5 times the working pressure
+
+24. How should the steam line from the boiler to the header should be brought up to temperature?
+a. open the non-return valve by 25%
+b. open the non-return valve by 50%
+*c. open both the non-return drain valve and bypass on the header block valve
+d. crack open the non-return valve
+e. start up the boiler with the non-return valve fully open
+
+25. The wet storage method is not recommended for boilers with __________ or boilers subject to freezing
+a. air heaters
+b. economizers
+*c. reheaters
+d. steam drums
+e. superheaters
+
+26. To prevent __________ from condensation of steam within the boiler, the steam drum vent should be opened when the steam pressure has dropped to about __________ kPa.
+a. excess pressure, 0
+b. excess pressure, 175
+c. a vacuum forming, 0
+*d. a vacuum forming, 170
+e. acid formation, 50
+
+27. When conducting hydrostatic tests on boilers operating at pressures greater than 14,000 kPa:
+*a. safety valves should have hydrostatic test plugs installed
+b. gauges are not fully tightened until the pressure is 80 % of design
+c. safety valves must be gagged
+d. gauge glasses should be removed to ensure safety
+e. the maintenance supervisor, plant supervisor, and certified inspector must be present
+
+28. When laying up a boiler, it is necessary to prevent:
+a. scale formation
+*b. internal corrosion
+c. metal pitting
+d. rust formation
+e. stagnation of air in the drum
+
+29. When laying up reheaters:
+a. the water should contain a minimum of 200 ppm of hydrazine
+b. the same procedure as that for superheaters should be followed
+*c. the wet storage method is not generally used
+d. the pH of the water should be 10 or higher
+e. soft water must be used
+
+30. When restoring a boiler to service that has been laid up for a long period of time:
+a. a boil out procedure should be implemented
+*b. instructions for commissioning a new boiler should be followed
+c. a hydrostatic test should be carried out
+d. all auxiliaries should be tested for proper use
+e. it should be test fired first
+
+31. When starting up from cold conditions on drum type units:
+*a. maintaining drum water level is of prime importance
+b. critical observation of automatic controls is essential
+c. the rate of temperature change must not be greater than 40°C per hour
+d. the temperature of the flue gas must be monitored
+e. clearance forms must be properly filled out
+
+32. When using quick lime as the desiccant for dry storage purposes, it should be used at the rate of _____ kg/m^3 of boiler volume.
+*a. 1
+b. 2
+c. 3
+d. 4
+e. 5
+
+33. When using silica gel as he desiccant for dry storage purposes, it should be used at the rate of ________ kg/m^3 of boiler volume.
+a. 1
+b. 2
+*c. 3
+d. 4
+e. 5
+
+
+Chapter 4
+
+1. Acid cleaning is usually done by:
+a. plant operating personnel
+b. plant maintenance personnel
+c. chemical suppliers
+d. temporary staff hired by the plant so that other plant operations are not interrupted
+*e. companies specializing in acid cleaning
+
+2. After inspections of high pressure waterside surfaces, what action is usually taken first to remove deposits and some of the scale adhering to the surfaces?
+a. Chemical cleaning
+b. Air blowing
+*c. High pressure jetting
+d. Rapping of all surfaces
+e. Water circulating
+
+3. After use in a boiler, all solutions whether acid or alkaline must be:
+a. acidic for disposal
+b. alkaline for disposal
+*c. neutralized
+d. stored
+e. may be used as fuel in one of the boilers
+
+4. As a precaution, because of the possibility of hydrogen embrittlement after acid cleaning,:
+a. the boiler should not be fired up for at least 4 days
+*b. the steel should not be cold worked until the boiler has been brought up to steam pressure
+c. extra caustic soda should be added to the feedwater for the first couple of days
+d. chemical cleaning should not be used again for at least 18 months
+e. a boil out should be done
+
+5. Before a boiler leak test can be performed, what must be proven?
+a. That all safety valves are gagged shut
+*b. That all tubes are clear of obstructions
+c. That all normal instrumentation is working and full operational
+d. That all personnel are available to do the visual inspection
+e. That all blinds and lockouts have been removed
+
+6. Boilers must be taken out of service for regular __________, __________ and __________. 
+  1. cleaning 
+  2. heat treating 
+  3. inspection 
+  4. pressure adjustment 
+  5. repair
+a. 1, 2, 3
+b. 1, 3, 4
+*c. 1, 3, 5
+d. 2, 3, 4
+e. 3, 4, 5
+
+7. Boiling for several hours with a 5 to 10 % soda ash solution before acidic cleaning helps to remove:
+*a. silica scale
+b. iron salts
+c. ferric sulphide
+d. copper deposits
+e. steel deposits
+
+8. Chemical cleaning involves washing watertube boiler __________ surfaces with a(n) __________ solvent and then flushing with clean water.
+a. external, acid
+*b. internal, acid
+c. external, alkaline
+d. internal, alkaline
+e. internal, neutral
+
+9. Cleaning using the circulation method is considered complete when:
+*a. the acid strength and iron content of returned solvent reach equilibrium
+b. hydrogen gas is no longer produced
+c. the reaction is no longer producing a temperature change
+d. the inhibitor is no longer active
+e. after a given time limit
+
+10. Documentation of operating conditions:
+*a. is an important phase of any maintenance program
+b. provides tangible evidence of all that transpired during and outage
+c. is the basis for any necessary changes in design or repair methods
+d. helps to eliminate future outages
+e. is compulsory as set out in the engineers regulations
+
+11. During all chemical cleaning, smoking or naked lights are not permitted:
+a. due to the possibility of fire from the acid fumes
+b. because hydrochloric acid is extremely flammable
+*c. because hydrogen gas may pass off from the metal
+d. in accordance with code regulations
+e. due to the presence of sulphur dioxide
+
+12. External water washing of boiler parts:
+*a. should be carried out just before returning a boiler to service
+b. is accomplished using water slightly acidic
+c. is not recommended because of the possibility of corrosion
+d. helps to remove the deposits of iron salts
+e. removes soot
+
+13. Grease, oil or other similar deposits will be found during inspection:
+a. by discoloration of the tube metal
+b. generally on seams and welded joints
+c. as they cause grooving along longitudinal seams
+*d. in the upper half of the steam drum section
+e. in the turbine
+
+14. How are safety valves transported for safety inspection?
+a. In the horizontal position with the flanges open so the air can keep the internal dry
+b. In the horizontal position with the flanges closed to prevent damage
+c. In the vertical position with the flanges open so the air can keep the internal dry
+*d. In the vertical position with the flanges closed to prevent damage
+e. In a special cradle to change position as required and with the flanges open to provide movement
+
+15. How is a boiler proven leak free?
+a. Boiler bought up to operating pressure and visually inspected
+b. Boiler filled with water and visually inspected
+c. Each boiler tube is checked with light or moveable object
+*d. Hydrostatic test is performed and boiler visually inspected
+e. Boiler is filled with air and pressurized with nitrogen and visually inspected
+
+16. How is lighting supplied to the inside of a boiler during an inspection?
+a. From the outside only using high luminance lights to ensure safety
+b. Using battery operated portable lights only on the inside
+c. Using regular lights on the inside with proper grounding
+*d. Using low voltage lighting
+e. Using low voltage lighting from the exterior and with extra grounding
+
+17. If only a fireside inspection is going to be performed, how much of the boiler must be prepared and isolated?
+a. Fireside, waterside and all auxiliaries
+*b. Fireside and flue gas only
+c. Flue gas passes, waterside and direct driven auxiliaries
+d. Waterside, furnace section and related auxiliaries
+e. The entire boiler and all aspects of it
+
+18. If silica deposits are encountered, the chemical added to the acid prior to cleaning is:
+a. ammonium bromate
+b. hydroxyacetic-formic
+*c. ammonium biflouride
+d. sodium EDTA
+e. carbon dioxide
+
+19. In order to prevent rusting of the tubes after draining the boiler when the chemical soak and flush has been completed:
+a. nitrogen is purged through the tubes
+*b. demineralized water containing sodium nitrate is circulated
+c. the pH of the neutralizing solution must be greater than 10
+d. the boiler is refilled with condensate
+e. the boiler must have all air removed forming a vacuum so that there will be no oxygen in it
+
+20. In order to produce a neutralizing solution to be circulated after draining the acid used in a chemical wash:
+a. ammonium EDTA is injected into the condensate
+b. condensate with soda ash is circulated
+c. demineralized water is circulated mixed with ammonium bromate
+*d. ammonia and hydrazine are mixed with demineralized water
+e. demineralized water mixed with softened water is circulated
+
+21. Inspection of boiler components:
+a. is done on an annual basis
+*b. is determined by local conditions
+c. requires allowances in the guidelines
+d. is done every time the boiler is down
+e. is done every two year
+
+22. Mechanical cleaners used for cleaning tubes:
+a. use small motors driven by steam or compressed air
+*b. have motors fitted with cutter heads with cutters made of hard steel
+c. are the most efficient means of removing scale
+d. cannot be used in the superheater section
+e. can only be used once
+
+23. One item frequently overlooked during the inspection is the provision or lack of provision for __________.
+a. drum cleaning
+b. entry
+c. entry and egress
+*d. expansion
+e. tube cleaning
+
+24. Safety valves must be __________ or have hydrostatic __________ installed before the hydrostatic pressure test.
+*a. gagged, plugs
+b. gagged, rupture plates
+c. opened, rupture plates
+d. operational, plugs
+e. closed, plugs
+
+25. Superheaters are protected during chemical cleaning by:
+a. disconnecting them or by blinding
+*b. filling them with demineralized water
+c. pressurizing them with nitrogen
+d. increasing the amount of inhibitor in solution
+e. filling them  with hydrazine
+
+26. Test plugs are recommended especially on boilers over __________ kPa design pressure.
+a. 2 000
+b. 6 000
+c. 10 000
+*d. 14 000
+e. 20 000
+
+27. The most practical cleaning solvent to chemically clean a boiler is:
+a. an alkaline
+b. carbonic acid
+c. caustic
+*d. hydrochloric acid
+e. sulphuric acid
+
+28. The most widely used chemical for chemically cleaning boilers is:
+a. soda ash
+b. formic-hydroxyacetic
+c. sulphuric acid
+*d. hydrochloric acid
+e. carbonic acid
+
+29. The principle criteria to be monitored when using an inhibitor with the acid when chemically cleaning a boiler is:
+a. time
+b. strength
+*c. temperature
+d. acid type
+e. pressure
+
+30. The two methods of chemically cleaning a boiler are the __________ and __________ methods.
+*a. circulation, soaking
+b. acid, alkaline
+c. acid, base
+d. acid, caustic
+e. base, caustic
+
+31. What action is carried out before cleaning the internal surfaces of the drums and tubes?
+a. Neutralizing chemicals are added
+b. Surfaces are marked to track the impact of cleaning
+*c. Surfaces are inspected to see how effective treatment has been
+d. All surfaces are mechanically rapped to remove loose scale
+e. A vessel entry permit is completed for all tubes
+
+32. What are signs of overheating that can be seen during a furnace side visual inspection?
+a. Dirt, oil, scale and sludge
+*b. Bulges and blisters
+c. Dislodged tiles
+d. Gas baffles not operating properly
+e. Sootblowers not moving easily
+
+33. What chemical gas can be formed during the chemical cleaning process?
+a. Nitrogen
+b. Oxygen
+c. Hydrochloric acid
+*d. Hydrogen
+e. Sulphur
+
+34. What conditions are necessary to shutdown auxiliary equipment to conduct PMs with the boiler running?
+a. 50% of required equipment capacity is available on stand-by
+b. 60% of required equipment capacity is available on stand-by
+*c. 70% of required equipment capacity is available on stand-by
+d. 85% of required equipment capacity is available on stand-by
+e. 100% of required equipment capacity is available on stand-by
+
+35. What could be the impact of broken or displaced brackets, hangers or spacers in the furnace?
+a. Reduction in steam output rate
+b. Increase in steam output rate
+c. Erosion from poor steam flow
+*d. Erosion from sootblower impingement
+e. Poor water and steam / water mixture circulation
+
+36. What is often used to check the straightness of tubes during inspections?
+a. A ball rolled down the tube
+b. A string and ball system placed down the tube
+c. Laser sensors
+d. A straight bar placed down the tube
+*e. A portable light
+
+37. What is one of the things that must be done during a boiler drum inspection as a safety precaution?
+a. Drum external inspection carried out
+b. Drum SO2 test carried out
+c. Drum CO2 test carried out
+d. Drum filled with neutral water
+*e. Drum oxygen test carried out
+
+38. What is one of the things that operations personnel can do during a shutdown to ensure priorities are set effectively?
+a. Plan the maintenance jobs
+b. Perform specialized maintenance tasks
+*c. Help maintenance by identifying how long it takes to shut down and start up specific pieces of equipment
+d. Order spare parts for maintenance jobs
+e. Communicate operations details to the chief engineer so they can be relayed to the boiler inspector
+
+39. What is the best way to remove slag and other deposits in the area where boiler inspections are going to be carried out?
+a. Using a vibrator attached to the tube area involved
+b. Using bars or rods from inside where they can be well seen
+c. Using water or chemical wash from the inside
+*d. Using bars or rods from the outside
+e. Using rappers or portable sootblowers until the area is clear
+
+40. What is the item in the diagram used for? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_04_02.jpg]
+a. Cleaning tube sizes from 4 cm. to 7.6 cm. and bent tubes on a 10 cm. minimum radius
+b. Cleaning tube sizes from 5 cm. to 8.6 cm. and bent tubes on a 20 cm. minimum radius
+c. Cleaning tube sizes from 4 cm. to 8.6 cm. and bent tubes on a 15 cm. minimum radius
+d. Cleaning tube sizes from 5 cm. to 7.6 cm. and bent tubes on a 20 cm. minimum radius
+*e. Cleaning tube sizes from 5 cm. to 7.6 cm. and bent tubes on a 15 cm. minimum radius
+
+41. What is the item in the diagram? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_04_01.jpg]
+a. Electric driven cleaner for straight tubes
+b. Air driven cleaner for drum surfaces
+c. Hydraulic driven cleaner for drum surfaces
+*d. Air driven cleaner for curved tubes
+e. Hydraulic driven cleaner for lower headers and steam drums
+
+42. What is the item in the diagram? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_04_01.jpg]
+a. Electric driven cleaner for straight tubes
+b. Air driven cleaner for drum surfaces
+c. Hydraulic driven cleaner for drum surfaces
+*d. Air driven cleaner for curved tubes
+e. Hydraulic driven cleaner for lower headers and steam drums
+
+43. What is the maximum time typically that it takes to chemically clean a large boiler unit?
+a. 12 hours or less
+b. 8 hours or less
+c. 24 hours or less
+d. 30 hours or less
+*e. 36 hours or less
+
+44. What isolation process can be used instead of blinding?
+a. Nothing
+b. Single block
+c. Double block
+d. Single block and bleed
+*e. Double block and bleed
+
+45. What makes up the major deposits in high-pressure boilers?
+a. Magnetite and bronze
+b. Iron and copper
+c. Copper and calcium
+d. Calcium and magnesium
+*e. Magnetite and copper
+
+46. What must accompany chemical cleaning chemicals when they are brought on site?
+a. Neutralizing agents
+b. Temporary containers
+*c. MSDS’s
+d. IFPC’s
+e. Hydrogen gas neutralizing equipment
+
+47. What must be done to valves on the boiler in preparation for boiler inspection?
+a. All valves locked open
+b. All valves locked closed
+c. Valves placed in open or closed position as required to ensure nothing enters the boiler
+*d. Valves placed, locked and tagged as required to ensure nothing enters the boiler
+e. Valves can be left in normal position but all power and air removed from automatic control valves
+
+48. What pressure is used during a boiler leak test?
+a. 2 times the design working pressure of the boiler
+b. Atmospheric pressure
+c. 2 times the operating pressure of the boiler
+d. 1 and a half times the operating pressure of the boiler
+*e. 1 and a half times the design working pressure of the boiler
+
+49. What should be done with hazardous materials used in boiler construction when encountered during a boiler inspection?
+a. Always removed to ensure safety of all concerned
+b. Signage provided only so people can be aware and take appropriate precautions
+c. Nothing as it is already known about
+*d. Identified, removed or procedures and equipment put in place to deal with it
+e. Procedures put in place for the specific inspection and revisited at the next inspection again
+
+50. What should the operator do during a boiler inspection if a hot spot was observed during operation?
+a. Report it to the boiler inspector so they can investigate
+b. Report it to maintenance so they can investigate
+*c. Work with maintenance and where possible look at the interior of the boiler to see the cause
+d. Nothing as this is standard to any boiler
+e. Report it to the chief engineer for observation in the future
+
+51. What temperature in ºC should the water be when used for doing a leak test on a boiler?
+a. 40 - 50
+b. 15 - 20
+c. 20 - 25
+*d. 20 - 30
+e. 30 - 40
+
+52. What type of maintenance is it called when you are doing things to keep the boiler running between scheduled outages?
+a. General maintenance
+*b. Preventive maintenance
+c. Predictive maintenance
+d. Emergency maintenance
+e. Proactive maintenance
+
+53. What type of maintenance is it called when you are checking the operation and calibration of control loops on a regular schedule?
+a. General maintenance
+*b. Preventive maintenance
+c. Predictive maintenance
+d. Emergency maintenance
+e. Proactive maintenance
+
+54. What type of maintenance is it called when you are doing things to keep the boiler running between scheduled outages?
+a. General maintenance
+*b. Preventive maintenance
+c. Predictive maintenance
+d. Emergency maintenance
+e. Proactive maintenance
+
+55. What type of maintenance is it called when you are checking the operation and calibration of control loops on a regular schedule?
+a. General maintenance
+*b. Preventive maintenance
+c. Predictive maintenance
+d. Emergency maintenance
+e. Proactive maintenance
+
+56. What types of valves need to be removed before chemical cleaning begins?
+a. Stainless steel
+b. Mild steel
+c. Carbon steel
+*d. Brass and bronze
+e. Epoxy and synthetic resin based
+
+57. What would be placed at the outside of a furnace during a boiler inspection?
+a. All lighting
+b. A documentation person
+c. A chemical and air detection device
+*d. A safety watch person
+e. A second boiler inspection person
+
+58. When a boiler is to be inspected, the water side should be ______ and the fire side _______, before an inspector inspects it.
+a. cleaned, cleaned
+b. cleaned, not cleaned
+*c. not cleaned, cleaned
+d. not cleaned, not cleaned
+e. does not matter whether the surfaces have been cleaned or not
+
+59. When cleaning air heaters:
+a. cleaning should be done while they are hot and just out of service
+b. ash deposits may contain large amounts of sulphur
+c. an out of service period is required for all pressure parts
+*d. the washing facilities should be supplied with hot water varying in degrees of alkalinity
+e. soft brushes should be used to avoid damage to the surfaces
+
+60. When entering a confined space for inspection:
+*a. a trained safety man should be stationed outside maintaining contact with those inside
+b. low voltage lamps should be used
+c. volatile fluids must never be used
+d. a plant supervisor must be present
+e. an inspector must be present along with the plant supervisor
+
+61. When is there more likely to be corrosion of tubes and support brackets in high temperature places such as the superheater?
+a. When using an fuel oil containing high sulphur
+b. When using an fuel oil containing low sulphur
+c. When using an fuel oil containing high ash
+d. When using an fuel oil containing valarium
+*e. When using an fuel oil containing vanadium
+
+62. When using the soak chemical cleaning process on boilers, typically how long is the boilout phase?
+a. 2 to 4 hours
+b. 3 to 5 hours
+*c. 4 to 6 hours
+d. 5 to 7 hours
+e. 6 to 8 hours
+
+63. When using the soak chemical cleaning process on boilers, typically how long is the boilout phase?
+a. 2 to 4 hours
+b. 3 to 5 hours
+*c. 4 to 6 hours
+d. 5 to 7 hours
+e. 6 to 8 hours
+
+64. When using the soak chemical cleaning process, what pressure in kPa is used when draining the boiler under nitrogen pressure?
+a. 20
+b. 25
+c. 30
+*d. 35
+e. 40
+
+65. When using the soak chemical cleaning process, what pressure in kPa is used when draining the boiler under nitrogen pressure?
+a. 20
+b. 25
+c. 30
+*d. 35
+e. 40
+
+66. When using the soaking method of chemical cleaning, the solution should be maintained at __________°C.
+a. 50 - 58
+b. 62 - 67
+*c. 72 - 77
+d. 77 - 82
+e. 102 - 105
+
+67. When washing down the internal surfaces of a boiler, how should the fluid and debris be removed?
+a. Through the normal blowoff line with the valves removed
+b. Through the normal blowoff valves but through a secondary line
+c. Through the normal blowoff system
+*d. Directly to waste and not through any of the blowoff system
+e. With blowoff system isolated closed, force all washdown product through header drains
+
+68. When water washing the fire side of a boiler, what condition is the wash water kept in?
+a. Cool and in neutral state
+b. Cool and in acidic state
+c. Cool and in alkaline state
+d. Hot and in acidic state
+*e. Hot and in alkaline state
+
+69. Which of the listed items should have a complete record kept as part of regular operations?
+a. Ash condition and chemical make up
+*b. Boiler water condition and actions taken
+c. Flue gas chemical make up
+d. Safety valve testing details
+e. Boiler tube condition and condition
+
+70. Which repair procedures for registered pressure vessels do not need individual approval?
+a. Those identified verbally with the inspector
+b. Those that are not deemed to be serious by the chief engineer
+c. Those that are identified in the owner’s manual for the boiler
+*d. Those that are identified in the owner user program approved by the inspector
+e. Those that need to be done in an emergency situation and have had verbal approval from plant management
+
+71. Which type of boiler inspector would typically check the settings on the safety valves and the seals?
+a. Plant inspector
+*b. Boiler inspector
+c. Insurance inspector
+d. Safety codes officer
+e. Environmental inspector
+
+72. Which type of boiler inspector would typically inspect the boiler, ensure work orders are written and check that work is done?
+*a. Plant inspector
+b. Boiler inspector
+c. Insurance inspector
+d. Safety codes officer
+e. Environmental inspector
+
+73. Which type of boiler inspector would typically make recommendations for improvements to operating procedures?
+a. Plant inspector
+b. Boiler inspector
+*c. Insurance inspector
+d. Safety codes officer
+e. Environmental inspector
+
+74. Which type of testing for boiler tubes, headers and drums is only effective if part of the flaw is touching the surface?
+*a. Liquid penetrant testing
+b. Magnetic particle testing
+c. Radiographic examination
+d. Ultrasonic inspection
+e. Thermal radiation
+
+75. Who is the first person to be notified if there is a serious incident that may affect the integrity of the boiler?
+a. Safety codes officer
+b. Boiler inspector
+*c. Chief engineer
+d. Plant manager
+e. Health and Safety officer
+
+76. Who must be notified by the chief engineer if there is a serious incident that may affect the integrity of the boiler?
+a. Site Safety officer
+*b. Boiler inspector
+c. Engineering and maintenance department
+d. Plant manager
+e. Occupational Health and Safety authorities
+
+77. Who would approve repair procedures for registered pressure vessels?
+a. Engineering department drafting staff
+b. Professional engineer
+*c. Local boiler inspector
+d. Chief engineer
+e. Operations manager
+
+78. Who would manage and coordinate work permits and confined space permits related to repair procedures for registered pressure vessels?
+a. Engineering department drafting staff
+b. Professional engineer
+c. Local boiler inspector
+d. Chief engineer
+*e. Operations
+
+79. Who would validate and stamp engineering drawings that are drawn up to perform a piping change?
+a. Engineering department drafting staff
+*b. Professional engineer
+c. Boiler inspector
+d. Chief engineer
+e. Operations manager
+
+
+Chapter 5
+
+1. A balancing drum will reduce __________ in pumps.
+a. radial movement
+b. vibration
+*c. axial movement
+d. thrust forces
+e. centrifugal movement
+
+2. A type of seal that consists of two highly polished surfaces, one connected to the shaft and one to he stationary portion of the pump. These sealing surfaces are perpendicular to the pump shaft and the sealing surfaces are held in contact by a spring.
+a. labyrinth gland
+b. packing
+*c. mechanical
+d. wear rings
+e. bearings
+
+3. Chemical Feed pumps are usually ________ .
+a. volute centrifugal pumps
+*b. positive displacement pumps
+c. single-stage centrifugal pumps
+d. rotary positive displacement pumps
+e. jet pumps
+
+4. Examples of  positive displacement pumps?
+a. reciprocating and horizontal
+b. axial and rotary
+c. mixed flow and reciprocating
+*d. reciprocating and rotary
+e. axial, rotary, centrifugal
+
+5. How is pump misalignment, either angular or parallel corrected?
+a. through use of a flexible coupling
+*b. inserting shims under the driver feet
+c. for small misalignment through the flexible coupling or shim insertion under the pump or driver for larger
+d. inserting shims under the pump or driver wherever necessary
+e. use a heavy hammer to align the pump with the piping
+
+6. If a suction strainer is installed in the suction line to a pump it should have a flow area that is:
+a. equal to that of the suction line
+b. twice the size of the suction line
+c. one and one half to two times the size of the suction line
+*d. three to four times the size of the suction line
+e. six times the size of the suction line
+
+7. If the diameter of a centrifugal pump impeller is doubled then the quantity of water pumped will be:
+a. halved
+*b. doubled
+c. tripled
+d. quadrupled
+e. it will make no difference
+
+8. If the diameter of a centrifugal pump impeller is changed, the head produced varies as the diameter of the impeller __________.
+a. inversely proportional
+b. directly proportional
+c. cubed
+*d. squared
+e. there will be no change
+
+9. If the diameter of a centrifugal pump impeller is doubled the the power needed to drive the pump will be:
+*a. eight times as much
+b. four times as much
+c. twice as much
+d. halved
+e. one quarter
+
+10. If the diameter of a centrifugal pump impeller is doubled then the quantity of water pumped will be:
+a. halved
+*b. doubled
+c. tripled
+d. quadrupled
+e. it will make no difference
+
+11. If the diameter of a centrifugal pump impeller is changed, the head produced varies as the diameter of the impeller __________.
+a. inversely proportional
+b. directly proportional
+c. cubed
+*d. squared
+e. there will be no change
+
+12. If the diameter of a centrifugal pump impeller is doubled the the power needed to drive the pump will be:
+*a. eight times as much
+b. four times as much
+c. twice as much
+d. halved
+e. one quarter
+
+13. If the impeller speed of a centrifugal pump is doubled, then the quantity pumped will be:
+a. halved
+*b. twice as much
+c. four times as much
+d. eight times as much
+e. no difference
+
+14. If the impeller speed of a centrifugal pump is doubled, then the quantity pumped will be:
+a. halved
+*b. twice as much
+c. four times as much
+d. eight times as much
+e. no difference
+
+15. If the impeller speed of a centrifugal pump is doubled, the power required to drive the pump will be:
+a. halved
+b. twice as much
+c. four times as much
+*d. eight times as much
+e. it will be the same
+
+16. In a high pressure steam plant that supplies steam to a condensing turbine, a vertical centrifugal pump may be selected over a horizontal centrifugal pump because it:
+a. is more efficient and does not wear as quickly
+b. is easier to control
+c. is cheaper than horizontal pumps
+d. takes less floor space
+*e. can be set into a pit in the basement floor to increase the suction head
+
+17. In a two stage centrifugal pump, axial thrust can be equalised, by having the impellers set with their __________ on opposite sides.
+a. discharges
+*b. suctions
+c. wear rings
+d. bearings
+e. casing
+
+18. In plants where low pressure steam is produced for building heating, the type of condensate pump that is most often used is a ________ pump.
+*a. centrifugal
+b. propeller
+c. reciprocating
+d. regenerative
+e. rotary
+
+19. Medium and large size power plants generally use _________ pumps.  
+  1. diffuser  
+  2. reciprocating  
+  3. regenerative  
+  4. spur gear rotary  
+  5. volute
+*a. 1, 5.
+b. 1, 3, 5.
+c. 2, 4.
+d. 2, 3, 4.
+e. 3, 4, 5.
+
+20. Pumps can be classified according to their method of operation as:
+a. horizontal, reciprocating, rotary
+b. horizontal, axial, reciprocating, centrifugal
+*c. centrifugal, reciprocating, rotary
+d. horizontal, centrifugal, rotary
+e. horizontal, vertical, axial
+
+21. Rotary pumps will handle any fluids except:
+a. heavy oils
+b. high temperature condensate
+*c. ones that contains solids
+d. acids
+e. caustics
+
+22. The design characteristics of a pump may change due to:
+a. suction head
+b. discharge head
+c. static head
+d. temperature changes
+*e. wearing of parts
+
+23. The maximum output from a centrifugal pump will be when:
+a. discharge pressure is high
+b. suction pressure is high
+*c. discharge pressure is low
+d. suction pressure is low
+e. it is constant
+
+24. The packing in a stuffing box of a pump:
+*a. must allow a small amount of leakage
+b. must prevent any leakage
+c. must be tightly compressed
+d. is only used when a negative suction pressure exists
+e. is only used when a positive suction pressure exists
+
+25. The pressure against which a centrifugal pump will operate depends on:
+a. design, speed, discharge piping size
+*b. speed, discharge piping size, number of stages
+c. design, speed, number of stages
+d. discharge piping size, design, number of stages
+e. the piping system
+
+26. The purpose of a pump is to transfer energy to a ________ in order to move it from one point to another point.
+a. shaft
+b. casing
+c. piping system
+d. center point
+*e. liquid
+
+27. The type of drives that may be used on boiler circulating pumps may be referred to as:  
+  1. absolute sealing  
+  2. canned motor  
+  3. conventional drive  
+  4. submerged  
+  5. wet type
+a. 1, 2, 3.
+b. 1, 3, 4.
+c. 1, 2, 4, 5.
+d. 2, 5.
+*e. 2, 3, 4, 5.
+
+28. The type of pump used to circulate the water in a boiler operating above 14000 kPa may be a ___________ pump.
+a. ball
+b. diaphragm
+c. piston
+d. positive displacement
+*e. volute
+
+29. To change operating characteristics of a centrifugal pump, what should be changed?
+a. casing
+*b. impellers
+c. motor
+d. all of the above
+e. suction source
+
+30. What has the primary function of protecting the pump against leakage at the point where the shaft passes out through the pump casing?
+a. wearing rings
+b. mechanical seals
+c. stuffing boxes
+d. labyrinth seals
+*e. stuffing boxes and mechanical seals
+
+
+Chapter 6
+
+1. An indicator is a substance:
+a. used to measure the particular constituents of a water solution
+b. added to water for boiler water treatment
+*c. often used to change the colour of a sample when a certain chemical or ion is present or set of conditions have been met
+d. always an organic substance added to water for testing
+e. a water conditioner used before testing
+
+2. Which of the following components can be classified as carryover in steam
+
+  solids 
+  liquids not including water 
+  liquid water 
+  other vapours 
+  all of the above
+a. 1, 3 & 4
+b. 1, 2 & 4
+c. 1 & 2
+d. 1 & 3
+*e. 5
+
+3. In a conductivity meter, the current is applied to
+*a. the drive electrode(s)
+b. the sensing electrode(s)
+c. the output needle
+*d. the sample cell or flow cell
+
+4. Oils should be prevented from entering the boiler as they may cause:
+  1. sludge
+  2. foaming
+  3. scale
+  4. priming
+  5. carryover
+  6. overheating failure
+a. 1, 2
+b. 1, 2, 3
+c. 2, 3, 4, 5, 6
+d. 1, 3, 5, 6
+*e. 1, 2, 4, 5, 6
+
+5. How is acid rain formed?
+a. Rain water mixing with acids on the ground
+*b. Rain mixing with acid causing gases in the air
+c. Clouds coming in contact with pollution from industrial plants
+d. Acidic water being evaporated and forming acidic clouds
+e. Acidic exhaust contacting water as it is evaporating
+
+6. Which of these statements is/are true about water?
+a. Water has been called the universal binder.
+b. It usually dissolves, to some extent, man made substances more readily than natural substances on the earth.
+c. Water is usually in its purest form unless it comes in contact with manmade substances
+*d. Water can slowly dissolve metals
+e. Solids that are dissolved in water usually do not deposit on the heat transfer surfaces of heat exchangers and boilers
+
+7. Which dissolved solids appear as a yellow or green solution in water?
+a. Copper salts
+*b. Iron salts
+c. Clay
+d. Bitumen
+e. Sodium salts
+
+8. Which dissolved solids appear as an intense blue solution in water?
+*a. Copper salts
+b. Iron salts
+c. Clay
+d. Bitumen
+e. Sodium salts
+
+9. Which statement is true about suspended solids?
+a. Are present in water as molecule-sized ions
+b. Often add no colour to the water
+*c. Give the water a turbid appearance
+d. Are not found in most surface waters unless it rains very hard
+e. Often appear as yellow or green solutions.
+
+10. Bicarbonate alkalinity in boiler water can cause.
+*a. Condensate line corrosion
+b. Foaming and carryover
+c. Corrosion of boiler metal
+d. Caustic embrittlement
+e. High TDS
+
+11. The biggest challenge in treating groundwater is usually?
+a. High organic content
+b. High industrial pollutants
+c. High suspended solids
+*d. High mineral content
+e. High turbidity
+
+12. What equipment removes suspended solids?
+*a. Clarifier
+b. Deminineralizer
+c. Zeolite softener
+d. Hot lime softener
+e. Acid filters
+
+13. Suspended solids can deposit in heat exchangers causing operational problems. From the problems listed, which one is the most detrimental to an operation?
+a. Increased differential pressure on the cooling water side
+b. Fouling
+c. Decreased differential pressure on the process side
+*d. Corrosion
+e. Pitting
+
+14. Ions that cause hardness in boiler water are?
+a. Sodium
+*b. Calcium
+c. Zinc
+d. Chloride
+e. Sulfide
+
+15. Why are sodium phosphate compounds used in water treatment programs?
+a. Keep P alkalinity in target range
+b. Keep OH alkalinity in target range
+c. Keep M alkalinity in target range
+*d. Keep hardness ions in solution
+e. Keep pH above 7.0
+
+16. The prime cause of corrosion in boiler water is?
+a. Carbon dioxide
+*b. Oxygen
+c. Ammonia
+d. Zinc
+e. Lead
+
+17. Why is it important to increase the deaerator water temperature to the boiling point for a specific pressure?
+*a. All gases are in free form and will be driven off
+b. Helps remove hardness ions
+c. Helps maintain water pH above 7
+d. Allows oxygen scavenger chemicals react with the oxygen
+e. Brings deaerator water temperature closer to boiler water temperature
+
+18. Where is carbon dioxide more likely to cause corrosion?
+a. Deaerator storage tank
+b. Feedwater piping
+c. Boiler tubes
+d. Main steam lines
+*e. Condensate piping
+
+19. Although ammonia passes through the boiler, exiting with the steam, it can, however, cause damage. Where can ammonia cause damage?
+a. Ammonia can cause pitting on turbine blades
+b. Ammonia can cause corrosion in steam lines
+*c. Ammonia can attack copper and copper alloys found in valves and condenser tubes
+d. Ammonia can damage primary sensing elements for steam flow measurement
+e. Ammonia can attack lead and lead alloys found in valves and other elements
+
+20. Organics can be very problematic to the operation boiler pre-treatment equipment. What pre-treatment equipment can organics cause the most problem?
+a. Clarifiers
+b. Filters
+c. Hot lime reactors
+d. Cold lime reactors
+*e. Anion exchange resins
+
+21. What is the most hazardous method to treat organics?
+*a. Chlorine dioxide
+b. Carbon filters
+c. Ultraviolet light
+d. Reverse osmosis
+e. Carbon dioxide
+
+22. Many plants recycle water that contains hydrocarbons. What is an effective method to remove hydrocarbons from recycled water?
+a. Reverse osmosis units
+b. Activated carbon filters
+*c. Knock out drums
+d. Settling ponds
+e. Hot lime softeners
+
+23. Trace amounts of metals in the make-up water to a plant or process are not normally a problem. However, in some equipment, trace metals become an operational problem. In which of these listed equipment can trace metals cause particular operational problems?
+a. Cooling towers
+b. Sodium zeolite softeners
+*c. Heat exchangers
+d. Knock out drums
+e. Boiler drums
+
+24. When a plants make up water has trace amounts of metal, and the cycles of concentration in the plants cooling tower is 5 to 10, what does this mean?
+*a. The water in the cooling tower has 5 to 10 times higher metals than the make up water
+b. The metal to water ratio in the cooling tower water is 1:2
+c. The water to metal ratio in the cooling tower water is 1:2
+d. The metal to make up water ratio is 1:2
+e. The metal to make up water ratio is 2:1
+
+25. How do minerals exist in water?
+*a. Most minerals exist as ions
+b. Most minerals exist as atomic particles
+c. Most minerals exist as diatomic molecules
+d. Most minerals exist as molecules
+e. Most minerals exist in suspension
+
+26. What causes water to have an electrical conductivity?
+a. Minerals in the water
+b. Dissolved solids in the water
+c. Suspended matter in the water
+d. Diatomic molecules in the water
+*e. Ions in the water
+
+27. What is the most common method to measure concentrations of ions in water?
+a. Equivalent to magnesium carbonate
+b. Equivalent to calcium bi-carbonate
+*c. Equivalent to calcium carbonate
+d. Equivalent to magnesium bi-carbonate
+e. Equivalent to sodium carbonate
+
+28. When sulphuric acid is used as the reagent, what is being tested for?
+a. pH
+b. Total dissolved solids
+*c. P alkalinity and M alkalinity
+d. Conductivity
+e. Phosphate
+
+29. From the following, when will an indicator change its colour when a small quantity is dissolved in a sample of water?
+a. When the pH of a water sample is within a specific range
+b. When the TDS of a water sample is above 3500 ppm
+c. When the phosphate of a water sample is above a specific point
+d. When the conductivity of a water sample is within specific range
+*e. When the acidity or alkalinity of the water is within a specific range
+
+30. Water samples can be taken from many process points. Where are the best points to take water samples?
+a. From the CBD system
+*b. Upstream and downstream of each step in the water treatment or boiler process
+c. From the IBD system
+d. From the raw water supply
+e. From the condensate recovery system
+
+31. If the raw water supply for a plant comes from from a river, why is total hardness checked?
+*a. River water hardness can change with seasons
+b. To prepare the proper amount of chemicals to add to a cold lime reactor
+c. To prepare the proper amount of chemicals to add to a clarifier
+d. To establish sodium zeolite softener regeneration frequency
+e. To establish how often to back wash a raw water filter
+
+32. Why is turbidity checked in raw water?
+a. Turbidity is an indication of total dissolved solids in the water
+b. Turbidity is an indication of pH
+*c. Turbidity is an indication of suspended solids in the water
+d. Turbidity can be an indication of boiler water alkalinity
+e. Turbidity is an indication of total hardness
+
+33. Why and where is free chlorine level checked, in a pre-treatment system?
+*a. At the filter outlet to ensure you have a residual chlorine level to prevent microbiological growth.
+b. At the filter inlet to ensure you have a residual chlorine level to prevent microbiological growth.
+c. At the clarifier outlet to ensure you have a residual chlorine level to prevent microbiological growth.
+d. At the clarifier inlet to ensure you have a residual chlorine level to prevent microbiological growth.
+e. At the demineralizer water storage tank to ensure you have a residual chlorine level to prevent microbiological growth.
+
+34. What critical operational problem(s) can occur in a water pre-treatment plant if no distinct bed level exists in the clarifier?
+a. Can cause high hardness in the raw water to the demineralizer plant.
+b. Can lower pH, causing problems in the cation exchangers
+*c. Can carry over suspended solids and plug the filters.
+d. Can cause low alkalinity
+e. Can plug up the outlet from the clarifier to the filters.
+
+35. Why is sodium phosphate added to boiler water?
+a. Control M alkalinity
+b. Control OH alkalinity
+c. Control P alkalinity
+d. Control boiler conductivity
+*e. Combine with any trace hardness ions that enter the boiler water
+
+36. What is the purpose of a condensate polisher?
+a. Increase pH level in condensate
+*b. Remove hardness ions from condensate
+c. Decrease conductivity in condensate
+d. Decrease pH level in condensate
+e. Remove suspended solids in condensate
+
+37. How is a caustic embrittlement detector set up?
+*a. An adjusting screw is adjusted to allow water to leak under a boiler metal specimen
+b. An adjusting screw is adjusted to allow water to leak under a feedwater pipe metal specimen
+c. An adjusting screw is adjusted  to allow water to leak under a steam pipe metal specimen
+d. The detector is bolted to the blow down line with a pre-set specimen.
+e. An adjusting screw is adjusted to allow water to leak under a carbon steel metal specimen
+
+38. How often do you normally check a caustic embrittlement specimen?
+a. Daily
+b. Weekly
+c. Based on water test results
+*d. Monthly
+e. On annual maintenance shuts
+
+39. Conductivity is inversely proportional to _______________.
+a. Electrical voltage
+*b. Electrical resistance
+c. Electrical current
+d. Electrical impedance
+e. Electrical differential potential
+
+40. Pure water is highly resistant to conducting electrical current. Select the best explanation of why.
+*a. Pure water has low conductivity because it does not have ions
+b. Pure water has low conductivity because it has ions
+c. Pure water has high conductivity because it has ions
+d. Pure water has high dissolved solids
+e. Pure water has a low level of dissolved solids
+
+41. What would be the best way to measure the amount of dissolved solids in a boiler water sample?
+a. P alkalinity
+b. Residual phosphate
+c. Hardness
+d. pH
+*e. Conductivity
+
+42. Conductivity is a measure of the total dissolved solids in the boiler water. You take a boiler water sample and see that the TDS has increased from 2500 to 3800 from the previous shift. The maximum allowable TDS is 3500. What do you think is the cause for this sudden increase in TDS? Select the best answer.
+a. The P alkalinity is high due to an over dose of caustic
+b. The OH alkalinity is below target range
+*c. Since conductivity is a measurement of the amount of ions (TDS) in the water, it is probably the sodium zeolite softener is exhausted
+d. The residual sulphite level is too high
+e. The residual phosphate level is too low
+
+43. What is pH is a measure of?
+a. The phosphate level in a boiler water sample
+b. The OH alkalinity in a boiler water sample
+c. The concentration of hydrogen ions in a boiler water sample
+d. The concentration of hydroxyl ions in a boiler water sample
+*e. The concentration of an active or base in a boiler water sample
+
+44. What is a high OH alkalinity is an indication of?
+a. A pH below 7
+b. A pH at 7
+c. An increasing number of hydroxyl ions with decreasing alkalinity
+*d. A pH above 7
+e. A decreasing number of hydroxyl ions with increasing acidity
+
+45. Pure water ionizes to produce hydrogen ions and hydroxyl ions. What does it mean if the level of hydroxyl ions is high in a boiler water sample?
+a. pH is around 7, therefore neutral
+b. pH is below 7, therefore alkaline
+c. pH is above 7, therefore acidic
+*d. pH is above 8, therefore alkaline
+e. pH is above 8, therefore acidic
+
+46. What is steam quality?
+a. The measurement of the amount of solids content
+*b. The amount of moisture in the steam
+c. The amount of contamination in the steam
+d. The amount of silica in the steam
+e. The steam purity
+
+47. What is steam purity?
+*a. The amount of liquid, solid, or vaporous contamination in steam reported as solids content
+b. The amount of moisture in the steam
+c. The amount of vaporous contamination reported as solids content
+d. The amount of solids contamination reported as solids content
+e. The amount of liquid contamination reported as solids content
+
+48. What is the most common cause of steam contamination?
+a. Silica carryover with steam
+*b. Boiler water carryover with steam
+c. Dissolved solids carryover with steam
+d. Suspended solids carryover with steam
+e. Phosphate carryover with steam
+
+49. Why is water carryover a problem for superheaters? Select the best answer.
+a. Water carryover can cause the superheater to overheat
+b. Water carryover can cause superheater temperature control problems
+*c. Water droplets vaporize. This causes the dissolved solids to remain in the steam, causing deposits in the superheater piping and can also deposit on the turbine blading
+d. Water droplets stay in the steam and carryover to the turbine blading causing damage
+e. Water droplets can deposit in the superheater causing heat transfer problems
+
+50. You are operating a boiler with a sodium zeolite softener system. When you run a hardness test on the softener outlet, the results show the hardness above target. You have no way of knowing how long you have been running hard water to the boiler, since the last hardness test. The last test results were within target range. What would be the first process parameter to observe, that might indicate you have had a hardness breakthrough. Select the best answer.
+a. Firing rate may increase automatically
+b. Superheater tubes could overheat
+c. Superheater steam temperature increases
+d. Superheater attemperator spray water increases
+*e. Superheater attemperator spray water decreases
+
+51. Where would you normally take a steam sample?
+*a. Before the superheater
+b. After the superheater
+c. Main steam line
+d. Extraction line off the turbine
+e. IBD
+
+52. Why is a steam sample taken before the superheater?
+a. Some impurities deposit in the steam line from the drum to the superheater
+*b. Some impurities deposit in the primary and secondary superheater sections
+c. Some impurities deposit in the main steam line to the turbine
+d. Some impurities deposit in the turbine 1^st stage inlet
+e. Some impurities deposit in the cycle separators in the steam drum
+
+53. Why is sample piping made of stainless steel?
+a. To prevent calcium scale getting into the sample
+b. To prevent rust from getting into the sample
+*c. To prevent iron deposits getting into the sample
+d. Easier to maintain the sample lines
+e. Cheaper to install
+
+54. In a drum type boiler, what is the most probable cause of carryover? Select the best answer.
+a. Drum level is too high
+b. Drum level is too low
+c. Boiler load increase rapidly
+*d. Incomplete separation steam from the steam water mixture
+e. Turbine tripped, causing drum level to spike
+
+55. Why can operating a boiler at reduced design pressure cause carryover?
+a. Reduced pressure can lower saturation temperature for that pressure, increasing entrained water in the steam
+b. Reducing pressure lowers specific gravity of the water in the drum. This can increase entrained water in the steam
+c. Reducing pressure increases density and increases velocity. This can increase the amount of entrained water in the steam
+d. Reducing pressure lowers density and decreases velocity. This can increase the amount of entrained water in the steam
+*e. Reducing pressure lowers density and increases velocity. This increased velocity can increase the amount of entrained water in the steam
+
+56. High dissolved solids in boiler water, is a/an _________ factor that can cause carryover.
+*a. Chemical
+b. Mechanical
+c. Operational
+d. Maintenance
+e. Reactive
+
+57. If the cycles of concentration increase in the boiler water and starts to cause carryover problems, what operational method would you first use to solve the problem? Select the best answer.
+a. Perform IBD's to stop the carryover
+b. Check TDS levels in the boiler water for the past 24 hours
+c. Check boiler alkalinity
+d. Check raw water make up impurities
+*e. Increase CBD while you investigate the root cause to the carryover
+
+58. Sodium aluminate is added to the boiler water to:
+a. remove traces of oxygen
+b. reduce risk of carryover or foaming
+*c. condition sludge
+d. prevent scale
+e. protect feed and condensate systems from corrosion
+
+59. Which of the following measures are normally used to evaluate the TDS in a water sample?
+*a. Total weight (mass) of the dissolved material
+b. mg/l CaCO3
+c. umho
+d. us
+
+60. The TDS test is done as:
+a. a test for hardness
+b. a test for alkalinity
+*c. a test for the conductivity of the boiler water
+d. a test to approximate the scale forming and corrosive salts
+e. a Test Done for Safety
+
+61. Which of the following are indicators in Boiler Water Treatment: 
+  1. silver nitrate solution 
+  2. phenolphthalein 
+  3. methyl orange solution 
+  4. potassium iodide-iodate solution 
+  5. starch
+a. 1, 2 and 5
+*b. 2, 3 and 5
+c. 2, 3 and 4
+d. 1, 4 and 5
+e. 1, 3, and 4
+
+62. Which of the following are reagents in Boiler Water Treatment? 
+  1. N/50 sulphuric acid, silver nitrate solution 
+  2. potassium iodide-iodate solution, soap solution 
+  3. starch solution 
+  4. phenolphthalein, methyl orange solution 
+  5. ammonium molybdate solution
+a. 1, 3 and 5
+b. 1, 3 and 4
+c. 2, 3 and 4
+d. 2, 4, and 5
+*e. 1, 2 and 5
+
+
+Chapter 7
+
+1. A multi-media filter needs fewer backwashes for a given volume of water filtered than a single media bed because
+*a. A single media bed has the same density, so most filtration occurs at the top.
+b. In a single media bed, smaller particles are trapped at the top allowing larger particles to adhere to lower portrions of the bed and thus impede water flow.
+c. The smaller particles of the single media filter bed fall through and fill up the pores between the larger particles and thus restrict flow.
+d. In a single media filter bed, particles which get through the upper layers are much more likely to adhere to the larger surfaces in lower parts of the filter bed.
+
+2. Clarification equipment has to accommodate several distinct processes. These include: 
+ 
+  Moderate mixing for flocculation  
+  Rapid mixing for coagulation  
+  Collection and disposal of sludge  
+  Uniform Temperature separation  
+  Floc and water separation
+*a. 1, 2, 3 & 5
+b. 1, 2 & 3
+c. 2, 3 & 4
+d. 1, 3 & 4
+e. All processes identified
+
+3. Coagulants are used in the boiler water to:
+a. condition the precipitates
+b. prevent scale
+*c. form a non-adherent sludge
+d. prevent scale
+e. thicken the water in case of leaks
+
+4. Deaeration can be accomplished: 
+  1. mechanically 
+  2. chemically 
+  3. a combination of chemically and mechanically
+a. 1
+b. 2
+c. 1, 3
+d. 2, 3
+*e. 1, 2, 3
+
+5. Deaeration of the water is done to:
+a. reduce risk of carryover of foam
+b. increase alkalinity
+c. remove oxygen and prevent caustic cracking
+*d. remove oxygen and prevent corrosion
+e. increase coagulation
+
+6. Multi-effect evaporators are used primarily in the chemical processing industries to: 
+ 
+  purify liquid products  
+  separate liquid products  
+  concentrate liquid products  
+  dilute liquid products
+*a. 1 & 3
+b. 1 & 4
+c. 2 & 3
+d. 2 & 4
+
+7. What is sediment?
+*a. Material that is suspended in water
+b. Solids that are dissolved in water
+c. Ions in water
+d. Any impurities in water
+e. Turbid or cloudy water
+
+8. What is sedimentation?
+a. An internal treatment process that allows suspended material in water to settle
+*b. A pre-treatment process that allows suspended material in water to settle
+c. A coagulation internal treatment process
+d. A coagulation pre-treatment process
+e. The process of removing dissolved solids in the water by filtration
+
+9. Sedimentation is used to remove _______________.
+a. Fine particles in water that quickly settle out by gravity
+b. Course particles in water that are removed by filters
+*c. Course particles in water that quickly settle out by gravity
+d. Fine and course particles that quickly settle out by gravity
+e. Coagulated particles that stay in suspension in water
+
+10. When is surface water more prone to pick up large amounts of particulates?
+a. Summer
+b. Fall
+c. Winter
+*d. Spring or rainy season
+e. Summer when water levels are low in rivers
+
+11. What is organic material? Select the best answer.
+a. Debris normally found in rivers and lakes
+b. Industrial pollution from a pulp mill
+c. Industrial pollution from an oil refinery
+d. Debris from heavy rainfall
+*e. Debris from forests and fields that contaminate river water after flooding
+
+12. Organic material in debris, found in rivers and lakes, can be harmful to human health. What chemical can be added to the water to prevent this?
+*a. Chlorine
+b. Oxygen
+c. Sodium hydroxide
+d. Sodium sulphite
+e. Sodium sulphate
+
+13. Why is it more difficult to settle out soil particles in a fast flowing river than a low turbulent lake?
+a. Due to high water temperature, a fast flowing river keeps soil particles in suspension
+*b. Due to high turbulence, a fast flowing river keeps soil particles in suspension
+c. High levels of mud and clay tend to keep soil particles in suspension
+d. The ions in the water cause the soil particles to coagulate
+e. High water levels tend to keep the soil particles in suspension
+
+14. You are designing a settling pond for a SAGD plant with a river water supply. The water analysis indicates high clay content. Why would it not be feasible to design the settling pond large enough to handle the high clay content?
+*a. Clay particles take too long to settle
+b. Clay particles are hard to filter from the settling pond
+c. Clay particles do not react to coagulation
+d. Clay particles do not react to coagulants fast enough to settle in a reasonable time
+e. Clay particles do not settle well in hot summer conditions
+
+15. What are coagulants?
+a. Chemicals that cause fine particles to gather together into a larger mass, making the particles easier to remove by filtration
+*b. Chemicals that cause fine particles to gather together into a larger mass and settle faster
+c. Chemicals that cause fine particles to gather together into a larger mass. This allows the larger particles to be remove by surface skimmers
+d. Chemicals that keep the fine particles in suspension for later removal by filters
+e. Chemicals that prevent the fine particles from causing damage to birds that land on the settling pond
+
+16. What is the purpose of the launder in the settling tank shown?
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_07_01.jpg]
+a. Provide minimum turbulence at the tank inlet
+b. Provide area to remove sludge from the tank
+*c. Provide minimum turbulence at the tank exit
+d. Provide area to add flocculants
+e. Provide area to add coagulants
+
+17. Sedimentation alone, will not remove suspend solids from water. Removal of suspended solids is accomplished by a series of steps. Select the correct sequence of steps
+a. Sedimentation, flocculation, coagulation, filtration
+b. Filtration, sedimentation, coagulation, flocculation
+*c. Sedimentation, coagulation, flocculation, filtration
+d. Filtration, coagulation, sedimentation, flocculation
+e. Sedimentation, filtration, coagulation, flocculation
+
+18. Particles in water tend to have a/an ___________ charge. Select the best answer.
+a. Positive
+b. Neutral
+c. Ionic
+*d. Negative
+e. Positive ionic charge
+
+19. What is coagulation?
+a. A process that causes suspended particles in water to repel each other
+b. A process that causes suspended particles in water to settle slowly
+c. A process that filters particles suspended in water after they form floc
+d. A process of neutralizing positive charges on particles suspended in water
+*e. A process of neutralizing negative charges on particles suspended in water
+
+20. What affect does a coagulant have on suspended particles in water? Select the best answer.
+*a. The suspended particles clump together forming visible particles called microfloc
+b. The suspended particles are neutralized, and then clump together forming invisible particles called microfloc
+c. The suspended particles are neutralized and tend to stay in suspension, for later removal
+d. The suspended particles are neutralized to help with the sedimentation process
+e. The suspended particles are neutralized so they no longer repel each other
+
+21. What is the most common chemical used for coagulation?
+a. Ferrous sulphate
+*b. Aluminium sulphate
+c. Ferric chloride
+d. Lime
+e. Sodium hydroxide
+
+22. What is the lowest cost coagulant?
+a. Calcium Hydroxide
+b. Ferrous sulphate
+*c. Filter alum
+d. Ferric chloride
+e. Hydrated lime
+
+23. Aluminium sulphate is a common coagulant used in the pre-treatment process. What is the optimal pH range?
+a. 8.0 to 12.0
+b. 3.5 to 5.5
+c. 5.5 to 7.5
+*d. 8.0 to 11.0
+e. 10.0 to 11.0
+
+24. Alum is the most common coagulant. What type of water would you normally add alum? Select the best answer.
+a. Low turbidity with pH above 8
+b. High turbidity with pH below 4
+c. Medium turbidity with a neutral pH
+d. Low to medium turbidity in a pH range of 5.5 to 7.5
+*e. Low to medium turbidity in a pH range of 5.5 to 7.5
+
+25. What is flocculation? Select the best answer
+*a. The process of bringing together coagulated particles to from larger particles
+b. The process of adding a coagulant to water, to from larger particles from suspended particles
+c. The process of adding a coagulant to water, to neutralize suspended particles
+d. The process of adding a coagulant to water, to speed up the flocculation process
+e. The process of adding a chemical to water to aid in removing suspended matter my filtration
+
+26. A flocculant is a chemical added to water. What affect does it have on the flocculation process? Select the best answer.
+*a. Improves the flocculation rate that helps solids settle out faster
+b. Slows down the flocculation rate
+c. Causes the solids particles in the water to have a neutral charge
+d. Improves the flocculation rate that helps solids stay in suspension longer
+
+27. What is the purpose of fast mix chamber in a clarifier?
+a. Mix the water with a coagulant
+*b. Mix the water with a coagulant and flocculant
+c. Mix the water with a flocculant
+d. Mix the water with a flocculant causing the suspended particles to settle to the bottom of the clarifier
+e. Mix the water with a coagulant causing the suspended particles to settle to the bottom of the clarifier forming sludge
+
+28. What happens in the slow mix chamber in a clarifier?
+a. Coagulants are added
+b. Flocculants are added
+*c. Flocculated particles settle out to the bottom of the clarifier
+d. Flocculated particles form a sludge blanket
+e. Coagulated particles settle to the bottom of the clarifier
+
+29. In the clarifier shown, what is the purpose of the floc barrier? Select the best answer.
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_07_04.gif]
+a. Hold remaining particles in the floc barrier
+b. Aid in the coagulation process
+c. Aid in the flocculation process
+*d. Separate remaining particles from the water before leaving the clarifier
+e. Hold the remaining particles in the floc barrier so they can settle to the bottom of the clarifier
+
+30. What is the process sequence to treat surface waters before filtration?
+a. Sedimentation, coagulation, flocculation
+b. Flocculation, coagulation, sedimentation
+c. Coagulation, sedimentation, flocculation
+d. Sedimentation, flocculation, coagulation
+*e. Coagulation, flocculation, sedimentation
+
+31. Why can surface waters with low suspended solids, hinder clarifier performance? Select the best answer.
+*a. May not form proper floc to build a sludge blanket that filters out small suspended particles
+b. Coagulant chemical addition may not be able to neutralize particle charge
+c. Flocculant chemical addition may not be able to increase floc size
+d. Chemicals may not mix properly in the fast mix chamber
+e. Suspended solids do not mix well in the slow mix chamber
+
+32. The primary function of a clarifier is to ______________.
+a. Improve water clarity and reduce hardness
+*b. Improve water clarity
+c. Reduce dissolved solids in water
+d. Remove large debris from water
+e. Provide enough time for suspended solids to settle
+
+33. What does the clarification process depend on?
+a. Coagulation and flocculation, ending with sedimentation
+b. Coagulation and flocculation, using coagulants and flocculants
+*c. Coagulation and flocculation, using coagulants and flocculants, ending with sedimentation
+d. Coagulation using coagulants, ending with sedimentation
+e. Flocculation using flocculants, ending with sedimentation
+
+34. What must happen for suspended particles to collide?
+a. The electrical charge on the suspended particles must be changed so they are positive
+b. The electrical charge on the suspended particles must be changed so they are negative
+c. The electrical charges on the suspended particles must all be the same
+*d. The electrical charge on the suspended particles must be neutralized
+e. The electrical charge on the suspended particles must modulate
+
+35. Which of the following best describe coagulation?
+*a. The neutralization of the negative electrical charge that surround a suspended solid
+b. The stability resulting from the ionisable groups on the surface of the suspended solid
+c. The reduction in solubility of a suspended solid to a point where it will precipitate
+d. The repulsion created by suspended solids in suspension
+e. The removal of positively charged dissolved matter
+
+36. What is the function of a filtration system in a water pre-treatment plant?
+a. Remove suspended solids before the clarification process
+b. Remove large debris from surface water before the clarification process
+*c. Remove particulates that slip through the clarification process
+d. Remove dissolved solids after the clarification process
+e. Remove dissolved solids before the clarification process
+
+37. What function or functions can a pre-treatment water filtration system perform?
+a. Remove large particulate matter before the clarifier
+b. Remove small particulate matter after the clarifier
+c. Drive chemical reactions after the clarifier
+*d. Remove particulate matter, drive chemical reactions after the clarifier
+e. Drive chemical reactions before the clarifier
+
+38. How does an occlusion filter remove suspended solids?
+a. Suspended solids are held in suspension by the filer media
+b. Suspended solids are removed by an ion exchange process
+c. Suspended solids are chemically treated by the filter media
+d. Suspended solids are prevented from passing through the filter by sticking to the filter media
+*e. Suspended solids are prevented from passing through the filter media due to their size
+
+39. Where does occlusion occur in a surface filter?
+*a. At the surface of the filter media
+b. At the top of the filter media
+c. All through the filter media
+d. At the top of the filter media and close to the filter outlet
+e. In the central portion of the media
+
+40. What would be a process parameter that would indicate that a sand filter is starting to plug?
+a. Inlet pressure to the filter is increasing
+b. Outlet pressure from the filters has increased
+*c. Increase in differential pressure across the filter
+d. Decrease in differential pressure across the filter
+e. No change in differential pressure across the filter
+
+41. What is surface filter loading?
+a. When suspended solids adhere to the filter media
+b. When suspended solids accumulate at the bottom of the filter
+c. When a dirt layer accumulates in the middle of the filter
+*d. When a dirt layer accumulates on the filter surface
+e. When a dirt layer is loaded on the screen leading into the filter closing off the air flow
+
+42. What type of filter is shown? How does it function?
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_07_05.gif]
+a. This is an adsorption filter. The filter media B, prevents the impurities A from passing through the filter
+b. This is an occlusion filter. The causes the impurities B, to adhere to the filter media A
+*c. This is an occlusion filter. The filter media B, prevents the impurities A from passing through the filter
+d. This is an absorption filter. The filter media B, prevents the impurities A from passing through the filter
+e. This is an occlusion filter. The filter media A, prevents the impurities B from passing through the filter
+
+43. What is depth filtration?
+a. Occlusion filtration that occurs on the surface of the filter media throughout the media layer
+b. Adsorption filtration that occurs on the surface of the filter media at the filter inlet
+c. Reduction filtration that occurs on the surface of the filter media throughout the media layer
+*d. Adsorption filtration that occurs on the surface of the filter media throughout the media layer
+e. Adsorption filtration that occurs on the surface of the filter media at the filter outlet
+
+44. How is a sand filter cleaned? Select the best answer.
+a. Removed from service and manually cleaned
+b. Increase inlet flow and dump to sewer
+c. Backwashed, reversing flow to remove accumulated particles
+d. Decrease inlet flow, and backwashed to remove accumulated particles
+*e. Backwashed, reversing flow to remove accumulated particles and dumped to sewer
+
+45. After a filter is backwashed, what does it mean to classify the filter bed?
+*a. The heaviest particles will settle to the bottom first and the lightest particles will settle on the top
+b. The lightest particles will settle to the bottom first and the heaviest particles will settle on the top
+c. Filter media samples are taken to establish backwash flow rates
+d. Water samples are taken on the discharge from the filter, to ensure that filter media is not breaking through the filter
+e. Filter media samples are taken to establish the condition of the filter media
+
+46. Why does a single media sand filter not provide efficient filtration?
+a. The filter bed will classify differently. Particles that pass through the top layer, where the filter media is largest, will not be filtered by the lower filter media layer. This is because the spaces between the filter media are smaller
+*b. The filter bed will classify differently. Particles that pass through the top layer, where the filter media is smallest, will not be filtered by the lower filter media layer. This is because the spaces between the filter media are larger
+c. The filter bed will classify evenly. Particles that pass through the top layer, where the filter media is smallest, will not be filtered by the lower filter media layer. This is because the spaces between the filter media are larger
+
+47. The backwash times on a single bed sand filter are _________ compared to a multi-bed sand filter
+a. About the same
+b. Significantly increased
+*c. Significantly reduced
+d. Slightly lower
+e. Slightly higher
+
+48. What is the purpose of the transfer pipe in the gravity filter?
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_07_07.gif]
+*a. Transfer filtered water from the plenum to the backwash storage tank
+b. Transfer service water from the plenum to the backwash storage tank
+c. Transfer filtered water from the backwash storage compartment to the service water outlet
+d. Transfer service water from the inlet distributor to the backwash outlet
+e. Transfer water from the strainers to the backwash storage compartment
+
+49. What factor strongly influences a pressure filters performance?
+a. Good coagulation of the suspended material in the clarifier raw water
+b. Good flocculation of the suspended material in the clarifier raw water
+c. Adequate differential pressure across the pressure filter
+d. Adequate backwash water pressure
+*e. Good coagulation and flocculation of the suspended material in the clarifier raw water
+
+50. What is the purpose of forcing air through a pressure filter?
+*a. Further cleans the filter bed after backwashing
+b. Cleans the bed before backwashing
+c. Prevents small suspended particles from sticking to the filter media
+d. Assists during the backwashing process to help clean the bed
+
+51. What type of filter is an activated carbon filter that removes organic material?
+a. Occlusion
+*b. Adsorption
+c. Reduction
+d. Oxidation
+e. Sand
+
+52. What can a greensand (natural zeolite) filter remove?
+a. Iron and manganese by occlusion
+b. Iron and manganese by reduction
+*c. Iron and manganese by oxidation
+d. Iron and manganese by adsorption
+e. Iron and manganese by absorption
+
+53. How is a greensand (natural zeolite) filter regenerated?
+a. Backwashed with a brine solution
+b. Backwashed with low pressure water
+c. Backwashed with high pressure water
+*d. Backwashed with a solution of potassium permanganate
+e. Backwashed with low pressure water and then blow air through the bed
+
+54. How does a membrane filtration process operate?
+*a. Operates by forcing water molecules through a membrane by applying pressure
+b. Operates by forcing water molecules through a membrane by gravity
+c. Operates by an ion exchange process
+d. Operates by natural circulation through the membrane filter
+e. Operates by reversing flow through the filter
+
+55. Of the types of porous membranes, which one allows the largest size contaminants to pass through it?
+a. Reverse osmosis
+*b. Microfiltration
+c. Ultrafiltration
+d. Nanofiltration
+e. Nicrofiltration
+
+56. Of the types of porous membranes, which one will produce the purest water?
+a. Nanofiltration
+b. Microfiltration
+*c. Reverse osmosis
+d. Ultrafiltration
+e. Macrofiltration
+
+57. What system will produce the best boiler feedwater?
+a. Nanofiltration
+b. Sodium zeolite softener system
+c. Ultrafiltration
+d. Demineralizer plant
+*e. Reverse osmosis
+
+58. What system would be typically used before a reverse osmosis membrane and why would you use such a system?
+*a. A microfiltration system to remove larger particles as reverse osmosis membranes are susceptible to plugging
+b. A sand filter to remove larger particles as reverse osmosis membranes are susceptible to plugging
+c. A nanofiltration system to remove larger particles as reverse osmosis membranes are susceptible to plugging
+d. An ultrafiltration system to remove larger particles as reverse osmosis membranes are susceptible to plugging
+e. A settling pond to remove larger particles as reverse osmosis membranes are susceptible to plugging
+
+59. What contaminants does a reverse osmosis membrane remove? Select the best answer.
+a. Organics and bacteria and 40 to 50 % of all ions
+*b. All organic compounds and 90 to 99 % of all ions
+c. Inorganic compounds
+d. Very find particles
+e. Sodium ions
+
+60. What is osmotic pressure?
+*a. The pressure required to prevent solvent from passing through a semipermeable membrane, from a region of higher concentration solute to a region of lower concentration solute.
+b. The pressure required to prevent solvent from passing through a semipermeable membrane, from a region of lower concentration solute to a region of higher concentration solute.
+c. The pressure required to prevent solute from passing through a semipermeable membrane, from a region of lower concentration solvent to a region of higher concentration solvent.
+d. The pressure required to prevent solute from passing through a semipermeable membrane, from a region of higher concentration solvent to a region of lower concentration solvent.
+e. The pressure required to prevent dissolved iron from passing through a permeable membrane, from a region of higher concentration solvent to a region of lower concentration solvent.
+
+61. What does the purity of the dilute solution in the reverse osmosis process depends on? Select the best answer.
+a. The amount of solutes in the concentrated solution
+b. The size of the membrane
+*c. The size of the molecules that pass through the semipermeable membrane
+d. The amount of solutes in the dilute solution
+e. The applied pressure
+
+62. From the graphic, see that pressure is applied to the concentrated solution. What will happen? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_07_11.jpg]
+a. The solvent (water) moves through the semi-permeable membrane in the B direction
+b. The larger molecules in the concentrated solution pass through the semi-permeable membrane in the B direction
+c. The larger molecules in the concentrated solution pass through the semi-permeable membrane in the A direction
+*d. The solvent (water) moves through the semi-permeable membrane in the A direction
+e. The applies pressure exerts an equilibrium force on the membrane
+
+63. Small amounts of oil in makeup water can be removed in the boiler water pre-treatment process.  What component in the pre-treatment process can best do this?
+*a. Clarifier
+b. Settling pond
+c. Ion exchange softeners
+d. Deminilizers
+e. Sand filters
+
+64. Why will oil float on water?
+a. The density of oil is greater than water
+*b. The density of oil is less than water
+c. The density of oil is equal to the density of water
+d. The mass of oil is greater than oil
+e. The mass of oil is less than water
+
+65. What factor determines how fast oil will rise through water to the surface?
+a. Density of water
+b. Density of oil
+*c. Oil droplet rise velocity
+d. How long the oil is in the water
+e. The weight of the oil
+
+66. What determines how much oil is removed in a clarifier with a surface oil skimmer?
+a. Residence time and oil density
+b. Residence time and water density
+c. Oil density and oil droplet rise velocity
+*d. Residence time and oil droplet rise velocity
+e. Water density and oil droplet rise velocity
+
+67. What is the purpose of injecting air into a clarifier with an air floatation system?
+a. To form air bubbles to break up the oil particles
+b. To form air bubbles causing the oil to sink to the bottom of the clarifier
+c. To form air bubbles to increase the oil droplet rise velocity
+d. To force the oil to the water surface
+*e. To form air bubbles. The air bubbles attach to the floc particles, causing the floc can float to the surface
+
+68. What is the most important function of a deaerator?
+*a. Remove dissolved gases in the feedwater
+b. Heat the feedwater
+c. Feedwater storage
+d. Remove dissolved solids in the feedwater
+e. Pre-treat the boiler feedwater
+
+69. What is primary problem with free oxygen in boiler feedwater?
+a. Oxygen raises pH levels
+*b. Oxygen will directly attack metal surfaces causing pitting
+c. Oxygen increases OH alkalinity
+d. Oxygen increases total dissolved solids
+e. Oxygen can oxidize metal in the deaerator shell
+
+70. What problem can oxidized metal in the boiler feedwater cause. Select the problem that is the most damaging to a boiler.
+a. Oxidized metals can increase total dissolved solids
+b. Oxidized metals can cause excessive foaming
+*c. Oxidized metals can deposit as scale on boiler tubes
+d. Oxidized metals can increase pH levels above 7
+e. Oxidized metals can lower pH levels below 5
+
+71. What process parameter can accelerate the corrosion process?
+a. Elevated pressure
+b. Elevated pH
+c. High alkalinity
+*d. Elevated temperature
+e. High pH
+
+72. What will carbon dioxide form, when dissolved in water?
+a. Sulphuric acid
+b. Hydrochloric acid
+c. Carboxylic acid
+d. Boric acid
+*e. Carbonic acid
+
+73. How does carbon dioxide end up end causing corrosion in condensate lines?
+*a. When boiler water is heated, sodium bicarbonate in the water releases carbon dioxide that leaves the boiler with the steam. When the steam condenses the carbon dioxide dissolves in the cool condensate forming carbonic acid.
+b. When boiler water is heated, sodium hydroxide in the water releases carbon dioxide that leaves the boiler with the steam. When the steam condenses the carbon dioxide dissolves in the cool condensate forming carbonic acid.
+c. When boiler water is heated, calcium chloride in the water releases carbon dioxide that leaves the boiler with the steam. When the steam condenses the carbon dioxide dissolves in the cool condensate forming carbonic acid.
+d. When boiler water is heated, sodium bicarbonate in the water releases carbon dioxide that leaves the boiler with the steam. When the steam condenses the carbon dioxide dissolves in the cool condensate forming carboxylic acid.
+
+74. How does a deaerator primarily remove dissolved gasses?
+*a. Mechanically
+b. Chemical treatment with oxygen scavengers
+c. Chemical treatment to control deaerator pH
+d. Heating feedwater to vent dissolved gasses
+e. Combined mechanical and chemical
+
+75. In a spray scrubber deaerator, where does the water enter first?
+a. Scrubber section
+*b. Spray valves
+c. Heating section
+d. First stage deaeration
+e. Storage section
+
+76. Where does deaeration start in a spray scrubber deaerator?
+a. In the second stage deaeration in the scrubber section
+b. In the steam inlet section to the second stage section
+c. In the steam inlet to the first stage section
+*d. In the first stage deaeration, immediately after the water flows from the spray valves
+e. In the deaerator storage tank
+
+77. In a spray type deaerator where are most of the of the NCG's removed?
+a. In the second stage deaeration
+b. In the tray section
+c. In the inlet water box
+d. At the steam inlet
+*e. In the first stage deaeration
+
+78. A deaerator must have a pressure relief valve. Why does it have to have a vacuum breaker?
+*a. Protect against a vacuum caused by a sudden condensation of steam
+b. An ASME section 1 code requirement
+c. A CSA B 51 code requirement
+d. An ASME section 8 code requirement
+e. An ASME B 31 code requirement
+
+79. What is the purpose of the vortex breaker in a deaerator storage compartment?
+a. Prevent a vacuum build up in the storage compartment
+*b. Prevent swirling in the boiler feedwater pump suction, reducing the chance of cavitation
+c. Prevent a vacuum build up in the first stage deaeration section
+d. Prevent a vacuum build up the second stage deaeration section
+e. Prevent damage to the trays in a spray type tray deaerator
+
+80. The picture shows a deaerator spray valve. How does it ensure the water is sprayed in a controlled thin film at all loads?
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_07_18.jpg]
+a. The valves are manually set using the adjustment nut above the spring
+b. The valves are set for a specific pressure range
+*c. The valves are spring loaded and self-adjusting between low and high loads
+d. The springs are replaced with specific tensions to control the spray pattern
+e. The sensor in the valve recognizes the water flow and adjusts the spray setting using a microchip
+
+81. What would be the most important routine maintenance check for a deaerator spray valve?
+a. Valve seat wear
+b. Corrosion
+c. Pitting
+d. Scale build up
+*e. Spring tension
+
+82. What is the purpose of an overflow in the storage section in a spray tray deaerator?
+*a. Prevent overfilling and entering the second stage deaeration section causing tray damage
+b. Prevent overfilling and entering the first stage deaeration section causing tray damage
+c. Prevent overfilling and entering the first stage deaeration section causing damage to the scrubber section
+d. Prevent overfilling and entering the second stage deaeration section causing damage to the spray valves
+e. Prevent overfilling and entering the third stage deaeration section causing outlet screen damage
+
+83. Why must a water softener be placed before a deaerator?
+a. Remove total dissolved solids
+*b. Remove hardness ions to prevent scaled build up due to high hardness
+c. Control pH
+d. Prevent oxygen pitting
+e. Prevent carbon dioxide release
+
+84. Deaerators reduce oxygen to very low levels, but still trace amounts of oxygen can still exist. How are the last traces of oxygen removed?
+a. Adding a chemical oxygen scavenger such as sodium chlorate
+b. Adding a chemical oxygen scavenger such as sodium hydroxide
+*c. Adding a chemical oxygen scavenger such as sodium sulphite
+d. Adding a chemical oxygen scavenger such as sodium sulphide
+e. Adding a chemical oxygen scavenger such as sodium sulphate
+
+85. Steam, generated in a boiling evaporator, when condensed, produces distilled water. Why must this distilled water be deaerated before it is used as boiler feedwater?
+a. Dissolved gasses pass off with the vapours produced in the flash evaporator
+b. Dissolved gasses pass off with the vapours produced in the compression evaporator
+c. Dissolved solids pass off with the vapours produced in the boiling evaporator
+*d. Dissolved gasses pass off with the vapours produced in the boiling evaporator
+e. Dissolved solids pass off with the vapours produced in the flash evaporator
+
+86. Why must water be treated in a water softener before going to an evaporator? Select the best answer.
+a. To prevent scale forming compounds from being carried over with the produced steam
+b. To prevent dissolved gasses from being carried over with the produced steam
+c. To prevent dissolved solids build up on the shell side of the evaporator
+d. To prevent scale forming on the tube side of the evaporator
+*e. To prevent scale forming on the shell side of the evaporator
+
+87. How is conductivity kept within limits in a multi-effect evaporator?
+*a. Blowdown
+b. Increase chemical addition
+c. Increase steam pressure
+d. Decrease steam pressure
+e. Decrease steam flow
+
+88. Where would a typical multi-effect evaporator be used?
+a. Power plant to produce feedwater
+*b. Pulp mill to concentrate black liquor
+c. SAGD plant to produce boiler feedwater
+d. Food processing plant boiler to produce feedwater
+e. Oil refinery to produce boiler feedwater
+
+89. In a boiling evaporator, what can cause reduced heat transfer?
+a. Increase dissolved solids in the water to the evaporator
+b. Increase pH in the water to the evaporator
+*c. Poor blowdown control resulting in scale formation on the heat transfer surfaces
+d. Increase alkalinity in the water to the evaporator
+e. Poor water testing
+
+
+Chapter 8
+
+1. Why will vaporized silica, which leaves a boiler with the steam, condense on downstream equipment such as heat exchangers and turbines?
+*a. the steam's heat energy is expended
+b. temperature is kept at greater than 240 C
+c. concentration exceeds the saturation point
+d. oxygen and other gases are degassing at the same time
+e. envelope is virtually free of other minerals
+
+2. Because silica has a low solubility level, certain conditions favor leaching of silica into water sources. What are three of these conditions? (You must choose all the correct responses to get full marks)
+*a. excessively high or low pH
+*b. high pressure in deep aquifers
+*c. heat caused by geothermal activity
+d. water running over granite bedrock
+e. water that is fast flowing or turbulent, which allows the silica to be retained in solution
+f. water adjacent to significant amounts of silicon dioxide such as natural beaches
+
+3. Why will vaporized silica, which leaves a boiler with the steam, condense on downstream equipment such as heat exchangers and turbines?
+*a. the steam's heat energy is expended
+b. temperature is kept at greater than 240 C
+c. concentration exceeds the saturation point
+d. oxygen and other gases are degassing at the same time
+e. envelope is virtually free of other minerals
+
+4. Which of the following processes are effective in removing colloidal silica in high-pressure boiler operations? (You must choose all the correct responses to get full marks)
+a. sodium zeolite softening
+b. hydrogen zeolite softening
+*c. coagulation processes
+*d. reverse osmosis
+e. strong base anion exchange resins
+
+5. Identify the two advantages of the continuous sedimentation cold soda lime process. (You must choose all the correct responses to get full marks)
+*a. low maintenance
+*b. low operating costs
+c. low construction costs
+d. small space requirements
+
+6. Some demineralization systems include a weak cation exchanger ahead of a strong cation exchanger. Why does this arrangement have a lower chemical cost than a single strong cation unit? (You must choose all the correct responses to get full marks)
+*a. a weak cation exchanger has higher regeneration efficiency
+*b. a weak cation exchanger requires a lower concentration of acid regenerant
+*c. the strong cation exchanger requires less frequent regenerations
+d. strong cation exchangers are required for silica removal, but are expensive to regenerate
+e. reactions in strong cation exchangers produce carbonic acid which must be treated separately unless removed
+f. the weak acid cation exchanger removes most of the chloride and sulphate ions from the water and only the few that are left are removed in the strong cation
+
+7. After regeneration, ion exchange beds are rinsed and their effluents are tested to ensure low levels of what measurement. (You must choose all the correct responses to get full marks)
+*a. pH
+*b. alkalinity
+*c. hardness
+d. chloride
+e. sulphate
+f. TDS
+
+8. During backwash of a mixed bed demineralizer, a lower sight glass window allows the operator to check for _____________________.
+*a. a clear line of separation between the layers
+b. the resins have completed their regeneration cycle
+c. the resin beds have completely mixed
+d. the top of the mixed bed
+
+9. Electrodialysis depends on which of the following general principles? (You must choose all the correct responses to get full marks)
+*a. most salts dissolved in water are ionic, being positively (cationic) or negatively (anionic) charged
+*b. ions are attracted to electrodes with an opposite electric charge
+*c. membranes are constructed to permit selective passage of either anions or cations
+d. salts dissolved in water provide either a high alkalinity or acidity depending on their charge
+e. ions migrate to electrodes of either the opposite or neutral charge
+f. the use of membranes that allow both cations and anions to pass through them
+
+10. Identify the three basic principles of electro-deionization. (You must choose all the correct responses to get full marks)
+*a. ion exchange
+*b. continuous ion removal
+*c. continuous regeneration
+d. mixed ion-exchange membranes
+e. separated cation and anion exchange resins
+f. applying alternating current
+
+11. Identify the two disadvantages of the continuous sedimentation cold soda lime process. (You must choose all the correct responses to get full marks)
+a. high maintenance
+b. high operating costs
+*c. high construction costs
+*d. large space requirements
+
+12. What are the advantages of reverse osmosis units? (You must choose all the correct responses to get full marks)
+*a. the product or permeate water is very pure
+*b. the only energy required for desalting is for pressurizing the feedwater
+*c. no heating is necessary for the RO separation
+*d. no phase change is necessary for the RO separation
+e. the positive ions are separated from the negative ions
+f. the water in the concentrate stream loses only about 10 to 40 kPa relative to the applied pressure from the high-pressure pump
+
+13. RO systems are designed with a controlled discharge stream. Without a controlled discharge stream, the salt concentration in the pressurized feedwater continues to increase. This creates problems such as ____________. (You must choose all the correct responses to get full marks)
+*a. precipitation of supersaturated salts
+*b. increased pressure drop across the membranes
+c. embrittlement of the membrane surface
+d. increased pressure requirements on the concentrated side of the membrane
+e. membrane tunneling
+
+14. In reverse osmosis systems, pre-treatment of the water is important before it comes in contact with the membrane. The following contaminants are removed in this pre-treatment stage. (You must choose all the correct responses to get full marks)
+*a. suspended solids
+*b. salts likely to precipitate
+c. sodium (Na+)
+*d. micro-organisms
+e. chloride
+
+15. Identify the two developments have helped to reduce the operating cost of reverse osmosis plants. (You must choose all the correct responses to get full marks)
+*a. the development of membranes that can operate efficiently with lower pressures
+b. the development of membranes that can operate efficiently with higher volumes
+*c. the use of energy recovery devices
+d. the development of membranes which are flexible enough to conform to many container shapes
+e. the development of membranes which can operate efficiently at lower temperatures
+
+16. Reverse osmosis construction needs to consider which of the following? (You must choose all the correct responses to get full marks)
+a. site clearance and support base construction
+b. field testing capabilities
+*c. enough space for changing the membranes
+*d. enough space for the operating and maintenance personnel to access the unit
+*e. require the ability to hook up the piping and electrical and instrumentation at the plant site
+
+17. Identify the three advantages of the continuous sludge contact cold soda lime process. (You must choose all the correct responses to get full marks)
+*a. compact design
+*b. ability to adjust the unit for differing water conditions
+*c. filtering action of the bed
+d. few variables to control
+e. set speed drives in the clarifier
+
+18. The two chemicals used in the hot phosphate softening process are. (You must choose all the correct responses to get full marks)
+*a. sodium hydroxide
+*b. trisodium phosphate
+c. sulphuric acid
+d. sodium zeolite
+e. sodium sulphate
+
+19. When the zeolite material gives up all its Na cations in exchange for metal ions the Na requires replacement in a two step process. What are these steps? (You must choose all the correct responses to get full marks)
+*a. regeneration
+*b. backwashing
+c. deaeration
+d. clarifying
+e. sodium renewal
+
+20. What are two advantages of the sodium zeolite softening system? (You must choose all the correct responses to get full marks)
+*a. feedwater hardness levels of nearly zero are possible
+b. are used in boilers with operating pressures up to 10 000 kPa
+*c. are regenerated with inexpensive and easy to handle chemical
+d. they function well with high turbidity water
+e. they are resistant to strong oxidizing agents
+
+21. What are three limitations of sodium zeolite softeners? (You must choose all the correct responses to get full marks)
+*a. they do not function well with high turbidity waters
+*b. iron and aluminum can foul the ion-exchange resin
+*c. strong oxidizing agents attack the ion-exchange resins
+d. they are only available for very large installations
+e. because of their sensitivity to temperature changes, they are unreliable
+
+
+Chapter 9
+
+1. Antifoaming agents are added to the boiler water to:
+*a. reduce risk of carryover
+b. remove traces of oxygen
+c. condition sludge
+d. increase alkalinity
+e. make it easier to see the level in the sight glass
+
+2. Boiler water is generally corrosive to metal when the pH is outside the range of _____  to _____.
+*a. 8.5 to 12.7
+b. 7.0 to 8.5
+c. 8.5 to 10.2
+d. 10.2 to 13.5
+e. 12.7 to 13.5
+
+3. Congruent phosphate control programs  maintain a ratio of sodium ions to phosphate ions between:
+*a. 2.6:1 and 2.8:1
+b. 2.8:1 and 3.0:1
+c. 2.4:1 and 2.6:1
+d. 2.2:1 and 2.4:1
+e. 2.0:1 and 2.2:1
+
+4. Filming amines or neutralizing amines are used to:
+a. reduce risk of caustic cracking
+*b. protect feed and condensate systems from CO2 corrosion
+c. remove traces of oxygen
+d. removes hydrogen from the water
+e. prevent scale
+
+5. Foaming is the term used to describe:
+a. the sudden carryover of boiler water in large volumes into the steam space
+*b. the action when the water films around steam bubbles are stabilized by impurities in the water
+c. priming in the boiler
+d. fine carryover into the steam space
+e. what takes place when a soap test is conducted
+
+6. If the concentration of hydrogen ions in the water is greater than the concentration of hydroxyl ions, the water is:
+a. neutral
+b. alkaline
+*c. acidic
+d. hard
+e. soft
+
+7. If the concentration of hydroxyl ions in the water is greater than the concentration of hydrogen ions, the water is:
+a. acidic
+b. neutral
+c. soft
+d. hard
+*e. alkaline
+
+8. In a boiler water treatment program, pH is kept at a level below that at which free hydroxyl ions (OH) will exist in the water. This level is avoided by keeping a ratio of sodium ions to phosphate ions below
+a. 1 : 1
+b. 1 : 2
+*c. 1 : 3
+d. 2 : 1
+e. 3 : 1
+
+9. In a deaerator,  sulphite is fed continuously to the feedwater in quantities sufficient to maintain a specified residual of sulphite in the boiler water. Usually, a sulphite residual of _______ mg/L is sufficient to control variations in the amount of oxygen entering the boiler. Select one answer.
+a. 5 - 10
+*b. 10 - 15
+c. 15 - 20
+d. 20 - 25
+e. 25 - 30
+
+10. In a phosphate program of boiler water treatment, the best results are obtained when the pH is between:
+*a. 11.0 and 12.0
+b. 7.0 and 9.5
+c. 9.0 and 11.0
+d. 9.5 and 13.0
+
+11. In order for caustic embrittlement to occur which of the following must exist:  
+  1. the boiler metal must have a high level of stress  
+  2. a mechanism for the concentration of boiler water must be present  
+  3. the boiler water must have embrittlement-producing characteristics
+a. 1
+b. 2
+c. 3
+d. 1, 2
+*e. 1, 2, 3
+
+12. Mechanical deaerators reduce oxygen levels to _____ levels.
+a. parts per million
+*b. parts per billion
+c. milligrams per liter
+d. parts per thousand
+e. pounds per cubic foot
+
+13. Oxygen may be directly introduced into return lines through which of the following? (Select all that apply)
+*a. Makeup water
+*b. Leakage into condensate return pumps
+*c. Leaking cooling or sealing water in transfer pumps
+d. Incomplete pretreatment deaeration
+*e. Boiler carryover with steam
+
+14. Polyelectrolytes or starch are added to boiler water to:
+a. prevent scale
+*b. condition sludge
+c. reduce risk of carryover or foaming
+d. protect feed and condensate systems from corrosion
+e. prevent caustic embrittlement
+
+15. Sodium nitrate is added to the boiler water to:
+a. remove traces of oxygen
+b. condition sludge
+c. give alkalinity and minimize corrosion
+d. prevent scale
+*e. reduce risk of caustic cracking
+
+16. Sodium sulphite or hydrazine is added to the boiler water to:
+a. prevent scale
+b. reduce risk of caustic cracking
+c. protect feed and condensate systems from corrosion
+*d. remove traces of oxygen
+e. condition sludge
+
+17. The aims of boiler water treatment are: 
+  1. the complete removal of scale forming salts 
+  2. the elimination of corrosion tendencies 
+  3. the regulation of the quantity and quality of the TDS's of the boiler water
+a. 1, 2
+b. 2, 3
+c. 1, 3
+*d. 1, 2, 3
+
+18. The magnetite layer is ______ mm thick.
+*a. 0.2 to 0.7
+b. 0.1 to 0.5
+c. 0.5 to 1.0
+d. 0.7 to 1.2
+e. 1.0 1.5
+
+19. The phenomenon of intercrystalline cracking is believed to be caused by:
+a. galvanic action
+*b. high concentrations of sodium hydroxide and the material under stress
+c. mechanical straining
+d. an excess of O2
+e. metal elongation
+
+
+Chapter 10
+
+1. How is ozone generated?
+a. Passing wet air through a chamber containing enriched oxygen
+b. Passing dry air through a chamber containing enriched oxygen
+c. Passing wet air through a chamber containing electrical arcs
+*d. Passing dry air through a chamber containing electrical arcs
+e. Passing dry air through a chamber containing free oxygen
+
+2. How is the Langelier Saturation Index calculated?
+a. pHa plus pHs
+b. pHs plus pCa
+c. pHa minus pALK
+*d. pHa minus pHs
+e. pALK plus pCa
+
+3. In a system to reduce the volume of effluent at a power plant, what is added to the effluent entering the feed tank to adjust the pH?
+a. Caustic
+b. Soda ash
+c. Sodium Hydroxide
+*d. Acid
+e. Neutralizer
+
+4. In the diagram, what would be the conductivity comparison between A and B? 
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_A3_10_02.jpg]
+a. A = 15, B = 2000
+b. A = 150, B = 25 000
+*c. A = 15, B = 250 000
+d. A = 1.5, B = 25 000
+e. A = 150, B = 250 000
+
+5. Pitting occurs when anodic and cathodic sites are formed setting up what type of corrosion cell?
+a. Ferretic
+b. Cathodic
+*c. Electrolytic
+d. Galvanic
+e. Hydrogenic
+
+6. Stress corrosion cracking is caused by a combination of __________ and the presence of a _________ .
+a. differential aeration, corrosive environment
+b. caustic embrittlement, galvanic action
+*c. metal stress, corrosive environment
+d. caustic embrittlement, differential aeration
+e. galvanic action, metal stress
+
+7. The purity of water leaving a biological oxidation reaction is dependent on what?
+a. The amount of heat produced
+b. The amount of oxygen left in the water
+*c. The amount of food left
+d. The amount of oxygen produced
+e. The amount of energy produced
+
+8. What are chlorine, bromine, chlorine dioxide and ozone classified as in cooling water treatment systems?
+a. Non-oxidizing biocides
+*b. Oxidizing biocides
+c. Slimicides
+d. Anti-biocides
+e. Anti-fouling agents
+
+9. What are the two stages used in an activated sludge processes?
+a. Agitation and regulation
+b. Aeration and regulation
+c. Agitation and sedimentation
+*d. Aeration and sedimentation
+e. Sedimentation and aeration
+
+10. What can cause general corrosion such as overall thinning of the metal in a cooling system?
+a. High pH
+b. High concentration of minerals
+*c. Low pH
+d. High turbidity
+e. High conductivity
+
+11. What can cycle up or concentrate and cause fouling problems in a cooling system?
+a. Total Alkalinity
+b. Total hardness
+*c. Suspended solids
+d. Turbidity
+e. NOx level
+
+12. What condition accelerates corrosion processes?
+a. Lower temperature conditions
+b. High turbidity
+c. Low refraction
+*d. Heat energy
+e. High conductivity
+
+13. What condition is required for UV irradiation techniques to be successful for disinfecting water?
+a. Consistency high turbidity
+b. Consistently low pH
+c. Consistently high pH
+*d. Consistently high clarity
+e. Consistently high conductivity
+
+14. What conditions create an atmosphere where deterioration of wood in a cooling water system is particularly severe?
+a. Chlorine residual above 10 mg/L and pH below 8.0
+b. Chlorine residual below 10 mg/L and pH above 8.0
+c. Chlorine residual above 1 mg/L and pH below 8.0
+*d. Chlorine residual above 1 mg/L and pH above 8.0
+e. Chlorine residual above 10 mg/L and pH above 7.5
+
+15. What consumes phosphorous, produces oxygen in sunlight and consumes oxygen in the dark?
+a. BOD
+b. COD
+c. Plants
+d. Coral
+*e. Algae
+
+16. What contaminant can cause fouling, microbiological growth, high chlorine usage and precipitation of cooling water treatment chemicals?
+a. Suspended solids
+b. Turbidity
+*c. Glycol
+d. Silica
+e. Sulphate
+
+17. What does BOD stand for terms of water systems?
+a. Biological Oxygen Demand
+b. Biochemical Organic Demand
+c. Biodegradable Organic Demand
+*d. Biochemical Oxygen Demand
+e. Biological Organic Demand
+
+18. What does the Guidelines for Canadian Drinking Water Quality say is the maximum concentration, in mg/L allowed for mercury?
+a. 0.015
+*b. 0.001
+c. 0.010
+d. 0.05
+e. 0.005
+
+19. What does the Guidelines for Canadian Drinking Water Quality say is the maximum concentration, in mg/L allowed for lead?
+a. 0.015
+b. 0.001
+*c. 0.010
+d. 0.05
+e. 0.005
+
+20. What does the Guidelines for Canadian Drinking Water Quality say is the maximum concentration, in mg/L allowed for arsenic?
+a. 0.015
+b. 0.001
+c. 0.010
+*d. 0.025
+e. 0.005
+
+21. What free chlorine residual is acceptable to be carried in drinking water, which is lethal to most bacteria in mg/L?
+a. 0.03
+b. 0.003
+*c. 0.3
+d. 3.0
+e. 30.0
+
+22. What impact does ammonia have on corrosion inhibitor programs?
+a. Helps remove biological growth
+b. Attacks iron containing alloys
+c. Protects iron containing alloys
+*d. Attacks copper containing alloys
+e. Removes calcium build up from the water
+
+23. What is a chemical formed when chlorine reacts with organic matter naturally present in water?
+a. Fecal coliform
+*b. Chloroform
+c. Trihalochyclene
+d. Chloramines
+e. Chloro-organics
+
+24. What is air flotation used for in waste water treatment processes?
+a. Emulsifying oil and water
+b. Separating oil and sand
+*c. Separating oil and water
+d. Increasing the density of emulsified water
+e. Destabilizing emulsions
+
+25. What is it called when wood used in a cooling system starts to lose its fibre?
+a. Delamination
+*b. Delignification
+c. Oxidation
+d. Fiber based corrosion
+e. Residualization
+
+26. What is pitting classified as?
+a. Generalized corrosion
+*b. Localized corrosion
+c. Stress corrosion
+d. Galvanic corrosion
+e. Erosion corrosion
+
+27. What is the amount of chlorine, as a percentage, that is delivered to a water treatment system from chlorine gas?
+*a. 100
+b. 90
+c. 80
+d. 70
+e. 60
+
+28. What is the amount of chlorine, as a percentage, that is delivered to a water treatment system from chlorine gas?
+*a. 100
+b. 90
+c. 80
+d. 70
+e. 60
+
+29. What is the maximum acceptable concentration of E. coli per 100 ml allowed in drinking water?
+*a. 0
+b. 5
+*c. 10
+d. 0.5
+e. 0.1
+
+30. What is the point in a chlorine residual test where free residual begins to show?
+a. Combined available chlorine
+*b. Breakpoint
+c. Combined available residual
+d. Free chlorine residual
+e. Combined breakpoint
+
+31. What is the rise rate in litres per day per m2 in a circular wastewater clarifier so small particles will not stay in suspension?
+a. 150 - 360
+b. 300 - 380
+c. 150 - 220
+*d. 210 - 180
+e. 280 -340
+
+32. What is the term used to measure the oxygen consumed by microorganisms as they consume organics?
+a. COD
+b. CFP
+c. CDC
+d. BDC
+*e. BOD
+
+33. What is the typical concentration level of water in an evaporative cooling system?
+a. 2 – 4 times
+b. 4 – 8 times
+c. 7 – 9 times
+*d. 7 – 12 times
+e. 2 – 5 times
+
+34. What is used to aid in biological treatment if the demand becomes too great for a simple open pond?
+a. Carbon monoxide is added
+*b. Oxygen is added
+c. Carbon and diluents are added
+d. Oxygen is removed
+e. Microorganisms are added
+
+35. What is used to form a corrosion protective film on the metal surfaces of a cooling water system?
+a. Sodium Carbonate
+b. Calcium Chloride
+c. Sodium Chloride
+*d. Calcium Carbonate
+e. Magnesium Sulphate
+
+36. What is used to help control galvanic corrosion?
+a. High temperature solutions
+b. Caustic soda
+*c. Sacrificial anodes
+d. Non-metallic plate frames
+e. Low temperature solutions
+
+37. What is used to precipitate out metals as oxides and hydroxides from the water?
+a. Lower the pH
+b. Increasing the air content
+c. Adding emulsifiers
+*d. Raising the pH
+e. Adding polymers
+
+38. What product can be used to control microbiological activity in a cooling water system?
+a. Calcium
+b. Magnesium
+c. Glycol
+d. Sodium Sulphate
+*e. Chlorine
+
+39. What product in pill form is used to disinfect water?
+a. Iron sulphite
+b. Iron sulphate
+c. Aluminum sulphate
+*d. Iodine
+e. Irrilium
+
+40. What scale is used to predict the tendency of a water to deposit or dissolve calcium CaCO3?
+*a. LSI
+b. ASA
+c. CPI
+d. PCA
+e. PALK
+
+41. What should be carried out before wastewater recycling is attempted?
+a. System wide cleaning of equipment
+b. Detailed pressure systems analysis
+c. Material balance indicating chemical consumption
+*d. Mass balance with detailed water analysis
+e. A zero effluent audit
+
+42. What temperature level in ºC is a contributing factor to chloride induced stress corrosion?
+a. Above 90
+b. Above 110
+c. Below 150
+d. Below 110
+*e. Above 150
+
+43. What term is used for the complete removal of all life forms from the water?
+*a. Sterilization
+b. Disinfection
+c. Demineralization
+d. Softening
+e. Electrolysis
+
+44. What term is used for the removal of harmful pathogenic organisms from the water?
+a. Sterilization
+*b. Disinfection
+c. Demineralization
+d. Softening
+e. Electrolysis
+
+45. What term is used for water that is treated to drinking water standards?
+a. Groundwater
+b. Regenerated water
+c. Reconditioned water
+*d. Potable water
+e. Demineralized water
+
+46. What type of bacteria causes severe intestinal illness in humans?
+a. Fecal chloride
+b. Chloro fecelae
+c. Hypertetinis
+*d. Fecal coliform
+e. Fetenal coli
+
+47. What type of corrosion forms a film on the cooling system surfaces?
+a. Generalized corrosion
+b. Localized corrosion
+c. Stress corrosion
+d. Galvanic corrosion
+*e. Microbiological
+
+48. What type of corrosion is crevice corrosion very similar to?
+a. Generalized corrosion
+b. Localized corrosion
+*c. Pitting
+d. Galvanic corrosion
+e. Microbiological
+
+49. What type of corrosion occurs when two dissimilar metals come in contact with each other and both are exposed to the same solution?
+a. Generalized corrosion
+b. Localized corrosion
+c. Stress corrosion
+*d. Galvanic corrosion
+e. Microbiological
+
+50. What typically defines the scaling tendency of water in a cooling system?
+a. Total Alkalinity
+*b. Total hardness
+c. Suspended solids
+d. Turbidity
+e. NOx level
+
+51. What typically defines the solubility of calcium carbonate in a cooling system?
+a. Total Alkalinity, pH and water pressure
+*b. Total hardness, pH and water temperature
+c. Suspended solids, pH and water temperature
+d. Turbidity, pH and Alkalinity
+e. NOx level, total hardness and Alkalinity
+
+52. What water velocity is appropriate to remove suspended solids when using a rectangular settling tank?
+a. 50 cm per minute
+b. 10 cm per minute
+c. 20 cm per minute
+*d. 30 cm per minute
+e. 70 cm per minute
+
+53. When do the most severe problems with scale occur?
+a. High temperature and high turbidity
+b. High temperature and low turbidity
+c. Low temperature and low velocity
+d. Low temperature and high velocity
+*e. High temperature and low velocity
+
+54. When is government approval for waste water discharge from an industrial plant required?
+a. After high temperature releases
+b. After high pH release
+*c. Before any release
+d. Before planned releases on a regular basis
+e. After a COD excursion
+
+55. Which chemical that reacts with chlorine, creates a carcinogenic compound that is dangerous to humans?
+a. Iron
+b. Nitrites
+c. Manganese
+d. Hydrogen
+*e. Organics
+
+56. Which corrosion inhibitor are organic compounds, such as amines containing nitrogen groups or compounds containing sulphur or hydroxyl groups?
+a. Passivation type
+b. Precipitating type
+*c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+57. Which corrosion inhibitor biodegradable and toxic to fish?
+a. Passivation type
+b. Precipitating type
+*c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+58. Which corrosion inhibitor forms a protective oxide film on metal surfaces?
+*a. Passivation type
+b. Precipitating type
+c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+59. Which corrosion inhibitor forms an insoluble film that coats the heat exchanger surface?
+a. Passivation type
+*b. Precipitating type
+c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+60. Which corrosion inhibitor is an oxidizer and increases the electrical potential of the iron?
+*a. Passivation type
+b. Precipitating type
+c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+61. Which corrosion inhibitor is calcium carbonate and calcium orthophosphate?
+a. Passivation type
+*b. Precipitating type
+c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+62. Which corrosion inhibitor is orthophosphate in the presence of oxygen?
+*a. Passivation type
+b. Precipitating type
+c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+63. Which corrosion inhibitor reacts with dissolved oxygen in the water so it is unable to react corrosively with the metal?
+a. Passivation type
+b. Precipitating type
+c. Adsorption type
+d. Absorbsion type
+*e. Oxygen scavengers
+
+64. Which corrosion inhibitor tends to prevent the wetting of the metal surfaces?
+a. Passivation type
+b. Precipitating type
+*c. Adsorption type
+d. Absorbsion type
+e. Oxygen scavengers
+
+65. Which material cements or bonds the cellulose fibres in wood together?
+a. Extractives
+b. Leachins
+*c. Lignin
+d. Lamella
+e. Lumens
+
+66. Which product keeps calcium hardness in solution in cooling water systems?
+a. Manganese carbonate
+b. Magnesium sulfate
+c. Polyphosphates
+*d. Ethylenediamine tetraacetic acid
+e. PCEDTA
+
+67. Which product keeps iron in solution in cooling water systems?
+a. Calcium carbonate
+b. Calcium sulfate
+*c. Polyphosphates
+d. Ethylenediamine tetraacetic acid
+e. PCEDTA

@@ -1,0 +1,3630 @@
+
+Chapter 1
+
+637. What is the acronym for the American Society of Mechanical Engineers? 
+a. CSA 
+*b. ASME 
+c. ABSA 
+d. NBBI 
+e. BCSA  
+
+638. What is the acronym for The National Board of Boiler and Pressure Vessel Inspectors? 
+a. CSA 
+b. ASME 
+c. NBA 
+*d. NBBI 
+e. HSN 
+
+639. The Alberta Boilers Safety Association (ABSA) is responsible for the administration of the legislation for _________ and _________. 
+a. boilers , heaters 
+b. exams, testing 
+*c. boilers, pressure vessels 
+d. testing, fee collection 
+e. Inspections, process design 
+
+640. What designates the classification of the certificate of competency, required for the role of chief power engineer? 
+a. Product classification 
+b. Number of employee's 
+c. Type of feedstock used 
+*d. Kilowatt rating of the power plant. 
+e. ABSA regulations. 
+
+641. What is the role of the Chief Power Engineer? 
+a. Inspect the operations 
+*b. Supervision of the other power engineers and the safe, and efficient, operation of the plant 
+c. Conduct Safety Training 
+d. Make coffee 
+e. Operate the panel  
+
+642. What is the focus of the Engineers regulations? 
+*a. State the minimum qualifications necessary to obtain each class of power engineer certification. 
+b. Control process operations. 
+c. Decide who will be chief engineer. 
+d. Regulate safe handling of fired equipment.  
+
+643. What standard regulates Boiler, Pressure Vessel, and Pressure Piping Code? 
+a. CSA B52 
+b. ASME Section I 
+c. ASME Section VII 
+*d. CSA B51 
+
+644. What standard regulates Mechanical Refrigeration Code? 
+*a. CSA B52 
+b. ASME Section I 
+c. CSA B51 
+d. ASME Section VII 
+
+645. What code regulates the rules for Construction of Power Boilers? 
+a. CSA B52 
+*b. ASME Section I 
+c. CSA B51 
+d. ASME Section VII  
+
+646. What code regulates the recommended guidelines for the care of Power Boilers? 
+a. CSA B52 
+b. ASME Section One 
+c. CSA B51 
+*d. ASME Section VII  
+
+647. What code regulates Chemical Plant and Petroleum Refinery Piping? 
+a. CSA B52 
+b. ASME Section One 
+c. CSA B51 
+d. ASME Section Seven 
+*e. B31.3 
+
+648. What is the main focus of the National Board of Boiler and Pressure Vessel Inspectors (NBBI)? 
+a. The supervision of the other power engineers and the safe, and efficient, operation of the plant. 
+*b. To establish uniform qualifications for inspectors and acceptance of standard code requirements. 
+c. Regulate safe handling of fired equipment. 
+d. State the minimum qualifications necessary to obtain each class of power engineer certification.  
+
+649. Today, all Canadian provinces and most of the states in the United States, require boilers and pressure vessels to be inspected during fabrication by an inspector holding a National Board commission. 
+*a. True 
+b. False 
+
+650. Qualified and authorized boiler and pressure vessel manufacturers need not be registered with the National Board. 
+a. True 
+*b. False 
+
+651. What information will be found in the Boilers and Related Components of the B-51 code? 
+a. This section identifies information that must appear on the nameplates of every boiler, pressure vessel, safety valve, relief valve and rupture disc. It also makes reference to any alteration that is made to a boiler or pressure vessel, and an additional nameplate is to be attached next to the original nameplate. 
+b. This section identifies pressure vessels and their installation, including pressure vessel inspection openings. This section also shows the design of cushion tanks, blow-off vessels, and the installation of air receivers. 
+c. This section identifies piping and fittings and lists the codes and standards that must be used. These standards include ANSI/ASME standards B31.1, for Power Piping and the B31.3, for Process Piping. 
+d. This section explains refrigeration equipment and refers to CSA B52 for the standard to be met in the design, construction, installation, inspection, testing, and repair of refrigeration equipment. 
+*e. This section identifies the standards used in the design, construction, installation, inspection, testing, and repair, along with water gauges, low water cut off, fusible plugs, boiler installation, inspection openings, outlet dampers, blowoff tanks, and cast iron steam and hot water boilers. 
+
+652. The pressure vessels section of the B-51 code identifies pressure vessels and their installation, including pressure vessel inspection openings. This section also shows the design of cushion tanks, blowoff vessels, and the installation of air receivers. 
+*a. True 
+b. False  
+
+653. The repairs and alterations section of the B-51 outlines the standards that must be followed when replacing existing pieces of pressure equipment with new pieces of pressure equipment.  
+*a. True 
+b. False 
+
+654. What tables are found in the tables section of the B-51 code?
+    1)     Categories of fittings
+    2)     Minimum dimensions of blowoff vessels
+    3)     Minimum dimensions of blowoff vessels for coil-tube boilers
+    4)     Steam Tables
+    5)     Refrigeration Tables 
+a. 1, 2 
+b. 1, 3 
+*c. 1, 2, 3 
+d. 3, 4, 5 
+e. 4, 5  
+
+655. What are the two main purposes of the CSA B-52 code?
+    1)     Terms and equipment relating to refrigeration and air conditioning equipment are defined 
+    2)     The various classifications of buildings and occupancies are listed and described with examples of each classification given
+    3)     To provide for the safe design, construction, installation, operation and repair of refrigerating and air conditioning equipment and systems, and related equipment
+    4)     To promote uniform requirements among the provinces and territories 
+a. 1, 2 
+b. 1, 3 
+c. 2, 4 
+*d. 3, 4 
+e. 1, 4  
+
+656. Clear definitions for terms and equipment relating to refrigeration and air conditioning equipment are described in sections of the B-52 code? 
+*a. True 
+b. False 
+
+657. Pressure relief and rupture devices are not covered in the B-52 code? 
+a. True 
+*b. False 
+
+Chapter 2
+
+658. Calculate the minimum required wall thickness of a superheater tube. The tube is 40 mm O.D. and is connected to a header by strength welding. The maximum allowable working pressure is 2000 kPa gauge and the average tube temperature is 212 C. The tube material is alloy steel with specification SA-213-T11. 
+a. 1.0 mm 
+b. 0.25 mm 
+*c. 0.5846 mm 
+d. 0.7546 mm  
+
+659. Calculate the minimum required wall thickness of a superheater tube. The tube is 100 mm O.D. and is connected to a header by strength welding. The maximum allowable working pressure is 2430 kPa gauge and the average tube temperature is 375 C. The tube material is alloy steel with specification SA-192. 
+a. 5.025 mm 
+b. 1.58 mm 
+c. 3.258 mm 
+*d. 2.014 mm  
+
+660. Calculate the maximum allowable working pressure, in kPa, for a watertube boiler tube, which is 73.5 mm O.D. and has a minimum wall thickness of 4.71 mm. The tube is strength-welded into place in the boiler and is located in the furnace area of the boiler. Tube material is carbon steel, SA-192, with a mean wall temperature of 380 C. 
+a. 8.52 Mpa 
+*b. 9.921 Mpa 
+c. 10 Mpa 
+d. 22 Mpa  
+
+661. Calculate the minimum required wall thickness of a boiler tube which is strength welded to a header. The maximum allowable working pressure is 4450 kPa, and the mean wall temperature is 370 C. The tube material is SA-192 and the outside diameter is 50 mm. 
+a. 3.14 mm 
+b. 1.62 cm 
+*c. 1.62 mm 
+d. 3.26 cm  
+
+662. Calculate the maximum allowable working pressure, in kPa, for a watertube boiler tube, which is 76 mm O.D. and has a minimum wall thickness of 3.25 mm. The tube is strength-welded into place in the boiler and is located in the furnace area of the boiler. Tube material is carbon steel, SA-192, with a mean wall temperature of 375 C. 
+*a. 6.2 Mpa 
+b. 7.5 Mpa 
+c. 5.2 Mpa 
+d. 9.0 Mpa  
+
+663. Calculate the minimum required wall thickness of a superheater tube. The tube is 76 mm O.D. and is connected to a header by strength welding. The maximum allowable working pressure is 4150 kPa gauge and the average tube temperature is 400 C. The tube material is alloy steel with specification SA-213-T11. 
+a. 2.125 mm 
+*b. 1.88 mm 
+c. 1.5 mm 
+d. 1.0 mm  
+
+664. Calculate the minimum required plate thickness of a welded boiler drum having an inside radius of 935 mm and a maximum design working pressure of 9020 kPa. The plate material is SA-516 grade 70 and metal temperature does not exceed 320 C. Weld reinforcement on the longitudinal joints has been removed flush with the surface of the plate.
+*a. 72.96 mm 
+b. 55 mm 
+c. 62.96 mm 
+d. 83.55 mm 
+
+665. Calculate the minimum thickness required for a welded steel pipe of material SA-209 grade T1b, plain end. The outside diameter of the pipe is 273.05 mm and the operating pressure and temperature are 2000 kPa and 400 C, respectively. 
+a. 0.304 mm 
+*b. 3.04 mm 
+c. 2.68 mm 
+d. 2.68 cm  
+
+666. A steam header between the boiler and first stop valve is to be fabricated of 152.4 mm O.D. pipe. The material specification is SA-369 FPA seamless pipe. The operating pressure will be 8440 kPa at 420 C. The pipe will be joined by full penetration welds and will be fully radiographed. Calculate the minimum thickness of the pipe wall if the manufacturer's tolerance is 12.5%. 
+a. 12.04 mm 
+b. 15 mm 
+c. 25.36 mm 
+*d. 10.90 mm  
+
+667. A boiler drum is made of SA-515-70 steel and has a ligament efficiency of 0.66. If the steam temperature is 280 C and the inside diameter of the drum is 1.6 m and the thickness of the drum is 68.45 mm. What will the maximum operating pressure be, in kPa? 
+a. 2500 kPa 
+*b. 6500 kPa 
+c. 7500 kPa 
+d. 5200 kPa  
+
+668. Calculate the required minimum thickness (in mm) of steam piping which will carry steam at a pressure of 4300 kPa gauge and a temperature of 370 C. The piping is plain-end, 273.05 mm O.D.; the material is low alloy steel, SA-335 P11. A manufacturer's tolerance of 12.5% must be added to the pipe. 
+*a. 5.61 mm + tolerance = 6.31 mm 
+b. 6.51 mm + tolerance = 7.21 mm 
+c. 8.55 mm + tolerance = 9.55 mm 
+d. 5.00 mm + tolerance = 6.00 mm  
+
+669. Calculate the minimum thickness required for a seamless steel feedwater pipe of material SA-209, grade T1. The outside diameter of the pipe is 323.85 mm and the operating pressure and temperature are 5200 kPa and 500 C respectively. The pipe is plain-ended. Assume that the material is an austenitic steel. 
+a. 12.66 mm 
+b. 15.85 mm 
+c. 9.95 mm 
+*d. 11.85 mm 
+
+670. Calculate the required thickness, in mm, of a superheater outlet header, operating at 500 C and having a maximum allowable working pressure of 17 MPa. The header material is SA-335-P7 and the outside diameter is 457.2 mm. 
+*a. 54.35 mm 
+b. 45.23 mm 
+c. 22.14 mm 
+d. 38.26 mm 
+
+671. Calculate the maximum allowable working pressure for a welded drum if the plates are 25 mm thick and of material SA-299. The inside diameter of the drum is 988 mm and the joint efficiency is 100%. Assume the steam temperature will not exceed 400 C. 
+a. 6.035 Mpa 
+*b. 5.305 Mpa 
+c. 4.0 Mpa 
+d. 7.225 Mpa 
+
+672. Calculate the thickness of a seamless, unstayed dished head with pressure on the concave side, having a flanged-in manhole 280 mm by 380 mm. The head has a diameter of 1235 mm and is a segment of a sphere with a dish radius of 1016 mm. The maximum allowable working pressure is 1380 kPa, the material is SA-285 C and the metal temperature does not exceed 204 C. 
+*a. 18.37 mm 
+b. 22 mm 
+c. 38 mm 
+d. 17.63 mm  
+
+673. Calculate the thickness of a seamless, blank unstayed dished head having pressure on the concave side. The head has a diameter of 1067 mm and is a segment of a sphere with a dish radius of 915 mm. The maximum allowable working pressure is 2068 kPa and the material is SA-285 A. The metal temperature does not exceed 250 C. 
+*a. 25.27 mm 
+b. 30.55 mm 
+c. 19.33 mm 
+d. 35.33 mm 
+
+674. Calculate the thickness required for a dished seamless head, which is attached to a boiler having a shell diameter of 1200 mm. The head has a flanged-in manhole with one dimension equal to 150 mm. The head is a segment of a sphere with a dished radius of 1120 mm. The head material is SA-285 Grade C, the maximum allowable working pressure is 1930 kPa and the steam temperature does not exceed 260 C. 
+a. 25 mm 
+b. 35 mm 
+c. 20.033 mm 
+*d. 23.7 mm  
+
+675. Calculate the thickness of a seamless blank unstayed dished head having pressure on the concave side. The head has a diameter of 830 mm and is a segment of a sphere with a dish radius of 615 mm. The maximum allowable working pressure is 1650 kPa, the material is SA-299 and the metal temperature does not exceed 200 C. 
+*a. 8.77 mm 
+b. 10.25 mm 
+c. 5.22 mm 
+d. 15 mm  
+
+676. Calculate the minimum required thickness, in mm, for a blank, unstayed, full-hemispherical head, with the pressure on the concave side. The head is fabricated from seamless material and is double butt welded to the shell. All reinforcement is removed and fully radiographed. The radius to which the head is dished is 700 mm, maximum allowable working pressure is 4000 kPa, and the head material (SA-285 C) will not reach a temperature greater than 340 C. Use code 29.11. 
+a. 30.79 cm 
+*b. 14.8 mm 
+c. 30.16 mm 
+d. 14.8 cm  
+
+677. A seamless, welded, full-hemispherical head is welded to a boiler shell that has an inside diameter of 1100 mm. Maximum working pressure is 3500 kPa, the material is SA-226, and operating temperature is 300 C. The head has a flanged in manhole that meets code requirements. Calculate the minimum required thickness for the head. 
+*a. 45.55 mm 
+b. 60.55 mm 
+c. 22 mm 
+d. 52.87 mm 
+
+678. Calculate the minimum required thickness for an unstayed full-hemispherical head with the pressure on the concave side if the head has the following specifications:
+    1) Inside diameter = 1.0 m
+    2) Pressure = 1500 kPa
+    3) Temperature = 285 C
+    4) Plate specification is SA-285 C
+
+The head is fabricated from seamless material and is double butt welded to the shell. All weld reinforcement is removed and has a flanged-in manhole that complies with the code. 
+a. 22 mm 
+b. 38.45 mm 
+*c. 16.15 mm 
+d. 28.59 mm  
+
+679. What is the minimum required thickness for a blank, full-hemispherical head if the material of construction is SA-515-65, operating temperature is 425 C, pressure is 1800 kPa, and the head is dished to a radius of 870 mm? 
+a. 8.81 mm 
+b. 9.81 cm 
+c. 6.32 cm 
+*d. 9.81 mm  
+
+680. With reference to the Code a stoker-fired firetube boiler has 62 m2 of heating surface. How much steam must the safety valve on this boiler be capable of discharging per hour? 
+a. 1587 kg/h 
+b. 2815 kg/h 
+*c. 2108 kg/h 
+d. 3269 kg/h 
+
+681. Utilizing the Code a watertube boiler is gas-fired and has 65 m2 of boiler heating surface, plus 85 m2 of waterwall surface. What is the minimum required relieving capacity for all the safety valves? 
+*a. 9815 kg/h 
+b. 12000 kg/h 
+c. 14500 kg/h 
+d. 10000 kg/h  
+
+682. Utilizing the Code a watertube boiler, equipped with a superheater, has two safety valves on the steam drum and one safety valve on the superheater. The boiler is fired on pulverized coal and has 70 m2 of boiler surface, 95 m2 of waterwall surface, and 20 m2 of superheater surface. What is the minimum combined relieving capacity permitted for the steam drum safety valves? 
+a. 9000 kg/h 
+b. 7500 kg/h 
+c. 6900 kg/h 
+*d. 8130 kg/h
+
+683. Utilizing the Code a stoker-fired firetube boiler has 100 m2 of heating surface. How much steam must the safety valve on this boiler be capable of discharging per hour? 
+*a. 3400 kg/h 
+b. 2850 kg/h 
+c. 2500 kg/h 
+d. 5500 kg/h  
+
+684. Utilizing the Code a watertube boiler is gas-fired and has 50 m2 of boiler heating surface, plus 70 m2 of waterwall surface. What is the minimum required relieving capacity for all the safety valves? 
+a. 5452 kg/h 
+b. 6500 kg/h 
+c. 9800 kg/h 
+*d. 7910 kg/h
+
+
+Chapter 3
+
+685. Calculate the heating value of a fuel with the following ultimate analysis:
+    1) Carbon 62.0% (0.62 kg/kg of fuel)
+    2) Hydrogen 5.2%
+    3) Sulphur 0.9 %
+    4) Ash 9.5%
+    5) Oxygen 19.0%
+    6) Nitrogen 2.0%
+Using the formula: Calorific value = 33.7 C + 144 (H - O2/8) + 9.3 S 
+a. 32 MJ/kg 
+*b. 25.03 MJ/kg 
+c. 15.55 MJ/kg 
+d. 50.26 MJ/kg  
+
+686. Calculate the heating value of a fuel with the following ultimate analysis:
+    1) Carbon 60.0% (0.60 kg/kg of fuel)
+    2) Hydrogen 6.0%
+    3) Sulphur 1.0 %
+    4) Ash 9.5%
+    5) Oxygen 20.0%
+    6) Nitrogen 1.8%
+Using the formula: Calorific value =33.7 C + 144 (H - O2/8) + 9.3 S 
+*a. 25.35 MJ/kg 
+b. 32.55 MJ/kg 
+c. 19.25 MJ/kg 
+d. 41.65 MJ/kg  
+
+687. Calculate the heating value of a fuel with the following ultimate analysis:
+    1) Carbon 68.0% (0.68 kg/kg of fuel)
+    2) Hydrogen 4.0%
+    3) Sulphur 0.75 %
+    4) Ash 9.5%
+    5) Oxygen 18.5%
+    6) Nitrogen 2.0%
+Using the formula: Calorific value =33.7 C + 144 (H - O2/8) + 9.3 S 
+a. 35.15 MJ/kg 
+b. 41.55 MJ/kg 
+c. 16.65 MJ/kg 
+*d. 25.43 MJ/kg  
+
+688. Calculate the heating value of a fuel with the following ultimate analysis:
+    1) Carbon 65.0% (0.65 kg/kg of fuel)
+    2) Hydrogen 5.0%
+    3) Sulphur 0.8 %
+    4) Ash 9.5%
+    5) Oxygen 21.0%
+    6) Nitrogen 2.0%
+Using the formula: Calorific value =33.7 C + 144 (H - O2/8) + 9.3 S 
+a. 30.56 MJ/kg 
+*b. 25.43 MJ/kg 
+c. 51.25 MJ/kg 
+d. 29.56 MJ/kg  
+
+689. Calculate the heating value of a fuel with the following ultimate analysis:
+    1) Carbon 50.0% (0.5 kg/kg of fuel)
+    2) Hydrogen 10.0%
+    3) Sulphur 1.2 %
+    4) Ash 9.5%
+    5) Oxygen 18.5%
+    6) Nitrogen 2.0%
+    Using the formula: Calorific value =33.7 C + 144 (H - O2/8) + 9.3 S 
+a. 30.22 MJ/kg 
+b. 35.23 MJ/kg 
+*c. 28.05 MJ/kg 
+d. 52.22 MJ/kg  
+
+690. Specific gravity is the ratio between the mass of a volume of oil, and is generally measured with a __________. 
+a. dead weight tester 
+b. thermometer 
+*c. hydrometer 
+d. density meter  
+
+691. The heating value of fuel oil, expressed as kJ/kg, varies inversely with the specific gravity. This is due to the fact that the hydrogen content decreases as the oil becomes lighter. 
+a. True 
+*b. False 
+
+692. Viscosity of fuel oil decreases as the temperature increases and becomes nearly constant, above 120 C. 
+*a. True 
+b. False 
+
+693. The viscosity is the time, in __________, for 60 cm3 of oil to run through an orifice, at 38 C. 
+a. minutes 
+*b. seconds 
+c. hours 
+d. days  
+
+694. A proper natural gas flame will be blue with a yellow tip. 
+*a. True 
+b. False 
+
+695. One advantage of natural gas firing is, the clean burning, no ash is produced to leave deposits on the heating surfaces. 
+*a. True 
+b. False 
+
+696. The heating value of natural gas will vary according to its __________. 
+a. color 
+*b. constituents 
+c. weight 
+d. volume  
+
+697. Biomass fuels are any fuel sources that are, or were, alive. Specific examples include grass, leaves, vines, coffee grounds and other waste products from the food industry. 
+*a. True 
+b. False 
+
+698. Municipal wastes generally contain large amounts of biomass material that may be suitable for use as a fuel. 
+*a. True 
+b. False 
+
+699. The heating value of dry wood bark is about 50,000 kJ/kg. 
+a. True 
+*b. False 
+
+700. Fill in the blanks: The amount of NOX formed, can be controlled by: __________ the amount of excess air used in combustion and __________ the temperature in the combustion zone. 
+a. Increasing, increasing 
+b. Restricting, increasing 
+*c. Restricting, reducing 
+d. Eliminating, increasing  
+
+701. The process of non-catalytic removal of NOx, is the addition of ammonia to the flue gas. 
+*a. True 
+b. False  
+
+702. The catalytic removal system requires injection of __________ in the presence of a __________. 
+a. water, heat 
+b. fuel, air 
+c. lead, heat 
+*d. ammonia, catalyst 
+
+703. NOx removal catalyst used is a base metal compound, such as iron, lead, or silver. 
+*a. True 
+b. False  
+
+704. A fluidized bed of limestone, will not only reduce nitrous oxides but will also significantly reduce sulphur dioxide emissions by the combination of sulphur dioxide with the limestone. 
+*a. True 
+b. False 
+
+705. Electrostatic precipitators have an efficiency of greater than 95%. 
+*a. True 
+b. False 
+
+Chapter 4
+
+706. CSA B51 establishes that every boiler, pressure vessel, safety valve, relief valve, safety relief valve and rupture disc shall be stamped with an ASME Code Symbol Stamp. 
+*a. True 
+b. False 
+
+707. ASME-approved shops undergo regular intensive inspections by inspectors employed by ASME. 
+*a. True 
+b. False 
+
+708. ASME Boiler and Pressure Vessel Code Section I applies to the Boiler proper and the boiler "external piping". Super heaters, economizers and other pressure parts connected directly to the boiler. 
+*a. True 
+b. False  
+
+709. B31.3 Power Piping sets boiler piping rules for: materials, design, fabrication, construction, and testing. 
+a. True 
+*b. False 
+
+710. B-31.1 Process Piping sets the rules for Pressure or Process Piping in the rest of the plant that is not covered in B-31.1 
+a. True 
+*b. False 
+
+711. The three methods of welded pipe manufacture are: the electric fusion method, the electric resistance method, or the double submerged-arc method. 
+*a. True 
+b. False 
+
+712. Pick the answer best describing the electric fusion method of pipe manufacturing: 
+*a. Flat plate having the proper width and thickness and having been heated in an electric furnace to the proper welding temperature is shaped by forming rolls into a tube-like form. 
+b. Flat plate is formed cold into a tube shape by rollers and then it passes between welding electrodes which make contact with the pipe on either side of the joint. 
+c. Flat plate is formed into a tube shape and placed in an automatic welder with the inside backed by a water-cooled copper shoe. Two electrodes are used which are not in actual contact with the pipe. The welding current passes from one electrode through a powdered flux and across the pipe joint to the other electrode. A welding rod placed just above the pipe joint is thereby melted and deposited in the groove of the pipe joint. 
+d. Flat plate rolled into a tube shape with heat and then welded free hand tungsten weld.  
+
+713. The most frequently used materials for power piping systems are:
+    1)     Inconel 800 H 
+    2)     Alloy steels 
+    3)     Low carbon steels 
+    4)     Galvanized steel 
+    5)     Austenitic stainless steels 
+a. 1, 2, 3, 4, 5 
+*b. 2, 3, 5 
+c. 2, 3, 4, 5 
+d. 4, 5 
+e. 1, 3, 5  
+
+714. With regards to low carbon steel, graphitization is the breaking down of part of the material into iron and graphite, and failure of the material will occur along lines where there is a concentration of graphite. 
+*a. True 
+b. False 
+
+715. Nonferrous metals are those containing very little or no iron, such as red brass, admiralty brass, aluminum brass, copper silicon and copper nickel alloys. 
+*a. True 
+b. False 
+
+716. The major advantage of plastic pipe is its resistance to corrosive materials and its ease of installation. 
+*a. True 
+b. False 
+
+717. Plastic materials are limited to 1000 kPa and 60 C, for water service. For other services, pressure and temperature limits shall be based on the hazards involved, but in no application shall they exceed 1000 kPa and 60 C. 
+*a. True 
+b. False 
+
+718. PVC pipe is commonly used for ________________. 
+*a. potable water applications 
+b. underground fuel gas distribution 
+c. gravity and pressurized drainage systems 
+d. instrument air tubing 
+e. small bore hydrocarbon piping  
+
+719. What is ABS pipe commonly used for? 
+a. Pure water services and laboratory drainage systems 
+*b. Potable water systems and pressurized liquid lines for salt water, or crude oil 
+c. Water and chemical waste lines 
+d. Raw sewage systems only 
+e. Hydrocarbon service  
+
+720. There are two broad classifications of plastic piping materials. They are Thermoplastics and Thermosets. Thermoplastics will soften when heated, allowing for shaping and forming. Thermosets will not soften when heated. They will start to decompose if heated too high. 
+*a. True 
+b. False  
+
+721. What is Flexible Non-Metallic Pipe or Tubing commonly used for? 
+a. Buried flammable and combustible liquid service 
+b. Instrumentation tubing 
+c. Non-potable process or cooling water service 
+d. Small bore process piping 
+*e. Instrumentation tubing, water and steam piping to sample coolers  
+
+722. A steam line 200 m long is installed in a plant at an ambient temperature of 15 C. When in service the line will carry steam at 400 C. How much will the line increase in length when put into service? 
+a. 2.0 m 
+b. 0.5 m 
+*c. 0.847 m 
+d. 1.55 m  
+
+723. A fuel gas line 500 m long is installed in a plant at an ambient temperature of 20 C. When in service the line will carry fuel gas at 250 C. How much will the line increase in length when put into service? 
+a. 2.23 m 
+b. 1.5 m 
+c. 0.25 m 
+*d. 1.26 m  
+
+724. It is very important when commissioning a piping system to be aware of the piping expansion. A very close watch must be kept on piping anchors and expansion joints. 
+*a. True 
+b. False 
+
+725. The use of expansion bends for high pressure service is preferred _________________. 
+a. because it is cost efficient 
+*b. because of the no maintenance involved and little likelihood of leaks developing advantage 
+c. because expansion bends require a large amount of extra space 
+d. because more expansion allowed 
+e. there are no moving parts  
+
+726. Expansion loops are common on pipe racks with long runs of pipe. 
+*a. True 
+b. False 
+
+727. Several different methods are available for controlling pipeline expansion. Two of the most common are ___________ _____ and __________ _____. 
+a. underground trenching, solid anchors 
+*b. expansion bends, expansion joints 
+c. different metals, temperature gradients 
+d. different procedure, operating parameters   
+
+728. The change in length of the pipe due to the change from out-of-service temperature to in-service temperature may be calculated by considering the coefficient of linear expansion of the pipe material and the length of the pipe. 
+*a. True 
+b. False 
+
+Chapter 5
+
+729. List the trap selection criteria for the application?
+    1)     Condensate capacity, under start-up 
+    2)     Condensate capacity, under normal operating 
+    3)     Condensate temperature the trap will have to handle
+    4)     Steam header temperature
+    5)     Pressure differential across the trap 
+    6)     The location of the trap 
+a. 1, 3, 4, 5, 6 
+*b. 1, 2, 3, 4, 5, 6 
+c. 1, 2, 3, 5, 6 
+d. 1, 2, 3, 4 
+e. 5, 6  
+
+730. Find the warm-up load in kg/h in warming up 50 m of 203.2 mm, Schedule 40 steel pipe to a working pressure of 1737 kPa in a warm-up time of 20 minutes. Initial temperature of the pipe is 20 C. Table 1 lists the dimensions and the mass per meter of different sizes of steel pipe with varying wall thickness. 
+a. 500 kg 
+*b. 102.89 kg 
+c. 58 kg 
+d. 1002.89 kg 
+
+731. In order to determine the correct size of the trap for an application, it is necessary to calculate the condensate load to be removed by the trap, per hour. 
+*a. True 
+b. False 
+
+732. In order to accomplish this warm up in 20 minutes, the condensate rate /h would be: 
+*a. 308.67 kg/h 
+b. 125 kg/h 
+c. 254 kg/h 
+d. 132 kg/h 
+
+733. If a group of traps drain into a common return header, a check valve should be installed between the trap and the supply header. 
+a. True 
+*b. False 
+
+734. To have a single trap for two units is permitted, as long as the trap capacity is not exceeded. 
+a. True 
+*b. False  
+
+735. The most positive method to test a trap to ensure it is working is to touch the body of the trap. 
+a. True 
+*b. False 
+
+736. Describe three tasks done on a yearly trap inspection.
+    A. The trap body and operating parts should be examined for corrosion, erosion, mechanical wear, etc
+    B. All internal parts should be cleaned and worn valves, seats, levers etc., should be replaced, as should cracked         
+     buckets, floats or bellows
+    C. Check trap housing temperature
+    D. All gasket seating surfaces should be thoroughly cleaned and new gaskets used on reassembly 
+a. A, B, C, D 
+b. A, B 
+*c. A, B, D 
+d. D  
+
+737. The proper design of the trap and condensate return system is critical in preventing water hammer in a condensate system. 
+*a. True 
+b. False 
+
+738. If a lift is used, then the most common type of trap used is the Thermostatic trap. 
+a. True 
+*b. False 
+
+739. In some systems where the temperature from one condensate stream is ___________ than ______________, a small ____________________ is used to ________ the cooler condensate. 
+*a. much cooler, another stream, steam heat exchanger, heat up 
+b. hotter, water, steam injection, change 
+c. colder, steam, temperature gauge, measure 
+d. smaller, the other, time count, blend 
+
+740. What checks will be made to ensure a line is completely drained of condensate?
+    A. Make sure that the line is completely blocked in at both ends
+    B. Slowly open each low point drain on the steam line. Be sure the drain lines are free and clear of any blockage
+    C. Open downstream flange
+    D. Check that each trap is in service
+    E. Ensure all condensate has been drained from the pressurized side of the steam supply valve 
+*a. A, B, D, E 
+b. A, B, C, D, E 
+c. A, B, E 
+d. A, B  
+
+741. List three purposes of insulation.
+    1)     Retains the heat in the hot lines
+    2)     Protects the metal surfaces from rust
+    3)     Prevents the temperature inside the power plant building from becoming uncomfortably high
+    4)     Insulating of hot pipelines will prevent injury to personnel due to contact with the bare surfaces of the 
+         pipe. 
+a. 2, 3, 4 
+b. 1, 2, 3 
+*c. 1, 3, 4 
+d. 1, 2, 4  
+
+742. The coefficient of thermal conductivity of a material is a measure of the amount of heat that will be transmitted through this material. Therefore, the higher the value of thermal conductivity for a material, the better will be its insulating ability. 
+a. True 
+*b. False  
+
+743. What type of insulation will most likely be used for HP steam piping? 
+a. Fiberglass 
+b. Cloth 
+*c. Calcium silicate 
+d. Refractory fiber  
+
+744. Piping insulation is normally fabricated in half-cylindrical sections for fitting over the pipe. It is held together by __________ or _______, and then ________ with ______ _____, ___________ or galvanized steel. 
+a. glue, tape, covered, fabric, sheeting 
+*b. metal wire, bands, covered, sheet metal, aluminum 
+c. gravity, weight, pasted, plaster, sheeting 
+d. friction, tightness, closed, paint, tar  
+
+745. The environment determines whether to use aluminum or stainless steel cladding. If metal cladding is used in a chemical installation where there are caustic lines, the insulation is covered or wrapped with stainless steel. This is done to prevent damage to the covering in the event of a leak or spill. 
+*a. True 
+b. False 
+
+746. Insulating blankets are used in various applications. They are difficult to install and remove for maintenance. They are very convenient for use with expansion joints, valves, steam traps and other odd shaped vessels, and they can be used in high temperature applications. 
+a. True 
+*b. False 
+
+Chapter 6
+
+747. In valve selection an examination of the fluid to be handled is made to determine its _______ and _______. 
+a. mass, viscosity 
+*b. properties, characteristics 
+c. texture, corrosiveness 
+d. color, odor  
+
+748. Fluid friction loss and pressure drop are inherent losses that are responsible for a major portion of the total energy loss in many fluid-handling systems. 
+*a. True 
+b. False 
+
+749. The gate valve, consists of a gate-like ______, actuated by a screwed stem and hand wheel, which moves up and down at _________ ________ to the flow. 
+*a. disc, right angles 
+b. stopper, close proximity 
+c. metal, slow speed 
+d. device, more distance 
+
+750. Globe valves have the largest pressure drop or head loss of the valve types 
+*a. True 
+b. False 
+
+751. Valve sizes are selected in accordance with the _______ needed and permissible fluid-friction _______. 
+a. size, characteristics 
+*b. capacity, losses 
+c. service, numbers 
+d. agency, advantage 
+
+752. List factors involved in valve selection:
+    A. Economics
+    B. Corrosion
+    C. Shape
+    D. Valve lifespan
+    E. Process reliability 
+a. A, B 
+b. A, B, C, D 
+c. A, B, C, E 
+*d. A, B, D, E  
+
+753. The valve trim refers to the valve _____ and ______. 
+a. wheel, stem 
+b. bonnet, packing 
+*c. disc, seat 
+d. inlet, outlet  
+
+754. Variables effecting material selection are:
+    A. The process fluid and its temperature.
+    B. The pressure range that the system will operate in.
+    C. The ambient temperature.
+    D. If the process fluid is very corrosive. 
+*a. A, B, D 
+b. A, B, D 
+c. A, B 
+d. B, C, D  
+
+755. All valves must be properly identified as to the material of construction and the service conditions for which they are designed, the following basic information:
+    1)     Manufacturer's name or trademark
+    2)     Type of weather proof insulation required
+    3)     Service designation, for example, pressure-temperature for which the fitting is designated
+    4)     Material designation, for example, steel or cast iron, and ASTM Number 
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 2, 3, 4 
+*d. 1, 3, 4  
+
+756. Generally, in gate valves, the parts most severely worn are the discs and seats. 
+*a. True 
+b. False 
+
+757. ________ valve bodies in general can be used on water service up to temperatures of about 250 C. 
+a. Brass 
+b. Steel 
+c. Steel alloys 
+*d. Cast-iron 
+e. Stainless steel 
+
+758. Name 3 types of gate design __________ __________ ____________. 
+a. flexible, full, split 
+*b. solid, flexible, split 
+c. solid, flexible, hinged 
+d. solid, movable, split  
+
+759. A V-shaped insert type valve would be used as a control valve as flow characteristics are usually more _____. 
+a. straight 
+b. flatter 
+*c. linear 
+d. mixed 
+
+760. In the outside screw and yoke valve, the stem threads are outside of the valve, and therefore, are subject to extreme temperature changes with resulting galling. 
+a. True 
+*b. False 
+
+761. A valve that the handwheel and stem rise as the handwheel is turned is called a ____________. 
+a. hand lever 
+b. outside screw threads 
+*c. rising stem 
+d. inside screw threads 
+e. disk rising on stem  
+
+762. List 4 methods of attaching a bonnet to a valve body:
+    A. Welded
+    B. Union
+    C. Flanged
+    D. Threaded
+    E. Molded
+    F. Compression fit
+a. A, B, C, E, F 
+b. B, C, E, F 
+c. A, B, C 
+*d. A, B, C, D  
+
+763. Globe valves are used for:
+    A. Throttling 
+    B. Controlling fluid flow
+    C. Positive isolation
+    D. Quick opening
+    E. Abrasive fluids 
+*a. A, B 
+b. A, B, C 
+c. A, B, C, D 
+d. A, B, C, D, E  
+
+764. The conventional disc globe valve is fairly ________ and popular in low-pressure service where severe __________ is not required. 
+*a. cheap, throttling 
+b. small, space 
+c. expensive, temperature 
+d. reasonable, costs 
+
+765. The composition disc valve, is an improvement over the ball type disc for many services, and is most suitable for throttling purposes. 
+a. True 
+*b. False 
+
+766. The plug type globe valve is the best of the three types for ________ and ______ service. 
+a. cost, maintenance 
+*b. throttling, hard 
+c. size, hot 
+d. strength, wide 
+
+767. High-pressure single-ported globe bodies, or plug type, are often used in production of _____ and __________. 
+a. steam, boiler feed water 
+*b. oil, gas 
+c. acid, caustic 
+d. butane, propane  
+
+768. Balance valves have nearly the same pressure on the top and bottom of the valve plug. This greatly reduces the mechanical effort required to move the valve or to hold it in a steady position. 
+*a. True 
+b. False 
+
+769. The single seated balance valve, has a _______ _______ moving inside a removable cage, which holds down a seating ring. 
+a. large hole 
+*b. valve plug 
+c. tapered stem 
+d. round disc 
+
+770. Describe the double seated balance valve. 
+a. It has a valve plug that moves inside a removable cage, which holds down a seating ring. 
+b. A valve body with cage-style trim, balanced plug and soft seat. It is single-ported as only one seat ring is used. 
+*c. It can pass up to twice as much fluid as a single port valve. It generally divides the flow in half through two control ports. 
+d. Downstream pressure acts on both the top and bottom of the valve plug, thereby equalizing most of the forces.  
+
+771. In a balance plug design, downstream __________ acts on both the top and bottom of the valve plug, there by __________ most of the forces. 
+a. flow, parting 
+b. temperature, maintaining 
+*c. pressure, equalizing 
+d. fluid, creating 
+
+772. Match the Valves with their descriptors:
+    A. Single seated balance valve
+    B. Double seated balance valve
+    C. Balanced plug
+    1)     Cage-style trim is used to provide valve plug guiding, seat ring retention, and flow characterization.
+    2)     Has a valve plug that moves inside a removable cage, which holds down a seating ring.
+    3)     Divides the flow in half through two control ports. 
+a. A/1, B/2, C/3 
+b. A/2, B/1, C/3 
+c. A/3, B/2, C/1 
+*d. A/2, B/3, C/1  
+
+773. Plug Valves consist of a tapered or straight vertical cylinder _________ into a valve body. 
+a. welded 
+b. threaded 
+c. pressed 
+*d. inserted 
+
+774. The plug turns with the help of a _______ or is ______ operated. 
+a. motor, manual 
+*b. wrench, gear 
+c. piston, automatically 
+d. wheel, gear 
+
+775. List plug valve gland types:
+    A. Single gland
+    B. Double gland
+    C. Button gland
+    D. Bolted gland
+    E. Piston gland
+    F. Screwed gland 
+a. A, C, D, F 
+*b. A, D, F 
+c. A, B, D, F 
+d. A, C, D, E  
+
+776. T-ported plug valves have ports in the plug in the shape of a cross. 
+a. True 
+*b. False 
+
+777. The eccentric plug valve, is specially designed for ___________________. 
+a. tight spaces, as the body is very small 
+b. applications when 4 or more systems must be connected 
+*c. severe rotary applications, as it features tight shut off with globe style seating 
+d. large oil and gas facilities  
+
+778. What is the purpose of the bolted jacket/s? 
+a. To strengthen the valve body 
+b. Prevent valve leaks 
+c. Provide a smooth surface for painting 
+*d. Apply heat to the valve body  
+
+779. The mixing valve is designed with two ______ and one __________ for blending two fluids. 
+a. flanges, drain 
+*b. inlets, discharge 
+c. stems, gate 
+d. glands, body  
+
+780. Regarding a mixing valve, when the plug is fully down then the bottom inlet is open. When the plug is fully raised, the side inlet flow is shut off. 
+*a. True 
+b. False  
+
+781. The diverting valve is a three-way valve, with _____ inlet and _____ outlets, 
+a. two, one 
+b. small, large 
+*c. one, two 
+d. one, three  
+
+782. Describe the diverter valve operation. 
+a. Moving the valve stem varies the proportion of liquid or gas entering each of the inlets. There is a continuous flow from the outlet regardless of the valve plug position. 
+*b. The inlet pressure acts equally on both valve plugs, reducing the force needed to move the valve stem. An unbalanced force will be produced if one discharge line has a higher pressure than the other discharge line. 
+c. When the plug is fully down, the bottom inlet is shut off. When the plug is fully raised, the side inlet flow is shut off. Any intermediate position proportions the two inlet flows to meet the operating needs. 
+d. The valve may maintain a constant level of fluid in a vessel, but if the inlet flow is too high when the level is maximum, the excess input can be diverted to another vessel.  
+
+783. Describe Diaphragm Valve applications.
+    A. Flow control service when handling corrosive and toxic fluids.
+    B. Used extensively in raw water treatment plants, in sulfuric acid applications.
+    C. A stream lined valve for installation in small places.
+    D. Generally in services where bubble-tight or drip-tight closure is mandatory.
+    E. Mostly used for boiler feed water ingestion. 
+*a. A, B, D 
+b. A, B, C, D 
+c. A, B, E 
+d. B, C, D, E  
+
+784. Diaphragm valves have three basic parts: the valve ___, the valve ___ assembly, and the flexible disc or ___. 
+a. actuator, stem, body 
+*b. body, bonnet, diaphragm 
+c. body, seat, packing 
+d. inlet, outlet, seat  
+
+785. Diaphragms are made of any of materials resistant to the particular fluids being transported. Choose four:
+    A. Rubber
+    B. Neoprene
+    C. Cloth 
+    D. Stainless steel
+    E. Polyethylene
+    F. Tin foil 
+a. B, C, D, E 
+b. B, D, E 
+c. A, B, C, E 
+*d. A, B, D, E 
+
+786. Maximum temperature of fluids handled must be below the temperature limit for the diaphragm material. 
+*a. True 
+b. False 
+
+787. List advantages of diaphragm valves:
+    1)     The diaphragm is separated from the fluid and no packing material is required as in conventional valves. 
+    2)     Maintenance costs are much lower than conventional valves. 
+    3)     The bonnet assembly can be removed for cleaning or lubricating without shutting off the fluid in the line. 
+    4)     A positive tight seal is always maintained. 
+    5)     Diaphragm valves can be used in all services. 
+a. 1, 2 
+b. 2, 3 
+*c. 1, 3 
+d. 3, 4 
+e. 2, 5  
+
+788. The butterfly valve is often used as a final control element in ____ or large ______ piping systems. 
+*a. air, water 
+b. gas, bore 
+c. water, diameter 
+d. oil, fluid 
+
+789. List the two ways butterfly valves are installed into a piping system:
+    1)     Welded 
+    2)     Unions 
+    3)     Flanged 
+    4)     Wafer 
+    5)     Glues 
+a. 1, 2 
+b. 2, 3 
+*c. 3, 4 
+d. 4, 5 
+e. 1, 5  
+
+790. List the three subcategories of butterfly valves.
+    1)     Swing-through 
+    2)     Large 
+    3)     Small 
+    4)     Lined 
+    5)     High performance 
+a. 1, 2, 3 
+b. 3, 4, 5 
+*c. 1, 4, 5 
+d. 2, 3, 4 
+e. 1, 3, 5  
+
+791. High performance butterfly valves have an eccentric shaft mounting allowing the disc to swing clear of the seal to minimize wear and torque. 
+*a. True 
+b. False 
+
+792. Gears provide a mechanical advantage permitting _____ _____ to operate the valve, where ____ might otherwise be needed. 
+a. small people, large 
+*b. one person, two 
+c. large valves, small valves 
+d. motors, manual 
+
+793. In a direct-operating valve, the solenoid plunger is used in place of a valve stem and hand-wheel. The plunger is connected directly to the disc of a globe valve. As the solenoid coil is energized or de-energized, the plunger rises or falls, opening or closing the valve. 
+*a. True 
+b. False 
+
+794. Where are Solenoid valves used? 
+    1)     Small size systems where on and off operation is required> 
+    2)     Fuel gas systems as the latching valve
+    3)     Cooling water systems
+    4)     Continuous flow control 
+a. 1, 4 
+b. 2, 4 
+*c. 1, 2 
+d. 2, 3 
+e. 3, 4  
+
+795. What are the advantages of electrical valve operators?
+    1)     Can be set up for operation from several different locations; remotely operated. 
+    2)     Remote indicating devices can be installed to show the position of the valve at any operating station. 
+    3)     Valve operating speeds (to close the valve) from two seconds for some units, to four minutes can be reached. 
+    4)     Valves can be operated without personnel having to climb ladders or enter dangerous locations. 
+*a. 1, 2, 3, 4 
+b. 2, 3, 4 
+c. 3, 4 
+d. 4  
+
+796. Which best describes a spring-loaded diaphragm actuator? 
+*a. It a diaphragm and a diaphragm plate connected to an actuator stem. 
+b. The adjusting spring allows external setting or adjustment of the initial spring compression. 
+c. Has no springs and are often used in applications requiring a valve positioner. 
+d. Are employed in small size systems where on and off operation is required.  
+
+797. Pneumatic or hydraulic piston actuators are used when the force required in moving a valve or a damper is higher than that which can be provided by a diaphragm actuator. 
+*a. True 
+b. False 
+
+Chapter 7
+
+798. Resistance:
+    1)     Limits current flow
+    2)     Depends on material
+    3)     Depends on temperature
+    4)     Depends on dimensions 
+a. 1, 3, 4 
+b. 1, 2, 3 
+c. 1, 2, 4 
+d. 2, 3, 4 
+*e. 1, 2, 3, 4  
+
+799. Conductive materials.
+    1)     Gain resistance while temperature rises while others lose resistance
+    2)     Have no resistance change with temperature change
+    3)     Always have resistance changing directly with temperature
+    4)     Can vary resistance directly or inversely with temperature 
+a. 1, 3, 4 
+b. 2, 3 
+c. 2, 4 
+*d. 1, 4 
+e. 1, 2, 3, 4
+
+800. Free valence electrons flow from _______ when connected to an electrical supply. 
+a. positive to negative 
+*b. negative to positive 
+c. positive to proton 
+d. negative to proton 
+e. positive to neutron  
+
+801. The free valence electrons of a conductor, when connected to the poles of a battery will move towards _____. 
+a. both poles at the same time 
+b. the negative pole 
+*c. the positive pole 
+d. either or both poles, quite randomly 
+e. the cathode  
+
+802. An electrical source could be in the form of a:
+    1)     Battery
+    2)     Magnet
+    3)     Flux
+    4)     Generator 
+a. 1, 2, 4 
+b. 2, 3 
+*c. 1, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4 
+
+803. What practical unit is used to represent resistance? 
+a. Watt 
+b. Amp 
+*c. Ohm 
+d. Microhms 
+e. Henry  
+
+804. The Electric current flow depends on the number of charges ___________________. 
+a. between two points 
+b. per second 
+*c. in motion 
+d. as a potential 
+e. per mechanical power output
+
+805. The power source must maintain a potential difference _____________________. 
+*a. between two points 
+b. across the emf 
+c. across the short circuit 
+d. within the load 
+e. between the prime mover and generator  
+
+806. What factors determine the resistance of a conductor? 
+a. Weight, length, diameter and temperature. 
+*b. Type of material, length, diameter and temperature. 
+c. Weight, type of material, length and diameter. 
+d. Weight, type of material, length, diameter and temperature. 
+e. Weight, length, temperature and diameter.  
+
+807. A conductor's resistance to current flow is dependent on the following factors. 
+a. Weight, length, diameter and temperature. 
+*b. Type of material, length, diameter and temperature. 
+c. Weight, type of material, length and diameter. 
+d. Weight, type of material, length, diameter and temperature. 
+e. Weight, type of material, length and temperature.  
+
+808. In a magnetic circuit, the magnetic flux is the equivalent of electric _____________ in an electric circuit. 
+a. voltage 
+b. reluctance 
+*c. current 
+d. resistance 
+e. inductance  
+
+809. When a current carrying conductor is placed in a magnetic field, the field produced by the conductor __________ the magnetic field between the poles. 
+a. adds to 
+b. subtracts from 
+*c. distorts 
+d. crosses 
+e. straightens  
+
+810. When a loop of current carrying conductor is placed in a magnetic field, the wire loop will __________. 
+a. turn clockwise 
+b. generate a current 
+*c. have a torque produced on it 
+d. turn counter-clockwise 
+e. straightens itself out  
+
+811. If a conductor is moved relative to a magnetic field so as to "cut" the magnetic flux then an ________ will be induced in the conductor. 
+*a. emf 
+b. current 
+c. reluctance 
+d. back emf 
+e. inductance  
+
+812. A magnetic field is always considered to travel from _____________. 
+a. positive to negative 
+b. negative to positive 
+c. upward to downward 
+d. south to north 
+*e. north to south  
+
+813. In a generator, the direction of the induced emf can be determined by applying Fleming's ______ Hand Rule. 
+a. Back 
+b. Two 
+c. Inverse 
+d. Left 
+*e. Right  
+
+814. If the current in the conductor is reversed, or if the direction of the main field is reversed, then the force on the conductor will be reversed. 
+*a. True 
+b. False  
+
+815. When a current carrying conductor forming a loop is placed inside an external magnetic field, then the external field will cause the loop to______________. 
+a. vibrate 
+b. generate an AC current 
+*c. produce a torque 
+d. generate a DC current 
+e. generate a DC voltage  
+
+816. The magneto motive force in a magnetic circuit has its equivalent in an electric circuit which is the _______. 
+*a. voltage 
+b. magnetic flux 
+c. electric current 
+d. reluctance 
+e. inductance  
+
+817. The armature of a DC generator is wrapped with field windings. 
+*a. True 
+b. False 
+
+818. The air gaps between the poles and the armature are _____________. 
+a. filled with insulation 
+b. subject to sparking 
+c. increased with speed 
+*d. kept comparatively small 
+e. to insulate the poles from the armature  
+
+819. What is the yoke in a DC machine is usually made of? 
+*a. Steel 
+b. Copper 
+c. Aluminum 
+d. Insulation 
+e. Semi-conducting materials  
+
+820. What should the end shields hold? 
+a. The armature conductors at the ends of the armature. 
+b. The field windings tightly to the field poles. 
+c. The brushes in contact with the armature. 
+d. The rotor and the armature together. 
+*e. The bearing housings.  
+
+821. What is the armature core made of? 
+a. Copper 
+b. Copper laminations 
+c. Hard steel laminations 
+*d. Soft iron or mild steel laminations 
+e. Stainless steel laminations  
+
+822. The assembled armature core_____________. 
+a. is wrapped with field windings 
+*b. has axial slots around its periphery 
+c. contacts the brushes 
+d. is constructed of hard-drawn copper bars 
+e. is connected with the rotor  
+
+823. The displacement between the centers of adjacent poles in an armature is ____________. 
+*a. one pole pitch 
+b. 360 electrical degrees 
+c. 180 mechanical degrees 
+d. 90 electrical degrees 
+e. 120 electrical degrees  
+
+824. The displacement between the centers of adjacent poles in an armature are__________. 
+a. 360 mechanical degrees 
+b. 360 electrical degrees 
+c. 180 mechanical degrees 
+*d. 180 electrical degrees 
+e. 90 electrical degrees  
+
+825. Neutral axis refers to? 
+a. A position of the stator causing maximum sparking. 
+b. A position of the stator causing minimum sparking. 
+*c. A position of the brushes causing minimum sparking. 
+d. A position of the brushes causing maximum sparking. 
+e. A position of the rotor causing minimum sparking.  
+
+826. With regard to the air gaps between the poles and the armature, such gaps must be ___________. 
+a. filled with insulation 
+b. kept large to prevent sparking 
+c. increased with speed 
+*d. kept comparatively small 
+e. kept large to prevent short circuiting  
+
+827. The torque produced by the armature conductors in a generator:
+    1)     Increases with load
+    2)     Decreases with load
+    3)     Opposes the driving torque
+    4)     Is load torque 
+a. 1, 2, 3 
+b. 2, 3, 4 
+*c. 1, 3, 4 
+d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+828. The emf induced in a moving conductor depends on__________________. 
+a. the load 
+b. the back emf 
+c. the temperature 
+d. the counter current 
+*e. the speed of the moving conductor 
+
+829. Armature reaction _______________ the main field. 
+a. increases 
+b. decreases 
+c. reverses 
+*d. distorts 
+e. restores  
+
+830. Interpoles carry _______________ current. 
+a. field 
+b. load 
+c. flux 
+*d. armature 
+e. stator  
+
+831. Interpoles are connected in series with the ___________: 
+a. field coils 
+b. load 
+*c. armature 
+d. field poles 
+e. stator  
+
+832. A way of overcoming armature reaction is by________________________. 
+a. placing the brushes at the air gaps 
+b. feeding AC current into the brushes 
+*c. inserting interpoles between the main poles 
+d. reversing the brushes of the armature conductors 
+e. correcting the positions of the poles  
+
+833. The separately excited generator has a _______________ load characteristic. 
+a. rising 
+b. level 
+*c. falling 
+d. series 
+e. parallel  
+
+834. The manner in which the terminal voltage varies with a varying load current is called the ___________. 
+*a. percentage voltage regulation 
+b. external characteristic 
+c. internal characteristic 
+d. no-load characteristic 
+e. full-load characteristic  
+
+835. The shunt generator has a no-load characteristic similar to that of the _________________ generator. 
+a. series 
+b. parallel 
+c. compound 
+*d. separately-excited 
+e. internally-excited  
+
+836. The three basic ways in which a self-excited generator can be connected are classified as:
+    1)     Shunt generator
+    2)     Compound generator
+    3)     Series generator
+    4)     Parallel generator 
+a. 1, 3, 4 
+b. 2, 3, 4 
+c. 1, 2, 4 
+*d. 1, 2, 3 
+e. 1, 2, 3, 4  
+
+837. In a series generator, the load current and generated voltage increase in inverse ratio to the load resistance until __________. 
+a. the machine reaches maximum speed 
+*b. the magnetic saturation of the poles is reached 
+c. the generator stops 
+d. the generator reaches its maximum operating temperature 
+e. the generator reaches its minimum operating temperature  
+
+838. For DC generators the nearer to zero the percentage voltage regulation is then _______________. 
+a. the poorer the voltage regulation 
+b. the greater the voltage regulation 
+c. the higher the operating temperature possible 
+*d. the better the voltage regulation 
+e. the lower the operating temperature possible  
+
+839. Excitation of the shunt field is controlled by? 
+*a. A regulating rheostat 
+b. A mechanical governor 
+c. A converter 
+d. A long shunt 
+e. A short shunt  
+
+840. Series motor speed, a DC motor only takes the amount of current it requires to handle the load it is driving. Hence, the current is very low, and as the speed is inversely proportional to the field flux, the speed can become dangerously high. For this reason the series motor must never be operated without a load. 
+*a. True 
+b. False 
+
+841. The behavior of the separately excited generator with regard to its load characteristic is that as load increases, its delivery voltage _______________. 
+a. steeply rises 
+*b. remains constant 
+c. slightly falls 
+d. slightly fluctuates 
+e. slightly above normal  
+
+842. In a shunt motor, if the field becomes disconnected during operation the motor will _______________. 
+*a. over speed 
+b. under speed 
+c. slow down 
+d. stop 
+e. not change  
+
+843. Some of the characteristics of the series direct current motor include:
+    1)     A small current at no-load conditions
+    2)     The danger of overspeed as the load is removed
+    3)     The load current equals the excitation current
+    4)     Its speed is directly proportional to field flux 
+*a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+844. Speed control is usually restricted to ________ motors:
+    1)     Series
+    2)     Shunt
+    3)     Residual
+    4)     Compounded 
+a. 1, 2 
+b. 1, 3 
+c. 1, 4 
+d. 2, 3 
+*e. 2, 4  
+
+845. Where high starting torques are required but the running load may be small the DC motor used would be the? 
+a. Series 
+b. Shunt 
+*c. Compound 
+d. Under compounded 
+e. Over compounded  
+
+846. In a shunt motor torque is proportional to _________________. 
+*a. the armature current 
+b. the armature voltage 
+c. the square of the armature current 
+d. the length of the armature 
+e. the diameter of the armature  
+
+847. When high starting torque is desired a _____________ DC motor is best. 
+*a. Series 
+b. Shunt 
+c. Compound 
+d. Three phase 
+e. Manual start  
+
+848. DC motors are restricted to a starting current of about _______ percent of full load current. 
+a. 50 
+b. 100 
+*c. 150 
+d. 200 
+e. 250 
+
+849. The three-point starter for DC motors has connections for:
+    1)     Line
+    2)     Positive
+    3)     Negative
+    4)     Field
+    5)     Armature 
+a. 1, 2, 3, 4 
+b. 2, 3, 4, 5 
+c. 1, 3, 4, 5 
+d. 1, 2, 3 
+*e. 1, 4, 5  
+
+850. Where approximate constant speed is to be maintained between no-load and full-load the DC motor to use would be the______________. 
+a. Series 
+*b. Shunt 
+c. Compound 
+d. Separately-excited 
+e. Self-excited  
+
+851. Where a large starting torque is of prime importance the DC motor to use would be the _________________. 
+*a. Series 
+b. Long-shunt 
+c. Short-shunt 
+d. Compound 
+e. Cumulative compound  
+
+852. As the flux of a shunt motor remains constant its torque is ________________________. 
+a. inversely proportional to armature current 
+*b. proportional to armature current 
+c. increased 
+d. decreased 
+e. unchanged  
+
+853. The voltage drop at the armature of a shunt DC motor is a percentage that normally does not exceed ______. 
+a. 0.05% 
+b. 0.5% 
+c. 0.9% 
+*d. 5.0% 
+e. 50%  
+
+854. The most common type of industrial electrical generation is the _____________. 
+a. single phase 
+b. two phase 
+*c. three phase 
+d. DC generators 
+e. AC motors  
+
+855. When you are synchronizing an electrical generator and the synchronizing lamps are dark, you _________.
+*a. should have higher voltage ratings than the line system 
+b. have lower voltage rating 
+c. have two or more lamps connected in parallel 
+d. should have colored glass 
+e. should have higher current ratings than the line system  
+
+Chapter 8
+
+856. Modern alternators consist of a rotor on which the AC voltage producing windings are placed and a rotating stator on which a DC excitation winding is placed. 
+a. True 
+*b. False 
+
+857. In the case of the single-phase alternator, the coil windings are connected in three different groups, one for each phase. 
+a. True 
+*b. False 
+
+858. An alternator is a ___________________. 
+a. three phase AC converter 
+b. DC generator 
+c. wound rotor motor 
+*d. AC generator 
+e. single phase AC converter  
+
+859. Alternators __________________________. 
+a. have AC excitation on the rotor 
+b. DC excitation voltage on the stator 
+*c. have a rotating armature on which a DC excitation winding is placed 
+d. slip rings on the stator 
+e. split ring on the rotor  
+
+860. Salient pole rotors _________________________. 
+a. are used on high speed alternators 
+*b. are used on alternators not exceeding 1800 rpm 
+c. require no maintenance 
+d. are used on only single phase generators 
+e. are used on only three phase generators  
+
+861. What is the most common frequency of AC generators in North America? 
+a. 40 hertz 
+b. 120 hertz 
+c. 110 hertz 
+d. 55 hertz 
+*e. 60 hertz  
+
+862. The best method of synchronizing an alternator to a system is ____________________. 
+*a. by using the synchroscope 
+b. by using the dark lamp 
+c. by using one dark, and two bright rotating brushes 
+d. by using the phase indicator 
+e. by using all dark rotating brushes  
+
+863. Paralleling alternators require the following conditions:
+    1)     It must be in phase with the system
+    2)     The incoming alternator must be the same voltage as the system
+    3)     Its phase sequence must be the same as the system
+    4)     Alternator frequency and system frequency must be the same 
+a. 1, 3, 4 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 2, 4 
+*e. 1, 2, 3, 4  
+
+864. To take an alternator off the line in a system involving two or more alternators, the driving torque of the prime mover of the alternator to be removed should be reduced until it is supplying no current to the busbars. 
+*a. True 
+b. False 
+
+865. For paralleling alternators, the incoming alternator must be the same ___________ as the system voltage. 
+a. manufacturer 
+b. conductance 
+*c. voltage 
+d. amperage 
+
+866. The most common type of rotor used in induction motors is the squirrel cage rotor. 
+*a. True 
+b. False 
+
+867. The stator of the induction motor is identical to that of the three-phase alternator. 
+*a. True 
+b. False 
+
+868. Wound rotor induction motors ___________________. 
+a. require less maintenance than squirrel cage motors 
+b. are less complicated in construction than other motors 
+c. are more reliable 
+d. are not very reliable 
+*e. are used to control speed  
+
+869. Synchronous motors ______________________________. 
+a. have a lagging power factor 
+b. depend on slip for its torque 
+c. are only single phase 
+*d. can be run at a leading power factor 
+e. can be run at a lagging power factor  
+
+870. Synchronous motors _____________________________. 
+a. can be run at very high speeds 
+*b. can be run as an alternator or a motor 
+c. are very expensive compared to other motors 
+d. do not require brushes or slip rings 
+e. are low speed machines  
+
+871. Synchronous motors _____________________________. 
+*a. require DC power supply to the rotor 
+b. require DC power supply to the stator 
+c. require a high slip to control speed 
+d. require a starting motor 
+e. are self-starting  
+
+872. Synchronous motors ____________________________. 
+a. are used in small plants to cut costs 
+b. usually are very small and compact compared to three phase induction motors 
+c. require higher rated insulation values than other motors 
+*d. can be used to help correct power factor 
+e. can not be used to help correct power factor  
+
+873. One of the main advantages of the synchronous motor is that it can be run at lagging power factor unlike other motors, which run at a leading power factor. 
+a. True 
+*b. False 
+
+874. The synchronous motor is _________________________. 
+a. self starting 
+*b. not self starting 
+c. used to create a lagging power factor 
+d. a split phase type motor 
+e. used to decrease the power factor  
+
+875. Starting methods and devices used on electric motors are used to ____________________________. 
+a. increase voltage during start up 
+b. increase power factor 
+c. increase current when starting 
+d. increase starting torque 
+*e. reduce voltage during start up  
+
+876. Line impedance starters __________________________. 
+*a. use resistors or inductors in series with each phase in order to reduce the starting current 
+b. open relays for starting 
+c. reverse the polarity 
+d. increase the conductance for starting 
+e. increase the line frequency  
+
+877. Star-delta starting _____________________________. 
+a. is used for any type of starting 
+*b. is used on motors designed to run as delta connected machines 
+c. is used only for synchronous motors 
+d. can be used for only DC machines 
+e. can be used for AC or DC generators  
+
+878. The autotransformer is used to step down voltage, the entire winding acts as the primary and part of the winding acts as the secondary. The action of the autotransformer is similar to the two winding transformer. 
+*a. True 
+b. False 
+
+879. Synchronous motors are started by ____________________. 
+*a. the amortisseur winding 
+b. the shunt winding 
+c. the capacitor 
+d. the delta winding 
+e. the waye winding  
+
+880. Line impedance starters; this method of starting is relatively more expensive but gives a lower starting torque than other methods. 
+a. True 
+*b. False 
+
+881. Induction motor starting when directly connected to the source _______________________________. 
+a. require very little current starting up 
+b. need slightly more current for start up 
+c. need only normal current and voltage for starting 
+*d. require up to six times its full-load current when starting 
+e. require a starting motor  
+
+882. In a variable frequency driver, in general, the percentage drop in frequency is proportional to the percentage drop in motor speed. For example, an induction motor rotates at 1725 r/min when supplied with ac power at 60 Hz, will operate at 1581 r/min.
+*a. True 
+b. False 
+
+883. Transformers are used for:
+    1)     Stepping up AC voltage
+    2)     Stepping down AC voltage
+    3)     Transforming AC voltage to DC voltage
+    4)     Rectifying DC voltage to AC voltage
+*a. 1, 2 
+b. 1, 2, 3 
+c. 1, 2, 4 
+d. 1, 3, 4 
+e. 1, 2, 3, 4  
+
+884. Transformers function on the principle of __________________________. 
+a. conductance 
+b. high resistance to DC current 
+c. interaction of residual magnetism 
+*d. mutual inductance 
+e. mutual conductance  
+
+885. Auto-transformers _______________________________. 
+*a. can use less copper 
+b. use more copper 
+c. have large ratios of transformation 
+d. use two windings for primary and secondary circuits 
+e. have a lower ratios of transformation  
+
+886. Current transformers are __________________________. 
+a. power step-up transformers 
+b. current step-up transformers 
+c. rectifying transformers 
+d. high power factor transformers 
+*e. voltage step-up transformers  
+
+887. Modern transformers are very efficient devices with large industrial transformers often better than 95% efficient. 
+*a. True 
+b. False 
+
+888. Three phase systems often use banks of _______ ________ transformer to replace three-phase transformers. 
+a. double phase 
+*b. single phase 
+c. step down 
+d. step up 
+
+889. If the number of secondary turns is such that the secondary voltage is smaller than the primary voltage, then the transformer is a __________ ___________ transformer. 
+a. small scale 
+b. ramp up 
+c. quick step 
+d. step up 
+*e. step down 
+
+890. Transformers are cooled by:
+    1)     Spraying water over the coils
+    2)     Placing the core in an oil filled tank
+    3)     Forced cooling by fans
+    4)     Using pyrene as a coolant 
+a. 1, 2, 3 
+b. 1, 3, 4 
+*c. 2, 3 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+891. In a single-phase transformer, it can be assumed that all the flux produced by the primary cuts every turn of both the primary and secondary winding, thereby inducing the same voltage in every turn. If the number of secondary turns is less than the number of primary turns, then the voltage induced in the secondary will be larger than that induced in the primary 
+a. True 
+*b. False 
+
+Chapter 9
+
+892. The main function of a power distribution system is to provide electrical power, for whatever need, in a safe and dependable manner. 
+*a. True 
+b. False 
+
+893. A dual supply system is one in which two independent power lines are used to __________ the same load. 
+a. make 
+*b. supply 
+c. balance 
+d. carry  
+
+894. Under normal operation, both incoming breakers, are ______ and the tiebreaker is ______. 
+a. closed, closed 
+b. open, closed 
+*c. closed, open 
+d. open, open 
+
+895. Describe Kilowatt hours meter. 
+a. This is an indication of the AC kilowatts that the generator is producing. 
+*b. This is a meter that measures and records the amount of power produced by the generator. 
+c. This gives an indication of the DC voltage that is being supplied to the generators field windings. 
+d. This is a measurement of the reactive power being generated by the AC generation system.  
+
+896. Describe exciter field voltage meter. 
+a. This is an indication of the AC kilowatts that the generator is producing. 
+b. This is a meter that measures and records the amount of power produced by the generator. 
+*c. This gives an indication of the DC voltage that is being supplied to the generators field windings. 
+d. This is a measurement of the reactive power being generated by the AC generation system.  
+
+897. Describe exciter field current meter. 
+a. This is a meter that measures and records the amount of power produced by the generator. 
+*b. This gives an indication of the DC current that is being supplied to the generators field windings. 
+c. This is a measurement of the reactive power being generated by the AC generation system. 
+d. This is a measurement of the reactive power being generated by the AC generation system.  
+
+898. Describe AC Kilovars: 
+a. This is a meter that measures and records the amount of power produced by the generator. 
+b. This gives an indication of the DC current that is being supplied to the generators field windings. 
+*c. This is a measurement of the reactive power being generated by the AC generation system. 
+d. This is an indication of the AC kilowatts the generator is producing.  
+
+899. Describe A, B & C Phases in a three phase generator. 
+*a. These are an indication of the AC current, expressed in amps, being produced by the three-phase generator. 
+b. This is a meter that measures and records the amount of power produced by the generator. 
+c. This gives an indication of the DC voltage that is being supplied to the generators field windings. 
+d. This is a measurement of the reactive power being generated by the AC generation system.  
+
+900. Describe the purpose of the voltage adjust. 
+a. This is to adjust the generator output voltage. 
+*b. This is to adjust the generator excitation voltage. 
+c. This is to adjust the generator output phase voltage. 
+d. This is to adjust the generator output current. 
+
+901. Describe the purpose of the frequency meter: 
+a. This is a meter that measures and records the amount of power produced by the generator. 
+b. This gives an indication of the DC current that is being supplied to the generators field windings. 
+c. This is a measurement of the reactive power being generated by the AC generation system. 
+*d. This is an indication of the frequency of the power being produced. It is expressed in hertz's.  
+
+902. Describe the purpose of the power factor meter. 
+*a. This is a meter to check the power factor of the generating system. 
+b. This is a meter that measures and records the amount of power produced by the generator. 
+c. This gives an indication of the DC voltage that is being supplied to the generators field windings. 
+d. This is a measurement of the reactive power being generated by the AC generation system. 
+
+903. Describe the purpose of the AC volt meter. 
+a. This is a meter that measures and records the amount of power produced by the generator. 
+b. This gives an indication of the DC voltage that is being supplied to the generators field windings. 
+*c. This is an indication of the AC voltage, expressed in volts, which is being produced by the three-phase generator. 
+d. This is a measurement of the reactive power being generated by the AC generation system. 
+
+904. Describe the purpose of the AC kilovars meter. 
+*a. This is a measurement of the reactive power being generated by the AC generation system. 
+b. This gives an indication of the DC voltage that is being supplied to the generators field windings. 
+c. This is an indication of the AC voltage, expressed in volts, which is being produced by the three-phase generator. 
+d. This is a measurement of the reactive power being generated by the AC generation system. 
+
+905. Describe the purpose of the voltmeter selector. 
+a. This is to adjust the generator output voltage. 
+b. This is to adjust the generator excitation voltage. 
+*c. This is used to check and verify the voltage on each phase of the generator. 
+d. This is to adjust the generator output phase voltage.  
+
+906. The fuse link is so sized that the heat created by the normal flow of voltage through it is not sufficient to fuse or melt the metal. 
+a. True 
+*b. False 
+
+907. Cartridge fuses are used on circuits with voltage ratings up to ____ volts, the standard voltage ratings of these fuses being ____ and ____ volts. 
+a. 110, 50, 110 
+*b. 600, 250, 600 
+c. 24, 5, 24 
+d. 110, 220, 110 
+
+908. Time lag fuses have two parts, a _______ cutout part and a _____ link. 
+a. timer, reset 
+b. metal. Powder 
+*c. thermal, fuse 
+d. voltage, amp 
+
+909. What is a Safety switch device used for? 
+a. Protection of low current flow. 
+b. Detecting the voltage of circuit. 
+c. Current flow indication. 
+*d. Isolating parts of an electric circuit.  
+
+910. A circuit breaker is an automatic device that ______________________. 
+a. indicates circuit status 
+b. opens under abnormally high current conditions 
+c. provides a circuit junction box 
+*d. Both A /B  
+
+911. Relay systems may cause circuit breakers to open due to changes in ________, ________ or ________. 
+a. voltage, amperage, resistance 
+*b. frequency, voltage, current 
+c. power factor, impedance, resistance 
+d. resistance, conductance, reluctance 
+
+912. When a ___________ generator loses excitation, the rotor accelerates and it operates as an induction generator, running above __________ speed. 
+a. three phase, rated 
+*b. synchronous, synchronous 
+c. AC, governor 
+d. DC, generator  
+
+913. Over excitation most often occurs:
+    1)     During start up / shutdown 
+    2)     Operating at reduced frequency 
+    3)     Complete load rejection 
+    4)     A failure in the excitation system 
+a. 1, 2 
+b. 1, 2, 3 
+*c. 1, 2, 3, 4 
+d. 4  
+
+914. Generator over voltage may occur during:
+    1)     Load rejection 
+    2)     High generator speed 
+    3)     Low frequency 
+    4)     Excitation control failure 
+a. 1, 2, 3 
+b. 1, 2, 3, 4 
+*c. 1, 4 
+d. 4  
+
+915. If a dead generator is accidentally energized, while on turning gear, it will start and behave as an ____ ____. 
+a. AC generator 
+b. DC generator 
+*c. induction motor 
+d. prime mover  
+
+916. Excess power results in an _____ _____ condition with a possible overvoltage from reduced load demands. 
+a. under frequency 
+*b. over frequency 
+c. surge like 
+d. over excitation 
+
+917. A second stator ground fault will cause extensive damage by:
+    1)     Shorting out parts of the field winding 
+    2)     Causing high unit vibrations 
+    3)     Causing rotor heating from unbalanced currents 
+    4)     Arc damage at the points of the fault 
+    5)     No real damage at all 
+    6)     Cause the generator to produce single phase power 
+*a. 1, 2, 3, 
+b. 1, 2, 3, 4, 5 
+c. 1, 2, 3, 4, 5, 6 
+d. 4, 5, 6  
+
+918. An uninterruptible power supply is required for plant systems that cannot tolerate a momentary loss of ________ and/or ________. 
+a. power, lights 
+b. current, voltage 
+c. production, down time 
+*d. voltage, frequency 
+
+919. Consider all circuits to be alive unless one is certain that they are _____ and cannot, by some human error, be made _____. 
+a. isolated, connected 
+*b. dead, live 
+c. not, open 
+d. 220 V, 110 V 
+
+920. An operator must isolate all equipment, such as pumps, before maintenance is started. All switches must be locked open, at the source of the power. 
+*a. True 
+b. False 
+
+921. List sequence of events for equipment isolation:
+    A. Consider all circuits to be alive unless one is certain that they are dead and cannot, by some human error, be made live. 
+    B. Place tags that show equipment is out of service for maintenance when opening an electrical circuit. The tag should bear the name of the person who put it there and should only be removed by this person and the switch reclosed by that person. An operator should isolate all equipment, such as pumps, before maintenance is started. 
+    C. All switches must be locked open, at the source of the power. 
+    D. Test the equipment, after isolation, by attempting to start it at the start/stops station. The circuit may be open but charged capacitors can injure a person. Always open switches completely before removing fuses. 
+    E. If it is necessary to change a fuse in a live circuit, use approved fuse pullers that can withstand the line voltage. 
+    F. When removing fuses of live circuits, break contact with the line side first. Make contact with the line side first when inserting a new fuse. 
+    G. Switches should be opened in a firm, positive manner to prevent arcing. 
+a. A, B, C, D, E, F, G 
+b. F, G, E, A, B, C, D 
+*c. A, G, C, D, B, E, F 
+d. A, G, C, B, E, D, F  
+
+Chapter 10
+
+922. Ohm's Law can be used to ________________________. 
+a. calculate current flow if the applied emf and resistance are known 
+b. calculate the required emf to cause a required current to flow through a known resistance 
+c. calculate the required circuit resistance if the voltage and current flow are known 
+*d. All of the above 
+e. None of the above  
+
+923. A DC circuit has 12 volts and a resistance of 300 ohms. The current flowing is___________. 
+a. 0.4 amps 
+*b. 40 milliamps 
+c. 400 milliamps 
+d. 3600 amps 
+e. 25 milliamps  
+
+924. Circuit voltage is 24. Current is 10 amps. The resistance is ___________. 
+a. 240 ohms 
+b. 0.240 micro-ohms 
+*c. 2.4 ohms 
+d. 0.416 ohms 
+e. 24 ohms  
+
+925. According to Ohm's Law __________________________. 
+*a. if you raise E, I will go up 
+b. if you raise E, I will go down 
+c. if you raise R, I will go up 
+d. if you lower R, I will go down 
+e. if you raise I, R will go up  
+
+926. If a light bulb in a circuit has a resistance of 100 ohms and 1 ampere of current flows in the circuit when the switch is closed, what is the voltage output of the battery? 
+a. 10 volts 
+b. 110 volts 
+c. 120 volts 
+d. 200 volts 
+*e. 100 volts 
+
+927. If the resistance in a circuit was kept constant and the applied voltage was increased, there would be ______. 
+a. a corresponding decrease in current 
+b. no change in current 
+*c. a corresponding increase in current 
+d. no change in resistance 
+e. a corresponding decrease in resistance  
+
+928. The quantity of current flow depends on _________________________. 
+a. the intensity of the emf 
+b. the conventional current flow 
+c. electron theory 
+d. the resistance in amps 
+*e. the intensity of the resistance  
+
+929. If the resistance of a circuit is decreased to 1/4 of its original value, what happens to the current if the supply voltage is unchanged? 
+a. The current is 1/4 of original voltage. 
+b. The current remains the same. 
+c. The current is 1/2 of original voltage. 
+*d. The current is 4 times its original voltage. 
+e. The current is 5 times its original voltage.  
+
+930. If the resistance of a circuit is decreased to 1/4 of its original value, what circuit change can be made to maintain the original circuit current? 
+*a. The voltage would be 1/4 of original. 
+b. The voltage would be 4 times original. 
+c. The voltage would be 1/2 of original. 
+d. The voltage would remains constant. 
+e. The voltage would be doubled.  
+
+931. A simple electric circuit consists of _________________. 
+a. source, load, resistance 
+*b. conductor, load, source 
+c. current, resistance, conductor 
+d. voltage, current, conductor 
+e. voltage, inductance, conductance  
+
+932. Doubling both the voltage and resistance in a circuit has what effect on the current? 
+a. Current is doubled 
+b. Current is reduced by half 
+c. Current is reduced to 1/4 
+*d. Current remains the same 
+e. Current is tripled 
+
+933. According to Ohm's Law _________________________. 
+a. if you raise I, R will go up 
+b. if you raise E, I will go down 
+*c. if you raise R, I will go down 
+d. if you lower R, I will go up 
+e. if you raise E, I will go down  
+
+934. For a parallel circuit:
+    1)     The same voltage is applied across all resistors
+    2)     The current flow in each branch is directly proportional to the resistance in that branch
+    3)     The total resistance of the parallel is always less than the smallest parallel resistance
+    4)     The sum of the currents flowing in each path is equal to the supply current 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 2, 4 
+*d. 1, 3, 4 
+e. 1, 2, 3, 4  
+
+935. Two lamps in a series circuit have equal and unknown resistance. Voltage is 220 and 2.75 amps. The resistance of each lamp is ____________. 
+a. 10 ohms 
+b. 80 ohms 
+*c. 40 ohms 
+d. 30 ohms 
+e. 20 ohms  
+
+936. In a Wheat stone bridge the applied voltage is 40 volts, resistance one is 350 ohms, resistance two is 250 ohms and resistance four is 100 ohms. Calculate the value in ohms of resistance three required to balance the bridge. 
+a. 400 © 
+*b. 480 © 
+c. 450 © 
+d. 300 ©  
+
+937. Wheatstone Bridge , where the applied voltage E = 24 V, R1 = 400 Ω, R2 = 500 Ω, and R4 = 200 Ω. Calculate the value of R3 required to balance the bridge. 
+a. 100 Ω 
+b. 250 Ω 
+c. 200 Ω 
+*d. 160 Ω 
+
+938. The measuring instrument used with a Wheatstone bridge circuit is a ______________. 
+a. Megger 
+*b. Galvanometer 
+c. Ohm-meter 
+d. Ammeter 
+e. Voltmeter  
+
+939. When a Wheatstone bridge is balanced, the meter will read ______________________. 
+a. full scale positive 
+b. full scale negative 
+c. 100 percent 
+*d. zero 
+e. 3/4 scale positive  
+
+940. The Wheatstone bridge accurately measures? 
+*a. Resistances 
+b. Voltage 
+c. Watts 
+d. Current 
+e. Inductance  
+
+941. A Wheatstone bridge has R1 of 3000 ohms, R2 of 8000 ohms, R3 variable, and R4 of 15 ohms, the R3 would balance at __________. 
+a. 1.6 megohms 
+b. 40 ohms 
+*c. 5.625 ohms 
+d. 56.25 ohms 
+e. 562.5 ohms  
+
+942. The power used by an electric heater drawing 5 amps at 110 volts is ______________. 
+a. 550 kilowatts 
+b. 55 watts 
+c. 22 watts 
+*d. 550 watts 
+e. 550 Mega watts  
+
+943. An electric kettle is rated at 1500 W at 120 volts. The resistance would be _________. 
+a. 96 ohms 
+b. 12.5 ohms 
+c. 180 ohms 
+d. 24 ohms 
+*e. 9.6 ohms  
+
+944. The amount of energy in kilowatt-hours used by a 700-watt block heater in 6 hours is ___________. 
+a. 116.67 kWh 
+b. 4200 kWh 
+c. 175 kWh 
+*d. 4.2 kWh 
+e. 42 kWh  
+
+945. The power dissipated in a resistor is 60 watts at 110 volts. The resistance is ___________. 
+a. 6600 ohms 
+*b. 201.66 ohms 
+c. 183.33 ohms 
+d. 32.73 ohms 
+e. 327.3 ohms  
+
+946. A resistor has a maximum loading current of 2 amps and a power rating of 1.5 watts. The resistance is _____. 
+*a. 375 milliohms 
+b. 3 ohms 
+c. 0.75 ohms 
+d. 75 milliohms 
+e. 7.5 ohms 
+
+947. In the formula for work, W = EIT, the W equals ________. 
+a. Watts 
+*b. Watt seconds 
+c. Watt hours 
+d. Watt joules 
+e. Watt minutes  
+
+948. One-watt hour equals? 
+a. 3600 kJ 
+*b. 3.6 kJ 
+c. 60 J 
+d. 36 MJ 
+e. 36 J  
+
+949. Electric cost is 10 cents per kWh. Resistance is 10 ohms at 110 volts. Time is 2 hours. The cost is ________. 
+a. 22 cents 
+b. 12.1 cents 
+c. 11 cents 
+*d. 24.2 cents 
+e. 26.2 cents  
+
+950. A 3-ohm resistor has a power rating of 1.5 watts. The maximum loading is ______________. 
+*a. 0.707 amps 
+b. 0.05 amps 
+c. 4.5 amps 
+d. 20 amps 
+e. 22 amps  
+
+951. The greatest instantaneous value of AC is ________________. 
+a. multitude 
+*b. amplitude 
+c. two times the effective value 
+d. root-mean square 
+e. magnitude  
+
+952. A lagging current means: 
+*a. Voltage peaks before the current 
+b. The current is less than the voltage 
+c. The current peak precedes the voltage peak 
+d. Voltage and current are in phase 
+e. The residual current is less than the voltage 
+
+953. For an AC circuit to be purely resistive, we must have:
+    1)     No inductance
+    2)     Current and voltage in phase
+    3)     No capacitance
+    4)     No lagging or leading current 
+a. 1, 2, 3 
+b. 2, 3, 4 
+*c. 1, 2, 3, 4 
+d. 1, 3, 4 
+e. 1, 2, 4  
+
+954. In a purely inductive AC circuit the current ______________. 
+a. leads voltage by 90 degrees 
+b. is out of phase by 45 degrees 
+c. can lead or lag voltage 
+*d. lags voltage by 90 degrees 
+e. is in phase with the voltage  
+
+955. In a purely capacitive AC circuit the current _________________. 
+*a. leads the voltage by 90 degrees 
+b. is out of phase by 45 degrees 
+c. can lead or lag voltage 
+d. lags voltage by 90 degrees 
+e. is in phase with voltage  
+
+956. If an ac voltage is applied to a circuit it will produce an ac current flow. If the voltage and the current reach their maximum values at the same time they are said to be ________. 
+a. out of phase 
+*b. in phase 
+c. AC current 
+d. DC current 
+
+957. What is the period of a 60 Hz wave? 
+a. 0.02 sec 
+b. 0.018 sec 
+*c. 0.016 sec 
+d. 0.01 sec 
+
+958. What is the frequency of a wave, which has a period of 2 µ sec? 
+a. 1.0 MHz 
+b. 0.25 MHz 
+c. 0.75 MHz 
+*d. 0.5 MHz 
+
+959. The root-mean-square value is:
+    1)     70.7% of the amplitude
+    2)     70.7% of the maximum instantaneous current
+    3)     Termed the effective value
+    4)     The amount of AC which will produce the same as a given amount of DC 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 4 
+*e. 1, 2, 3, 4  
+
+960. The instantaneous maximum voltage is 240. The RMS value is ___________. 
+a. 160 V 
+*b. 169.68 V 
+c. 4 V 
+d. 339.46 V 
+e. 33.9 V  
+
+961. The instantaneous maximum voltage is 135. The RMS value is __________. 
+a. 160 V 
+*b. 95.45 V 
+c. 4 V 
+d. 339.46 V 
+e. 33.9 V  
+
+962. RMS current is 35 amps. The peak-to-peak value is ___________. 
+a. 24.75 amps 
+b. 49.5 amps 
+c. 70 amps 
+*d. 99 amps 
+e. 9.9 amps  
+
+963. What are the peak-to-peak and rms values of voltage with a maximum value 170 V? 
+a. 300 V peak to peak, 100.05 V rms 
+b. 280 V peak to peak, 80.25 V rms 
+*c. 340 V peak to peak, 120.19 V rms 
+d. 350 V peak to peak, 110.75 V rms
+
+964. What are the peak-to-peak and the maximum values of an alternating current if the rms value is 12 A? 
+*a. 16.97 A, 33.94 A 
+b. 20.25 A, 45.55 A 
+c. 15.75 A, 30.15 A 
+d. 25.68 A, 50.55 A 
+
+965. What are the peak-to-peak and rms values of voltage with a maximum value of 311 V? 
+a. 550 V peak to peak, 210 V rms 
+*b. 622 V peak to peak, 220 V rms 
+c. 650 V peak to peak, 235 V rms 
+d. 610 V peak to peak, 215 V rms 
+
+966. What are the peak-to-peak and the maximum alternating current values if the rms current value is 20 A? 
+a. 25.22 A max., 55.00 A peak to peak 
+b. 30.25 A max., 62.75 A peak to peak 
+*c. 28.29 A max., 56.57 A peak to peak 
+d. 35 A max., 65 A peak to peak  
+
+967. A coil with an inductance of 0.2 H is connected to a 120 V, 60 Hz supply. Find:
+    (a) The inductive reactance of the coil.
+    (b) The current flowing through the coil. 
+a. (a) 70.0 ©, (b) 2.0 A 
+b. (a) 68.5 © , (b) 1.25 A 
+c. (a) 65 ©, (b) 1.05 A 
+*d. (a) 75.4 ©, (b) 1.59 A  
+
+968. A coil has an inductance 20 mH. The inductive reactance is 100 Ω. Find the line frequency. 
+a. 750 Hz 
+*b. 796 Hz 
+c. 722 Hz 
+d. 600Hz 
+
+969. What current will flow when a 10 µF capacitor is connected to a 240 V, 60 Hz supply? 
+a. 1.25 A 
+b. 1.0 A 
+*c. 0.9 A 
+d. 0.75 A 
+
+970. A resistance of 50 Ω is connected in series with an inductive reactance of 70 Ω and a capacitive reactance of 20 Ω. What is the impedance of the circuit? 
+*a. 70.71 Ω 
+b. 75 Ω 
+c. 65.21 Ω 
+d. 78.54 Ω 
+
+971. What current will flow when a 10 µF capacitor is connected to a 120 V, 60 Hz power supply? 
+a. 0.075 A 
+*b. 0.0452 A 
+c. 0.0688 A 
+d. 0.124 A 
+
+972. A resistance of 60 Ω is connected in series with an inductive reactance of 50 Ω and a capacitive reactance of 40 Ω. What is the impedance of the circuit? 
+a. 75 Ω 
+*b. 60.83 Ω 
+c. 65.02 Ω 
+d. 70.25 Ω 
+
+973. Inductive reactance opposes ______________. 
+a. resistance 
+*b. current flow 
+c. capacitance 
+d. voltage 
+e. conductance  
+
+974. Impedance is_____________________________. 
+*a. the combined effect of reactance and resistance 
+b. the lesser of capacitive reactance and inductive reactance 
+c. measured in ohms 
+d. current divided by voltage 
+e. the combined effect of inductance and conductance  
+
+975. The frequency of a wave having a period of 3 microseconds is _____________. 
+a. 6000 Hz 
+b. 33.33 MHz 
+*c. 333.33 kHz 
+d. 600 Hz 
+e. 333.33 Hz  
+
+976. A solenoid has 60 Hz supplied at 110 V and inductance of 0.6 H. The inductive resistance is: 
+a. 39 ohms 
+*b. 226.08 ohms 
+c. 266.08 ohms 
+d. 39.60 ohms 
+e. 396 ohms  
+
+977. A solenoid has 60 Hz supplied at 110 V and inductance of 0.6 H. The current flowing is _________________. 
+a. 0.4866 
+*b. 48.66 amps 
+c. 0.4866 amps 
+d. 48.66 milliamps 
+e. 4.866 amps  
+
+978. A single-phase circuit has meter readings of 20 A, and 220 V. The power factor is 78.8%. Calculate:
+    (a) The real power of the circuit
+    (b) The imaginary power of the circuit 
+a. (a) 3200 W, (b) 2500 W 
+b. (a) 3250 W, (b) 2652 W 
+*c. (a) 3467 W, (b) 2709 W 
+d. (a) 2859 W, (b) 2454 W  
+
+979. The following meter readings were taken in an inductive single-phase circuit: wattmeter 2400 W; voltmeter 240 V; ammeter 15 A, frequency meter, 60 Hz. Note that a wattmeter indicates the active power and voltmeters and ammeters indicate effective (rms) values. Find: 
+    (a) The apparent power (VA)
+    (b) The power factor of the circuit 
+*a. (a) 3600 VA, (b) 67 % 
+b. (a) 2800 VA, (b) 65 % 
+c. (a) 2500 VA, (b) 70 % 
+d. (a) 3200 VA, (b) 62 %  
+
+980. The following meter readings were taken in an inductive single-phase circuit: wattmeter 2800W; voltmeter 120 V; ammeter 25 A, frequency meter, 60 Hz. Find:
+    (a) The apparent power
+    (b) The power factor 
+a. (a) 2500VA, (b) 90 % 
+b. (a) 2600 VA, (b) 91 % 
+*c. (a) 3000 VA, (b) 93.3 % 
+d. (a) 3500 VA, (b) 95.5 % 
+
+981. There are two possible methods of connecting up three-phase generator windings. These are known as the _____ and the ______ connections. 
+a. advanced, simple 
+*b. star, delta 
+c. temporary, permanent 
+d. tight, loose  
+
+982. A three phase generator has a terminal voltage of 480 V and delivers full load current of 300 A per terminal at a lagging power factor of 75 percent. Calculate:
+    (a) The apparent power in kilovoltamperes
+    (b) The full load real power in kilowatts 
+a. (a) 252.25 kVA, (b) 192.88 kW 
+*b. (a) 249.12 kVA, (b) 186.84 kW 
+c. (a) 260.55 kVA, (b) 200.78 kW 
+d. (a) 275.89 kVA, (b) 210.94 kW  
+
+983. A three phase generator has a terminal voltage of 600 V and delivers full load current of 200 A per terminal at a lagging power factor of 80 percent. Find:
+    (a) The apparent power in kilovoltamperes
+    (b) The full load real power in kilowatts 
+a. (a) 252.25 kVA, (b) 192.88 kW 
+b. (a) 249.12 kVA, (b) 186.84 kW 
+c. (a) 260.55 kVA, (b) 200.78 kW 
+*d. (a) 207.6 kVA, (b) 166.08 kW  
+
+Chapter 11
+
+984. The control loop is made up of four basic functional blocks:
+    1)     Process 
+    2)     Process Variable 
+    3)     Measurement 
+    4)     Automatic controller 
+    5)     The final control element 
+*a. 1, 3, 4, 5 
+b. 3, 4 
+c. 1, 2, 3 
+d. 1, 2, 3, 4, 5  
+
+985. For purposes of control theory, a process can be defined as an action in which material and/or ________ is modified to a different form. 
+a. fluids 
+*b. energy 
+c. gas 
+d. oil  
+
+986. Flow rate is often measured with a _________________. 
+a. pedometer 
+b. ultrasonic meter 
+*c. orifice plate 
+d. velocity meter  
+
+987. Process parameters such as temperature, pressure, and flow require continuous measurements in real time. If review of the measurements is desired, provision must be made to capture the parameters with respect to time. 
+*a. True 
+b. False 
+
+988. List the four types of final actuators:
+    1)     Conveyor belt 
+    2)     Flapper valve 
+    3)     Globe valve 
+    4)     A louver 
+    5)     Motor's variable speed drive 
+    6)     A compressor's inlet guide vanes 
+a. 1, 2, 3, 4, 5, 6 
+b. 1, 6 
+c. 4, 5, 6 
+*d. 1, 4, 5, 6  
+
+989. Pneumatic systems can operate on:
+    1)     Compressed air 
+    2)     Hydraulic fluid 
+    3)     Nitrogen 
+    4)     Water 
+    5)     Methane 
+a. 1, 2, 3, 4, 5 
+*b. 1, 3, 5 
+c. 1, 5 
+d. 1, 2, 5  
+
+990. Transmitters convert a process physical quantity such as level, pressure, flow, or temperature into a representative pneumatic analog signal, usually ________. 
+a. 0 - 25 kpa 
+*b. 20 - 100 kPa 
+c. 4 - 20 mA 
+d. 1 - 100 %  
+
+991. Control valves are responsible for providing process changes by manipulating fluid flow in a pipeline. They are called a "Primary Control Element" (PCE), as they are the final devices that the controller uses to affect corrective action to the process. 
+a. True 
+*b. False 
+
+992. Pneumatic level switches are available for:
+    1)     Level 
+    2)     Pressure 
+    3)     Viscosity 
+    4)     Temperature 
+    5)     Density 
+    6)     Flow 
+a. 1 
+b. 1, 2, 3 
+c. 1, 4, 5, 6 
+*d. 1, 2, 4, 6  
+
+993. List the three main elements of an Analog Instrumentation Loop.
+    1)     Process setpoint 
+    2)     Transmitter 
+    3)     Controller 
+    4)     Instrument air 
+    5)     Final control element 
+a. 1, 2, 3, 4, 5 
+*b. 2, 3, 5 
+c. 1, 3, 4, 
+d. 1, 2, 3, 4, 5  
+
+994. __________ are used to convert physical quantities of flow, level, temperature, pressure, and weight into electrical signals that represent those quantities as accurately as possible. 
+a. Controllers 
+b. Control valves 
+*c. Transmitters 
+d. Level switches  
+
+995. Square root extractors are used to convert squared signals from _______ flowmeters to ______ flow signals. 
+a. digital, analog 
+*b. differential, linear 
+c. normal, normal 
+d. steam, boiler feedwater 
+
+996. The controller uses an operational amplifier to perform a mathematical summation, in order to compare the input signal (process variable) with a setpoint that is established by operations personnel. If the process is not at the set value, the mathematical functions present in the controller will produce an output signal that will correct the process. 
+*a. True 
+b. False 
+
+997. A typical controller station allows the operator to:
+    1)     View and change the setpoint 
+    2)     View feed forward settings 
+    3)     View the process variable 
+    4)     Switch from Auto to manual 
+    5)     View process history 
+a. 1, 2, 3, 4 
+b. 1, 2, 3, 4, 5 
+*c. 1, 3, 5 
+d. 1, 2  
+
+998. The main devices used as final control elements are:
+    1)     Control valves 
+    2)     Variable speed motor drives (VSDs) 
+    3)     Steam flow 
+    4)     Speed governors 
+    5)     Level switches 
+    6)     Damper positioners 
+a. 1, 6 
+b. 4, 5, 6 
+c. 1, 2, 6 
+*d. 1, 2, 4, 6  
+
+999. The term "digital" describes computer systems that use the binary number system of _____ and _____. 
+a. zeros, tens 
+*b. ones, zeros 
+c. tens, one hundreds 
+d. disc, hard drives 
+
+1000. Large control rooms almost invariably contain a number of video ________ consoles attached to a large distributed control system data highway. 
+a. game 
+b. display 
+*c. operator 
+d. digital 
+
+1001. Smart transmitters transmit process information in either a digital or the 4 - 20 milliamp analog format. They can be re-zeroed and rearranged remotely, using a hand-held calibrator. 
+*a. True 
+b. False 
+
+1002. The smart transmitter is really a digital device, containing an on-board ___________ complete with memory. 
+*a. microprocessor 
+b. calibrator 
+c. video 
+d. process variable 
+
+1003. The majority of final control elements are, and will continue to be ____________________. 
+*a. control valves 
+b. microprocessors 
+c. hand held computers 
+d. globe valves  
+
+1004. In on-off control, the controller signal to the final control element is either ____ positive or ______ negative. 
+a. 0 %, 100 % 
+b. 0 %, 50 % 
+*c. 100 %, 100 % 
+d. 100 %, 24 %  
+
+1005. Most common three examples of on-off control are:
+    1)     Temperature controlled exhaust fan in a compressor building
+    2)     Boiler feedwater to a boiler 
+    3)     A thermostat controlled forced air furnace
+    4)     Boiler fuel gas flow 
+    5)     The compressed air supply to a storage tank 
+a. 1, 2, 5 
+*b. 1, 3, 5 
+c. 3, 4, 5 
+d. 4, 5, 6 
+
+1006. The difference between the set point and the actual value of the process variable is known as offset. Offset is an inherent characteristic of all reset only controllers. 
+a. True 
+*b. False 
+
+1007. The percent of the process variable range that causes _____ change in controller output is often called the proportional band. 
+a. 25% 
+*b. 100% 
+c. 20% 
+d. 75%  
+
+1008. Integral control, often called reset, responds to both the _______ and ______ duration of the deviation. 
+a. offset, span 
+b. speed, magnitude 
+*c. amount, time 
+d. error, reset 
+
+1009. Reset on integral time can be varied by manipulating the integral adjustment valve. 
+*a. True 
+b. False 
+
+1010. The difference between feedback and feedforward control is apparent. Feedback control works to eliminate errors, whereas feedforward control operates to prevent errors from occurring in the first place. 
+*a. True 
+b. False 
+
+1011. In a closed-loop control configuration, a measurement is made of the controlled variable, and this is compared with the desired ______ or ____ . 
+a. output, signal 
+*b. value, setpoint 
+c. PV, SP 
+d. Product, material 
+
+1012. The difference between feedback and feedforward in a controller is; Feedback control works to eliminate errors, where feedforward control operates to prevent errors from occurring in the first place. 
+*a. True 
+b. False 
+
+1013. Cascade control is achieved by the use of two controllers, but only one _________. 
+a. SP 
+b. PV 
+c. OP 
+*d. final control element  
+
+1014. Ratio control is often associated with process operations when it is necessary to continuously mix two or more streams together in order to maintain steady composition of the resulting mixture. 
+*a. True 
+b. False 
+
+1015. The Auto-Select loop control allows the automatic selection between one or more measured or controlled variables to produce a _______ output that is used as a controlled variable. 
+a. double 
+*b. single 
+c. triple 
+d. strong 
+
+1016. Loop alarms are devices that signal the existence of an abnormal condition by means of an audible or visible discrete change, or both, intended to attract attention 
+*a. True 
+b. False 
+
+1017. Emergency Shutdown (ESD) devices are operated by ___________________. 
+a. air & hydraulics 
+b. hydraulics, electricity and air 
+*c. air, hydraulics, electricity or combinations of all three 
+
+1018. The two most common reasons to active an ESD's are:  1. Shutdown and isolate rotating equipment 2. Shutdown and depressure 
+*a. True 
+b. False 
+
+1019. An emergency shutdown could be activated __________ or __________. 
+a. locally, remotely 
+b. fast, slow 
+*c. automatically, manually 
+d. full, partial 
+
+1020. What are the most common conditions monitored by a sensor and that activate shutdowns:
+    1)     High or low temperature 
+    2)     Loss of lubricating oil 
+    3)     Vibration 
+    4)     Low flow 
+    5)     High or low level 
+    6)     High or low pressure 
+    7)     Combustible or Toxic gas 
+a. 1, 3, 4, 5, 6 
+b. 1, 4, 5, 6, 7 
+c. 1, 2, 3, 5, 6 
+*d. All of the above  
+
+Chapter 12
+
+1. Bimetal thermometers consist of two thin metal strips bonded together. The metal strips welded together must have a small difference in their coefficient of expansion. 
+a. True 
+*b. False 
+
+2. The coefficient of expansion of aluminum is higher than copper. 
+*a. True 
+b. False  
+
+3. Iron and constantan can be used in a thermocouple to measure any temperature range. 
+a. True 
+*b. False 
+
+4. The optical pyrometer operates on the principle that the color of a hot object is a measure of its temperature. 
+*a. True 
+b. False 
+
+5. Thermowells are _____. 
+a. made of soft materials 
+*b. used to protect the bulb from erosion, corrosion and impact 
+c. used in pipes only 
+d. not used with thermocouples 
+e. used in conjunction with a capillary tube  
+
+6. Bimetal thermometers are sometimes wound in the form of a helix to ____________. 
+a. increase the distance of the scale 
+b. decrease the temperature range 
+c. decrease the rotation of pointer 
+*d. increase the accuracy of temperature reading 
+e. increase the range of the scale  
+
+7. Filled thermal elements ____________. 
+a. always contains a liquid 
+*b. may be filled with a liquid or gas 
+c. are always filled with mercury 
+d. are always completely filled with a gas 
+e. may be used with the bi-metal strips  
+
+8. Double Bourdon tube gauge is used to measure vacuum only. 
+a. True 
+*b. False  
+
+9. Bellows type elements are generally used to measure pressures below 350 kPa. 
+*a. True 
+b. False  
+
+10. Increasing the number of corrugations in a bellows type element ________. 
+*a. increases the travel of the bellows 
+b. decreases the travel of the bellows 
+c. reduces the pressure that bellows can be exposed to 
+d. increases the pressure that bellows can be exposed to 
+e. does not change the operation of the bellow  
+
+11. An absolute pressure gauge uses a/an _____ to sense the pressure. 
+a. diaphragm 
+*b. bellows 
+c. bourdon tube 
+d. spiral Bourdon tube 
+e. orifice plate  
+
+12. A Bourdon tube has an oval cross section, which is often shaped in the form of a "C", having an arc span of about? 
+a. 360  
+b. 180  
+c. 120  
+d. 90  
+*e. 270    
+
+3. An orifice plate is the most common form of restriction that is used in flow measurement. 
+*a. True 
+b. False  
+
+14. The pressure differential across an orifice plate is measured by a low-pressure connection before the plate and a high-pressure connection after the plate. 
+a. True 
+*b. False  
+
+15. The orifice plate has the advantage over other types of metering restrictions because it __________. 
+a. produces less permanent pressure drop 
+b. will handle 60% more flow 
+*c. is easy to install and replace 
+d. more efficient than the other types 
+e. is permanently attached to the piping  
+
+16. When using a venturi tube for flow measurement the high-pressure connection is placed at the throat of the venturi tube. 
+a. True 
+*b. False  
+
+17. Venturi tubes will handle about 20% more flow than an orifice plate with the same pipe size and the same differential pressure. 
+a. True 
+*b. False 
+
+18. The most undesirable feature of the orifice plate is the high permanent pressure loss that is created due to the turbulence in the flow across the orifice plate. 
+*a. True 
+b. False  
+
+19. The vena contracta is the point where the __________________. 
+a. velocity is the lowest 
+*b. fluid has the smallest cross sectional area 
+c. pressure begins to decrease 
+d. high pressure connection is made 
+e. low pressure connection is made  
+
+20. On the Bellows type of indicating mechanism used in conjunction with orifice plate, the bellows are filled with what? 
+a. Water 
+b. Mercury 
+c. Alcohol 
+d. Methyl hydrate 
+*e. Ethylene glycol and water  
+
+21. Rotary type positive displacement meters are independent of temperature, pressure and specific gravity. 
+*a. True 
+b. False 
+
+22. Float-operated level measurement devices are what? 
+*a. Direct type 
+b. Indirect type 
+c. Pressure sensing type 
+d. Pneumatic type 
+e. Temperature sensing type  
+
+23. When diaphragms are used as sensing devices to measure level the low-pressure side is filled with a sealing fluid. 
+*a. True 
+b. False 
+
+24. A continuous air supply is provided to the differential pressure transmitter so that the level of liquid in the tank can be converted into a constant proportional air signal. 
+*a. True 
+b. False 
+
+Chapter 13
+
+25. The operator interface unit allows the operator to monitor process conditions and manipulate set points of the process operation. The operator interface unit is located in a central control room. From this location the operator can: 
+    1)     View information transmitted from the processing area on an output device such as a video monitor 
+    2)     Start the process 
+    3)     Change control conditions from input devices such as a keyboard, mouse or touch screen. 
+    4)     Light boilers and Heaters 
+a. 1 
+b. 1, 2 
+*c. 1, 3 
+d. 1, 4  
+
+26. The measurement and control components of the system are distributed at locations throughout the process area and perform two functions at each location:
+    1)     The measurement of analog and/or digital inputs 
+    2)     Control globe valves 
+    3)     View information transmitted from the processing area on an output device such as a video monitor 
+    4)     Generation of output signals to actuators that can change process conditions. 
+*a. 1, 4 
+b. 1, 2, 4 
+c. 3, 4 
+d. 1, 2, 3, 4  
+
+27. In newer systems the panel boards and consoles of an older analog system are eliminated and the communications are over a shared cable. The shared cable arrangement is called a ________ _____. 
+a. communication wire 
+b. contact lead 
+*c. data highway 
+d. pneumatic tubing 
+
+28. List five components of a DCS system:
+    1. Transmitters
+    2. Final control elements
+    3. Printer
+    4. Keyboard
+    5. Operators console
+    6. Controllers
+    7. Input/output cards 
+a. 1, 2, 3, 4, 5 
+b. 1, 2, 4, 6, 7 
+c. 1, 2, 3, 6, 7 
+*d. 1, 2, 5, 6, 7  
+
+29. Programmed algorithms are called function blocks and include proportional, integral, and ______ functionality. 
+a. alarming 
+b. controlling 
+*c. derivative 
+d. shutdown  
+
+30. The operator interface unit allows operating personnel and process control engineers to alter the setpoint at which the process is controlled. 
+*a. True 
+b. False  
+
+31. The three principle components of the operator station are:
+    1)     Video monitor 
+    2)     Coffee pot 
+    3)     Keyboard 
+    4)     Recording charts 
+    5)     Mouse/trackball 
+a. 1, 2, 3 
+b. 2, 3, 4 
+*c. 1, 3, 5 
+d. 3, 4, 5 
+e. 2, 3, 5  
+
+32. From a graphic display, an operator may have the ability to:
+    1)     Start or stop a boiler 
+    2)     Change the setpoint of the boiler master or drum level 
+    3)     Communicate with outside operators 
+    4)     Place any loop in manual or automatic mode 
+    5)     Change chart paper 
+a. 1, 2, 5 
+b. 2, 3, 4 
+*c. 1, 2, 4 
+d. 3, 4, 5 
+e. 2, 3, 5  
+
+33. The faceplate displays ____ ___ when a particular process loop is addressed on the graphic display. 
+a. disappear 
+*b. pop up 
+c. go dim 
+d. change shape  
+
+34. Trend displays are the DCS equivalents of ______ ______ . 
+a. message boards 
+*b. chart recorders 
+c. answering machines 
+d. controllers 
+e. transmitters 
+
+35. It is the responsibility of the ______ to acknowledge the alarm, and decide on the appropriate course of action. 
+a. process engineer 
+b. supervisor 
+*c. operator 
+d. security 
+
+36. An automatic shutdown is controlled by either the:
+    1)     Central computer system 
+    2)     Operator 
+    3)     Programmable logic controller 
+    4)     Project engineering 
+a. 1, 2 
+*b. 1, 3 
+c. 1, 3, 4 
+d. 1, 2, 3, 4  
+
+37. List 4 DCS input devices:
+    A. Keyboard
+    B. Calculator
+    C. Mouse
+    D. Track ball
+    E. Pen
+    F. Touch screen 
+a. A, D, E, F 
+*b. A, C, D, F 
+c. A, B, D, F 
+d. A, C, D, E  
+
+38. Programmable logic controllers (PLCs) were originally designed to control processes that required a ____________ to be followed. 
+a. normal tracking device 
+*b. sequence of events 
+c. event happening 
+d. list  
+
+39. PLCs retrieve information from a process, and based upon the information at a particular point in time, generate a control signal. 
+*a. True 
+b. False  
+
+40. A microprocessor is an integrated circuit that fits on a single chip. It contains: 
+    1)     Arithmetic unit 
+    2)     Control circuitry 
+    3)     Time clock 
+    4)     Memory registers 
+    5)     Historic data 
+a. 1, 2 
+b. 1, 3 
+*c. 1, 2, 4 
+d. 2, 3, 4, 5  
+
+41. PLCs are limited to controlling a single process and can control only one process at a time. 
+a. True 
+*b. False  
+
+42. The control relay is an ___________ or electromechanical device. 
+a. electric 
+b. electrostatic 
+*c. electromagnetic 
+d. electrospasmotic  
+
+43. Ladder logic is used extensively when __________ PLC's. 
+a. operating 
+b. manipulating 
+*c. programming 
+d. reading 
+
+44. List the three main elements of SCADA:
+    1)     Remote terminal unit (RTU) 
+    2)     Controller 
+    3)     Transmitter 
+    4)     Master terminal unit (MTU) 
+    5)     Modem 
+a. 1, 2, 3 
+*b. 1, 4, 5 
+c. 1, 2, 4 
+d. 2, 3, 4  
+
+45. List the four main elements of a RTU:
+    1)     Microprocessor 
+    2)     Memory 
+    3)     Master terminal unit 
+    4)     Input/output terminals 
+    5)     Data highway 
+    6)     Power supply 
+a. 1, 2, 3, 4 
+b. 1, 3, 4, 5 
+*c. 1, 2, 4, 5 
+d. 2, 3, 4, 5  
+
+46. List four action available via an RTU:
+    1)     Adjust tuning values 
+    2)     Download configurations 
+    3)     Upload a historical data 
+    4)     See the weather channel 
+    5)     Change RTU parameters 
+    6)     Manipulate the process 
+a. 1, 2, 3, 4 
+b. 1, 3, 4, 6 
+*c. 2, 3, 5, 6 
+d. 2, 3, 4, 5  
+
+47. Identify four communication paths for RTU's:
+    1)     On dedicated wires which run directly from the RTU to the central computer 
+    2)     Via a data highway 
+    3)     Through the telephone system, using modems 
+    4)     Using radio 
+    5)     Microwave signals 
+    6)     Satellite links 
+a. 1, 2, 3, 4 
+b. 1, 3, 5, 6 
+c. 1, 2, 4, 6 
+*d. 1, 3, 4, 5  
+
+Chapter 14
+
+48. Occupational health and safety legislation provides standards for the protection of workers' health and safety. 
+*a. True 
+b. False  
+
+49. The Occupational Health and Safety Act (OH&S Act), is the basis of health and safety law in ________. 
+a. Canada 
+b. British Columbia 
+*c. Alberta 
+d. The world  
+
+50. The Act is the legislation passed by the ________ government. 
+a. federal 
+*b. provincial 
+c. municipal 
+d. county 
+
+51. Not all workers are covered by provincial legislation. The typical major exceptions are? 
+a. Domestic workers 
+b. Federal government employees 
+c. Workers in federally regulated industries 
+d. Agricultural workers 
+*e. All of the above  
+
+52. The Act and regulations can be obtained from which locations:
+    1)     The provincial government printers 
+    2)     Libraries 
+    3)     7-11 
+    4)     Employers 
+    5)     Mac's 
+    6)     Internet web site 
+a. 1, 2, 3, 4, 5 
+b. 2, 3, 4, 5 
+c. 3, 4, 5, 6 
+*d. 1, 2, 4, 6  
+
+53. As employers and workers, you share the responsibility of ensuring a safe, healthy and productive workplace. 
+*a. True 
+b. False 
+
+54. The Occupational Health and Safety Act says that an employer, must do everything it reasonably can to protect the health and safety of your workers. This means:
+    2)     Dangerous chemicals must be properly labeled and stored 
+    3)     Safe work practices must be set up for workers and the employer must ensure these practices are             
+         followed 
+    4)     The employer must ensure that the workers have the skills and training needed to do their jobs safely
+    5)     It is the employer's responsibility to inform its workers of any dangers at the job site
+    6)     The employer must monitor workers who may be exposed to certain controlled products; in some cases,        
+         specific health examinations may be required 
+a. 1, 2 
+b. 3, 5, 6 
+c. None of the above 
+*d. All of the above  
+
+55. As a worker, the Occupational Health and Safety Act requires you to work safely and ___________ with your employer by following the health and safety rules for the job. 
+*a. co-operate 
+b. coordinate 
+c. initiate 
+d. amend 
+
+56. Injuries and accidents must be reported if they ___________________. 
+a. involve the collapse or failure of a necessary component of a building or structure 
+b. result in death 
+c. cause a worker to be admitted to hospital for more than two days 
+d. involve an unplanned or uncontrolled explosion, fire or flood that causes a serious injury, (or has the potential to cause a serious injury) 
+e. involve the collapse or upset of a crane, derrick or hoist 
+*f. All of the above  
+
+57. The function of the Occupational Health and Safety Committee is to initiate and assist in the __________ of health and safety expectations and safe systems of work. 
+a. enforcement 
+*b. development 
+c. initiation 
+d. amendments  
+
+58. It should be the duty of the safety committee to ensure that all new employees are instructed on safety rules. 
+*a. True 
+b. False 
+
+59. Gamma rays will penetrate steel up to: 
+a. 10 cm thick 
+*b. 15 cm thick 
+c. 20 cm thick 
+d. 25 cm thick 
+e. 30 cm thick
+
+60. Conducting regular team safety meetings is an effective way for the team to achieve a safer and more productive workplace. The team meets to: 
+    1)     Share information and safety concerns 
+    2)     Have coffee and donuts 
+    3)     Discuss safety issues and find solutions 
+    4)     Plan out door training sessions 
+    5)     Build on communication 
+    6)     Stimulate group discussion and interaction in regards to safety items 
+a. 1, 2, 3, 4, 5, 6 
+b. 1, 2, 3 
+c. 1, 6 
+*d. 1, 3, 5, 6 
+e. 1, 2, 3, 4,  
+
+61. Safety committees should be established with representatives from? 
+a. The Department of Labour 
+b. Worker's Compensation Board 
+*c. Management and plant workers 
+d. The Department of Labor and the National Safety Council 
+e. The Boilers Safety Branch  
+
+62. What are some examples of Class A hazards? 
+a. Working under a suspended load. 
+b. Working in an excavation that is improperly shored or cut back. 
+c. Working in a confined space without proper protective equipment, or using proper procedures. 
+d. Working without a fall-arresting device when required. 
+*e. All of the above  
+
+63. What are some examples of Class B hazards? 
+a. Working without protective equipment. 
+b. Working with inadequate lighting or ventilation. 
+c. A slippery oil condition on main aisle way. 
+d. A broken tread at bottom of office stairs. 
+*e. All of the above  
+
+64. Examples of Class C hazards are:
+    1)     A carpenter handling rough lumber without gloves 
+    2)     A strong rancid odor from cutting oil, circulating in the bed of a large lathe 
+    3)     Working without protective equipment 
+    4)     Working without a fall-arresting device when required 
+*a. 1, 2, 
+b. 1, 2, 3, 4 
+c. 1, 4 
+d. 1, 3, 4  
+
+65. When conducting a safety inspection of a workplace, focus on things that can be seen or ________ such as unsafe conditions, or unsafe work practices. 
+a. witnessed 
+b. reported 
+*c. observed 
+d. done 
+
+66. Unsafe Conditions These are conditions in the workplace that may endanger the worker or his fellow-workers. Many unsafe conditions are the result of unsafe acts. 
+*a. True 
+b. False 
+
+67. Unsafe Acts These are acts committed by persons that may endanger the worker or his fellow-workers. 
+*a. True 
+b. False 
+
+68. Permits are used for ___________ and co-coordinating work to establish and maintain safe working conditions. 
+a. completing 
+*b. controlling 
+c. maintaining 
+d. overseeing 
+
+69. The permit is an agreement between the issuer and the receiver that documents what? 
+a. Conditions 
+b. Preparations 
+c. Precautions 
+d. Limitations 
+*e. All of the above  
+
+70. The type of work permit required is determined by the nature of the work and the _________ that must be eliminated or controlled. 
+*a. hazards 
+b. environment 
+c. conditions 
+d. Safety factor  
+
+71. List work permit types are most commonly used. 
+a. Work Clearance 
+b. Hot Work Permits 
+c. Cold Work Permits 
+d. Confined Space Entry Permits 
+*e. All of the above 
+
+72. The permit is handed back to the issuer at the end of the shift or when the work is completed. 
+*a. True 
+b. False 
+
+73. The permit issuer must be sure that the work situation identified on the permit is as described, and the permit issuer ______ the work or operation with the worker before work starts. 
+a. instruct 
+b. inform 
+*c. review 
+d. direct 
+
+74. In a Hot Work Permit situation, possible examples of sources of ignition are:
+    1)     Welding 
+    2)     Burning 
+    3)     Cutting 
+    4)     Grinding 
+    5)     Drilling 
+    6)     Internal combustion engines 
+a. 1, 5, 6 
+b. 1, 2 
+c. 1, 2, 3 
+d. 1, 2, 3, 4 
+*e. 1, 2, 3, 4, 5, 6 
+
+75. Lock Out is a system of locks, which secures devices that control hazardous energy from release. Control devices, which are secured by locks include:
+    1)     Main disconnect switches 
+    2)     Circuit breakers 
+    3)     Valves 
+    4)     Clutches 
+a. 1, 4 
+b. 1, 3, 4 
+c. 4 
+*d. 1, 2, 3, 4  
+
+76. Lockout is required when machinery or equipment is shut down for maintenance; no work may be done until the following conditions have been met: 
+a. All parts and attachments have been secured against inadvertent movement 
+b. All valves removed 
+c. Where the work will expose workers to energy sources, the hazard has been effectively controlled 
+*d. A, C, E 
+e. The energy isolating devices have been locked out  
+
+77. When lockout of energy isolating devices is required, the devices must be secured in the safe position using locks in accordance with procedures that are made available to all workers who are required to work on the machinery or equipment. 
+*a. True 
+b. False 
+
+78. Combination locks __________ be used for lockout. 
+a. can be 
+*b. must not 
+c. on occasion 
+d. sometimes 
+
+79. Before commencing work, a ________ must verify that all energy sources have been effectively locked out. 
+a. operator 
+b. supervisor 
+*c. worker 
+d. manager 
+
+80. Each worker who works on machinery or equipment requiring lockout is responsible for what? 
+a. Locking out the energy isolating devices before starting work, except as provided in Group Lockout Procedures. 
+b. Removing personal locks on the completion of his or her work. 
+c. Maintaining immediate control of the key(s) to personal locks throughout the duration of the work. 
+d. A, C 
+*e. A, B, C  
+
+81. Confined Space means an area, other than an underground working, that ____________________. 
+a. is enclosed or partially enclosed 
+b. is not designed or intended for continuous human occupancy 
+c. has limited or restricted means for entry or exit that may complicate the provision of first aid, evacuation, rescue or other emergency response service 
+d. is large enough and so configured that a worker could enter to perform assigned work 
+*e. All of the above  
+
+82. Blanking or blinding means the absolute closure of adjacent piping, by fastening across its bore a solid plate or cap that completely covers the bore and that is capable of withstanding the maximum pressure of the adjacent piping. 
+*a. True 
+b. False 
+
+83. A confined space-testing program must consider _________________. 
+a. qualifications of testing personnel 
+b. test equipment which must be accurate and reliable 
+c. the confined space entry and exit points 
+*d. A, B  
+
+84. Cleaning and purging are preparation procedures carried out prior to work entry into a confined space. These cleaning procedures include ___________________. 
+a. steam cleaning 
+b. water cleaning 
+c. neutralization 
+d. descaling 
+e. special solvent application 
+*f. All of the above 
+
+85. List the responsibilities of a Standby Persons. 
+a. A standby person must be present while a worker is inside a confined space. 
+b. The standby person must be in continuous communication with the worker. 
+c. The standby person must have a means to immediately summon rescue personnel. 
+d. A, C 
+*e. A, B, C  
+
+86. Entry into a Confined Space, which contains an inert atmosphere, requires a Safe Work Plan approved by the Division Manager. 
+*a. True 
+b. False 
+
+87. An __________ is any cut, cavity, trench or depression in the earth's surface where rock or soils are removed. 
+a. confined 
+*b. excavation 
+c. hot work 
+d. trench 
+
+88. A __________ is an excavation less than 3.7 m wide at the bottom, over 1.2 m deep, and of any length. 
+a. confined 
+b. excavation 
+c. hot work 
+*d. trench 
+
+89. The two most common types of trenching used are ________ cut with shoring and __________ cut with proper slopes on the side to protect the workers in the trench. 
+*a. straight, open 
+b. stager, slope 
+c. shore, slope 
+d. bridge, open 
+
+90. Entry and exit steps should be cut into the wall of the trench or a ladder provided so that at least one meter protrudes above the top of the trench on the downwind bank. 
+a. True 
+*b. False 
+
+91. Where the open cut method is used, walls shall be a minimum of ___ degrees in hard or compact soil and ____ degrees in loose or spoiled material. 
+a. 10, 50 
+*b. 30, 45 
+c. 25, 40 
+d. 15, 55 
+
+92. Emergency response and contingency planning is utilized to minimize the effects of an emergency situation. 
+*a. True 
+b. False 
+
+93. The key elements of a successful emergency response plan are: 
+a. Identification of the most probable emergencies 
+b. Notification process (who and when) 
+c. Determining the immediate personnel actions to be taken 
+d. Minimization of adverse effects on personnel, property, and environment 
+*e. All 
+
+94. Identification of potential emergencies involves a ___________ exercise using a comprehensive understanding of facility processes. 
+a. mental 
+b. HAZOP 
+*c. risk assessment 
+d. safety meeting  
+
+95. What is the role of the on site commander (OSC)? 
+a. Is responsible for activating all communication systems and maintaining a communications log. It could be a senior secretary or administrative assistant. 
+*b. This is an individual who is normally on site and familiar with the operations at the facility. It might be the shop supervisor or operations foreman. 
+c. Is responsible for carrying out the response actions at the emergency, under the direction of the OSC. 
+d. Is responsible for ensuring security of the site and safety of personnel.  
+
+96. What is the role of Communications officer? 
+*a. Is responsible for activating all communication systems and maintaining a communications log. It could be a senior secretary or administrative assistant. 
+b. This is an individual who is normally on site and familiar with the operations at the facility. It might be the shop supervisor or operations foreman. 
+c. Is responsible for carrying out the response actions at the emergency, under the direction of the OSC. 
+d. Is responsible for ensuring security of the site and safety of personnel.  
+
+97. What is the role of the response operation supervisor? 
+a. Is responsible for activating all communication systems and maintaining a communications log. It could be a senior secretary or administrative assistant. 
+b. This is an individual who is normally on site and familiar with the operations at the facility. It might be the shop supervisor or operations foreman. 
+*c. Is responsible for carrying out the response actions at the emergency, under the direction of the OSC. 
+d. Is responsible for ensuring security of the site and safety of personnel.  
+
+98. What is the role of the security officer? 
+a. Is responsible for activating all communication systems and maintaining a communications log. It could be a senior secretary or administrative assistant. 
+b. This is an individual who is normally on site and familiar with the operations at the facility. It might be the shop supervisor or operations foreman. 
+c. Is responsible for carrying out the response actions at the emergency, under the direction of the OSC. 
+*d. Is responsible for ensuring security of the site and safety of personnel.  
+
+99. The Workplace Hazardous Material Information System (WHMIS) is a nationwide system to provide information on hazardous materials used in the workplace. 
+*a. True 
+b. False  
+
+100. WHMIS is a system of information delivery listed below are the three key elements, what is the order that these items should take place? 
+a. Labels on hazardous materials and their containers. 
+b. Material Safety Data Sheet (MSDS) - Technical bulletins that provide detailed hazards. precautionary information on the product 
+c. Worker Education programs which provide instruction on hazards and training in the workplace. 
+d. A, C, B 
+*e. A, B, C  
+f. B, A, C 
+
+101. A WHMIS label on a controlled product is designed to _____ employers and workers to the hazards of the product and the precautions to be taken with it. 
+a. train 
+*b. alert 
+c. assist 
+d. help 
+
+102. When must you use a workplace label? 
+a. If you decant (pour) a controlled product from its original container into another container for use in the workplace. 
+b. If you transfer a controlled product, that is stored in bulk into another container for use in the workplace. 
+c. If the supplier label is illegible, damaged or lost, it must be replaced with a workplace label or a supplier label. 
+*d. All  
+
+103. Workplace labels must contain the following information: 
+a. Product Identifier 
+b. Information for Safe Handling 
+c. This section may contain hazard symbols, first aid measures, safe handling and storage procedures, personal protective equipment, and so on. 
+d. Reference to the MSDS 
+*e. All  
+
+104. A MSDS is a technical document, which provides detailed and comprehensive information on a controlled product related to: 
+a. Health effects of overexposure to the product. 
+b. Hazard evaluation related to the product's handling, storage and use. 
+c. Measures to protect workers at risk of overexposure. 
+d. Emergency procedures 
+*e. All  
+
+105. Incidents can be divided into two categories: _____________ and ___________. 
+a. critical, serious 
+*b. near miss event, accidents 
+c. class A, class B 
+d. minor, major  
+
+106. All incidents must be reported, so that circumstances surrounding the event will be communicated, and similar incidents can be prevented. 
+*a. True 
+b. False 
+
+107. Hazards are identified and indirect causes of the incident are examined. Some of the unsafe conditions that have the potential to cause an injury are: Name four:
+    1)     Inadequate guards or barriers 
+    2)     Inadequate or improper protective equipment 
+    3)     Defective tools, equipment, or materials 
+    4)     Poor work practices 
+    5)     Inadequate training 
+    6)     Poor attitude 
+    7)     Poor housekeeping and a disorderly workplace 
+a. 1, 2, 3, 4 
+b. 1, 5, 6, 7 
+*c. 1, 2, 3, 7 
+d. 1, 2, 3, 4, 5, 7 
+e. 1, 2, 3, 4, 5, 6, 7  
+
+108. Unsafe acts are the actions taken by the worker at the time of the incident, name five:
+    1)     Operating equipment without authority 
+    2)     sleeping 
+    3)     Failure to secure equipment 
+    4)     Failing to use personal protective equipment 
+    5)     Using improper procedures for loading, placement, or lifting 
+    6)     Bored 
+    7)     Engaging in horseplay, or working under the influence of alcohol and/or drugs 
+a. 1, 2, 3, 6, 7 
+b. 1, 6, 7 
+c. 1, 2 
+*d. 1, 3, 4, 5, 7 
+e. 1, 2, 3, 4, 5, 6, 7  
+
+109. An accident is defined as a/an: 
+a. Unhappy ending 
+b. Shocking event 
+*c. Unexpected occurrence 
+d. Sudden stoppage of events 
+e. Irreversible dilemma  
+
+Chapter 15
+
+110. Which of the following is a Class C fire? A fire in ______________. 
+a. a lumber pile 
+*b. generator coils 
+c. a coal pile 
+d. a fuel tank 
+e. a paint can  
+
+111. Which of the following is a Class B fire? A fire in: 
+a. Coal storage 
+b. Electrical panel 
+c. Pile of paper 
+*d. Paint storage 
+e. Lumber pile 
+
+112. Which of the following is a Class A fire? A fire in: 
+a. Fuel tank 
+b. Generator coil 
+*c. Coal storage 
+d. Oil storage 
+e. Paint storage 
+
+113. Which of the following extinguishers would ordinarily be used to combat a Class "C" fire?
+    1)     Carbon dioxide
+    2)     Foam
+    3)     Dry chemical
+    4)     Water 
+a. 1, 2 
+*b. 1, 3 
+c. 2, 3 
+d. 1, 4 
+e. 3, 4  
+
+114. Which of the following is a Class D fire? 
+a. Cloth and paper 
+b. Lubricating oils 
+*c. Magnesium 
+d. Electrical wire  
+
+115. Dry chemical fire extinguishing agents: 
+a. Alter the vapor phase concentration of the fuel oxidizing agent. 
+*b. Stop the chemical chain reaction sequence associated with fire. 
+c. Cool the fuel/oxidizing agent mixture below the ignition temperature of the fuel. 
+d. Place a barrier, or effective separation, between the fuel and the oxidizing agent (usually air).  
+
+116. The first dry chemical fire-extinguishing agent to be formulated was based on sodium bicarbonate. 
+*a. True 
+b. False  
+
+117. Formulations based upon potassium bicarbonate (Purple K) are found to be about _______ as effective as those based on sodium bicarbonate. 
+a. half 
+b. the same 
+*c. twice 
+d. five times  
+
+118. Referred to as __________ dry chemical, it is based upon mixtures of ammonium phosphates or ammonium phosphates and sulphates. 
+a. mixture 
+*b. mulit-purpose 
+c. new 
+d. Red B  
+
+119. Aqueous Film Forming Foam (_____) was developed at the U.S. Naval Research Laboratory primarily to provide very rapid fire extinguishment, or knockdown capabilities. 
+a. ARC 
+b. PFC 
+*c. AFFF 
+d. DFFG 
+
+120. Fire detection provisions are not needed so that automatic or manual fire suppression can be initiated. 
+a. True 
+*b. False 
+
+121. _______ is often the first indicator of fire, so a system of automatic detectors should be used. 
+a. Heat 
+*b. Smoke 
+c. Flames 
+d. Smell 
+
+122. Heat detectors are generally located on or near: 
+a. The floor 
+b. The walls 
+*c. The ceiling 
+d. The roof top 
+
+123. As it is heated, a _______ _____ deforms in the direction of the contact point. 
+a. smoke detector 
+b. gas detector 
+*c. bimetal strip 
+d. flame detector 
+
+124. The width of the gap between the contacts of a bimetal strip determines the operating temperature; the wider the gap the ______ the operating point. 
+a. lower 
+b. nearest 
+c. same 
+*d. higher 
+
+125. A smoke detector will detect most fires much more ______ than a heat detector. 
+a. slowly 
+*b. rapidly 
+c. accurately 
+d. inaccurately 
+
+126. Standpipe systems are used in buildings over ________ in height, since that is the practical limit for firefighters to couple hose together from the pumper truck at street level up the stairways to the fire floor.
+*a. 3 stories (14 metres) 
+b. 2 stories (12 metres) 
+c. 15 stories ( 75 metres) 
+d. 10 stories (50 metres) 
+
+127. Why are the connections on the floor below the fire used most frequently? 
+a. This allows the use of the connections on the fire floor as well. 
+b. The fire is approached from below rather than above. 
+c. If the fire were approached from above with the stair doors open and the heat of the fire rising, it would be similar to approaching the fire through a chimney. 
+d. It is easier to go up than down. 
+*e. A, B, C 
+f. All  
+
+128. Standpipes for risers of less than 30 m are usually NPS 102 mm pipe, over 30 m, the pipe is usually NPS 152 mm. Where a building has a high level fire zone; that is, floors more than 85 m above street level, then the riser to these higher floors is usually NPS 203 mm. 
+*a. True 
+b. False  
+
+129. List applications of wetpipe systems: 
+a. Office buildings 
+b. Stores 
+c. Manufacturing facilities 
+d. Hotels 
+e. Health care facilities 
+*f. All  
+
+130. Dry Pipe Systems are found in environments where the temperature is maintained below? 
+a. -2 C 
+b. 0 C 
+c. 5 C 
+*d. 4 C  
+
+131. Preaction systems applications are typically: 
+a. Computer equipment 
+b. Communication equipment 
+c. Museums 
+*d. All  
+
+132. Deluge systems are intended to deliver _____ quantities of water over a ______ area in a relatively short period of time. 
+a. small, large 
+*b. large, large 
+c. small, small 
+d. large, small 
+
+133. Two general ways in which a sprinkler system may be pressurized is by:
+    1)     Air
+    2)     Ammonia
+    3)     Hydrogen
+    4)     Water
+    5)     Oxygen 
+a. 1, 2 
+*b. 1, 4 
+c. 3, 5 
+d. 2, 3 
+e. 1, 5  
+
+134. Sprinkler systems consist of a pressure or gravity tank to maintain the correct water pressure, control valves for each section, and lengths of piping fitted with _________ _________(two words). 
+a. sprinkler feet 
+*b. sprinkler heads 
+c. spindle heads 
+d. header ends 
+
+135. List the main elements of a fire protection system for an industrial site. 
+a. Fire pump 
+b. Main water piping loops 
+c. Sectional control valves 
+d. Hydrants 
+*e. All  
+
+136. Hydrant spacing is usually determined by the fire flow demand established on the basis of the type, size, occupancy, and exposure of structures. 
+*a. True 
+b. False 
+
+137. For average conditions, hydrants normally are placed about ______ from buildings 
+a. 15 m 
+b. 25 m 
+*c. 12.2 m 
+d. 10 m 
+
+138. A safe rule to follow is to bury the top of the pipe not less than _____ below the lowest frost line for the locality. 
+a. 0.5 m 
+b. 1.0 m 
+*c. 0.3 m 
+d. 2.0 m 
+
+139. There are two types of fire hydrants in general use today the ___________ and the ____________. 
+*a. dry barrel, wet barrel 
+b. long barrel, short barrel 
+c. red color, lime green color 
+d. stubby mount, flush mount  
+
+140. Ways to detect freezing in a hydrant include: 
+a. Open the hydrant fully and listen for water. 
+*b. Lowering a weight on a stout string into the hydrant. It may strike ice or come up wet, showing water in the barrel. 
+c. Pressure the hydrant with gas. 
+d. Feel the temperature of the metal.  
+
+141. The most satisfactory method of thawing a hydrant is by means of a __________. 
+a. Vacuum truck 
+b. Propane torch 
+*c. Steam hose 
+d. Methanol 
+
+142. Fixed ______ sprays are designed specifically to provide optimum control, extinguishment, or exposure protection for special fire protection problems 
+a. foam 
+b. gas 
+*c. water 
+d. purple K 
+
+143. The piping system is connected to a water supply through a ________ valve that can be actuated both automatically and manually to initiate the flow of water. 
+a. water 
+b. globe 
+c. control 
+*d. deluge 
+
+144. Automatic system actuation valves for spray systems can be actuated electrically by the operation of automatic detection equipment, such as: 
+a. Heat detectors 
+b. Relay circuits 
+c. Gas detectors 
+d. Mechanically 
+*e. All  
+
+145. Fixed water spray systems are most commonly used to protect equipment from exposure fires in flammable liquid and gas tankage, piping, and equipment. 
+*a. True 
+b. False 
+
+146. In most cases, it is desired a water spray be used to extinguish burning gases, such as LPG (Liquefied Petroleum Gas). 
+a. True 
+*b. False 
+
+147. Foam systems are used where flammable liquid fire protection is required for permanently installed hazards, such as fuel storage tanks or dip tanks containing flammable or combustible liquids, ___________ and distributing devices are installed internally in the tank. 
+a. spray 
+*b. air-foam-generating 
+c. extinguishment 
+d. snuffing 
+
+148. Fire protection of large outdoor fuel tanks requires that several foam chambers with foam-makers be installed at equally spaced positions slightly below the _______ of the tanks. 
+a. bottom 
+b. middle 
+*c. top rim 
+d. center 
+
+149. Central Foam Distributing Systems consist of an enclosure housing a foam concentrate supply tank and a ____________ device. 
+a. mixing 
+b. separating 
+c. floating 
+*d. proportioning 
+
+150. Foam-Water Sprinkler Systems is used in areas where flammable and combustible liquids are processed, stored, or handled; a water discharge may be ineffective for controlling or extinguishing fires. 
+*a. True 
+b. False 
+
+151. There is always a risk of an emergency, no matter how complete the ____________. 
+*a. safety program 
+b. emergency procedures 
+c. fire detection 
+d. process design 
+
+152. Emergency preparedness means having plans in place in the event of an emergency. 
+*a. True 
+b. False 
+
+153. In large industrial settings, workers on shift will be trained in specific __________ to follow in the event of an emergency, including fire. 
+a. positions 
+*b. assignments 
+c. levels 
+d. times 
+
+154. Emergency response procedures are developed to instruct first responders in the event of a fire. A typical procedure would consist of the following: 
+a. Sound the fire alarm. 
+b. Complete a risk assessment of the situation. 
+c. Attempt to extinguish, or control the fire. If the fire escalates, back away. Never turn your back on a fire. 
+*d. All  
+
+155. As soon as you notice a fire, your first reaction should be to: 
+a. Fight it 
+b. Contain it 
+c. Get help 
+d. Secure expensive equipment 
+*e. Sound an alarm 
+
+156. In case of a fire the third step in the proper procedure for fighting the fire is to: 
+a. Evacuate the building or plant 
+*b. Fight the fire 
+c. Sound the alarm 
+d. Call for help 
+e. Pressurize the extinguisher 

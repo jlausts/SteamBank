@@ -1,0 +1,20 @@
+# Local Python environments, including server_app/.venv/.
+.venv/
+venv/
+
+# Python and notebook caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local database, sessions, and secrets.
+*.sqlite3
+*.sqlite3-*
+.local-secret
+.env
+.env.*
+!.env.example
+
+# Rebuildable offline quiz output.
+/new_tests/

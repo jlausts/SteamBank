@@ -1,0 +1,206 @@
+from functools import wraps
+import json
+import random
+import uuid
+
+from django.db import transaction
+from django.http import JsonResponse, Http404
+from django.shortcuts import get_object_or_404, render
+from django.utils import timezone
+from django.views.decorators.cache import never_cache
+from django.views.decorators.csrf import ensure_csrf_cookie
+from django.views.decorators.http import require_GET
+
+from .models import Answer, Attempt, AttemptItem, Bank, Chapter, Learner, Question, QuestionHistory, Section
+from .services import attempt_state, catalog_metadata, latest_exam, mark_shown, question_payload, reserve_exam, select_exam, understanding_progress
+
+
+class APIError(Exception):
+    def __init__(self, message, status=400):
+        self.message, self.status = message, status
+
+
+def api(method):
+    def decorator(view):
+        @wraps(view)
+        @never_cache
+        def wrapped(request, *args, **kwargs):
+            try:
+                if request.method != method:
+                    raise APIError("Method not allowed.", 405)
+                learner = Learner.objects.filter(pk=request.session.get("learner_id")).first() if request.session.get("learner_id") else None
+                if learner is None:
+                    raise APIError("Open the home page to start your local learner session.", 401)
+                request.learner = learner
+                if method == "POST":
+                    if request.content_type != "application/json":
+                        raise APIError("Send a JSON object.")
+                    try:
+                        request.data = json.loads(request.body)
+                    except (ValueError, UnicodeDecodeError):
+                        raise APIError("Invalid JSON.")
+                    if not isinstance(request.data, dict):
+                        raise APIError("Send a JSON object.")
+                return JsonResponse(view(request, *args, **kwargs))
+            except APIError as error:
+                return JsonResponse({"error": error.message}, status=error.status)
+            except Http404:
+                return JsonResponse({"error": "Attempt or question not found."}, status=404)
+        return wrapped
+    return decorator
+
+
+@require_GET
+@never_cache
+@ensure_csrf_cookie
+def index(request):
+    if not request.session.get("learner_id") or not Learner.objects.filter(pk=request.session["learner_id"]).exists():
+        request.session["learner_id"] = str(Learner.objects.create().pk)
+    return render(request, "index.html")
+
+
+def csrf_failure(request, reason=""):
+    return JsonResponse({"error": "Session check failed. Reload the page and try again."}, status=403)
+
+
+def owned_attempt(request, attempt_id, allow_quit=False):
+    attempt = get_object_or_404(Attempt.objects.select_related("section__bank", "chapter"), pk=attempt_id, learner=request.learner)
+    if attempt.status == "quit" and not allow_quit:
+        raise APIError("This attempt was closed. Start a new session.", 409)
+    return attempt
+
+
+def lock_learner(request):
+    # Also serializes starts and answers on PostgreSQL; SQLite uses IMMEDIATE transactions.
+    Learner.objects.select_for_update().get(pk=request.learner.pk)
+
+
+@api("GET")
+def bootstrap(request):
+    saved = latest_exam(request.learner)
+    return {"catalog": catalog_metadata(), "savedExam": attempt_state(saved) if saved else None}
+
+
+@api("GET")
+def progress(request, class_id):
+    bank = get_object_or_404(Bank, pk=class_id)
+    return understanding_progress(request.learner, bank)
+
+
+@api("POST")
+@transaction.atomic
+def start(request):
+    lock_learner(request)
+    data = request.data
+    try:
+        key = uuid.UUID(str(data.get("startKey", "")))
+    except ValueError:
+        raise APIError("A valid start key is required.")
+    section_id, mode, chapter_id = data.get("sectionId"), data.get("mode"), data.get("chapterId")
+    if not isinstance(section_id, str) or mode not in ("exam", "chapter") or (chapter_id is not None and not isinstance(chapter_id, str)):
+        raise APIError("Choose a section and session type.")
+    previous = Attempt.objects.filter(learner=request.learner, start_key=key).first()
+    if previous:
+        if (previous.section_id, previous.mode, previous.chapter_id) != (section_id, mode, chapter_id):
+            raise APIError("That start key belongs to a different session.", 409)
+        if previous.status == "quit":
+            raise APIError("That attempt was already closed. Reload to start another.", 409)
+        return {"attempt": attempt_state(previous)}
+    section = get_object_or_404(Section.objects.select_related("bank"), pk=section_id)
+    chapter = None
+    if mode == "exam":
+        if chapter_id is not None:
+            raise APIError("An exam covers the whole section.")
+        current = Attempt.objects.filter(learner=request.learner, mode="exam", status="active").first()
+        if current and data.get("replaceId") != str(current.pk):
+            raise APIError("An exam is already in progress. Reload to resume or quit it.", 409)
+        if current:
+            current.status, current.finished_at = "quit", timezone.now()
+            current.save(update_fields=["status", "finished_at"])
+        questions = list(Question.objects.filter(active=True, exam_eligible=True, chapter__section=section))
+        history = {h.fingerprint: h for h in QuestionHistory.objects.filter(learner=request.learner)}
+        try:
+            questions = select_exam(list(section.chapters.all()), questions, history)
+        except ValueError as error:
+            raise APIError(str(error))
+        reserve_exam(request.learner, questions, history)
+    else:
+        if not section.bank.has_chapters:
+            raise APIError("This bank has no chapter practice.")
+        chapter = get_object_or_404(Chapter, pk=chapter_id, section=section)
+        questions = list(Question.objects.filter(active=True, chapter=chapter))
+        if not questions:
+            raise APIError("This chapter has no questions.")
+        random.SystemRandom().shuffle(questions)
+        # Restarting chapter practice closes its former attempt but never its history.
+        Attempt.objects.filter(learner=request.learner, mode="chapter", status="active").update(status="quit", finished_at=timezone.now())
+    attempt = Attempt.objects.create(learner=request.learner, section=section, chapter=chapter, mode=mode, start_key=key)
+    AttemptItem.objects.bulk_create([AttemptItem(attempt=attempt, question=q, position=i) for i, q in enumerate(questions)])
+    return {"attempt": attempt_state(attempt)}
+
+
+@api("GET")
+def state(request, attempt_id):
+    return {"attempt": attempt_state(owned_attempt(request, attempt_id))}
+
+
+@api("POST")
+@transaction.atomic
+def question(request, attempt_id):
+    lock_learner(request)
+    attempt = owned_attempt(request, attempt_id)
+    position = request.data.get("position")
+    if type(position) is not int or position < 0:
+        raise APIError("Choose a valid question position.")
+    item = get_object_or_404(attempt.items.select_related("question__chapter", "answer"), position=position)
+    mark_shown(item)
+    attempt.cursor = position
+    attempt.save(update_fields=["cursor"])
+    return {"question": question_payload(item), "attempt": attempt_state(attempt)}
+
+
+@api("POST")
+@transaction.atomic
+def answer(request, attempt_id, position):
+    lock_learner(request)
+    attempt = owned_attempt(request, attempt_id)
+    item = get_object_or_404(attempt.items.select_related("question__chapter", "answer"), position=position)
+    selected = request.data.get("answer")
+    if selected not in [c["letter"] for c in item.question.choices]:
+        raise APIError("Choose one of the displayed answers.")
+    existing = getattr(item, "answer", None)
+    if existing is not None:
+        if selected != existing.selected:
+            raise APIError("Your first answer is final.", 409)
+    else:
+        if attempt.status != "active" or item.first_shown_at is None:
+            raise APIError("Open this question before answering it.", 409)
+        Answer.objects.create(item=item, selected=selected, correct=selected == item.question.correct_answer)
+        if not attempt.items.filter(answer__isnull=True).exists():
+            attempt.status, attempt.finished_at = "complete", timezone.now()
+            attempt.save(update_fields=["status", "finished_at"])
+    # Re-read to avoid a cached missing reverse OneToOne relation on duplicate retries.
+    item = AttemptItem.objects.select_related("question__chapter", "answer").get(pk=item.pk)
+    return {"question": question_payload(item), "attempt": attempt_state(attempt)}
+
+
+@api("POST")
+@transaction.atomic
+def quit_attempt(request, attempt_id):
+    lock_learner(request)
+    attempt = owned_attempt(request, attempt_id, allow_quit=True)
+    if attempt.status == "complete":
+        raise APIError("This exam is complete; its results are available.", 409)
+    if attempt.status != "quit":
+        attempt.status, attempt.finished_at = "quit", timezone.now()
+        attempt.save(update_fields=["status", "finished_at"])
+    return {"closed": True}
+
+
+@api("GET")
+def results(request, attempt_id):
+    attempt = owned_attempt(request, attempt_id)
+    if attempt.status != "complete":
+        raise APIError("Finish the questions to see your results.", 409)
+    # Only summary/dot metadata. Review fetches one graded question at a time.
+    return {"attempt": attempt_state(attempt)}

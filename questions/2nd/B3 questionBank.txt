@@ -1,0 +1,3477 @@
+
+Chapter 1
+
+1. A 0.5 mF capacitor is connected in series with a 150 Ω resistor across a 12 V, 1.6 kHz supply.  The impedance of the circuit will be:
+*a. 250 Ω
+b. 7 Ω
+c. 150 Ω
+d. 200 Ω
+e. 350 Ω
+
+2. A 20 µF capacitor is connected across an 8 V, 1kHz supply. The current taken will be approximately:
+a. 0.5 A
+b. 1.5 A
+c. 2 A
+*d. 1 A
+e. 1005 A
+
+3. A 480 milliHenry (mH) inductance coil of negligible resistance is connected to a 24 V, 50 Hz supply. The current taken by the coil is approximately:
+*a. 160 mA lagging the supply voltage by 90 degrees.
+b. 50 mA lagging the supply voltage by 90 degrees.
+c. 160 mA leading the supply voltage by 90 degrees.
+d. 50 mA leading the supply voltage by 90 degrees.
+e. 2 amperes
+
+4. A capacitor has a reactance of 16 Ω when connected to a 50 Hz supply. Its capacitance will be approximately:
+a. 100 µF
+b. 2 µF
+c. 20 µF
+d. 10 µF
+*e. 200 µF
+
+5. A coil of negligible resistance is connected across a fixed frequency AC supply.  The output voltage from the supply is now doubled.  The coil reactance will be:
+a. doubled.
+*b. not changed.
+c. halved.
+d. 4 times the original value.
+e. one quarter
+
+6. A series circuit has a resistance of 10 Ω, and inductive reactance of 30 Ω and a capacitive reactance of 6 Ω when connected to a fixed frequency supply.  The circuit impedance is:
+a. 10 Ω
+b. 34 Ω
+c. 14 Ω
+*d. 26 Ω
+e. 16 Ω
+
+7. A series circuit has an inductance of 1.27 mH and a resistance of 3 Ω.  Its impedance when connected to a 15 volt, 500 Hz supply will be approximately:
+a. 25 Ω
+b. 3 Ω
+*c. 5 Ω
+d. 4 Ω
+e. 8 Ω
+
+8. A sinusoidal waveform has a frequency of 5 Hz.  Its period will be:
+a. 0.2 micro sec.
+*b. 0.2 sec.
+c. 5 milli sec.
+d. 200 micro sec.
+e. 25 seconds
+
+9. AC or rotating vectors of sine waves show:
+a. the angle between phase
+b. the amplitude of the wave
+*c. both the amplitudes and the phases relationships between the voltages and currents
+d. the waveform of the wave
+e. the cancellation factor
+
+10. AC vectors are called __________ __________.
+a. in phase
+b. stationary scalars
+c. stationary vectors
+d. rotating scalars
+*e. rotating vectors
+
+11. An AC circuit contains capacitance and resistance in series. What would happen if the frequency increased?
+*a. The current through the capacitor and resistance would increase.
+b. The current through the circuit would decrease.
+c. The current through the capacitor would decrease.
+d. The voltage would increase.
+e. The voltage would decrease
+
+12. An AC circuit of 200 V has two capacitors in series connected across it, one of 10 Ω and another of 5 Ω.   What current would flow through the 10 Ω capacitor?
+a. Twice that flowing through the 5 Ω capacitor.
+b. Half that flowing through the 5 Ω capacitor.
+*c. The same current as the 5 Ω capacitor.
+d. Four times that flowing through the 5 Ω capacitor.
+e. Fifty times that flowing through the circuit if only one capacitor was in place
+
+13. An alternating voltage, in the form of a sine wave having a peak value of 170 V is applied to the ends of a 12 Ω resistor.  What is the RMS value of the current in the resistor?
+a. 20 A
+*b. 10 A
+c. 15 A
+d. 12 A
+e. 14 A
+
+14. At a given frequency a capacitor has a reactance of 24 Ω.  When connected in series with a 10 Ω resistor to the same frequency supply, the circuit will have an impedance of:
+a. 22 Ω
+*b. 26 Ω
+c. 14 Ω
+d. 34 Ω
+e. 17 Ω
+
+15. At a given frequency a coil has a resistance of 9 Ω and a reactance of 12 Ω.  Its impedance at this frequency will be:
+*a. 15 Ω
+b. 3 Ω
+c. 63 Ω
+d. 21 Ω
+e. 10.5 Ω
+
+16. At a given frequency a series circuit has a resistance of 30 Ω, and inductive reactance of 4 Ω, and a capacitive reactance of 4 Ω.  The impedance of the circuit will be:
+a. 7 Ω
+b. 3 Ω
+c. 4 Ω
+d. 5 Ω
+*e. 30 Ω
+
+17. What is the instantaneous voltage for a sine wave that has a maximum value of 100 volts and is 90 degrees passed zero volts?
+a. zero
+b. 0.637
+c. 0.707
+*d. 100
+e. 141
+
+18. Every vector can be resolved into two that are 90 degrees apart. What is the magnitude of the vector if the horizontal component is 5 volts and the vertical 12 volts?
+a. 17 volts
+b. 7 volts
+*c. 13 volts
+d. 20 volts
+e. 5 volts
+
+19. In a purely resistive AC circuit the current and voltage are __________ phase.
+a. in leading
+b. in lagging
+c. in impedance
+*d. in
+e. out of
+
+20. In a series DC circuit with resistance and capacitance, which of the following is true?
+a. The voltage drop across the resistance is in phase with the current, while the voltage drop across the capacitance lags the current by 90 degrees.
+b. The voltage drop across the resistance and capacitance lags the current by 90 degrees.
+*c. The voltage drop across the resistance is in phase with the current, while the voltage drop across the capacitance lags the current by 90 degrees.
+d. the total voltage drop is inversely proportional to the total resistance
+e. there are no voltage drop in series circuits, only in AC circuits
+
+21. Inductive reactance increases __________ with frequency.
+a. exponentially
+b. inversely
+c. by the square
+d. by the cube
+*e. proportionally
+
+22. Many power suppliers correct for low power factors by using:
+a. coils
+*b. capacitors
+c. inductors
+d. resistors
+e. squirrel cage motors
+
+23. One cycle of a sine wave takes 4 milliseconds (ms). What is the frequency of the wave?
+a. 1 kHz
+*b. 250 Hz
+c. 2.5 kHz
+d. 400 Hz
+e. 600 Hz
+
+24. Power factor can be calculated by using; Power Factor = :
+a. current/voltage
+b. voltage/current
+c. resistance/voltage
+d. impedance/current
+*e. circuit resistance/circuit impedance
+
+25. Power factor can vary between:
+a. 0.6 – 1.4
+b. 0.707 lagging – 1 – 0.707 leading
+c. 0 and 0.707
+*d. 0 and 1
+e. 0 and 1.414
+
+26. The average value of a 60 Hz 200 RMS alternating sine over one cycle is:
+a. 200 V
+b. 314 V
+*c. 0 V
+d. 180 V
+e. 5 V
+
+27. The circuit power in a AC circuit is 100 watts and the apparent power is 141 VA; What is the power factor of the circuit?
+a. 1
+*b. 0.7
+c. 0.98
+d. 0.02
+e. 1.41
+
+28. The current in a purely inductive AC circuit __________ the voltage by 90 degrees.
+a. is in phase with
+b. doubles and leads
+c. doubles
+d. leads
+*e. lags
+
+29. The current in a series LC circuit is:
+a. less than that in a resistive circuit
+b. more than that in a resistive circuit
+c. different across the L section of the circuit than the C section
+*d. the same at all points
+e. there is no current flow in an LC circuit as they are always in resonance
+
+30. The effect of DC current through a resistance is the production of power which can be calculated as:
+a. E/R watts
+b. E^2/R watts
+c. I x R watts
+d. I x E watts
+*e. I^2 x R watts
+
+31. The effective or RMS value of a pure sine wave is equal to __________ of the peak value.
+*a. 0.707
+b. 0.637
+c. 1.0
+d. 1.414
+e. 1.37
+
+32. The frequency of alternation of an AC wave is measured in __________.
+a. amperes
+b. watts
+c. cycles per minute
+d. seconds
+*e. Hertz
+
+33. The frequency of an AC waveform is 50 Hz, the time for one complete cycle is __________ (in seconds).
+*a. 0.02
+b. 0.2
+c. 2
+d. 25
+e. 50
+
+34. The lower the power factor the:
+*a. greater the line current needed for any output power rating.
+b. greater the voltage needed for any output power rating.
+c. less current is needed for output power rating.
+d. less voltage is needed for output power rating.
+e. it makes no difference
+
+35. The nameplate rating of an electric kettle is 120 volts, 10 amperes.  What would be the resistance of the element?
+a. 1200 Ω
+b. 120 Ω
+c. 8.48 Ω
+d. 0.08 Ω
+*e. 12 Ω
+
+36. The number of cycles generated in one second is called:
+a. a sine wave
+*b. the frequency
+c. the wave length
+d. a cycle
+e. conductance
+
+37. The power consumed in a 40 Ω generator field rheostat with a field current of 3 amperes is:
+a. apparent power
+b. imaginary power
+*c. true power
+d. 120 watts
+e. reactive power
+
+38. The ratio of true and apparent power in a circuit is called the:
+a. useable circuit power
+b. inductive power
+c. lagging power
+*d. power factor
+e. actual power
+
+39. The ratio peak value over RMS value of a sinusoidal waveform is:
+a. 1.11
+b. 0.707
+*c. 1.414
+d. 0.637
+e. 1.57
+
+40. The reactive power in a circuit is measured in:
+a. volt-amperes
+b. actual watts
+c. resistance
+*d. vars
+e. watts
+
+41. The RMS value of a voltage whose peak to peak voltage is 622 volts, is __________ V.
+*a. 220
+b. 300
+c. 311
+d. 440
+e. 879
+
+42. The speed of a generator and the numbers of  __________ determine the frequency of the generated voltage.
+a. commutators
+b. cycles
+c. seconds
+*d. poles
+e. slip rings
+
+43. The steady current through a 4 mH inductor is doubled.  The inductance will:
+a. decrease to 2 mH.
+*b. remain at 4 mH.
+c. increase to 8 mH.
+d. increase to 16 mH.
+e. jump to 2 henrys
+
+44. The value of the instantaneous voltage generated in a sine wave generator for each angular position can be found from the sine of the angle times the __________ value of voltage.
+a. average
+b. effective
+c. rms
+*d. peak
+e. peak to peak
+
+45. The ____________ current flow in an AC circuit is the instantaneous values throughout one cycle, squared, averaged and the square root taken of the average.
+a. average
+b. instantaneous
+c. maximum
+*d. effective
+e. peak
+
+46. To convert apparent power to actual power: Actual Power =
+a. EI sin θ
+b. EI tan θ
+*c. EI cos θ
+d. AP x 0.707
+e. AP x 1.414
+
+47. To supply a given kilowatt load, the lower the power factor the:
+*a. more current is required
+b. lower the line drop and losses
+c. greater the resistance required
+d. more the voltage must change to match load
+e. greater the phase difference beyond 90 degrees
+
+48. What is the effect of increasing frequency on the impedance of a series L.C. circuit?  
+ 1. total Z may increase  
+ 2. total Z may decrease  
+ 3. total Z must stay the same  
+ 4. the applied voltage will increase  
+ 5. the frequency cannot be changed
+*a. 1, 2, 3
+b. 1, 4
+c. 1, 4, 5
+d. 2, 4, 5
+e. 4, 5
+
+49. What is the power factor of the following inductive load:  220 V, 20 A, power absorbed is 3 kW?
+*a. 0.682 (lagging)
+b. 0.707 (lagging)
+c. 0.682 (leading)
+d. 0.707 (leading)
+e. 1.47  (lagging)
+
+50. What would be the value of a resistor in a series RL circuit, when the impedance is 144 Ω, and the inductive reactance is 25 Ω?
+a. 17 Ω
+*b. 141 Ω
+c. 169 Ω
+d. 146.2 Ω
+e. 144 Ω
+
+51. What would happen in an AC circuit containing only capacitance if the frequency was doubled?
+a. The current would be halved.
+*b. The current would be double.
+c. The current would not change.
+d. The supply voltage would be halved.
+e. The supply voltage would double
+
+52. What would happen in an AC circuit containing only capacitance if the frequency was doubled?
+a. The current would be halved.
+*b. The current would be double.
+c. The current would not change.
+d. The supply voltage would be halved.
+e. The supply voltage would double
+
+53. Which one of the following correctly completes the statement, "When a pure resistance load is on an AC circuit, the load current is_______"?
+*a. in phase with the voltage
+b. leading the voltage by 90 degrees
+c. lagging the voltage by 90 degrees
+d. out of phase by 180 degrees
+e. 45 degrees
+
+54. Would it be possible in a perfect AC circuit, containing only L or C for no power to be consumed?
+*a. Yes, when the current is 90 degrees leading or lagging the voltage.
+b. Yes, when the current is 90 degrees leading the voltage.
+c. No, not under any conditions.
+d. Yes, when the power factor is unity.
+e. any circuit that has L or C consumes no power
+
+55. The output waveform of a simple AC generator in one full revolution passes through zero volts:
+a. 4 times
+*b. twice
+c. once
+d. 3 times
+e. it does not pass through zero volts
+
+
+Chapter 2
+
+1. A 440 V DC motor has a no-load armature current of 10 A, full load current of 300 A and the armature resistance is 0.02 ohm. What is the back emf at no load and full load?
+a. 438 V, 380 V
+*b. 439.8 V, 434 V
+c. 439.8 V, 432.5 V
+d. 420 V, 380 V
+e. 210 V, 380 V
+
+2. A compensating field winding consists of ____________ embedded in slots in the pole faces of the machine.
+a. brushes
+b. segments
+c. quartz
+d. mini power supplies
+*e. conductor coils
+
+3. A DC motor acts somewhat like a generator because it has windings that pass through a magnetic field and so produces counter electromotive force (back emf). This back emf _________________:
+a. opposes the armature current to reduce applied voltage
+b. enables starting without resistance
+*c. opposes the applied voltage to reduce armature current
+d. will increase the motor speed
+e. only occurs in generators not motors
+
+4. A shunt generator has the following particulars:  output 50 kW, volts 230, field circuit resistance is 55 ohms, armature circuit resistance is 0.034 ohms.  The voltage drop at the brushes is 1.9 volts and combined friction and iron losses equal 1.5 kW.  What is the generator efficiency?
+*a. 91.66%
+b. 84%
+c. 92.4 %
+d. 92.6%
+e. 89.22%
+
+5. A type of DC motor that should never have its field circuit opened.
+a. compound long wound
+b. compound short wound
+c. separately excited
+d. series
+*e. shunt
+
+6. A type of DC motor that should never have its load completely removed:
+a. compound long wound
+b. compound short wound
+c. separately excited
+*d. series
+e. shunt
+
+7. A ____________ DC generator is always excited (i.e. has field current) when the machine is running.
+a. series-shunt
+b. series compound
+c. shunt-series
+*d. shunt
+e. series
+
+8. A _____________ DC generator is only excited (i.e. has field current) when the machine is delivering a load current.
+a. compound
+b. long compound
+c. short compound
+d. shunt
+*e. series
+
+9. A ______________ DC generator has a field winding connected in series with the generator armature and has another field winding connected in parallel with the generator output.
+a. shunt
+b. double series
+c. cumulative series
+*d. compound
+e. series
+
+10. Armature reaction results in the shifting of:
+a. the voltage/current phase
+b. the brushes
+c. compensating windings
+d. interpoles
+*e. the neutral plane
+
+11. Armature windings of DC generators are:
+a. only lap type
+b. only wave type
+*c. lap or wave type
+d. shunt type
+e. laminated
+
+12. Calculate shunt generator efficiency given the following:  
+- Output = 50 kW 
+- voltage = 230 V 
+- field circuit resistance = 55 ohms 
+- armature circuit resistance = 0.034 ohms 
+- voltage drop at the brushes = 2.5 volts 
+- friction and iron losses = 2 kW.
+a. 91.66%
+*b. 92.4 %
+c. 89.34 %
+d. 84%
+e. 73 %
+
+13. "(Change in voltage measured between no-load and full-load) divided by full-load voltage" is called:
+a. voltage change
+*b. voltage regulation
+c. terminal voltage
+d. voltage variation
+e. voltage drop
+
+14. Compared to series DC generators the excitation current (i.e. field current) in shunt generators is:
+a. large
+*b. small
+c. approximately equal
+d. hard to regulate
+e. the same as it would be in a series generator
+
+15. Compound DC generators have two field windings on each pole and these are connected:
+a. in series with the armature winding
+*b. one in series, the other in parallel with the armature winding
+c. in parallel with the armature winding
+d. either series or parallel with the armature winding
+e. in parallel with the interpoles
+
+16. DC motor starters are all basically some form of:
+a. voltage regulator
+b. motor controllers
+*c. variable resistance or rheostat
+d. voltage controllers
+e. capacitor
+
+17. If a DC machine's field and armature are connected to a suitable supply it will run as a:
+a. AC converter
+b. shunt generator
+c. rectifier
+d. generator
+*e. motor
+
+18. In compound DC generators the output voltage stays relatively constant if the windings are made so that the __________ in strength in the magnetic field of the series windings will compensate for the ____________ in strength of the magnetic field of the shunt windings.
+a. decrease, increase
+b. decrease, decrease
+c. increase, increase
+*d. increase, decrease
+e. capacitance, inductance
+
+19. In DC generators for lap winding the number of parallel paths in the armature is always:
+*a. equal to the number of poles, neglecting interpoles
+b. twice the number of poles
+c. equal to the number of poles including interpoles
+d. half the number of poles
+e. four
+
+20. In DC generators for wave windings the number of parallel paths in the armature is always:
+*a. two
+b. equal to the number of poles
+c. twice the number of poles
+d. half the number of poles
+e. four
+
+21. In DC generators the improvement obtained in commutation by brush shifting with changing load can be accomplished by use of:
+a. parallel connections
+*b. commutating poles or interpoles
+c. series connections
+d. mica insulation
+e. AC excitation
+
+22. In series DC generators if the load draws a large current, the excitation current (i.e. field current) will also be large, the magnetic field of the field winding is strong and the generator output voltage:
+*a. is high
+b. is low
+c. varies
+d. is difficult to control
+e. remains constant regardless of the load
+
+23. In shunt DC generators output voltage drops as load current _____________.
+a. flows through the field winding
+b. dissipates
+c. steadies out
+*d. increases
+e. decreases
+
+24. In shunt type DC generators the field windings are connected:
+*a. in parallel with the armature windings
+b. in series with the armature windings
+c. either in parallel or series with the armature windings
+d. one series and one parallel with the armature windings
+e. in opposition to each other
+
+25. Interpole windings are connected in _________ with the armature so that the strength of the corrective field increases and decreases with the load.
+a. compound
+b. parallel with the brushes and
+c. parallel with the commutator and series
+d. parallel
+*e. series
+
+26. Neglecting all losses for information not given, calculate the efficiency of the following shunt DC motor: 
+ - 180 amps 
+ - supply voltage = 400 v 
+ - shunt field resistance = 200 ohms 
+ - armature resistance = 0.02 ohms 
+ - voltage drop at the brushes = 3.4 volts.
+a. 98.5%
+*b. 97.2%
+c. 94.7%
+d. 95.2%
+e. 88.0%
+
+27. On large DC machines which method of calculating efficiency is generally used?
+a. Measurement of total input compared to input losses.
+b. Measurement of total input and the total output.
+*c. Calculation of losses.
+d. Measurement of output compared to losses.
+e. Shaft torque
+
+28. Power losses in DC generators and motors are generally classified as:
+a. friction losses
+*b. rotational and electrical losses
+c. rotational and friction losses
+d. rotational, friction and non losses
+e. hysterical losses
+
+29. Self excited DC machines may be of the series, shunt, or compound type depending upon:
+a. types of exciters
+*b. manner of connecting field windings to the armature
+c. frame construction
+d. armature construction
+e. the amount of current required
+
+30. Speed control of DC motors can be achieved by:
+a. the use of capacitors
+b. field rheostats
+c. varying resistance in the armature circuit
+*d. field rheostats, varying resistance in the armature circuit
+e. capacitor, field rheostats, varying resistance in the armature circuit
+
+31. Starters are needed for DC motors because if a heavy inrush of current is led through a stationary armature the current is apt to exceed the normal load and burn out the armature windings.  _________________ are used to limit the starting current to safe values until the rotor turns fast enough to generate counter electromotive force.
+a. capacitors
+b. coils
+c. inductors
+*d. resistances
+e. transformers
+
+32. The action of ________ results in direct current from a DC generator.
+*a. a commutator
+b. brushes
+c. parallel connections
+d. series connections
+e. slip rings
+
+33. The characteristic curve for a compound connected machine will depend on _________ characteristics.
+a. series
+b. shunt
+c. commutator
+*d. series/shunt ratio
+e. series/shunt/commutator ratio
+
+34. The efficiency of a DC machine is affected by:  
+ 1. air friction  
+ 2. eddy currents  
+ 3. iron losses  
+ 4. hysteresis  
+ 5. copper losses
+a. 1, 2, 3
+*b. 1, 2, 3, 4, 5
+c. 2, 3, 4
+d. 2, 4, 5
+e. 3, 5
+
+35. The force developed by a DC motor is affected by:  
+ 1. motor casing  
+ 2. shaft material  
+ 3. flux density  
+ 4. current through armature conductors  
+ 5. conductor length
+a. 1, 2
+b. 1, 2, 3
+c. 2, 3, 4
+d. 2, 4, 5
+*e. 3, 4, 5
+
+36. The force in newtons multiplied by the radius of the armature in metres is equal to:
+a. speed in rpm
+b. power in newton-metres
+c. power in watts
+*d. torque in newton-metres
+e. torque in watts
+
+37. The purpose of compensating windings is the same as:
+a. brushes
+b. commutator
+c. field windings
+*d. interpoles
+e. slip rings
+
+38. The purpose of interpoles is to:
+a. reduce sparking in AC machines
+b. transfer voltage from slip rings to a commutator
+c. transfer current from slip rings to brushes
+*d. oppose the field caused by armature conductors
+e. control generator speed
+
+39. The speed of a shunt motor is ________ proportional to the field flux and the speed of a series motor is _______ proportional to the field flux.
+a. directly, directly
+b. directly, inversely
+c. inversely, directly
+*d. inversely, inversely
+e. directly, not
+
+40. The torque developed by a motor may be measured by means of a:
+a. ammeter
+b. pulley
+c. ohmmeter
+*d. prony brake
+e. wattmeter
+
+41. The torque of the cumulative compounded motor:
+a. is greater than a series motor
+b. is less than a shunt motor
+c. has a rising characteristic
+*d. has a falling characteristic
+e. has a flat characteristic
+
+42. The torque of the differentially compounded motor:
+a. is greater than a series motor
+b. is less than a shunt motor
+c. has a flat characteristic on heavy loads
+d. has a falling characteristic
+*e. has a rising characteristic
+
+43. The type of braking of motors used with elevators and hoists is:
+*a. dynamic braking
+b. mechanical braking
+c. potential braking
+d. potential reversal
+e. reactive braking
+
+44. The ______ of DC motors is readily controlled by variation of either the armature current or field strength.
+a. load
+b. power
+*c. speed
+d. current
+e. resistance
+
+45. The ___________ DC generator requires the field winding to be wound with wire of a relatively large cross-sectional area .
+a. compound
+b. long compound
+c. short compound
+d. shunt
+*e. series
+
+46. There are three main types of DC generators, they are:  
+ 1. compound  
+ 2. compound long shunt  
+ 3. compound short shunt  
+ 4. series  
+ 5. shunt
+a. 1, 2, 3
+b. 1, 2, 4
+c. 1, 3, 5
+*d. 1, 4, 5
+e. 2, 3, 4
+
+47. These types of DC motors are used where a constant speed motor is required:
+*a. shunt
+b. cumulative-compound
+c. differential compound
+d. series
+e. long compound
+
+48. These types of DC motors are used where starting against heavy loads such as crane work is required:
+a. cumulative compound
+*b. series
+c. differential compound
+d. shunt
+e. long compound
+
+49. In this type of DC motor, speed is controlled by either inserting a rheostat in series with the field winding, the armature winding, or both:
+*a. shunt
+b. differential-compound
+c. series
+d. cumulative-compound
+e. AC controller
+
+50. This type of DC motor speed is controlled by inserting resistance in the armature circuit:
+a. cumulative-compound
+*b. series
+c. differential-compound
+d. shunt
+e. additive
+
+51. Variation of the field flux in a DC motor produces a (an) ______________ variation of speed.
+a. direct
+*b. inverse
+c. exponential
+d. smaller
+e. no change
+
+52. Variation of the voltage across the armature terminals of DC motors produces:
+a. an inverse variation of speed
+b. an inverse variation of field flux
+c. a direct variation of field flux
+*d. a direct variation of speed
+e. it cannot be varied or changed
+
+53. Voltage regulators in DC generators sense the generator ______________ voltage and vary the current through the field windings in response to the desired ______________ voltage.
+a. reactive, imaginary
+b. input, input
+c. input, output
+d. output, input
+*e. output, output
+
+54. What effect on the speed of a DC motor does controlling the field current have?
+*a. Weakening the field increases its speed and strengthening the field will slow the motor down.
+b. Little or no effect.
+c. Weakening the field decreases its speed and strengthening the field will speed the motor up.
+d. Increasing the field current will proportionally increase speed.
+e. if the currents is increased or decreased from its critical value a DC motor’s speed will decrease
+
+55. What operating characteristic is common to all DC motors?
+a. torque increases very rapidly at low speeds.
+b. ability to handle sudden heavy loads
+*c. ease of speed control
+d. ability to start against heavy loads
+e. increase in speed as load decreases
+
+56. What type of automatic DC motor starters are sensitive to voltage and will act to cut out the armature resistance in steps as the motor back emf builds up?
+a. current limit
+*b. counter emf
+c. voltage limit
+d. time limit
+e. capacitive limiters
+
+57. What type of automatic DC motor starters measure the armature current flow and reduce the resistance in the circuit as the starting current decreases:
+a. counter-emf
+b. current-controller
+*c. current-limit
+d. voltage-limit
+e. capacitive speed limiter
+
+58. What type of windings are used to connect the armature coils to the commutator in high voltage DC motors?
+a. combination lap and wave
+b. delta
+*c. wave
+d. lap
+e. wye-delta
+
+59. When a DC motor is stopped by changing its connections so that it ceases to take supply as a motor and begins to produce electricity as a generator, it is called:
+a. plugging
+*b. regenerative or dynamic braking
+c. jogging
+d. power reversal braking
+e. reduction generation
+
+60. Which of the following methods is mainly used to regulate voltage in a DC generator?
+*a. changing the strength of the magnetic field by varying the current through the field winding
+b. changing the armature rotation speed
+c. changing the number of conductors in the armature
+d. adjusting the conductor arrangement
+e. capacitors
+
+61. Which type of DC motor has excellent starting torque, good constant speed characteristic and will not run away under no-load conditions:
+a. series
+b. differential compound
+*c. cumulative compound
+d. shunt
+e. series/compound
+
+62. _________________ of a DC generator or motor may be found by a calculation involving losses or by the measurement of total input power and the total output power.
+*a. efficiency
+b. power
+c. voltage
+d. actual power
+e. reactive power
+
+63. Which of the following is not an application of a DC generator:
+a. welding and battery charging
+b. excitation of large alternators and emergency power
+*c. large power generation
+d. communication systems
+e. electrolysis
+
+
+Chapter 3
+
+1. A quick acting positive control of alternator __________ is essential as large __________ variations are not acceptable to electrical consumers.
+a. capacitance, inductance
+b. inductance, capacitance
+c. capacitance, capacitance
+d. resistance, resistance
+*e. voltage, voltage
+
+2. A synchroscope gives an accurate indication of:
+a. paralleling alternators' frequency.
+b. paralleling alternators' frequency and current.
+c. paralleling alternators' current.
+*d. paralleling alternators' phase relationship between the two voltages and frequency.
+e. voltage and speed
+
+3. Alternators that have cylindrical-type rotors are driven by:
+a. turbines.
+b. water turbines.
+*c. steam and gas turbines.
+d. diesel engines.
+e. solar power
+
+4. An AC generator cannot supply its own field current. The field excitation must be:
+*a. direct current
+b. alternating current
+c. inductive current
+d. capacitive current
+e. inductive or capacitive current
+
+5. An AC generator field voltage is usually between:
+a. 220 V and 440 V
+b. 60 V and 120 V
+c. 100 V and 440 V
+*d. 100 V and 250 V
+e. 10 000 V and 14 000 V
+
+6. An AC generator voltage regulator is a device that:
+a. dissipates voltage quickly as a current through the field discharge resistor.
+b. allows the voltage produced to run at 120 electrical degrees apart.
+*c. causes the excitation of the generator to be automatically raised or lowered.
+d. allows the terminal voltage to be 1.73 times the phase winding voltage.
+e. controls the speed of the generator driver
+
+7. For AC generators to be synchronized what conditions must be met?
+a. the input and output voltages must be equal.
+b. the frequencies and loads must be equal.
+*c. the output voltages must be equal and in phase and the frequencies must be the same.
+d. output voltages must be in phase and the frequencies must be the same.
+e. they must be in the same plant building
+
+8. For two alternators operating in parallel, the load division between the machines must be obtained without causing a change in:
+*a. frequency.
+b. voltage.
+c. amps.
+d. kilovars.
+e. resistance
+
+9. How many poles does a 60 cycle alternator running at 3600 rpm have?
+*a. 2
+b. 6
+c. 4
+d. 8
+e. 15
+
+10. In an alternator the magnitude of the generated voltage depends upon:
+a. fixed frequency.
+*b. DC field excitation.
+c. stator speed.
+d. reactance of the armature windings.
+e. physical size of the alternator
+
+11. Leading power factor loads will:
+*a. tend to raise the alternator voltage
+b. cause the alternator voltage to drop
+c. have no effect on the alternator voltage
+d. result in a lagging characteristic
+e. have only resistance.
+
+12. Most large AC generators are of the stationary armature type.  What is the main reason behind this?
+a. it is easier to excite a rotating rotor.
+b. a permanent magnet rotor cannot be used.
+*c. the slip rings do not have to carry the generator power output.
+d. multiphase outputs can be generated.
+e. it does not require the use of commutators
+
+13. One volt is produced when _____ line(s) of magnetic flux are cut per second.
+a. 1
+b. 10
+c. 100
+*d. 10^8
+e. 10^18
+
+14. The amount of any generated emf depends upon the:
+a. voltage generated
+b. voltage applied to the rotor
+c. number of conductors
+d. speed of the driver
+*e. rate at which magnetic lines of flux are cut
+
+15. The main limitation on AC generator output from any given turbo- alternator frame is:
+a. construction cost.
+*b. amount of heat that can be dissipated from the rotor.
+c. size of field excitation required.
+d. when maximum induced voltage is reached in the field current.
+e. required speed
+
+16. The ratio of the field current required to produce rated voltage at rated speed and no load to the field current required to circulate rated stator current when operating at rated speed under sustained short-circuit conditions is called:
+a. field-speed ratio.
+*b. short-circuit ratio.
+c. short-circuit-field-current ratio.
+d. field-stator current ratio.
+e. current-torque ratio
+
+17. The wye connection windings in three phase alternators allows the:
+a. terminal voltage to equal the phase winding voltage.
+*b. terminal voltage to be 1.73 times the phase winding voltage.
+c. phase winding voltage to be 1.73 times the terminal voltage.
+d. terminal voltage to be twice as high as the phase winding voltage.
+e. terminal voltage to be less than the phase winding voltage.
+
+18. The __________ of an AC generator carries the field windings, supplied through brush gear and slip-rings.
+a. end shields
+b. casing
+c. bearings
+*d. rotor
+e. stator
+
+19. The __________ of an AC generator consists of a magnetic steel core, built up in laminated sheets.
+a. brush mountings
+b. end shields
+c. brushes
+d. shaft
+*e. stator
+
+20. This type of AC generator voltage regulator controls the movement of a motor-operated rheostat in the generator field-circuit using an auxiliary apparatus.  Its used in large plants.
+a. voltage adjustor
+b. auto regulator
+*c. indirect acting rheostatic regulator
+d. static regulator
+e. governor
+
+21. This type of AC generator voltage regulator gives quick response and close regulation.  It adjusts the field strength directly.
+a. static regulator.
+*b. direct acting rheostatic regulator.
+c. auto regulator.
+d. voltage adjuster.
+e. governor
+
+22. What controls the exciter current to the field winding to compensate for changes in output voltage in AC generators?
+a. capacitors
+*b. regulators
+c. condensers
+d. rectifiers
+e. brushes
+
+23. What determines the frequency that is generated from an AC generator?
+a. number of poles
+b. speed
+*c. speed and number of poles
+d. size of fuel coil and speed
+e. physical size
+
+24. What determines the power factor of an AC generator system?
+a. voltage at the load terminals.
+*b. the characteristics of the load connected.
+c. the generator speed.
+d. the field strength.
+e. the resistance in the system
+
+25. Why must AC generators be driven at a definite constant speed?
+a. keeps voltage constant.
+b. keeps output power constant.
+*c. keeps frequency correct.
+d. keeps voltage and frequency constant.
+e. due to centrifugal force
+
+26. In AC generators with revolving armatures, what are used to connect the rotating coils to the brushes and thus to an external circuit?
+a. commutators
+*b. slip rings
+c. magnetic lines of flux
+d. interpole connectors
+e. wire connections
+
+
+Chapter 4
+
+1. A capacitor start motor is very similar to a:
+a. three phase motor
+b. shaded pole motor
+c. DC motor
+*d. resistance start (split phase) motor
+e. universal motor
+
+2. A capacitor-start single phase motor uses a capacitor to achieve:
+a. voltage displacement.
+*b. current phase displacement.
+c. magnetic repulsion.
+d. minimal eddy currents.
+e. maximum torque once the motor is up to speed
+
+3. A DC motor that can operate with an AC power supply is a ______ motor.
+a. reluctance
+b. repulsion
+c. shaded pole
+d. synchronous
+*e. universal
+
+4. A four pole induction motor has a synchronous speed of 1800 rpm. The actual rotor speed when measured with a tachometer is 1764 rpm. What percentage slip is there?
+*a. 2
+b. 4
+c. 10
+d. 15
+e. 98
+
+5. A four-pole induction motor supplied from a 50 hertz supply will have synchronous speed of:
+a. 1800 rpm.
+*b. 1500 rpm.
+c. 1200 rpm.
+d. 1000 rpm.
+e. 3000 rpm.
+
+6. A shaded pole motor: 
+ 1. is expensive 
+ 2. runs at 10% to 25% of synchronous speed 
+ 3. can be built in size from about 3 to 75 watts 
+ 4. has low starting torque 
+ 5. cannot be reversed unless specially constructed
+a. 1, 2, 3
+b. 1, 3, 4, 5
+c. 2, 3, 4
+*d. 2, 3, 4, 5
+e. 3, 4, 5
+
+7. A simple AC motor has a centrifugal switch built into it. What is it for?
+a. to prevent overspeeding.
+*b. to operate starting circuits.
+c. to maintain the motor at synchronous speed.
+d. to reduce the running current of the motor.
+e. to turn the motor on
+
+8. In a synchronous motor the source of the magnetic field of the rotor is DC supplied from an external force therefore __________ which is so essential in an induction motor is absent in this motor.
+a. voltage regulation
+b. unity power factor
+*c. slip
+d. frequency of supply
+e. voltage
+
+9. An AC motor which has a polyphase winding of the same number of poles as the stator, and the terminals are brought out to slip rings so that external resistance may be introduced is a:
+*a. wound rotor.
+b. split phase rotor.
+c. squirrel-cage rotor.
+d. synchronous rotor.
+e. series/shunt
+
+10. How is the power factor altered in a synchronous motor?
+a. changing frequency
+*b. changing DC field excitation
+c. adjusting supply voltage
+d. increasing load
+e. varying the driver
+
+11. If the supply frequency is fixed the design speed of a squirrel-cage induction motor can only be changed by:
+a. adjusting the voltage.
+b. changing the supply leads.
+*c. changing the number of poles.
+d. cannot be altered as it's a constant speed motor.
+e. changing the end shields
+
+12. In a synchronous motor as the field current increases the stator supplies a smaller component of current.  How will this effect the power factor?
+*a. the power factor increases
+b. no change in power factor
+c. the power factor decreases
+d. causes a lagging power factor
+e. increases the inductance in the circuit
+
+13. In an induction motor, to obtain a greater torque the rotor is given:
+a. more resistance
+b. less resistance
+c. more reactance
+*d. more resistance and less reactance
+e. more reactance and less resistance
+
+14. Intermittent or sudden heavy loads on an AC motor can slow it down excessively because motor speed is what produces cemf (back emf). What does this limit through the windings?
+a. short-circuiting
+*b. current flow
+c. voltage
+d. power factor
+e. magnetic flux
+
+15. The difference in synchronous speed of the motor and the actual speed of the rotor is called:
+a. induction.
+b. speed performance.
+*c. slip.
+d. speed regulation.
+e. lag
+
+16. The efficiency of synchronous motors is, in general, _________ induction motors of the same horsepower and speed ratings.
+a. the same as
+b. lower than
+*c. higher than
+d. variable in comparison to
+e. these motors cannot be compared in terms of efficiency
+
+17. The maximum torque value that can be developed by a synchronous motor without dropping out of synchronism, and is usually 150% to 200% of the rated torque output is called:
+a. breakdown point
+*b. pullout torque
+c. locked motor torque
+d. torque breakdown
+e. operating torque
+
+18. The point of maximum torque for an induction motor is called:
+a. locked motor torque
+*b. breakdown point
+c. maximum rotor torque
+d. torque breakdown
+e. stall point
+
+19. The power factor of a lightly loaded induction motor will:
+*a. be very low
+b. have a leading power factor
+c. be the same as a heavily loaded motor
+d. be very high
+e. be unity
+
+20. The power factor of an induction motor, even at full load, will not exceed ________ percent.
+a. 50
+b. 60
+c. 70
+*d. 90
+e. 100
+
+21. The rotation speed of the field of an induction motor is:
+*a. directly proportional to the frequency but inversely proportional to the number of pairs of poles.
+b. directly proportional to the frequency only.
+c. directly proportional to the number of pairs of poles and inversely proportional to the frequency.
+d. directly proportional to both the frequency and number of pairs of poles.
+e. the same as synchronous speed
+
+22. The rotor of this AC motor consists of a cylindrical core made from steel laminations.  Copper bars are mounted near the surface and are connected at the ends to copper end rings.
+a. synchronous
+b. wound-rotor
+c. universal
+*d. squirrel-cage
+e. wire wound
+
+23. The starting torque of a synchronous motor is almost nil, since the stationary poles are alternately attracted and repelled by the revolving stator field. How is this counteracted in most cases?
+a. by using full-line voltage starting.
+b. by using series-resistance starting.
+*c. by having a squirrel-cage damper winding built into the faces of the rotor.
+d. by using some form of reduced-voltage starting or part winding starting.
+e. using DC to jump start the motor
+
+24. The wound rotor construction of a wire wound induction motor:
+a. allows for control of the motor speed
+b. provides a high starting torque
+*c. allows for control of the motor speed and provides a high starting torque
+d. provides a low starting torque
+e. allows for control of the motor speed and provides a low starting torque
+
+25. The __________ is the stationary part of an induction motor and consists of a cylindrical laminated core that is pressed in a frame.
+a. commutator
+b. slip rings
+c. casing
+d. rotor
+*e. stator
+
+26. These motors are fractional horsepower AC motors specially designed for use with DC or AC power. If they're operating on AC the current reversals affect both field and armature so that the motor direction isn't changed. They'll run at 3,500-20,000 rpm and have high starting torque.
+a. reversing motors
+*b. universal motors
+c. shaded pole motors
+d. split phase motors
+e. squirrel cage
+
+27. These single-phase motors have a rotor that is constructed like a DC motor armature with a centrifugally controlled mechanism to short-circuit the commutator when the motor reaches 75% of rated speed. They are suitable for applications requiring a strong starting torque and fairly constant speed from no load to full load.
+*a. repulsion, start induction motor
+b. universal motors
+c. capacitor start motor
+d. resistance start motor
+e. squirrel cage
+
+28. This type of AC motor can be used in locations where there is a possibility of an explosion due to arcing because brushes and slip rings are not required.
+a. universal
+b. split phase
+c. synchronous
+*d. squirrel-cage
+e. series
+
+29. This type of AC motor has no electrical connection from the rotor winding to any source of electricity.
+a. synchronous
+*b. induction
+c. universal
+d. shunt
+e. series DC
+
+30. Torque is produced in an induction motor by the interaction of:
+a. currents in the stator and rotor
+b. voltage in the stator
+c. currents and voltages in the stator and rotor
+d. voltages in the stator and rotor
+*e. stator and rotor magnetic fluxes
+
+31. What type of motor can be operated as capacitors to improve a plant's power factor?
+a. universal
+b. induction
+*c. synchronous
+d. split-phase
+e. wire wound
+
+32. When a squirrel cage induction motor is started with full line voltage the starting __________ may be 6 times the rated __________ of the motor.
+*a. current, current
+b. resistance, resistance
+c. inductance, current
+d. capacitance, current
+e. inductance, capacitance
+
+33. Why is induction motor torque low at no load?
+a. because of percent slip.
+b. because of low starting current.
+*c. because there is only a slight difference between the rotor speed and the synchronous speed of the stator flux.
+d. because there is a large difference between the rotor speed and the synchronous speed of the stator flux.
+e. there is no difference between low and high loads
+
+34. This type of AC motor operates at constant speed and its power factor is under the control of the operator.
+*a. synchronous
+b. induction
+c. universal
+d. repulsion induction
+e. wound induction
+
+
+Chapter 5
+
+1. A transformer test where the high voltage winding is used as the primary and the low voltage winding is short circuited is called the short circuit test and is used to measure:
+a. exacting current.
+*b. copper losses.
+c. voltage.
+d. transformer current.
+e. transformer ratio
+
+2. An AC device which transfers energy from one AC circuit to another AC circuit with a change in voltage but no change in frequency is a:
+a. rectifier
+b. diode
+*c. transformer
+d. transistor
+e. tubes
+
+3. An open circuit test on a transformer is used to measure:
+a. core losses only.
+b. exciting current.
+*c. primary current and core losses.
+d. voltage and core losses.
+e. voltage
+
+4. How are transformers usually rated?
+a. kilowatts
+b. voltages
+c. kilovars
+d. percentage voltage change
+*e. kva
+
+5. In an open circuit test on a transformer a voltmeter measures the primary voltage.  It is then disconnected and a reading is taken with a wattmeter.  The wattmeter indicates what in watts?
+*a. core losses
+b. power
+c. efficiency
+d. power losses
+e. resistance
+
+6. An insulating gas used in sealed,dry-type, self-cooled transformers may be:
+a. hydrogen
+b. carbon monoxide
+c. sulphur dioxide
+d. oxygen
+*e. nitrogen
+
+7. Mutual inductance is used on a simple transformer to:
+a. reduce the current flowing in the primary winding.
+*b. induce a voltage between the windings.
+c. increase the inductance of the coils.
+d. increase the voltage in the secondary windings.
+e. provide a continuous electric connection
+
+8. The following are true about transformers: 
+ 1. low efficiency 
+ 2. high efficiency 
+ 3. they have copper losses 
+ 4. they do not have core losses 
+ 5. they have core losses
+a. 1, 2, 3
+b. 1, 3, 5
+c. 2, 3, 4
+*d. 2, 3, 5
+e. 3, 4
+
+9. The low voltage winding of a transformer is insulated and usually placed:
+a. on a separate core from the high voltage winding
+b. in a shell type transformer, on the center core piece
+c. on the primary side of the transformer
+d. over top of the high voltage winding
+*e. next to the core and under the high voltage winding
+
+10. The output from a potential transformer used for metering will usually be:
+a. 5A
+b. 5V
+c. 25V
+*d. 120V
+e. 220V
+
+11. The type of transformer used to measure current is:
+*a. current
+b. auto
+c. instrument
+d. isolating
+e. potential
+
+12. The type of transformer used to measure voltage is:
+a. current
+b. auto
+c. instrument
+d. isolating
+*e. potential
+
+13. To increase the KVA capacity of a large transformer:
+a. use dry cooling
+b. use liquid immersed cooling
+*c. use supplemental cooling
+d. locate it outside
+e. use watts
+
+14. To reduce leakage flux in a transformer:
+a. in a shell core design, high voltage windings are on the outside legs
+b. in a shell core design, low voltage windings are on the outside legs
+c. in a core design, the primary winding is on one leg and the low voltage winding is on the other leg
+d. low and high voltage windings are wound on different legs
+*e. low and high voltage windings are wound on the same legs of a core
+
+15. Transformer losses consist of:
+a. core losses only.
+b. copper losses only.
+c. core losses and eddy current losses.
+*d. core and copper losses.
+e. inductance and capacitance
+
+16. Transformer oil acts as a (an) __________ and a (an) __________.  
+ 1. conductor  
+ 2. coolant  
+ 3. electrical conductor  
+ 4. insulator  
+ 5. thermo blanket
+a. 1, 2
+b. 1, 2, 4
+c. 1, 2, 5
+*d. 2, 4
+e. 4, 5
+
+17. Transformer terminals have standard markings. High-voltage winding terminals are indicated with _____ and low-voltage winding terminals are indicated with _______.
+*a. H, X
+b. X, H
+c. L, H
+d. H, L
+e. HV, LV
+
+18. Transformer with output of less than 500 KVA are termed:
+a. power transformers.
+*b. distribution transformers.
+c. step up transformers.
+d. constant current transformers.
+e. high amperage transformers
+
+19. Transformers are constructed to improve their efficiency by:
+a. having a single winding, ie autotransformer.
+b. winding the coils with copper.
+*c. laminating the core.
+d. increasing core size.
+e. using ceramic cores
+
+20. Transformers with output of 500 KVA and more are termed:
+*a. power transformers.
+b. distribution transformers.
+c. step up transformers.
+d. constant current transformers.
+e. high voltage transformers
+
+21. What will happen to a transformer if the primary circuit voltage is increased when already close to saturation?
+a. the secondary will overheat.
+*b. there will be a sharp increase in current.
+c. there will be increased leakage of magnetic flux.
+d. the copper losses will increase.
+e. makes no differences
+
+22. When a transformer is operating under load, heat is generated:  
+ 1. by the voltage  
+ 2. in the primary winding  
+ 3. in the secondary winding  
+ 4. in the core  
+ 5. by the supply voltage
+a. 1, 2, 3, 4
+b. 1, 4, 5
+*c. 2, 3, 4
+d. 3, 4, 5
+e. 4, 5
+
+23. When connecting two transformers in parallel, the following conditions should be met. They should have the same: 
+ 1. voltage ratings 
+ 2. kVa capacity 
+ 3. impedance 
+ 4. mass 
+ 5. polarities
+a. 1, 2, 4
+b. 1, 2, 3, 4
+*c. 1, 2, 3, 5
+d. 2, 3, 4
+e. 3, 4, 5
+
+24. When the current flowing through the secondary winding increases:
+a. the primary counter emf increases
+b. Lenz’s law does not apply to transformers
+c. the current flowing through the primary will decrease
+*d. more current flows through the primary winding
+e. there is not change in current flow through the primary
+
+25. When the secondary winding of a transformer is left open circuit, why is there less current in the primary than when there is a load on the secondary?
+a. the secondary current induces a back emf which reduces the primary current.
+*b. it is essentially a pure inductance so has a high resistance.
+c. there is a mutual inductance between the windings.
+d. there is no phase difference between the windings.
+e. this statement is not true
+
+26. When voltage or current quantities to be measured are too large for the meters to handle, __________ transformers are used.
+a. current
+b. auto
+*c. instrument
+d. isolating
+e. voltage
+
+
+Chapter 6
+
+1. A device designed for the interruption of short circuits is:
+*a. circuit breaker
+b. diode
+c. fuse or diode
+d. switch
+e. transistor
+
+2. A device designed for the interruption of short circuits is:
+*a. circuit breaker
+b. diode
+c. fuse or diode
+d. switch
+e. transistor
+
+3. A device which is designed to open a current-carrying circuit under abnormal conditions without injury to itself is a:
+a. fuse
+*b. circuit-breaker
+c. relay
+d. over-load protective device
+e. diode
+
+4. A ground fault interrupter senses __________ leakage to ground and then causes an interconnected overcurrent device to trip open the faulted circuit.
+*a. current
+b. capacitance
+c. inductance
+d. inductance and capacitance
+e. voltage
+
+5. A Minimum Oil Breaker uses ___________ as much oil as a Bulk Oil Breaker?
+a. Half
+b. One third
+c. One quarter
+*d. One tenth
+e. Two thirds
+
+6. At what level do larger current moulded-case breakers have instant tripping for short-circuit currents?
+a. 3 times name plate breaker rating
+b. 5 times name plate breaker rating
+c. 9 times name plate breaker rating
+*d. 10 times name plate breaker rating
+e. 15 times name plate breaker rating
+
+7. How are contactors rated?
+a. To match voltage of the control circuit and continuous current of the applied load
+b. To match continuous current of the control circuit and the voltage of the applied load
+c. To match voltage and continuous current of the control circuit
+*d. To match voltage and continuous current of the applied load
+e. To match the voltage and continuous current of the control circuit plus the applied load
+
+8. How often should breakers above 15 kV have a complete inspection as recommended by most manufacturers?
+a. Once a month
+b. Once a day
+*c. Every 6 to 12 months
+d. Every 2 to 4 weeks
+e. Every 3 to 6 months
+
+9. Identify which statements describe features of an induction type electromechanical relay?
+a. Current transformer circuit produces a magnetic field strong enough to attract the plunger
+*b. Provides a response time that increases with the magnitude of current*
+c. Time delay can be built into the relay in the form of a mechanical dashpot
+d. A rotor and stator are involved in the operation of the relay*
+e. The distance between the contacts can be adjusted to provide a time delay.*
+f. The amount of torque produced and how fast the disc spins depend on the magnitude of the current in the stator*
+g. The plunger moves in the upward direction, which relays a signal to trip a breaker.
+
+10. If a circuit full load is calculated at 94 amps, what size breaker would be required by code?
+a. 70
+b. 80
+c. 90
+d. 100
+*e. 125
+
+11. If a transformer has an impedance of 5%, what is the maximum current it can deliver in the case of a short circuit across the 2ndary terminals?
+a. 10 times full load rating
+b. 15 times full load rating
+*c. 20 times full load rating
+d. 25 times full load rating
+e. 5 times full load rating
+
+12. In a DC contactor, what is the purpose of the blowout coil?
+a. Shifts the arc to the arcing chute and the moveable contact
+*b. Shifts the arc to the arcing horn and the stationary contact
+c. Shifts the arc to the arcing horn and the moveable contact
+d. Amplifies the arc and in so doing, blows it out
+e. Creates a flux field which operates in parallel to the arc formed with the contacts separate
+
+13. In a differential protection relay system, where would the protective relay send a signal to?
+a. Generator
+b. Current transformer
+*c. Downstream breaker
+d. Upstream breaker
+e. Power transformer
+
+14. In a large Air Break Circuit Breaker, what is used to close the breaker contacts?
+a. Bimetallic element action
+*b. Spring action
+c. Solenoid action
+d. Hydraulic action
+e. Counter-weight action
+
+15. In a low-voltage air moulded-case circuit breaker, what is used to open the breaker contacts?
+a. Bimetallic element action
+*b. Spring action
+c. Solenoid action
+d. Hydraulic action
+e. Counter-weight action
+
+16. In an Air Blast Circuit Breaker, what replaces the ionized matter removed from the open contacts gap?
+a. Insulating oil
+b. Hydrocarbon fluid
+*c. Air
+d. Nitrogen
+e. Carbon dioxide
+
+17. In the thermal overload relay shown here, what level of imbalance would be required to cause a trip? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_06_07.jpg]
+a. 20%
+*b. 12%
+c. 2%
+d. 22%
+e. 200%
+
+18. In the wiring diagram, which letter represents the location of a breaker with a 200 A frame size? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_06_01.jpg]
+a. A
+b. B
+c. C
+d. D
+*e. E
+
+19. What are magnetic contactors used for?
+a. To adjust the load on a circuit
+b. To monitor the load on a circuit
+*c. To switch the load on a circuit
+d. To maintain the load on a circuit
+e. To cut the load on a circuit due to short circuit
+
+20. What are SSR?
+a. Sound sensitive relays
+b. Solid system relays
+*c. Semiconductor relays
+d. Silent state relays
+e. System Semiconductor relays
+
+21. What danger exists when a circuit is in an overcurrent condition which persists?
+a. Extreme decrease in temperature
+b. Extreme increase in resistance
+*c. Extreme increase in temperature
+d. Extreme increase in noise
+e. Extreme decrease in impedance
+
+22. What does Kirchoff’s current law imply?
+a. In an ideal generator, current entering and leaving the generator must be equal to zero
+*b. In an ideal generator, current entering and leaving the generator must be equal
+c. In an ideal generator, current entering and leaving the generator must be doubled
+d. In an ideal generator, current entering and leaving the generator must be tripled
+e. In an ideal generator, current entering and leaving the generator must be quadrupled
+
+23. What happens when there is an open circuit in the supply to the power transformer feeding a motor?
+a. Causes twice as much current to flow in two phases of the motor
+*b. Causes twice as much current to flow in one phase of the motor as in either of the other two phases
+c. Causes three times as much current to flow in one phase of the motor as in either of the other two phases
+d. Causes three times as much current to flow in two phases of the motor
+e. Causes the normal amount of current to flow in two phases of the motor and zero in the other
+
+24. What impact does temperature have on breaker continuous rating?
+a. Higher temperature; higher rating
+*b. Higher temperature; lower rating
+c. Lower temperature; lower rating
+d. Lower temperature; higher rating
+e. All temperatures; same rating
+
+25. What is a device designed to open the circuit automatically on a predetermined overcurrent without damage to itself?
+a. Single-Element Fast-Acting Fuse
+b. Current-Limiting Fuse
+c. Expulsion Fuse
+*d. Circuit Breaker
+e. Dual-Element Time-Delay Fuse
+
+26. What is a group of common parts which can include an interchangeable trip unit called?
+a. Breaker
+b. Fuse
+c. Housing
+*d. Frame
+e. Transformer
+
+27. What is a key characteristic of a Vacuum Circuit Breaker?
+a. Interrupts the flow of short circuit current by separating contacts using a vacuum mechanism.
+b. Uses a vacuum type detector to identify an overcurrent situation
+*c. Interrupts the flow of short circuit current by separating contacts in a vacuum chamber.
+d. Uses a vacuum mechanism to trigger the tripping linkage
+e. Uses a vacuum stainless steel bellows to drive the tripping linkage to the main contacts
+
+28. What is interrupting capacity as it relates to breakers or fuses?
+a. The maximum capability of a device to safely close a circuit
+*b. The maximum capability of a device to safely open a circuit
+c. The maximum capability of a device to safely switch voltages
+d. The maximum capability of a device to safely interrupt or adjust the amperage
+e. The maximum capability of a device to safely interrupt a circuit due to a temperature change
+
+29. What is it called when extremely high voltages ionizes air and thereby maintains an arc?
+a. Returning Voltage
+*b. Restriking Voltage
+c. Reoccurring Voltage
+d. Remaking Voltage
+e. Rebreaking Voltage
+
+30. What is meant by the fuse rating?
+a. maximum voltage carried through a fuse.
+b. operating voltage of the fuse.
+c. operating current of the fuse.
+*d. maximum current the fuse can carry before it melts and opens the circuit.
+e. the maximum power that it can carry
+
+31. What is one important distinction about switches?
+a. They do not operate manually
+*b. They do not operate automatically
+c. They always have fuses incorporated in their design
+d. They can never be opened under load
+e. They are always operated under load
+
+32. What is the area between the CT locations of a differential relay called?
+a. Monitored zone
+b. Projected zone
+*c. Protected zone
+d. Relay Monitored zone
+e. Scanned zone
+
+33. What is the basis of operation of a directional relay?
+*a. The phase angle between the two currents that flow in the actuation coils
+b. The current differential between the two currents that flow in the actuation coils
+c. The voltage differential between the two signals that flow in the actuation coils
+d. The voltage and current alignment per phase at the actuation coils
+e. The phase strength between the two currents that flow in the actuation coils
+
+34. What is the continuous rating of a breaker or fuse?
+a. The ability to interrupt a certain maximum amount of current
+*b. The ability to continuously carry a certain amount of current
+c. The ability to interrupt a certain maximum amount of voltage
+d. The ability to carry a certain amount of voltage
+e. The ability to continuously monitor a certain level of impedance
+
+35. What is the difference between an induction cup and an induction disc relay?
+a. Generally the induction disc relay has a faster response time
+*b. Generally the induction cup relay has a faster response time
+c. Generally the induction cup relay is capable of developing less torque
+d. Generally the induction disc relay has a stronger signal
+e. Generally the induction cup relay has a wider operating range
+
+36. What is the purpose of a pole shader?
+a. Prevent the magnetic pull from getting too strong in a DC contactor
+*b. Prevent the magnetic pull from dropping to zero in an AC contactor
+c. Prevent the magnetic pull from dropping to low in a DC contactor
+d. Control the length of the arc in the vicinity of the blowout coil
+e. Control the direction of the arc so it travels towards the stationary contact
+
+37. What is the relationship between time and current as it relates to breakers and fuses?
+a. Linear inverse meaning the higher the current the faster the device operates
+b. Linear direct meaning the higher the current the more time is available for the device to operate
+*c. Non linear inverse meaning the higher the current the faster the operation on a non linear curve
+d. Non linear direct meaning the higher the current the more time is available on a non linear curve
+e. Direct action meaning when the maximum is reached, the fuse or breaker will open immediately
+
+38. What is the “recommended maximum starts over time” guidelines for motors initially at ambient temperature?
+a. Four starts in succession, coasting to reset between starts
+*b. Two starts in succession, coasting to reset between starts
+c. Five starts in succession, coasting to reset between starts
+d. Five starts in succession, coasting to reset between starts or two immediate starts with no coasting
+e. Three starts in succession, coasting to reset between starts or one immediate start with no coasting
+
+39. What is used on larger current moulded-case breakers to operate the tripping linkage?
+a. Bimetallic element
+b. Spring action and Bimetallic element
+c. Magnetic force
+d. Electronics & Magnetic force
+*e. Bimetallic element & Magnetic force
+
+40. What is used to control the arc in a plain break type Oil-Immersed Circuit Breaker?
+*a. Head of oil and pressure in the confined space
+b. Arc control shield
+c. Arc control shield and head of oil
+d. Pressure in the confined space and arc chute
+e. Pressure of oil and plain break forked contactors
+
+41. What is used to direct the arc and ionized gases away from the current carrying contacts of a breaker?
+a. Arc Shirt
+b. Anti-Arc Fluid Bath
+*c. Arc Chute
+d. Arc Sheet
+e. Arc Resonator
+
+42. What overload setting is normal for I^2t relays on continuous rated motors?
+a. 10%
+*b. 15%
+c. 30%
+d. 50%
+e. 40%
+
+43. What percentage of a breaker continuous rating can be applied by electrical code?
+a. 60
+b. 70
+*c. 80
+d. 90
+e. 100
+
+44. What relay type is common on large motors above 50 kW?
+*a. Instantaneous overcurrent relays supplied from CT’s
+b. Long-time inverse-time overcurrent relays supplied from PT’s
+c. Long-time inverse-time overcurrent relays supplied from CT’s
+d. Instantaneous overcurrent relays supplied from PT’s
+e. Replica type thermal-overload relays supplied from CT’s
+
+45. What relay type is recommended for use with essential service motors that are prone to locked rotor?
+a. Instantaneous overcurrent relays adjusted to pickup at 150 to 200% of rated motor current
+b. Long-time inverse-time overcurrent relays adjusted to pickup at 200 to 300% of rated motor current
+c. Long-time inverse-time overcurrent relays adjusted to pickup at 120 to 150% of rated motor current
+*d. Instantaneous overcurrent relays adjusted to pickup at 200 to 300% of rated motor current
+e. Replica type thermal-overload relays adjusted to pickup at 120 to 150% of rated motor current
+
+46. What should an overspeed protection element be set at on a generator?
+a. 2 to 6% above the full load rejection speed
+*b. 3 to 5% above the full load rejection speed
+c. 4 to 8% above the full load rejection speed
+d. 1 to 5% above the full load rejection speed
+e. 7 to 9% above the full load rejection speed
+
+47. What single line diagram number has the ANSI assigned to identify protective relays?
+a. 56
+b. 64
+*c. 87
+d. 82
+e. 34
+
+48. What substance is used in a SF6 Breaker as an insulating and arc quenching medium?
+a. Sulphur Fluoride liquid
+b. Sodium hexafluoride gas
+c. Hydrocarbon based SF oil
+*d. Sulphur hexafluoride gas
+e. Pure Water and SF6 in liquid state
+
+49. What type of relay is illustrated in the electrical diagram? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_06_05.jpg]
+a. Attraction type Electromechanical
+*b. Induction type Electromechanical
+c. Differential Induction type Electromechanical
+d. Differential Attraction type Electromechanical
+e. Inverse Time Delay Attraction type Electromechanical
+
+50. What type of relay is illustrated in the electrical diagram? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_06_04.jpg]
+*a. Attraction type Electromechanical
+b. Induction type Electromechanical
+c. Differential Induction type Electromechanical
+d. Differential Attraction type Electromechanical
+e. Inverse Time Delay Attraction type Electromechanical
+
+51. What type of relay is illustrated in the electrical diagram? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_06_06.jpg]
+a. Attraction type Electromechanical
+b. Induction type Electromechanical
+*c. Differential Induction type Electromechanical
+d. Differential Attraction type Electromechanical
+e. Inverse Time Delay Attraction type Electromechanical
+
+52. What type of tripping device uses a coil and plunger mechanism to open the breaker?
+a. Static overcurrent trip unit
+*b. Direct-acting series overcurrent tripping device.
+c. Dynamic overcurrent trip unit
+d. Direct-acting parallel overcurrent tripping device
+e. Variable current direct-acting parallel tripping device
+
+53. What voltage of switchgear is the Air Blast Circuit Breaker used for?
+a. Up to 500 000 V
+b. Up to 650 000 V
+c. Up to 30 000 V
+d. Up to 295 000 V
+*e. Up to 765 000 V
+
+54. What voltage of switchgear is the plain break type Oil-Immersed Circuit Breaker used for?
+a. Up to 500 V
+*b. Up to 650 V
+c. Up to 300 V
+d. Up to 250 V
+e. Up to 1300 V
+
+55. What voltage range do high voltage fuses fall into?
+a. 500 V and higher
+b. 14 000 V and higher
+c. Greater than 1000 V
+*d. Greater than 69 000 V
+e. Greater than 6900 V
+
+56. What voltage range do low voltage fuses fall into?
+a. 100 V and below
+*b. 1000 V and below
+c. Greater than 1000 V to 69 000 V
+d. Greater than 69 000 V
+e. Greater than 100 V to 6900 V
+
+57. What voltage range do medium voltage fuses fall into?
+a. Greater than 500 V to 1000 V
+b. Greater than 100 V to 1000 V
+*c. Greater than 1000 V to 69 000 V
+d. Greater than 500 V to 6900 V
+e. Greater than 100 V to 6900 V
+
+58. When does a generator have non-standard current flowing from the stator windings to ground?
+a. When there is a phase current unbalance
+*b. When there is an insulation failure
+c. When there is a 3 phase fault to ground in the generator
+d. When there is a loss of excitation in the generator
+e. When there is underfrequency during heavy load demand
+
+59. When does a generator have thermal damage to insulation, windings and the core and mechanical shock to shafts and couplings?
+a. When there is a phase current unbalance
+b. When there is an insulation failure
+*c. When there is a phase fault in a generator stator winding
+d. When there is a loss of excitation in the generator
+e. When there is underfrequency during heavy load demand
+
+60. When does a generator show a simultaneous decay in both voltage and current?
+a. When there is a phase current unbalance
+b. When there is underfrequency during heavy load demand
+*c. When there is a 3 phase fault to ground in the generator
+d. When there is a loss of excitation in the generator
+e. When there is a loss of synchronism
+
+61. When does a generator show harmonics in the stator windings leading to increased eddy currents?
+*a. When there is a phase current unbalance
+b. When there is underfrequency during heavy load demand
+c. When there is a 3 phase fault to ground in the generator
+d. When there is a loss of excitation in the generator
+e. When there is a loss of synchronism
+
+62. When does a generator start drawing reactive current from the system?
+a. When there is a phase current unbalance
+b. When there is underfrequency during heavy load demand
+c. When there is a 3 phase fault to ground in the generator
+*d. When there is a loss of excitation in the generator
+e. When there is a loss of synchronism
+
+63. When does a generator voltage regulator increase excitation and cause overheating in both the stator and rotor?
+a. When there is a phase current unbalance
+*b. When there is underfrequency during heavy load demand
+c. When there is a 3 phase fault to ground in the generator
+d. When there is a loss of excitation in the generator
+e. When there is a loss of synchronism
+
+64. When is there a large variation in voltages and currents throughout connected systems?
+a. When there is a phase current unbalance
+b. When there is underfrequency during heavy load demand
+c. When there is a 3 phase fault to ground in the generators
+d. When there is a loss of excitation in the generators
+*e. When there is a loss of synchronism
+
+65. Which breaker mechanism for automatically opening a circuit uses a solenoid?
+a. Thermal
+*b. Magnetic
+c. Electronic
+d. Instantaneous
+e. Bi-directional
+
+66. Which breaker mechanism for automatically opening a circuit uses a bimetal strip?
+*a. Thermal
+b. Magnetic
+c. Electronic
+d. Instantaneous
+e. Bi-directional
+
+67. Which breaker mechanism for automatically opening a circuit uses a current transformer?
+a. Thermal
+b. Magnetic
+*c. Electronic
+d. Instantaneous
+e. Bi-directional
+
+68. Which breaker mechanisms for automatically opening a circuit is designed only for short-circuit protection?
+a. Thermal
+b. Magnetic
+c. Electronic
+*d. Instantaneous
+e. Bi-directional
+
+69. Which statement describes a characteristic of a Current-Limiting Fuse?
+*a. Are used for protection of circuits where little or no current surges such as inrush
+b. Are constructed to have a longer operating time than ordinary fuses.
+c. Incorporate some method of lengthening the arc that results when the fuse link melts.
+d. Are used to provide high-speed protection of low-voltage and medium-voltage power systems.
+e. Can be reset after an overload has been cleared
+
+70. Which statement describes a characteristic of a Dual-Element Time-Delay Fuse?
+a. Are used for protection of circuits where little or no current surges such as inrush
+*b. Are constructed to have a longer operating time than ordinary fuses.
+c. Incorporate some method of lengthening the arc that results when the fuse link melts.
+d. Are used to provide high-speed protection of low-voltage and medium-voltage power systems.
+e. Can be reset after an overload has been cleared
+
+71. Which statement describes a characteristic of a Single-Element Fast-Acting Fuse?
+*a. Are used for protection of circuits where little or no current surges such as inrush
+b. Are constructed to have a longer operating time than ordinary fuses.
+c. Incorporate some method of lengthening the arc that results when the fuse link melts.
+d. Are used to provide high-speed protection of low-voltage and medium-voltage power systems.
+e. Can be reset after an overload has been cleared
+
+72. Which statement describes a characteristic of an Expulsion Fuse?
+*a. Are used for protection of circuits where little or no current surges such as inrush
+b. Are constructed to have a longer operating time than ordinary fuses.
+c. Incorporate some method of lengthening the arc that results when the fuse link melts.
+d. Are used to provide high-speed protection of low-voltage and medium-voltage power systems.
+e. Can be reset after an overload has been cleared
+
+73. Which type of breaker is referred to as a Puffer Breaker?
+a. Air Breaker
+b. Oil-Immersed Breaker
+c. Air Blast Breaker
+*d. SF6 Breaker
+e. Vacuum Breaker
+
+74. Which type of breaker uses a separate isolator switch?
+a. Bulk Oil-Immersed Circuit Breaker
+*b. Axial Air Blast Circuit Breaker
+c. Air Circuit Breaker
+d. Cross Air Blast Circuit Breaker
+e. Minimum Oil-Immersed Circuit Breaker
+
+75. Which voltage rating is one of those used in the North American standard fuse classes with voltage ratings of 600 V or less?
+a. 100 V
+b. 200 V
+*c. 300 V
+d. 400 V
+e. 500 V
+
+
+Chapter 7
+
+1. A correction must be applied to compressor rating because of altitude change and is related to:
+a. type of compressor.
+*b. barometric pressure.
+c. ambient temperature.
+d. humidity.
+e. season
+
+2. A reduction in heat transfer is usually caused by __________ of water-jacket surfaces which causes high air compressor discharge temperatures.
+a. oxidation
+b. pitting
+c. heavy water
+d. bio-wastes
+*e. scaling
+
+3. A straight two-lobe roots rotary compressor is used extensively for:
+a. low compression.
+*b. high volume and low compression.
+c. high compression.
+d. low compression and clean intake.
+e. low volume high compression
+
+4. Aftercoolers nearly always use __________ as a cooling medium.
+a. air
+b. brine
+c. freon
+*d. water
+e. ammonia
+
+5. Air at normal atmospheric conditions existing at the compressor inlet is __________ air.
+a. barometric
+b. dry
+c. discharge
+d. re-circulated
+*e. free
+
+6. Air compressor inlet and discharge valves operate due to the __________ across the valves, created by the piston movement.
+a. reciprocating action
+b. stroke
+c. flow difference
+d. temperature difference
+*e. pressure difference
+
+7. Air regulation for rotary air compressors used where demand fluctuates for short periods, and is most often used on sliding vane compressors is accomplished by:
+a. arranging the electrical gear so that the motor is started and stopped by air variations.
+b. using a variable speed motor or variable speed gear box.
+c. using relief valves on the discharge.
+*d. by closing suction to the compressor.
+e. changing air receivers
+
+8. An aftercooler is not required in this type of air compressor:
+a. sliding vane.
+*b. liquid sealed.
+c. screw type.
+d. axial.
+e. reciprocating type
+
+9. An almost continuous demand for air and too small a receiver make this type of air regulation uneconomical.
+a. constant-speed control
+b. dual control
+*c. start-and-stop control
+d. variable speed control
+e. two compressors system
+
+10. An important advantage of this type of air compressor is that clean dry air is delivered without the use of an intake filter.
+a. sliding vane
+b. screw type
+c. roots type
+*d. liquid sealed
+e. axial
+
+11. As the height above sea level or altitude increases, the atmospheric pressure decreases. This means that a compressor installed at a high altitude will require __________ to produce the same discharge pressure as it would if at sea level:
+a. a lower compression ratio
+b. the same compression ratio
+*c. a higher compression ratio
+d. a lower compression ratio and delivers less air mass
+e. the same compression ratio and delivers less air mass
+
+12. Cooling of compressed air within range of its suction temperature between the stages of multistage compression is called __________.
+a. after cooling
+b. cooling
+c. staging
+d. thermo control
+*e. inter cooling
+
+13. Final cooling of compressed air at the air compressor discharges is called __________.
+*a. after cooling
+b. final cooling
+c. inter cooling
+d. receiver cooling
+e. multi staging
+
+14. How are cylinders of small and medium-sized single acting air compressors usually cooled?
+a. Water jackets cored in the cylinders.
+*b. Fins cast on exterior surfaces to facilitate cooling by atmospheric air.
+c. Forced air cooling.
+d. Separate outer cased water jackets.
+e. Placing them outside
+
+15. If this type of system is used to regulate air compressor output with very rapid pressure drop all savings in consumption would be lost because starting load current of an electric motor is in excess of its normal full load operation.
+*a. start-and-stop control
+b. dual control
+c. variable speed control
+d. constant speed control
+e. reciprocating compressor
+
+16. In a Iwo-stage air compressor, what is the quickest way to spot valve trouble?
+*a. check discharge temperature
+b. check intercooler pressure
+c. check aftercooler pressure
+d. check intercooler temperature
+e. sound
+
+17. In all types of air compressors some form of __________ is necessary to control the delivery since air demand is far from constant.
+a. intercooler
+b. aftercooler
+c. intercooler and/or aftercooler
+*d. regulation
+e. water jacketing
+
+18. In the presence of compressed air oil subjected to the effects of excessive heat is particularity susceptible to:
+a. breakdown
+*b. oxidation
+c. degradation
+d. vaporization
+e. fire
+
+19. Multistage air compression provides an opportunity for __________ the air at intermediate pressures between intake and delivery pressures.
+a. compressing
+b. cleaning
+c. heating
+d. extracting
+*e. cooling
+
+20. Rotary air compressors can be divided into the following types:  
+ 1. reaction  
+ 2. sliding vane  
+ 3. roots  
+ 4. screw  
+ 5. liquid seal
+a. 1, 2, 3
+b. 1, 2, 4
+c. 2, 3, 4
+*d. 2, 3, 4, 5
+e. 3, 4, 5
+
+21. Sufficient power to overcome the friction in the machine itself is used and no air is delivered to the air receiver when the compressor is completely __________.
+a. monitored
+b. lubricated
+c. loaded
+d. new
+*e. unloaded
+
+22. The advantages of the following air compressors are compactness, oil-free air, vibration free operation, smooth flow, and no suction or discharge valves required:
+a. sliding vane types.
+*b. roots and screw type.
+c. reciprocating.
+d. axial.
+e. centrifugal
+
+23. The cooling water for a reciprocating air compressor should be maintained at a rate of flow, which will prevent the air discharge temperature from rising above:
+a. 100°C
+b. 80°C
+*c. 150°C
+d. 200°C
+e. 240°C
+
+24. The main cause of explosion of an oil-vapor-air mixture in high pressure cylinders or air receivers of air compressions is:
+a. excessive temperature.
+b. using lubricating oil with low flash point.
+*c. carbon forming in high-temperature discharge areas.
+d. excessive temperature and pressure.
+e. insufficient re-circulation air
+
+25. The __________ of reciprocating air compressors are arranged in many varying ways to suit the drive employed and the purpose of the air compressor.
+a. flywheels
+b. drivers
+c. intercoolers
+*d. cylinders
+e. receivers
+
+26. These types of air compressors are not suited for low capacity work, but they are simple, have low maintenance requirements, and supply oil-free air.
+a. sliding vane
+*b. centrifugal
+c. roots
+d. reciprocating
+e. pinion type
+
+27. This system used to regulate air compressor output requires some form of unloading device which permits the driving unit to run at full speed without delivering more air than is required.
+*a. constant-speed control
+b. steady-speed control
+c. governor-speed control
+d. unloader-regulation
+e. on-off
+
+28. This system, used to regulate air compressor output, is normally only used with small electrically driven units and usually require a larger air receiver .
+a. constant-speed control
+*b. start-and-stop control
+c. dual-control
+d. variable speed control
+e. two compressors, one large and one small
+
+29. This type of air compressor regulating system uses a governor to control engine speed with governor action modified by air pressure in the receiver.
+a. dual control
+*b. variable speed
+c. start-and-stop control
+d. constant speed control
+e. reciprocating
+
+30. What criteria is used to schedule cleaning of air compressor water-cooled parts?
+a. Whatever is scheduled by the manufacturer.
+*b. Water condition.
+c. Should be done every shutdown.
+d. Water temperatures.
+e. Staff availability
+
+31. What influences the cleaning of air compressor intake filters?
+a. Air volume handled and amount of dust in the atmosphere.
+*b. Local conditions, volume handled, amount of dust in the atmosphere, type and filter capacity.
+c. Air volume handled, type of filter and amount of dust in the atmosphere.
+d. Maintenance scheduling, amount of atmospheric dust, type and filter capacity.
+e. Maintenance scheduling, volume handle
+
+32. What is air compressor rating based on?
+a. Whether the compressor is reciprocating or rotary.
+b. Air pressure delivered.
+*c. Volume of free air delivered per unit of time.
+d. Pressure of free air delivered per unit of time.
+e. Manufacturer
+
+33. What is the quickest way to spot valve trouble in a two stage air compressor?
+*a. check discharge temperature
+b. check intercooler pressure
+c. check aftercooler pressure
+d. check intercooler temperature
+e. sound
+
+34. What limits the amount of heat extracted during the compression stroke of an air compressor?
+a. Ambient air temperature.
+*b. Relatively small percentage of total air volume passing through the compressor coming in contact with the cooled surface of the cylinder during the short period of time of compression.
+c. Temperature and volume of the water circulated in the cylinder jackets.
+d. Temperature and volume of the water circulated in the cylinder jackets and the ambient air temperature.
+e. air turbulence
+
+35. What type of air compressor consists of multiple blades which rotate at high speed between rows of fixed blades and operates like a turbine in reverse?
+a. centrifugal
+*b. axial
+c. roots
+d. vane-type
+e. volute
+
+36. What type of air compressor is the most common and gives the best efficiency?
+a. screw-type
+*b. reciprocating
+c. rotary
+d. centrifugal
+e. volute
+
+37. When a reciprocating compressor is used to produce a discharge pressure that is above ________ kPa, the compressor will typically have two or more compression stages.
+a. 50
+b. 100
+c. 400
+d. 550
+*e. 1000
+
+38. Which of the following are not positive displacement air compressors?
+a. screw
+*b. axial
+c. sliding vane
+d. roots
+e. reciprocating piston
+
+39. Which of the following enables the air compressor to have steady air flow, smooth regulation of compressor outlet and gradual pressure changes?
+a. variable speed controllers
+*b. air receivers
+c. intercoolers and aftercoolers
+d. variable clearance volume
+e. filters
+
+40. Which of the following operating conditions is the most important to continuous and economic operation of a reciprocating air compressor?
+a. Moisture removal.
+*b. Maintaining correct working temperature within the compressor cylinder.
+c. Proper aftercooler operation.
+d. Maintaining correct lubricating oil temperature.
+e. large enough receiver
+
+41. Which type of air compressor imparts a high velocity head to the air and then converts this to a pressure head at the discharge?
+a. rotary
+b. positive displacement
+*c. dynamic
+d. sliding vane
+e. reaction
+
+42. Which type of air compressor is normally employed to give large quantities of low-pressure air?
+a. reciprocating
+*b. impeller types
+c. sliding vane
+d. screw
+e. piston type
+
+43. Which type of rotary compressor requires internal lubrication?
+a. roots
+*b. sliding vane
+c. roots and sliding vane
+d. axial
+e. centrifugal
+
+44. What type of air compressor consists of a multi-bladed impeller which rotates at high speed between rows of fixed blades and operates like a turbine in reverse?
+a. centrifugal
+*b. axial
+c. roots
+d. vane-type
+e. volute
+
+
+Chapter 8
+
+1. A higher heat transfer rate per m^2 of evaporator surface is obtained using a:
+*a. flooded evaporator
+b. fin tube evaporator
+c. direct expansion evaporator
+d. plate surface evaporator
+e. water\air evaporator
+
+2. A refrigerant should have a:
+a. low latent heat capacity and a low boiling point
+*b. high latent heat capacity and a low boiling point
+c. high latent heat capacity and a high boiling point
+d. low latent heat capacity and a high boiling point
+e. high latent heat capacity and a high condensing temperature
+
+3. A __________ ammonia compression system consists of a compressor, a condenser, an evaporator and a regulating valve.
+a. absorption
+b. free
+c. inside
+d. open
+*e. closed
+
+4. Ammonia gas mixed with water vapor is driven from the __________ in the generator by heating.
+a. water
+b. evaporator
+c. well
+d. weak aqua
+*e. strong aqua
+
+5. Ammonia is corrosive to:
+*a. copper
+b. iron
+c. zinc
+d. steel
+e. all metals
+
+6. An absorber:
+a. takes its feed of refrigerant from the rectifier.
+b. supplies weak liquor to the generator.
+*c. is usually constructed in the form of a cylindrical shell.
+d. is used to condense the refrigerant.
+e. is required in ammonia compression systems
+
+7. An advantage of the absorption system is that liquid carried over from the __________ does no damage to the system.
+a. condenser
+b. control valve
+c. compressor
+*d. evaporator
+e. pump
+
+8. An indirect cooling system has the disadvantage that:
+a. the temperature control is more sporadic
+*b. a larger quantity of refrigerant is required
+c. each cooling coil requires its own regulation valve
+d. the condenser must be larger for the same cooling capacity
+e. it cannot be used in public building
+
+9. An indirect cooling system is used:
+*a. to cool a tank of brine
+b. when a heat source for the regenerator is unavailable
+c. for small ammonia plants
+d. whenever compressor input costs are high
+e. never used
+
+10. Anhydrous ammonia is:
+a. ammonia containing water
+*b. ammonia free from water
+c. ammonia that has been given a lower condensing temperature
+d. ammonia that has been given a higher condensing temperature
+e. the general name for ammonia
+
+11. As the liquid refrigerant passes through the __________, the drying agent absorbs moisture which may be present.
+a. compressor
+b. valve
+*c. dehydrator
+d. evaporator
+e. receiver
+
+12. At __________ temperatures and pressures, the solubility of ammonia is higher than it is at __________ temperatures and pressures.
+a. steady, low
+b. low, low
+c. high, high
+d. high, low
+*e. low, high
+
+13. Both air and water provide the cooling effect in a/an __________ condenser.
+a. tube
+b. shell
+c. tube and shell
+d. enclosed
+*e. evaporative
+
+14. Brass and copper fittings are used on freon systems where pipe dimensions are less than:
+a. 37.5 mm
+*b. 51.0 mm
+c. 25.5 mm
+d. 62.5 mm
+e. 100 mm
+
+15. Cooling water requirements are larger for a/an __________ system than for a __________ system.
+*a. absorption, compression
+b. compression, absorption
+c. direct, compression
+d. indirect, compression
+e. direct, absorption
+
+16. Flange joints for use with ammonia are usually of the __________ type with a rubber or soft lead gasket.
+a. half face
+b. full face
+c. raised face
+d. ring
+*e. tongue and groove
+
+17. In a vapor-compression refrigerating cycle, the evaporation and condensation take place:
+*a. at constant temperature and constant pressure.
+b. when the fluid is receiving and rejecting sensible heat.
+c. along the same curve as the Carnot Cycle.
+d. at a low mass flow rate to provide the refrigerating effect.
+e. in the evaporator
+
+18. In an absorption refrigerator:
+*a. the refrigerant is absorbed on leaving the evaporator.
+b. the solubility of the refrigerant must increase with pressure.
+c. the work done on the compressor is eliminated.
+d. the compressor is replaced by a pump.
+e. ammonia is the refrigerant
+
+19. In an absorption system, an exchanger is incorporated for heat exchange from:
+*a. hot weak liquid to cool strong liquor
+b. liquid in the condenser to the gas off the evaporator
+c. strong aqua in the generator to cooling water
+d. the brine inlet and the condenser outlet
+e. the first to the second pump
+
+20. In an absorption system, the __________ is usually constructed in the form of a cylindrical shell containing cooling water coils.
+*a. absorber
+b. evaporator
+c. condenser
+d. inter coolers
+e. receiver
+
+21. In an absorption system:
+*a. the condenser and the evaporator perform the same functions as in the compression system
+b. the generator forces the refrigerant to be absorbed
+c. the compressor is replaced by a pump
+d. the gas driven off in the evaporator is compressed before entering the condenser
+e. there is no similarity to compression systems
+
+22. In an ammonia absorption system, when the mixture of water and ammonia is ______ in the generator, the pressure ________ and the ammonia is driven off as a _________.
+a. cooled, decreases, liquid
+b. cooled, rises, gas
+c. heated, decreases, gas
+d. heated, rises, liquid
+*e. heated, rises, gas
+
+23. In an ammonia absorption system:
+a. weak aqua is pumped from the absorber to the generator
+b. gas produced in the evaporator flows to the condenser
+*c. ammonia travels from the condenser to the evaporator
+d. strong aqua is flashed across the regulating valve
+e. a compressor is used instead of a pump
+
+24. In direct cooling systems:
+a. brine is the main refrigerant
+b. brine is used to keep the compressor cool
+c. brine is used to keep the condenser cool
+*d. more expansion valves are required
+e. the only refrigerant used is freon
+
+25. In the ammonia absorption system, the mixture of water and ammonia is heated in the __________ where ammonia gas is driven off.
+a. hot well
+b. evaporator
+c. condenser
+d. tower
+*e. generator
+
+26. In the flow sequence of an absorption system, from the regulating valve, the refrigerant enters the following first:
+a. condenser
+*b. absorber
+c. pump
+d. generator
+e. compressor
+
+27. In the rectifier:
+a. pure ammonia collects in the bottom
+b. weak liquor is fractionated
+c. steam is used to boil off water
+*d. ammonia gas ascends and water vapor is condensed
+e. pure ammonia is received from the absorber
+
+28. In the __________, strong liquor and ammonia gas or cold water and ammonia gas circulate without actually coming in direct contact.
+a. analyzer
+b. condenser
+c. intercooler
+d. pump
+*e. rectifier
+
+29. One refrigerant that dissolves oil is:
+a. dichlorotetrafluoroethane
+b. sulphur dioxide
+c. ammonia
+*d. ethyl chloride
+e. ice
+
+30. The boiling point of ammonia at atmospheric pressure is:
+*a. -33.3°C
+b. -29.8°C
+c. -54.3°C
+d. -10.8° C
+e. 0.0° C
+
+31. The common form of ammonia valve used for refrigeration service is one that has a __________ on top of the __________ in order to make a tight seal when the valve is opened fully.
+a. brass cap, seat
+*b. collar, spindle
+c. copper cap, collar
+d. spindle, collar
+e. copper cap, spindle
+
+32. The compression pressure employed in a compression refrigeration system must be such that the saturation temperature of the refrigerant in the condenser is:
+*a. above the temperature of the cooling water
+b. below the temperature of the cooling water
+c. below the temperature of the evaporator
+d. below the temperature of the compressor inlet
+e. below the temperature of the compressor outlet
+
+33. The ideal refrigerant should posses a/an: 
+ 1. high boiling temperature at atmospheric pressure 
+ 2. low latent heat capacity 
+ 3. high latent heat capacity 
+ 4. inoffensive odor 
+ 5. noninflammable nature when mixed with air
+a. 1, 2, 4
+b. 1, 2, 4, 5
+c. 1, 3, 5
+d. 2, 4, 5
+*e. 3, 4, 5
+
+34. The liquid __________ is a vessel which receives the liquid refrigerant draining from the condenser.
+a. compressor
+b. evaporator
+c. control valve
+d. pump
+*e. receiver
+
+35. The location of the heat exchanger in a typical absorption system is between the:
+a. generator and rectifier
+*b. absorber and generator
+c. condenser and evaporator
+d. absorber and rectifier
+e. pump and evaporator
+
+36. The operation of the ammonia absorption system of refrigeration depends upon:
+a. a constant source of cooling water
+b. the method of compression
+*c. the process of fractional distillation
+d. the type of heat source available
+e. the size of pump used
+
+37. The primary purpose of the oil separator is to:
+*a. remove lube oil prior to entering the condenser
+b. remove lube oil collecting in the chiller
+c. condense oil that evaporates with the refrigerant
+d. increase the heat transfer in the condenser and chiller
+e. maintain the lubrication of the evaporator
+
+38. The purpose of the compressor is to:
+a. cause the refrigerant to flow
+b. condense the refrigerant
+c. decrease the temperature of the refrigerant
+*d. increase the temperature of the refrigerant
+e. regulate refrigerant flow
+
+39. The refrigerant having the lowest boiling point at atmospheric pressure is:
+a. freon 12
+b. ammonia
+*c. carbon dioxide
+d. sulphur dioxide
+e. ethyl chloride
+
+40. The refrigerant that has the highest evaporator pressure (kPa) is:
+a. ethane
+*b. carbon dioxide
+c. ammonia
+d. dichlorotetrafluoroethane
+e. water
+
+41. The temperature of the refrigerant after the expansion valve is regulated by the:
+a. throttling action of the valve
+b. flow rate of the refrigerant
+c. temperature of the refrigerant leaving the condenser
+*d. pressure of the evaporator
+e. operator
+
+42. The vapor produced at the regulating valve __________ the available refrigerating effect in the evaporator.
+a. superheat
+b. stops all
+c. makes no difference on
+d. increases
+*e. reduces
+
+43. The __________ system of refrigeration is one in which a liquid such as brine or water is cooled by the refrigerant and then circulated.
+a. compression
+b. direct
+*c. indirect
+d. absorption
+e. double acting
+
+44. The __________ system of refrigeration is one in which a liquid such as brine or water is cooled by the refrigerant and then circulated.
+a. compression
+b. direct
+*c. indirect
+d. absorption
+e. double acting
+
+45. To depose of heat gained in the refrigerating process, it is necessary to:
+a. use an absorption unit
+b. use driers
+c. increase the vapor temperature in the condenser
+d. increase the temperature in the evaporator
+*e. compress the vapor from the evaporator
+
+46. Valves used in carbon dioxide refrigeration systems are usually drop forged using a flange construction with:
+a. aluminum ring gaskets
+b. hard fibre gaskets
+*c. copper ring gaskets
+d. soft lead gaskets
+e. asbestos gascket
+
+47. Valves used in freon refrigerating systems:
+a. cannot be made of brass
+b. are fitted with standard packing - gland nuts and handwheels
+c. must be made of iron and contain a soft metal seat
+*d. are fitted with a seal cap to prevent leakage
+e. must be glass lined
+
+48. Vapour compression systems derive their cooling effect from the:
+a. evaporating effect of the regulator valve
+b. compression of the refrigerant from the condenser
+c. compression of the refrigerant from the evaporator
+d. condensation of a vapour
+*e. evaporation of a liquid refrigerant
+
+49. Vertical single acting two cylinder compressors:
+a. are usually only found on ammonia systems
+*b. usually run at medium speed
+c. require frequent servicing
+d. must be water jacketed for freon service
+e. are used only with freon
+
+50. When an evaporator is working correctly the refrigerant will leave it:
+a. at saturation temperature
+b. slightly below saturation temperature
+*c. slightly above saturation temperature
+d. as a wet vapour
+e. as a liquid
+
+
+Chapter 9
+
+1. A high pressure cut-off device is a __________ operated switch which will stop the compressor if the discharge pressure becomes excessive.
+a. bourdon
+*b. bellows
+c. plate
+d. relieve
+e. rupture
+
+2. A mixture of gas and water vapor passes upwards from the generator to the:
+a. expansion valve
+b. condenser
+c. evaporator
+*d. rectifier
+e. receiver
+
+3. A pressure actuated control:
+a. must be located in the space to be cooled
+b. consists of contacts opposed by springs whose tension is adjusted to a desired pressure
+*c. cannot be used in conjunction with an automatic expansion valve
+d. contains a fluid filled bulb and capillary tube
+e. is recommended for all refrigeration units
+
+4. A pressure operated throttling valve is used for controlling condenser cooling water flow and in it the bellows acts to __________ the valve and the spring tends to __________ the valve.
+a. dampen, open
+b. closed, open
+c. closed, closed
+d. open, open
+*e. open, close
+
+5. A pressure operated throttling valve regulates the flow of:
+*a. cooling water in the condenser
+b. refrigerant from the receiver
+c. brine through the cold room
+d. refrigerant from the evaporator
+e. lubricating oil
+
+6. A recommended testing medium for new installations is dry __________:
+a. carbon monoxide
+b. freon 12
+c. hydrogen
+d. oxygen
+*e. nitrogen
+
+7. A temperature actuated pressure control:
+a. shuts the compressor down when the temperature of the circulating brine is stable.
+*b. may be of the direct or indirect type.
+c. uses a bimetallic strip to open and close contacts.
+d. must be located in the space that is to be cooled.
+e. must have a manual override
+
+8. A __________ for the compressor cannot be used in conjunction with an automatic expansion valve refrigerant control.
+a. lubrication system
+b. sump
+c. condenser
+d. receiver
+*e. pressure actuated control
+
+9. After a refrigeration system has been on line for some time, it may be required to add some refrigerant and this is usually done by:
+a. pumping the refrigerant to the receiver
+b. pumping the refrigerant to the evaporator
+c. pumping the refrigerant to the condenser
+*d. adding it in its gaseous state by connecting the drum to the suction of the compressor
+e. adding it to the discharge of the compressor
+
+10. Air is released in an automatic purger:
+a. when the liquid level in the top is maximum
+b. when the inverted bucket hits the top of the chamber
+*c. when the air relief trap float drops
+d. as determined by a timing device
+e. during maintenance
+
+11. An indication that all non-condensible gases have been purged from an ammonia system is:
+a. a decrease in discharge temperature.
+*b. a crackling of ammonia as it passes through water.
+c. a decrease in discharge pressure.
+d. the presence of a pure white cloud as it is vented.
+e. leaking air into the system
+
+12. During initial startup of a refrigeration system, before admitting any refrigerant, the entire system is put under a high vacuum to:
+a. check for possible leaks.
+*b. remove any moisture.
+c. remove all non-condensables.
+d. remove any nitrogen left after pressure testing.
+e. vaporize any oil in the system
+
+13. Before manually purging you should:
+*a. pump down the system so that as much refrigerant as possible is in the receiver.
+b. reduce the load on the system to a minimum.
+c. stop the flow of cooling to the condenser.
+d. increase the pressure in the evaporator as much as possible.
+e. fill the evaporator
+
+14. Halocarbon leaks are detected using an acetylene torch which when freon is present, burns with a bright______________ flame.
+a. red.
+b. yellow
+c. blue
+*d. green
+e. white
+
+15. In a thermostatic expansion valve, the thermal power element consists of the bellows or __________ chamber connected to a bulb by means of a capillary tube.
+*a. diaphragm
+b. rupture
+c. water
+d. valve
+e. spindle
+
+16. In an automatic expansion valve:
+*a. evaporator pressure is led to the underside of the diaphragm.
+b. the closing action is assisted by the closing spring acting above the valve.
+c. a mercury switch shuts down the compressor when the pressure drops.
+d. the valve opens by a pressure differential and is mechanically unaided.
+e. the diaphragm is manually operated
+
+17. In an automatic purger, the air __________ trap valve is held shut by the action of the float which is held up by the liquid.
+a. absorbing
+b. chamber
+c. compressor
+*d. relief
+e. thumper
+
+18. On new installations, leak testing is done:
+*a. with nitrogen after removing all air
+b. using compressed air and soap solution
+c. by charging with a refrigerant containing a dye
+d. at pressure equal to the low side
+e. with hydrogen
+
+19. Pressure limiting devices shall be designed to stop the action of the compressor at what maximum percentage of the high side design pressure?
+a. 80
+b. 85
+*c. 90
+d. 95
+e. 100
+
+20. Pressure relief valves, on the high side, may discharge into the low side of the system:
+*a. provided the pressure relief devices are of the type not affected by back pressure
+b. provided the relief is not greater than the total refrigerating capacity
+c. provided the low side has a pressure relief device
+d. only for ammonia refrigeration
+e. when the system is operated manually
+
+21. Purge connection should be made at the:
+a. condenser.
+b. condenser and the evaporator.
+c. evaporator and the receiver.
+*d. receiver and condenser.
+e. evaporator and compressor
+
+22. Strong aqua enters the __________ at the top and flows through it and into the generator.
+*a. analyzer
+b. compressor
+c. sump
+d. pump
+e. receiver
+
+23. The automatic expansion valve is a:
+a. pressure controller to maintain constant discharge pressure
+b. control valve that also shuts off the compressor when the evaporator pressure fails
+*c. pressure controlled valve
+d. pressure controller that maintains a constant pressure in the evaporator and shuts off the compressor
+e. solenoid controlled valve
+
+24. The capacity of centrifugal compressors is often controlled by:
+a. throttling the discharge valve
+b. starting and stopping the compressor
+c. controlling the temperature of the evaporator
+*d. controlling the cooling water flow through the condenser
+e. the size of receiver used
+
+25. The classification of refrigerants is outlined in:
+a. ASME I
+b. ASME VIII
+c. Safety Codes Refrigeration Regulation
+d. CSA B-51
+*e. CSA B-52
+
+26. The control of large refrigeration plants is obtained by regulating the __________ of the refrigerant.
+a. pressure
+b. temperature
+c. receiver level
+*d. mass flow
+e. type
+
+27. The high pressure safety cut-out:
+a. controls the flow of refrigerant to the evaporator.
+b. must shut the compressor down before its pressures reaches 85% of the safety valve setting.
+*c. must have its bellows connection made directly to the compressor discharge.
+d. unloads the compressor.
+e. is located on the receiver
+
+28. When starting up a refrigeration system, which of the following steps should be done before the others?
+a. start a flow of liquid to the evaporator
+b. open the king valve at the receiver
+c. check the operating status of the compressor
+*d. establish cooling in the condenser
+e. drain oil from the refrigerant in the compressor
+
+29. The low-side float valve:
+a. is a term given to the valve controlling the level in the condenser
+*b. is used to maintain the refrigerant level in a flooded evaporator
+c. controls the flow of refrigerant from the evaporator
+d. maintains a constant level in the float chamber
+e. is installed in the receiver
+
+30. The rectifier may also be called a:
+a. reflux tower
+b. refrigerant purifier
+*c. bubble column
+d. strong liquid generator
+e. check valve
+
+31. The thermostatic expansion valve:
+a. is controlled by the pressure difference across the valve
+*b. is the most widely used refrigerant control
+c. contains a thermal power element placed in the line downstream of the valve
+d. is controlled by a remote pressure sensor
+e. is rarely used
+
+32. The __________ side float is used to maintain the liquid refrigerant level in a flooded evaporator.
+a. altitude
+b. condenser
+c. compressor
+*d. low
+e. high
+
+33. When charging a refrigerating system:
+a. the valve should be opened slowly to allow the vacuum to draw the refrigerant in.
+b. it is only necessary to evacuate the system with a vacuum once.
+*c. a dehydrator should be installed between the drum and charging valve.
+d. first charge it with hydrogen
+e. first charge it with nitrogen
+
+34. When charging a refrigeration system, a __________ should be installed in the line between the refrigerant drum and the liquid charging valve.
+a. sight glass
+b. pressure gage
+c. valve
+d. filter
+*e. dehydrator
+
+35. When leak testing a new system: 
+ 1. air should be purged out with nitrogen 
+ 2. a soap solution is applied to all joints 
+ 3. a small amount of freon should be added to the nitrogen in a halocarbon system 
+ 4. a vacuum should be drawn on the evaporator 
+ 5. a vacuum should be drawn on the whole system
+*a. 1, 2, 3
+b. 1, 3, 4
+c. 1, 3, 5
+d. 2, 3, 4
+e. 2, 3, 5
+
+36. When shutting down a compression refrigeration system, which of these steps should be taken before the others?
+*a. stop the compressor.
+b. stop the flow of refrigerant to the evaporator.
+c. shut down the condenser cooling.
+d. stop the flow of brine through the evaporator.
+e. flush the compressor
+
+37. When the automatic expansion valve is in operation, the __________ spring is adjusted to give the desired evaporator pressure.
+a. safety valve
+b. relief valve
+c. rupture plate
+d. switch
+*e. opening
+
+38. Reciprocating compressors used for ammonia systems usually differ from those used in freon systems in that:
+*a. the cylinders are usually water jacketed.
+b. the cylinder heads are spring loaded.
+c. cylinders are provided with clearance pockets.
+d. lubrication is provided by the splash method.
+e. freon requires copper cylinders
+
+
+Chapter 10
+
+1. A heat pump operates on the Carnot cycle between the temperatures of 25°C and -5°C.  Determine the coefficient of performance.
+a. 8.93
+*b. 9.93
+c. 5.00
+d. 1.25
+e. 4.78
+
+2. A machine operates on the Carnot cycle between the temperature limits of 35ºC and -20ºC.  What is the COP of refrigeration?
+a. 0.179
+b. 2.324
+*c. 4.6
+d. 5.6
+e. 3.2
+
+3. A machine operates on the Carnot cycle between the temperature limits of 35ºC and -20ºC.  What is the efficiency as a heat engine?
+*a. 0.179
+b. 2.324
+c. 4.6
+d. 5.6
+e. 3.2
+
+4. A machine operates on the Carnot cycle between the temperature limits of 35ºC and -20ºC.  What is the COP as a heat pump?
+a. 0.179
+b. 2.324
+c. 4.6
+*d. 5.6
+e. 3.2
+
+5. A refrigerating machine works between the temperature limits of 18°C and -23°C and is driven by a motor of 2.2 kW.  How much ice at 0 C could this machine make from water at 12°C.
+a. 163.14 kg
+b. 142.51 kg
+*c. 125.43 kg
+d. 116.79 kg
+e. 483.12 kg
+
+6. A refrigeration machine operates on the Carnot cycle between the temperature limits of 45 C and -10 C. Determine the coefficient of performance.
+*a. 4.78
+b. 2.86
+c. 3.50
+d. 5.78
+e. 6.00
+
+7. A refrigeration machine with a COP of 8.0 is driven by a 2 kWh motor.  How much ice can it produce per hour if the conditions require 400 kJ per kg of ice?
+a. 113.50
+b. 150
+*c. 144
+d. 125.44
+e. 132.32
+
+8. A storage plant requires a refrigeration system of 7.5 t capacity at standard conditions.  What is H3 in the standard equation for determining Refrigerating effect?
+a. 1439.0
+*b. 1429.2
+c. 1675
+d. 1140.1
+e. 1440.84
+
+9. A tonne of refrigeration is defined as the amount of heat removed:
+a. to produce 1 tonne of ice in 24 hours
+b. to produce 1 tonne of ice from water at 0°C
+*c. to produce 1 tonne of ice from water at 0°C in 24 hours
+d. to produce 1 tonne of ice when the refrigerating conditions are set at -15°C in the evaporator and 30°C in the condenser
+e. by mass of refrigerant
+
+10. A vapor compression refrigerating plant operates between a cold region at -15°C and a hot region of 24°C.  Saturated vapor enters the compressor and saturated liquid enters the regulating valve. The plant operates at a rate of 8 tonnes of refrigeration.  If the refrigerant is ammonia, what is the flow rate?
+a. 3.14 kg/min
+b. 2.38 kg/min
+c. 1.93 kg/min
+*d. 1.65 kg/min
+e. 14.26 kg/min
+
+11. An ammonia vapour compression refrigerating plant operates between a cold region at -14°C and a hot region at 28°C.  What is the refrigerating effect in kJ/kg assuming no losses?
+a. 268.8
+b. 345.9
+*c. 1114.5
+d. 675.7
+e. 1099.0
+
+12. An ammonia vapour compression refrigerating plant operates between a cold region at -14°C and a hot region at 28°C.  What is the minimum pressure of the cycle in kPa?
+a. 250.3
+*b. 246.5
+c. 268.8
+d. 1034.2
+e. 1020.1
+
+13. An ammonia vapour compression refrigerating plant operates between a cold region at -14°C and a hot region at 28°C.  What is the refrigerating effect in kJ/kg assuming no losses?
+a. 268.8
+b. 345.9
+*c. 1114.5
+d. 675.7
+e. 1099.0
+
+14. An ammonia vapour compression refrigerating plant operates between a cold region at -14°C and a hot region at 28°C.  What is the minimum pressure of the cycle in kPa?
+a. 250.3
+*b. 246.5
+c. 268.8
+d. 1034.2
+e. 1020.1
+
+15. Calculations applied to the Reversed Carnot Cycle show that the refrigeration efficiency is dependent upon the ratio:
+a. heat equivalent/heat absorbed
+b. heat equivalent/work done
+c. heat absorbed/heat equivalent
+d. heat absorbed/work done
+*e. heat absorbed/heat equivalent of work done
+
+16. COP is 5.0, what is the capacity of the machine expressed in tonnes of refrigeration.
+a. 9.88
+b. 8.69
+*c. 9.66
+d. 8.23
+e. 7.99
+
+17. During __________ under ideal conditions, there is _________ in entropy.
+*a. compression, no change
+b. compression, an increase
+c. compression, a decrease
+d. cooling, no change
+e. heating, no change
+
+18. In order to calculate theoretical power:
+a. the value of the mechanical efficiency must be known
+b. the value for the volumetric efficiency is required
+*c. an ideal reversible adiabatic compression must be assumed
+d. the power input must be measured
+e. the power output must be measured
+
+19. In the diagram provided, which letter represents the hot reservoir of a refrigeration cycle? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_10_01.jpg]
+a. A
+*b. B
+c. C
+d. D
+e. E
+
+20. In the diagram, which area is considered the wet region as it relates to the refrigeration cycle? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_10_03.jpg]
+a. B
+b. A
+c. E
+d. D
+*e. G
+
+21. In the diagram, which line can be used to calculate work done during compression? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B3_10_04.jpg]
+a. B
+b. A
+c. E
+d. D
+*e. G
+
+22. In the formula for calculating work done / cycle in an adiabatic compression, what are P3 and V3?
+*a. Pressure and volume before compression
+b. Pressure and volume after compression
+c. Pressure and volume after vaporization
+d. Pressure and volume before vaporization
+e. Differential pressure and volume at compression
+
+23. In the vapour compression system, how is a specific area cooled?
+a. Conversion of solid to a liquid
+*b. Conversion of a liquid to a vapour
+c. Conversion of a vapour to a liquid
+d. Conversion of a liquid to a solid
+e. Conversion of a vapour to a solid
+
+24. In the vapour compression system, how is absorbed heat dissipated?
+a. Conversion of solid to a liquid
+b. Conversion of a liquid to a vapour
+*c. Conversion of a vapour to a liquid
+d. Conversion of a liquid to a solid
+e. Conversion of a vapour to a solid
+
+25. Refrigeration efficiency is normally expressed in what terms?
+a. Coefficient of work done
+b. Coefficient of heat absorbed
+c. Coefficient of heat supplied
+d. Coefficient of heat rejected
+*e. Coefficient of performance
+
+26. Standard temperature conditions used to test and compare refrigerating machines are _______ °C in the evaporator and _________ °C in the condenser.
+a. 0°C, 45°C
+b. 30°C, 15°C
+c. -30°C, 15°C
+d. 15°C, 30°C
+*e. -15°C, 30°C
+
+27. The amount of heat absorbed by a refrigerant in its travel through the evaporator is called the:
+a. Carnot cycle of refrigeration
+b. refrigerant efficiency
+c. coefficient of performance
+d. mass refrigerant effect
+*e. refrigerating effect
+
+28. The apparent direct reversal of the sequence of events in a heat engine cycle leads the refrigeration cycle to be compared to a __________ cycle in reverse.
+a. Arnet
+b. Compression
+c. Absorption
+*d. Carnot
+e. Diesel
+
+29. The area inside the curve of a pressure-enthalpy chart is:
+*a. the wet region
+b. the superheat region
+c. the liquid region
+d. the effective region
+e. not required for any calculations
+
+30. The Carnot cycle (ideal thermodynamic cycle for all heat engines) consists of ______ processes repeated cyclically.
+a. isothermal supply of heat, adiabatic expansion
+b. adiabatic expansion, isothermal rejection of heat
+c. isothermal supply of heat, adiabatic expansion, isothermal rejection of heat
+d. adiabatic supply of heat, isothermal expansion, isothermal rejection of heat
+*e. isothermal supply of heat, adiabatic expansion, isothermal rejection of heat, adiabatic compression
+
+31. The coefficient of performance of a heat pump is:
+a. a measure of the heat engine efficiency
+b. calculated from the refrigerating effect of the refrigerant
+*c. the ratio of the heat rejected to the work done by the compressor
+d. the inverse of the COP of a refrigerating machine
+e. the work done by the compressor
+
+32. The coefficient of performance of a heat pump is:
+a. a measure of the heat engine efficiency
+b. calculated from the refrigerating effect of the refrigerant
+*c. the ratio of the heat rejected to the work done by the compressor
+d. the inverse of the COP of a refrigerating machine
+e. the work done by the compressor
+
+33. The coefficient of performance of refrigeration is:
+a. equal to a Carnot cycle operating in reverse
+*b. the ratio of the refrigerating effect to the net work done on the refrigerant
+c. based on the amount of heat rejected by the refrigerant
+d. a measure of the effectiveness of the refrigeration heat engine efficiency
+e. the net work done on the refrigerant
+
+34. The compressor of a refrigerating machine is driven by a motor of 10.2 kW output.  If the COP is 5.1, what is the capacity of the machine?
+*a. 13.4 tonnes
+b. 12.6 tonnes
+c. 15.5 tonnes
+d. 11.9 tonnes
+e. 9.12 tonnes
+
+35. The effectiveness of operation of a heat pump is gauged by the heat __________.
+a. absorbed
+b. converted
+c. evaporated
+d. generated
+*e. rejected
+
+36. The energy removed from the cold chamber by the refrigerant is called the __________ effect of the system.
+a. absorption
+b. wattage
+c. mechanical
+*d. refrigerating
+e. x factor
+
+37. The formula used to find the Coefficient of Performance of a heat pump is:
+a. (T1 – T2)/T2
+b. T2/(T1 - T2)
+*c. T1/(T1 + T2)
+d. (T1 + T2)/T1
+e. (T1 + T2)/T2
+
+38. The formula used to find the Coefficient of Performance of a heat pump is:
+a. (T1 – T2)/T2
+b. T2/(T1 - T2)
+*c. T1/(T1 + T2)
+d. (T1 + T2)/T1
+e. (T1 + T2)/T2
+
+39. The heat __________ by the refrigerant in passing through the evaporator will be given by the difference (H3 - H2) kJ/kg.
+a. absorbed
+b. converted
+c. evaporated
+d. generated
+*e. rejected
+
+40. The method used to compress refrigerant may be:  
+ 1. reciprocating  
+ 2. rotary  
+ 3. centrifugal  
+ 4. steam ejectors  
+ 5. evaporation from a secondary fluid
+a. 1, 2, 3
+b. 1, 2, 3, 4
+c. 1, 2, 3, 5
+*d. 1, 2, 3, 4, 5
+e. 2, 3, 5
+
+41. The one stage in the reversed Carnot cycle, which a practical vapour compression refrigeration machine cannot approach, is:
+a. adiabatic compression
+*b. adiabatic expansion
+c. condensation at a constant pressure
+d. evaporation at a constant pressure
+e. condensation and evaporation at a constant pressure
+
+42. The pressure-enthalpy diagram is more convenient for refrigeration cycles than a T-s diagram because the __________ required for calculations can be read off direct.
+a. temperature
+b. condensing factor
+c. evaporating factor
+*d. enthalpies
+e. volume
+
+43. The pressure-enthalpy diagram is more convenient for refrigeration cycles than a T-s diagram because the __________ required for calculations can be read off direct.
+a. temperature
+b. condensing factor
+c. evaporating factor
+*d. enthalpies
+e. volume
+
+44. The rate of circulation of refrigerant in kg/min which will be required for a rating of 1 tonne of refrigeration can be calculated from the relationship between:
+a. heat absorption rate per tonne times the refrigerating effect
+b. heat absorption rate per tonne (233 kJ/min) times the refrigerating effect of the refrigerant
+c. heat absorption rate per tonne/heat rejection rate
+d. refrigerating effect per kg of refrigerant divided by the absorption rate per tonne (233 kJ/min)
+*e. absorption rate per tonne (233kJ/min) divided by the refrigerating effect per kg of refrigerant
+
+45. The refrigerating effect achieved during a cycle is the amount of heat:
+a. absorbed by the refrigerant through the regulating valve
+*b. absorbed by the refrigerant in the evaporator
+c. absorbed by the refrigerant in the compressor stage
+d. given off in the condenser
+e. a refrigerant can hold
+
+46. The theoretical compressor piston displacement required to handle a refrigerant can be calculated by:
+a. the cost of the compressor / by the specific volume (m^3/kg)
+b. specific volume (m^3/kg) divided by the cost
+c. specific volume (m^3/kg) divided by refrigerant circulated (kg/min/t)
+*d. refrigerant circulated (kg/min/t) x specific volume (m^3/kg)
+e. refrigerant circulated (kg/min/t) / specific volume (m^3/kg)
+
+47. The theoretical dimensions of a compressor required to handle the refrigerant can be calculated from:
+a. refrigerant circulated x specific heat
+*b. refrigerant circulated x specific volume
+c. refrigerant tonnes x specific heat
+d. coefficient of performance x specific volume
+e. coefficient of performance x refrigerant circulated
+
+48. The theoretical power of a compressor required per tonne of refrigeration produced can be calculated:
+a. mechanical efficiency x volumetric efficiency
+b. volumetric efficiency / mechanical efficiency
+c. work done/kg of refrigerant x kg of refrigerant circulated
+d. work done/kg of refrigerant x kg of refrigerant circulated neglecting the effects of mechanical efficiency
+*e. work done/kg of refrigerant x kg of refrigerant circulated neglecting the effects of mechanical efficiency and volumetric efficiency
+
+49. Under ideal conditions, refrigerant compression:
+a. occurs at constant enthalpy
+b. is isothermal
+*c. results in no change of entropy
+d. occurs at constant temperature
+e. results in a change in entropy
+
+50. Under standard refrigeration tests, the evaporator temperature is set at:
+a. -25°C
+*b. -15°C
+c. 0°C
+d. 30°C
+e. 55°C
+
+51. Under standard refrigeration tests, the temperature in the condenser is set at:
+a. -15°C
+b. 0°C
+c. 25°C
+*d. 30°C
+e. 55°C
+
+52. What is referred to as the refrigerating effect achieved during a refrigeration cycle?
+a. The amount of heat dissipated by the refrigerant as it passes through the evaporator
+*b. The amount of heat absorbed by the refrigerant as it passes through the evaporator
+c. The amount of heat dissipated by the refrigerant as it passes through the condenser
+d. The amount of heat absorbed by the refrigerant as it passes through the condensor
+e. The amount of heat required to move the refrigerant as through compression
+
+53. What is the actual value of one tonne of refrigeration in kJ/sec?
+a. 233
+*b. 3.88
+c. 13958
+d. 2.33
+e. 13.9
+
+54. What is the basic equation to determine Refrigeration Coefficient?
+a. Heat absorbed multiplied by Heat equivalent of work done
+b. Heat absorbed plus Heat equivalent of work done divided by Heat absorbed
+*c. Heat absorbed divided by Heat equivalent of work done
+d. Heat equivalent of work done divided by Heat absorbed
+e. Heat equivalent of work done minus Heat absorbed divided by Total heat equivalent of work done
+
+55. What is the bore size of a 2 cylinder vertical single-acing compressor operating at 900 r/min with a stroke equal to 1.5 times the bore and a piston displacement of 0.642 cubic meters?
+*a. 66.9 mm
+b. 55.9 mm
+c. 67.5 mm
+d. 75.5 mm
+e. 65.9 mm
+
+56. What is the definition term ”tonne of refrigeration”?
+a. Removal of heat sufficient to produce 1 tonne of ice in 24 hours from water at 30ºC
+b. The amount of heat energy required to produce 1 tonne of ice in 24 hours from water at 0ºC
+c. Removal of heat sufficient to produce 1 tonne of ice in 12 hours from water at 30ºC
+*d. Removal of heat sufficient to produce 1 tonne of ice in 24 hours from water at 0ºC
+e. The amount of heat required to produce 10 tonne of ice in 24 hours from water at 0ºC
+
+57. What is the enthalpy of ammonia vapor at a pressure of 257.3 kPa and 15.5°C superheat.
+a. 1501.6 kJ/kg
+b. 1492.3 kJ/kg
+*c. 1465.1 kJ/kg
+d. 1439.7 kJ/kg
+e. 2345.8 kJ/kg
+
+58. What is the key factor in making a closed refrigeration cycle operate?
+a. Velocity change
+b. Temperature change
+*c. Pressure change
+d. Humidity change
+e. Volume change
+
+59. What is the maximum pressure of an ammonia vapor compression refrigerating plant operating between the temperature limits 28°C and -15°C if the vapor is fully saturated entering the compressor and the liquid is fully saturated at the regulating valve?
+a. 1034 kPa
+b. 232 kPa
+*c. 1099 kPa
+d. 795 kPa
+e. 226 kPa
+
+60. What is the stroke length for a 2 cylinder vertical single-acing compressor operating at 900 r/min with a stroke equal to 1.5 times the bore and a piston displacement of 0.642 cubic meters?
+a. 106.9 mm
+b. 108.9 mm
+*c. 100.35 mm
+d. 102.5 mm
+e. 95.9 mm
+
+61. When calculating the dimensions of a compressor to handle a specific situation, what condition is the refrigerant calculated at?
+a. Liquid and pressure and temperature at outlet of the compressor
+b. Vapour and pressure and temperature at outlet of the compressor
+c. Liquid and pressure and temperature at inlet of the evaporator
+d. Vapour and pressure and temperature at inlet of the evaporator
+*e. Vapour and pressure and temperature at outlet of the evaporator
+
+62. When discussing thermodynamics, what does the term isothermal mean?
+a. At constant heat value
+b. Without gain or loss of heat
+*c. At constant temperature
+d. At constant pressure
+e. At constant volume
+
+63. When discussing thermodynamics, what does the term isothermal mean?
+a. At constant heat value
+b. Without gain or loss of heat
+*c. At constant temperature
+d. At constant pressure
+e. At constant volume
+
+64. Which conditions stay constant during both condensing and evaporation stages of the refrigeration cycle?
+a. Pressure and Enthalpy
+b. Pressure and Volume
+c. Temperature and Enthalpy
+*d. Temperature and Pressure
+e. Temperature and Volume
+
+65. Which sequence correctly describes the Carnot cycle for heat engines?
+a. Isothermal supply of heat, Isothermal expansion, Isothermal heat rejection, Adiabatic compression
+*b. Isothermal supply of heat, Adiabatic expansion, Isothermal heat rejection, Adiabatic compression
+c. Adiabatic supply of heat, Adiabatic expansion, Isothermal heat rejection, Adiabatic compression
+d. Adiabatic supply of heat, Adiabatic expansion, Isothermal compression, Adiabatic compression
+e. Adiabatic compression, Isothermal heat rejection, Adiabatic expansion, Isothermal supply of heat
+
+66. Which sequence correctly describes the reversed Carnot taking place upon a perfect gas?
+a. Isothermal supply of heat, Isothermal expansion, Isothermal heat rejection, Adiabatic compression
+b. Isothermal supply of heat, Adiabatic expansion, Isothermal heat rejection, Adiabatic compression
+c. Adiabatic supply of heat, Adiabatic expansion, Isothermal heat rejection, Adiabatic compression
+*d. Adiabatic expansion, Isothermal heat absorption, Adiabatic compression, Isothermal heat rejection
+e. Adiabatic compression, Isothermal heat rejection, Adiabatic expansion, Isothermal supply of heat
+
+67. The amount of heat removed to produce 1 tonne of ice is:
+a. 335 kJ/kg
+b. 233 KJ/kg
+c. 13958 KJ
+d. 233 J/min
+*e. 233 kJ/min

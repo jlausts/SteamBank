@@ -1,0 +1,2443 @@
+Efficiency is:
+  A. Work input ÷ work output
+  B. Work output - work input
+  *C. Work output ÷ work input
+  D. Work output + work input
+  E. Work input × work output
+
+
+Which of the following statements about inclined planes is false?
+  A. A ramp is an inclined plane
+  B. Work is wasted in friction
+  C. Work input = work output + work wasted
+  D. A screw is an inclined plane
+  *E. No work is wasted in producing heat
+
+
+In a lifting machine, the effort applied moves a distance of 5 m while the load moves 50 mm. What is the velocity ratio?
+  A. 0.1
+  B. 1
+  C. 10
+  *D. 100
+  E. 1 000
+
+
+If two pulleys of different diameters are connected by a belt, the larger diameter pulley will turn _____ the smaller diameter pulley.
+  A. The same speed as
+  B. Faster than
+  *C. Slower than
+  D. In the opposite direction to
+  E. None of the above
+
+
+The ability of a material to return to its original shape after the force or load that caused the deformation is removed is called:
+  A. Stiffness
+  B. Toughness
+  *C. Elasticity
+  D. Ductility
+  E. Plasticity
+
+
+A tie bar with a tensile strength of 231 MPa carries a load of 11 kN. What will be the diameter of the bar if the factor of safety is 6?
+  A. 114.42 mm
+  B. 11.4 cm
+  *C. 19.07 mm
+  D. 21 mm
+  E. 19.07 cm
+
+
+A body with a mass of 2 tonne is moving at 100 km/h. What would be the vertical height that the body could climb before coming to rest?
+  A. 1.41 m
+  B. 1.18 km
+  C. 27.8 km
+  *D. 39.3 km
+  E. 5.10 m
+
+
+Which of the following statements about acceleration is true?
+  A. The rate of change of displacement
+  B. Time/velocity
+  C. Time/force
+  *D. Result of an unbalanced force exerted on a body
+  E. Force/time
+
+
+A body moves from Point A to Point B in a semicircular path. If the radius of the semicircle is 2 m, calculate the displacement between Point A and Point  *B.
+  A. 2 m
+  *B. 4 m
+  C. 6 m
+  D. 8 m
+  E. 10 m
+
+
+A vehicle starts off from rest and reaches a velocity of 80 km/h in 12 seconds. If the velocity increases uniformly, how far will the train travel in the first 12 seconds?
+  A. 34.5 m/s
+  *B. 36.03 m/s
+  C. 126.38 m/s
+  D. 24.2 m/s
+  E. 1289.16 m/s
+
+
+The total enthalpy of 18 kg of steam at 9 000 kPa is 42 409.224 kJ. Determine the dryness fraction of the steam.
+  *A. 0.72
+  B. 0.75
+  C. 0.85
+  D. 0.88
+  E. 0.90
+
+
+An extensive physical property is one that is:
+  A. Dependent on the volume
+  *B. Dependent on the amount of matter
+  C. Not dependent on the amount of matter
+  D. Dependent on the amount of pressure applied
+  E. Dependent on the amount of temperature
+
+
+A typical heat exchanger chosen for cooling boiler water samples is:
+  A. Flat plate
+  B. Spiral wound
+  C. Plate and tube
+  D. Shell and tube
+  *E. Shell and coil
+
+
+The type of bond where the valence electrons are shared between atoms is:
+  A. Ionic
+  B. Jamesbond
+  C. Non metallic
+  *D. Covalent bond
+  E. Static
+
+
+If the boiler efficiency is 84% and 26 880 kJ of heat is supplied to the steam for each kg of fuel burned, what is the heating value of the fuel?
+  A. 26 880 kJ/kg
+  B. 54 579.2 kJ/kg
+  *C. 32 000 kJ/kg
+  D. 22 579.2 kJ/kg
+  E. 36 000 kJ/kg
+
+
+These are either removed from one atom or shared between different atoms:
+  A. Protons
+  B. Moles
+  *C. Valence electorns
+  D. Neutrons
+  E. Quarks
+
+
+Radiation from the furnace fire:
+  A. Radiates through the superheater tube walls
+  B. Is present in oil firing but not fuel gas firing
+  C. Requires a transfer medium
+  D. Radiates through the water in the water walls
+  *E. Travels in straight lines
+
+
+Plate heat exchangers are not favored for condensate service because:
+  A. They are more expensive than Shell and tube
+  B. They have low heat transfer capabilities
+  C. They are less efficient
+  D. They are not compact enough
+  *E. Do not tolerate water hammer
+
+
+Absolute pressure is the sum of _____ and _____ pressures.
+  *A. Gauge, atmospheric
+  B. Positive, negative
+  C. . Minimum, maximum
+  D. Above, below
+  E. Standard, deviation
+
+
+A cylindrical tank 0.5 m in diameter and 4 m long is filled with water at 15 °  C. Find the quantity of heat required to raise the water to 71°  C. (Use specific heat of water = 4.2 kJ/kg/°  C..  
+  A. 120 000 kJ
+  B. 178 527 kJ
+  C. 150 000 kJ
+  *D. 184 726 kJ
+  E. 165 000 kJ
+
+
+The power engineering certificate exams in Canada are produced by:
+  A. CSA
+  B. ACI - Association of Chief Inspectors
+  *C. SOPEEC
+  D. IPEEC
+  E. ASME
+
+
+In the early history of boilers, the following two agencies got involved in the certification of both power plant operators and equipment due to the many accidents that were caused by employing unqualified operators and improper use of equipment in power plants:
+  A. Owners and governments
+  B. Owners and insurance underwriters
+  C. Governments and educational institutions
+  D. Educational institutions and owners
+  *E. Insurance underwriters and governments
+
+
+In Canada, approximately what percent of the population is in some form of shift work?
+  A. 50%
+  *B. 30%
+  C. 66%
+  D. 20%
+  E. 10%
+
+
+Power Engineers should understand that when eventually competent and certified they could:
+  A. Be promoted to senior chemical process design engineer
+  B. Avoid responsibility for safe and efficient operations
+  C. Be asked to repair instrumentation and control systems for equipment in their plant
+  *D. Take total responsibility for the safe and efficient functioning of their facility
+  E. Be responsible for welding high pressure piping
+
+
+The definition of a “heating surface”, is usually found in:
+  A. The “Act”
+  B. Federal Gazette
+  *C. Power Engineers Regulation
+  D. CSA B52
+  E. ASME sect VIII
+
+
+When working in a plant, the Power Engineer's Certificate of Competency must be:
+  A. In a fireproof container
+  *B. On display in the operating area
+  C. Given to the chief engineer for safekeeping
+  D. Put in a frame and kept at home
+  E. Given to the plant manager for safekeeping
+
+
+According to jurisdictional regulations, all fittings constructed or brought into that jurisdiction must be:
+  A. Designed and manufactured within the jurisdiction
+  B. Warranted to last at least 25 years
+  C. Made of the same material as the boiler they will be attached to
+  D. Certified by the federal government
+  *E. Registered in the same way as boilers and pressure vessels
+
+
+Which of these is not a typical duty of a Power Engineers:
+  *A. Maintain high voltage equipment
+  B. Troubleshoot causes of failure
+  C. Identify faulty equipment
+  D. Diagnose process abnormalities
+  E. Issue work orders
+
+
+In most jurisdictions in Canada the profession of Power Engineering is regulated by:
+  A. Industrial trades regulation
+  B. ASME codes
+  C. SOPEEC
+  *D. Power Engineers regulation
+  E. Apprenticeship board
+
+
+Provincial Acts are laws that are:
+  A. Approved by the Federal Government
+  *B. Written in broad and general terms
+  C. Specifically written to detail application and enforcement
+  D. Enacted before becoming a “Bill”
+  E. Personally approved by the Queen
+
+
+Water is the best extinguisher for:
+  A. A gas fire
+  B. An electrical fire
+  C. A burning metal fire
+  *D. A wood fire
+  E. An oil fire
+
+
+All gas cylinders must be kept:
+  A. In their shipping crates
+  B. Closed
+  *C. Upright
+  D. Flat
+  E. Open
+
+
+A personal protective device which can readily cause infection is the:
+  A. Welding goggle
+  B. Steel toed shoe
+  C. Steel reinforced glove
+  D. Ear muff
+  *E. Ear plug
+
+
+You should check the fire pump engine oil level:
+  A. Annually
+  B. The fire department checks oil levels
+  C. While the engine is running
+  *D. Before the engine is running
+  E. Only when there is a noisy bearing
+
+
+Which WHMIS document contains the most comprehensive information?
+  *A. SDS/MSDS
+  B. Supplier label
+  C. Shipping manifest
+  D. Workplace label
+  E. Product sales brochure
+
+
+Mechanical hazards include:
+  *A. Dropped objects, missing guards on equipment
+  B. Arcs, lightning
+  C. Short circuits, hot surfaces
+  D. Repetitive motion, thermal radiation
+  E. Fumes, x-ray exposure
+
+
+Standpipe systems are used in buildings over three stories because:
+  *A. Fourteen meters is the limit for dragging fire hoses up the stairwells
+  B. Fire hoses can only spray water up three stories
+  C. Fire trucks can’t reach over three stories
+  D. Fire hoses are only fourteen meters long
+  E. All of these answers are correct
+
+
+A self-contained breathing apparatus must have a capacity of at least:
+  *A. 30 minutes
+  B. 60 minutes
+  C. 45 minutes
+  D. 15 minutes
+  E. 10 minutes
+
+
+The responsibility to inspect and maintain fire extinguishers is:
+  *A. Owner
+  B. Supplier
+  C. Manufacturer
+  D. Fire department
+  E. Government inspector
+
+
+Under WHMIS rules, what must an employer do?
+  A. Protect themselves and their coworkers
+  *B. Train workers about the hazardous materials on the worksite
+  C. Provide supplier labels
+  D. Provide MSDS sheets to their customers
+  E. Classify products by labelling
+
+
+Your first reaction to a fire should be to:
+  A. Contain it
+  B. Get to the nearest fire extinguisher
+  C. Turn on the alarm
+  D. Fight it
+  *E. Remove people from immediate danger
+
+
+Checks that should be done when the pump is not running includes:
+  A. Engine coolant temperature
+  B. Engine RPM
+  C. Oil pressure
+  *D. Verify that the inlet and outlet valves are locked open
+  E. Bearing vibration
+
+
+To prevent fire when storing combustible metals:
+  A. The metal should be hermetically sealed and immersed in oil
+  B. No special precautions are required as long as it is in a metal cabinet
+  C. The cabinet should be oxygen free
+  D. A water based fire extinguisher should be near by
+  *E. Signage should be in place to indicate what is being stored and what can’t be stored with it
+
+
+Examples of sources of ignition include:
+  *A. Electric motors
+  B. Water lines
+  C. Fire extinguishers
+  D. Oxygen tanks
+  E. All of these answers are correct
+
+
+Asbestos is dangerous when it is:
+  A. Touched
+  B. Rendered inert
+  C. Undisturbed
+  D. Sealed in
+  *E. Inhaled
+
+
+“Permanent action”:
+  *A. Deals with and eliminates the root problem
+  B. Is unattainable
+  C. Requires a plan to address the problem at the earliest opportunity
+  D. Suggests a time frame for follow up
+  E. Allows you to live with the problem indefinitely
+
+
+Almost all atmospheric water is contained in:
+  A. Exosphere
+  B. Mesosphere
+  C. Thermosphere
+  D. Stratosphere
+  *E. Troposphere
+
+
+Methane gas is sometimes produced by:
+  A. Discharging Halon fire extinguishers
+  B. Insufficient combustion air
+  C. The burning of plastics
+  *D. Decomposition of organic matter in a wetland
+  E. High intensity sunlight acting on ozone
+
+
+The technique used to determine NOx in stack emissions is:
+  A. Non Dispersive Infrared Detection
+  B. Forward Looking Infrared
+  *C. Chemiluminesence
+  D. Pulsed Fluorescence
+  E. Dipolar Photosynchronology
+
+
+Energy in the food web:
+  A. Does not leave the web
+  B. Is self sustaining within the food web
+  C. Travels from the top of the web to the bottom
+  D. Is passed through the food web by heat radiation
+  *E. Originates from the sun
+
+
+Energy plant project design applications must include:
+  A. Alternate industrial or agricultural uses for the land
+  *B. Current environmental condition at the proposed construction site
+  C. Potential costs due to future “carbon taxes”
+  D. The projected cost of operators and labour
+  E. Other future projects in the area from other industries
+
+
+Flyash is removed from bag filters by a system of:
+  A. Shakers
+  B. Electrostatic precipitators
+  C. Rollers
+  D. Hammers
+  *E. Rappers
+
+
+Ground surface disturbance includes:
+  A. Particulate release
+  *B. Railway lines
+  C. Natural flooding
+  D. Noise generation
+  E. Stack emissions
+
+
+When hazardous waste is transported, the main regulation is:
+  *A. Transportation of Dangerous Goods legislation
+  B. Highway safety act
+  C. Hazardous materials shipping bill
+  D. Transport Canada road safety regulation
+  E. Environmental protection agency
+
+
+The three types of actions that can result when a problem area is identified are:
+  A. Immediate, medium range and long term actions
+  B. Permanent, intermediate and adoptive actions
+  C. Short term, adaptive and long term actions
+  *D. Permanent, interim and adaptive actions
+  E. Permanent, intermediate and long term actions
+
+
+Materials that will break rather than bend when subject to an outside force are said to be:
+  *A. Brittle
+  B. Malleable
+  C. Stiff
+  D. Hard
+  E. Tough
+
+
+The electrical power necessary for arc welding may be supplied by:
+1. Generators
+2. Transformers
+3. Rectifiers
+4. Pumps
+  *A. 1, 2, 3
+  B. 1, 2, 4
+  C. 1, 2, 3, 4
+  D. 1, 3, 4
+  E. 1, 4
+
+
+Which of the following is the colour for an acetylene hose?
+  A. Green
+  B. White
+  C. Yellow
+  *D. Red
+  E. Black
+
+
+Aluminium is produced from:
+  A. Babbitt
+  B. Copper and zinc
+  C. Aluminum ore
+  D. Non-ferous ore
+  *E. Bauxite
+
+
+When attaching tubes to Shell, the tube is secured with:
+  *A. Groove welds
+  B. Forged welds
+  C. Plastic welds
+  D. Zone weld
+  E. None of these answers is correct
+
+
+A gas pocket caused by gas or moisture trapped in a weld is called:
+  A. A crater
+  *B. A blowhole
+  C. Spatter
+  D. Coalescence
+  E. A box
+
+
+The flue and repad around a manhole are:
+  *A. Fillet welded
+  B. V-Groove welded
+  C. Not required in high pressure equipment
+  D. Only required in steam boilers
+  E. Forge welded
+
+
+Charpy tests determine:
+  A. Hardness
+  *B. Impact strength
+  C. Ultimate strength
+  D. Yield strength
+  E. Elasticity
+
+
+“Coalescence” is:
+  A. A term used in soldering
+  B. A term used in brazing
+  *C. The same as fusion
+  D. A type of coating used on a welding rod
+  E. The mixing of gases in a cutting torch
+
+
+An ultraviolet light weld inspections uses the _____ testing metho  d.
+  *A. Fluorescent penetrant
+  B. Ultrasonic
+  C. Destructive
+  D. Radiographic
+  E. Dye penetrant
+
+
+Gaskets are used in pipe flange joints to:
+  A. Make up for misalignment of the pipe
+  B. Prevent air ingress in high, pressure steam mains
+  *C. Prevent leakage because of small imperfections in the flange face
+  D. Allow for pipe expansion between each flange joint
+  E. Provide cushioning in the event of water hammer
+
+
+Standard commercial pipe nominal size is:
+  A. Equal to nominal inside pipe diameter
+  B. Equal to nominal outside diameter up to 254 mm
+  *C. Equal to a nominal inside diameter up to DN 300
+  D. Is no longer manufactured
+  E. Equal to nominal outside pipe diameter
+
+
+The purpose of a steam trap is to:
+  A. Reduce high, pressure steam to a lower pressure
+  B. Collect steam for storage purposes
+  *C. Remove condensation from steam lines without allowing steam to escape
+  D. Remove steam from a steam line without allowing water to pass
+  E. Prevent sludge compounds from entering the steam line
+
+
+_____ are used to provide easy assembly and dismantling of screwed piping connections.
+  A. Couplings
+  B. Bolts
+  C. Flanges
+  *D. Unions
+  E. Valves
+
+
+For varying wall thickness of pipe, tables are developed which give the dimensions and:
+  A. Length in cm
+  *B. Mass in kg/m
+  C. Thickness in cm
+  D. Volume in m³
+  E. Diameter in cm
+
+
+The maximum temperature that a non-special alloy steel valve can be used for is:
+  A. 280°C
+  B. 455°C
+  *C. 650°C
+  D. 1 000°C
+  E. 1 500°C
+
+
+Relative to valves, a frequent cause of serious accidents is due to:
+  *A. Wrong materials of construction
+  B. Inadequate operational training
+  C. A lack of valve maintenance
+  D. Valves being of the wrong size
+  E. Manufacturing defects
+
+
+For power plants, materials used for the manufacturing of pipes must be:
+  A. Seamless stainless steel
+  B. Alloyed with sulfur
+  C. Case hardened
+  D. Cast iron
+  *E. Suited to the operating conditions of the piping system
+
+
+Cast iron has a high resistance to:
+  A. Temperature changes
+  B. Water pressure
+  *C. Corrosion
+  D. Condensate pressure
+  E. Tensile stress
+
+
+Valve packing, depending on service, may be made from:
+1. Teflon
+2. Manila
+3. Teflon coated yarns
+4. Halon
+5. Semi-metallic material
+  A. 3, 4, 5
+  B. 2, 3, 4
+  *C. 1, 3, 5
+  D. 1, 2, 5
+  E. 1, 2, 3
+
+
+Flow of current through a circuit breaker can only be restarted after a trip:
+  *A. Manually resetting the breaker
+  B. Automatically resetting the breaker
+  C. By replacing the circuit breaker
+  D. Bypassing the breaker first
+  E. Disconnecting the ground from the circuit
+
+
+The yoke that supports the main components of the DC machine is frequently made of materials with high magnetic permeability like:
+  A. Copper or brass
+  B. Copper and carbon
+  C. Mica and carbon
+  *D. Cast steel or iron
+  E. Aluminum
+
+
+The unit for opposition to current flow is the:
+  A. Ampere
+  B. Watt
+  C. Newton
+  *D. Ohm
+  E. Volt
+
+
+Transformers are rated in terms of:
+1. Volt-amperes
+2. Kilowatts
+3. Kilovolt-amperes
+4. Ohms
+  A. 2, 4
+  B. 3, 4
+  *C. 1, 3
+  D. 2, 3
+  E. 1, 2
+
+
+Extra low voltages include all voltages below _____ volts.
+  A. 220
+  B. 50
+  C. 440
+  D. 110
+  *E. 30
+
+
+In an equivalent circuit developed from a multi-resistor series circuit:
+  A. Original circuit resistances will each have to be the same as the equivalent resistance
+  B. The resistance will be the reciprocal sum of the original resistance’s
+  C. Voltage drop will be the same as for each of the original resistance’s
+  D. Amperage flowing will be different than the original circuit amperage glowing through each resistance
+  *E. The sum of voltage drops across the original resistances will be equal to the voltage drop of the equivalent circuit
+
+
+A power meter:
+  A. Does not take into account the system voltage
+  B. Does not require a multiplying factor
+  C. Reads the actual power consumed
+  D. Will calculate the actual cost of the power
+  *E. Reads only a small percentage of the actual load
+
+
+Faraday discovered:
+  A. The Left Hand Rule for motors
+  B. That current flows from positive to negative
+  *C. That a conductor will have a voltage induced if it cuts magnetic flux
+  D. The Right Hand Rule for generators
+  E. The Right Hand Rule for conductors
+
+
+When 1 ampere of current flows through a resistance by the application of 1 volt, the resistance will be 1:
+  A. Joule
+  B. Kilowatt
+  C. Watt
+  D. Ampere
+  *E. Ohm
+
+
+The total resistance of three resistances in a series circuit can be given as:
+  A. R1 / 1 + R2 / 2 + R3 / 3
+  B. R1 x R2 x R3
+  *C. R1 + R2 + R3
+  D. (R1 x R2 x R3. / 3
+  E. 1 / R1 + 1 / R2 + 1 / R3
+
+
+Generators produce a voltage called EMF by the:
+1. Motion of conductors across a magnetic field
+2. Attraction and repulsion of magnets
+3. Motion of magnetic field across conductors
+4. By inducted fluctuating voltage
+  A. 1, 4
+  *B. 1, 3
+  C. 3, 4
+  D. 2, 4
+  E. 2, 3
+
+
+Copper losses in a transformer are reduced by:
+  A. Reducing the primary voltage
+  B. Using fan cooling
+  *C. Using larger diameter wire
+  D. Increasing the secondary voltage
+  E. Using oil cooling
+
+
+The property of resistance to conducting magnetic lines of force is known as:
+  A. Impedance
+  *B. Reluctance
+  C. Voltage drop
+  D. Resistance
+  E. Repulsion
+
+
+A device used to change the voltage and current from one level to another is known as a/an:
+  *A. Transformer
+  B. Power booster
+  C. Conductor
+  D. Resistor
+  E. Alternator
+
+
+When using a multi-meter for voltage:
+  A. Turn off all power to protect the meter
+  B. Always run your red lead to the positive pole
+  C. Always test your meter on a 120 volt circuit so that you know that it works
+  *D. Start testing at the highest setting and work your way down to where there is a mid-scale reading
+  E. Always run your black lead to ground
+
+
+Stepper motors rotate:
+  A. Linearly
+  B. Continuously
+  C. Intermittently
+  D. In modulations
+  *E. In steps
+
+
+The electrical output from a thermocouple is measured by a:
+  *A. Millivolt meter
+  B. Watt meter
+  C. Power meter
+  D. Milliwatt meter
+  E. Milliamp meter
+
+
+A sensing element sends its signal through a:
+  A. Recorder
+  B. Controller
+  C. Process variable
+  *D. Transmitter
+  E. Control valve
+
+
+A thermostat that can control heating or cooling in different stages:
+  *A. Multi-stage
+  B. Remote bulb
+  C. Duct
+  D. Modulating
+  E. Immersion
+
+
+The most common form of head meter is:
+  A. Nutating disk
+  *B. Orifice plate
+  C. Flow nozzle
+  D. Venture tube
+  E. Pitot tube
+
+
+When a float is used for measuring level, and installation within a vessel is impractical, a device often used is the:
+  *A. Float cage
+  B. Float manometer
+  C. Head transmitter
+  D. Differential head meter
+  E. Diaphragm level indicator
+
+
+The methods commonly used as a medium of control in a plant include fibre-optic, wireless, pneumatic and:
+  A. Thermal
+  B. Physical
+  C. Manual
+  D. Magnetic
+  *E. Electrical
+
+
+A control device which will change one form of energy into another form of energy is the:
+  A. Primary element
+  *B. Transducer
+  C. Controller
+  D. Logic device
+  E. Transmitter
+
+
+Bimetal, remote bulb, and immersion are types of:
+  *A. Thermostats
+  B. Pressure gauges
+  C. Motors
+  D. Switches
+  E. Relays
+
+
+A thermocouple consists of:
+  A. Two dissimilar wires connected to a battery
+  B. Two similar wires separated by another metal
+  *C. Two dissimilar wires connected together to form a measuring and a reference junction
+  D. Bourdon tubes and non-conductive metals
+  E. A filament that is compared to the object being measured
+
+
+When making sketches it is important to make them large to:
+  A. Encourage poor eyesight
+  B. Insert photographs
+  C. Allow for use of colours
+  *D. Show details more clearly
+  E. Use all of the paper available
+
+
+Work requests can be created only by:
+  A. Operators
+  B. Maintenance
+  C. Safety department
+  D. Plant managers
+  *E. All of these are correct
+
+
+Piping and Instrumentation Diagram (PI  D. contains _____ detail than PF  D.
+  *A. More
+  B. Less
+  C. Same
+  D. Completely different
+  E. All of these are correct
+
+
+Simple parts like threated screws or rods require at least _____ views in a drawing.
+  A. 6
+  B. 0
+  *C. 1
+  D. 4
+  E. 3
+
+
+Instructions to manage consistency in routine operating tasks is documented in:
+  A. MOC management of change
+  B. WPS work permitting system
+  C. MMS maintenance management system
+  D. IMS information management system
+  *E. SOP Standard Operating Procedures
+
+
+Operator log books are:
+  *A. To be made available to authorized government inspectors
+  B. Kept absolutely confidential from everyone except the operator
+  C. Only used in big plants
+  D. To be deleted every year
+  E. Not required
+
+
+The preferred form of communication when a permanent record is required is:
+  A. PowerPoint
+  B. Twitter
+  C. Radio
+  *D. Written
+  E. Verbal
+
+
+SOP revision requires companies to replace revised documents with the new ones and:
+  A. Attach the update to the old copy
+  B. Keep both copies in circulation in case the new one doesn’t work
+  *C. Destroy outdated copies
+  D. Only use the new revised version after the old one is finally lost
+  E. Put the old version in the back of the SOP book for safe keeping
+
+
+As-built PID's are typically incorrect shortly after a plant starts up. They also need updating due to:
+  A. Process is modified
+  B. Plant throughput is changed
+  C. Process is optimized
+  D. Equipment changes
+  *E. All of these are correct
+
+
+Operators log books are:
+  A. Used only for water tests
+  B. Are owned by the Engineering department
+  C. Not required in Canada
+  D. Only used by the chief engineer
+  *E. A legal document
+
+
+A corrugated furnace will give required strength with thinner metal, increased heating surface and:
+  A. Decrease combustion turbulence
+  B. Add to the overall material cost of the unit
+  C. Will necessitate the boiler being made stronger
+  *D. Allow for differential expansion and contraction
+  E. Increase the boiler mass
+
+
+Packaged boilers do not require field connections to:
+  A. Electrical power
+  B. Fuel
+  C. Feed water
+  D. Chimney
+  *E. Furnace
+
+
+Current watertube boiler design are achieving pressures of:
+  *A. 26 MPa
+  B. 1100 kPa
+  C. 26 kPa
+  D. 103 kPa
+  E. 5000 MPa
+
+
+The immersion heater boiler has its elements arranged:
+  A. Equally spaced in the steam space
+  *B. As groups of elements submerged in the water space
+  C. Outside the boiler shell to provide easy access for maintenance
+  D. For operation in sequence on the underside of the shell
+  E. As isolated units in the steam space
+
+
+The use of bent tube boiler designs allows the furnace wall to be lined with tubes, thereby exposing more of the heating surface to:
+  A. Conduction heat
+  B. Convection heat
+  C. Latent heat
+  *D. Radiant heat
+  E. Residual heat
+
+
+When a packaged firetube boiler is used as a power boiler rather than a heating unit:
+  *A. It will have a much stronger design
+  B. Vibrations will be greater, thereby requiring stronger foundations
+  C. It cannot be used as a hot water unit
+  D. More accessories will have to be added
+  E. Only the burner will be changed or different
+
+
+What type of boiler is assembled piece by piece on site?
+  A. Packaged boiler
+  *B. Field erected boiler
+  C. Field assembled boiler
+  D. Refrigerated boiler
+  E. None of these answers is correct
+
+
+The Steam generator heat transfer component thatreheats the exhaust steam from the high pressure turbine stage is:
+  A. Radiant superheater
+  B. Convection superheater
+  C. Preheater
+  D. Economizer
+  *E. Reheater
+
+
+Another expression used to describe the expanding of tubes into a tube sheet is called:
+  A. Flaring
+  *B. Rolling
+  C. Thermo-elongation
+  D. Beading
+  E. Peening
+
+
+In the case of firetube boilers, the main part of the boiler is referred to as the _____, and the tubes are contained within this part.
+  A. Furnace tube
+  *B. Shell
+  C. Water space
+  D. Steam space
+  E. Header
+
+
+A steam boiler should be compact in design in order to:
+  A. Weigh less
+  B. Reduce operating costs
+  C. Be easier to move
+  *D. Reduce building costs
+  E. Be easier to maintain
+
+
+The wetback Scotch boiler was designed primarily for:
+  A. Building heating service
+  B. Traction engine service
+  C. Railway service
+  *D. Marine service
+  E. Very high capacity electrical generation
+
+
+The boiler setting includes:
+  A. Boiler walls
+  B. Furnace walls
+  C. Insulation
+  D. Lagging
+  *E. All of these are correct
+
+
+High pressure watertubes:
+  A. Are always straight
+  B. Are elliptical in cross-section
+  C. Are always smaller than firetubes
+  D. Require pumps for circulation
+  *E. Can be of various bent configurations
+
+
+In a vertical tubeless firetube boiler, the space between the inner furnace tube and the larger diameter outer pipe that provides the second pass, serves as both __________.
+  A. Extra furnace space
+  B. Water space only
+  *C. Water and steam space
+  D. Flue gas passage
+  E. Steam space only
+
+
+The installation of the boilers tubes in a water tube boilers requires the drums and headers to:
+  *A. Have holes drilled in them
+  B. Be flat surfaces
+  C. Made of cast iron
+  D. Be modular
+  E. Easy to remove during service
+
+
+A major disadvantage of a firebox is:
+  A. It is not very compact
+  B. It has only one flue gas pass
+  C. It has a low heat transfer efficiency
+  *D. Cleaning and inspection can be difficult
+  E. First cost is relatively high
+
+
+The Haycock boiler was:
+  A. Of multiple flue gas pass design
+  B. A packaged unit
+  C. A watertube unit
+  *D. Used around 1 720
+  E. Of welded construction
+
+
+A dry pipe may be attached to:
+  A. Boiler economizers
+  B. Firetube boiler drain systems
+  *C. Firetube and water tube steam boilers
+  D. Firetube and water tube hot water boilers
+  E. Watertube boilers only
+
+
+Furnaces must be sized so that:
+  A. Adequate space is available for steam and water to separate
+  B. Maintenance crews can enter the furnace
+  *C. All combustion takes place within the furnace
+  D. Combustion can occur throughout the flue gas path
+  E. Flames can touch the back of the boiler
+
+
+The combustion equation 2H2+ O2=:
+  A. 2H + O₂
+  *B. 2H₂O + heat
+  C. 2H₂O
+  D. H₂O
+  E. H₂O + heat
+
+
+In order to prevent the possibility of a furnace explosion, it is important that the furnace is _____ before the igniter is energized and fuel is supplied to the burner nozzle(s).
+  A. Pre-heated
+  B. Post=-heated
+  C. Cooled
+  D. Pressurized
+  *E. Purged
+
+
+The preferred arrangement of valves on a boiler blow-off line is:
+  A. A quick-opening valve and a lift-check valve
+  *B. A quick-opening valve closest to the boiler followed by a slow-opening
+  C. Two quick-opening valves
+  D. A slow-opening valve closest to boiler followed by a quick-opening
+  E. One valve only; it must be a globe valve
+
+
+A design disadvantage of a PFBC furnace is:
+  *A. Erosion and/or corrosion/fouling of turbine blades may occur
+  B. A wide range of fuels cannot be used
+  C. Fuel preparation is very complex
+  D. A great deal of maintenance is required
+  E. The boiler is too compact for ease of cleaning
+
+
+A mechanical atomizing burner has oil pumped under high pressure through a:
+  A. Re-circulation line
+  B. Multi-spud burner
+  C. Rotary cup
+  D. Ring burner
+  *E. Sprayer plate
+
+
+Which of the following are coal burning apparatus?
+1. Under feed
+2. Cross feed
+3. Over feed
+4. Rotary cup
+  A. 2, 3, 4
+  *B. 1, 2, 3
+  C. 1, 2, 4
+  D. 1, 2, 3, 4
+  E. 1, 3, 4
+
+
+The continuous boiler water blowdown is used to:
+  A. Reduce the residual sulfite
+  B. Increase the residual phosphates
+  C. Feed chemicals to the blowdown tank
+  D. Control the total suspended solids
+  *E. Control the total dissolved solids
+
+
+The radiant heating zone in a boiler is:
+  *A. Upstream of the reheater
+  B. Downstream of the economizer
+  C. Between the reheater and primary superheater
+  D. Between the primary superheater and economizer
+  E. Downstream of the air preheater
+
+
+Inclined “U” tubes may be used to measure:
+1. Fan discharge pressure
+2. Fan inlet pressure
+3. Air heater flue gas pressure
+4. Air heater flue gas temperature
+  A. 2, 3, 4
+  B. 1, 4
+  C. 4
+  D. 3, 4
+  *E. 1, 2, 3
+
+
+Gas burners for boilers can be divided into two general classes:
+  A. Pre and post turbulence burners
+  B. Pre and post combustion burners
+  *C. Pre and after mix burners
+  D. Pre and post purge burners
+  E. Before and after burners
+
+
+The amount of air required to supply just enough oxygen for complete combustion is called the:
+  *A. Theoretical air
+  B. Perfect air
+  C. Exact air
+  D. Primary air
+  E. Secondary air
+
+
+Rapping may use:
+  *A. Hammers
+  B. Loud speakers
+  C. Superheated steam
+  D. High pressure air
+  E. Explosives
+
+
+In addition to reducing heat transfer, soot and ash on fireside tubes also:
+  A. Raises superheater temperatures
+  B. Results in the formation of CO in the flue gases
+  C. Results in smoke emissions from the stack
+  D. Lessens the chance of furnace explosions
+  *E. Increases draft fan power requirements
+
+
+ASME recommends a maximum total alkalinity of ____ for a boiler operating at 4000 kP  a.
+  *A. 250
+  B. 40
+  C. 150
+  D. 350
+  E. 2500
+
+
+In a steam atomizing oil burner, the _____ travels through the central portion of the burner.
+  A. Air
+  *B. Oil
+  C. Steam
+  D. Heat
+  E. Fire
+
+
+The CSA code states that a boiler not under continuous attendance must be equipped with a low-water fuel cutoff which:
+  A. Must be a manually reset device
+  B. May be equipped with isolation valves
+  C. Must be a normally open switch
+  *D. Serves no other purpose
+  E. Can also activate an alarm
+
+
+Low fuel _____ in oil burners produces unsafe conditions of burning.
+  A. Volume
+  B. Viscosity
+  C. Flow
+  D. Temperature
+  *E. Pressure
+
+
+Chimneys are commonly lined with:
+  *A. Clay lining
+  B. Mortar
+  C. Insulation
+  D. Common brick
+  E. Concrete
+
+
+Soot blowers on a boiler should not be operated when the load on the boiler is below:
+  A. 30%
+  B. 35%
+  C. 40%
+  *D. 50%
+  E. 75%
+
+
+The most efficient operation of a fan demands that:
+  A. Outlet damper controls are used
+  B. Inlet damper controls are used
+  C. Gaseous fuels are fired
+  *D. The speed be only sufficient enough to supply the required amount of air
+  E. Constant speed electric motors are used
+  
+  
+A car has an initial speed of 35 km/h and in 75 seconds it accelerates to 120 km/h. What is the distance travelled during the acceleration period?
+  *A. 1 614 m
+  B. 1 463 m
+  C. 1 567 m
+  D. 1 875 m
+  E. 2 435 m
+
+
+Find the coefficient of friction between a 73 kg cubic box measuring 3 m and a hardwood floor 16 m long and 20 m wide if a total of 236 N is required to start the box moving.
+  A. 3.20
+  B. 3.03
+  *C. 0.33
+  D. 36 N
+  E. 24.06 N
+
+
+Calculate the support reactions for the beam shown below.
+  *A. R1 = 21.25 kN, R2 = 13.75 kN
+  B. R1 = 20 kN, R2 = 15 kN
+  C. R1 = 15 kN, R2 = 20 kN
+  D. R1 = 13.75 kN, R2 = 21.25 kN
+  E. R1 = 20.25 kN, R2 = 14.75 kN
+
+
+In the SI system, the unit of force is the:
+  A. MJ
+  B. kg force
+  *C. Newton
+  D. Nm
+  E. work done in J/s
+
+
+An airplane travels 250 km due west for 2 hours. Its average velocity is:
+  A. 150 m/s west
+  B. 69.4 m/s east
+  *C. 34.722 m/s west
+  D. 250 m/s west
+  E. 500 km/h east
+
+
+A machine is used to lift a load of 12 kN and the effort applied is 4 kN. What distance will the load move if the effort moved a distance of 8 m and the efficiency of the machine is 70%?
+  A. 3.8095 m
+  B. 0.3809 m
+  C. 5.3570 m
+  D. 0.5357 m
+  *E. 1.8667 m
+
+
+Find the coefficient of static friction of a crate on a floor if the mass of the crate is 400 kg and a horizontal force of 1 600 N is applied.
+  A. 0.25
+  B. 0.33
+  C. 4
+  D. 2.45
+  *E. 0.41
+
+
+A car travelling at 90 km/h is brought to rest over a distance of 120 m. What is the acceleration in m/s²?
+  A. 1.3
+  B. -1.3
+  *C. -2.6
+  D. 2.6
+  E. -2.0
+
+
+A bar of negligible mass is supported on a fulcrum as shown in the diagram. What force (  F. is required at the left hand side for equilibrium?
+
+
+  *A. 6.61 N
+  B. 32.04 N
+  C. 31.05 N
+  D. 2.87 N
+  E. 14.09 N
+
+
+An effort of 3 kN is required to move a mass of 2 000 kg in a certain simple machin  e. If the mass is raised 1.5 m while the effort moves 12 m, find the velocity ratio (VR), the actual mechanical advantage (MA), and the efficiency (  E  F  F. of the machine.
+  A. VR = 8, MA = 0.67, EFF = 8.3%
+  B. VR = 12, MA = 6.54, EFF = 54.5%
+  C. VR = 1.5, MA = 0.67, EFF = 44.7%
+  *D. VR = 8, MA = 6.54, EFF = 81.8%
+  E. VR = 8, MA = 0.67, EFF = 5.3%
+
+
+The state of matter observed for a particular substance is dependent on its:
+  A. Pressure and density
+  B. Time and distance
+  *C. Temperature and pressure
+  D. Weight and length
+  E. Size and shape
+
+
+In Column 8 of Table 1 of the Steam Tables, the enthalpy (h  f. found in that column is known as the:
+  A. Latent heat
+  B. Latent heat of fusion
+  *C. Sensible heat
+  D. Latent heat of evaporation
+  E. Sensible heat of fusion
+
+
+Find the amount of sensible heat required to raise 4.78 kg of water from 10°C to 80°C.
+  A. 1346 kJ
+  B. 1275 kJ
+  C. 1525 kJ
+  D. 1470 kJ
+  *E. 1400 kJ
+
+
+Heat that brings about a change of state:
+  A. Is called expansive heat
+  *B. Is called latent heat
+  C. Can be sensed by a thermometer
+  D. Causes a change of temperature
+  E. Is called sensible heat
+
+
+Calculate the heat required to raise the temperature of 350 L of water from 30 to 90°C.
+  A. 36 400 kJ
+  B. 25 700 kJ
+  C. 67 900 kJ
+  *D. 88 200 kJ
+  E. 41 800 kJ
+
+
+Using the steam tables supplied, calculate the volume of 20 kg of water at a pressure of 900 kPa.
+  A. 22.2 m³
+  B. 2.22 m³
+  C. 0.22 m³
+  *D. 0.022 m³
+  E. 0.025 m³
+
+
+The second law of thermodynamics states that unaided heat will only flow from a:
+  A. Warm substance to a hotter substance
+  B. Hot substance to a hotter substance
+  *C. Hot substance to a colder substance
+  D. Cold substance to a hotter substance
+  E. Cold substance to a colder substance
+
+
+The transfer of heat by _____ involves the movement of a fluid (a liquid or a gas).
+  A. Contraction
+  *B. Convection
+  C. Conduction
+  D. Expansion
+  E. Radiation
+
+
+In typical HVAC heat exchangers:
+  *A. Air passes on the outside of the tubes
+  B. Heat transfer fluid is outside the tubes
+  C. Both air and heat transfer fluid are outside the tubes
+  D. Both air and heat transfer fluid are inside the tubes
+  E. Air is inside the tubes
+
+
+Matter can exist in _____ different physical states.
+  A. One
+  B. Two
+  C. Three
+  *D. Four
+  E. Five
+
+
+Which of the following is not a common work schedule for power engineers?
+  A. Working weekends, Holidays
+  B. Twelve hour days
+  *C. Seasonal lay-offs
+  D. Eight hour days
+  E. Rotating day and night shifts
+
+
+Power engineers are:
+  A. Qualified to perform any electrical jobs is a power plant
+  B. Safety code officers in a power plant automatically
+  C. Qualified to perform any welding jobs in a power plant
+  D. Qualified to make design changes in a power plant
+  *E. Skilled workers who operate and maintain the equipment in a power plant
+
+
+Committees that establish power engineering standards are composed primarily of which of the following elements?
+  *A. Experts from the industry, professional and insurance groups and all levels of government
+  B. One independent safety and standardisation board
+  C. One government appointed standards board
+  D. Only multi-National power corporations
+  E. Only experts from the industry and government
+
+
+The chief inspector has the authority to conduct investigations to:
+  A. Identify unsafe issues
+  B. Determine the causes of accidents
+  C. Develop recommendations for accident prevention
+  D. Develop recommendations to prevent reoccurrence of accidents
+  *E. All of these answers are correct
+
+
+Water - steam is an ideal heat transfer fluid because:
+  *A. It is non toxic and can transfer a lot of heat for its mass
+  B. It boils with minimum heat input and is light weight
+  C. It is non toxic and environmentally friendly
+  D. It contains a large amount of heat molecules and is non toxic
+  E. It can transfer a lot of heat for its mass and is free
+
+
+Design and construction of Refrigeration systems is found in:
+  A. CSA B52 clause 7
+  *B. CSA B52 clause 5
+  C. CSA B51 clause 5
+  D. ASME I PG
+  E. ASME sect 5
+
+
+CSA B51 section 5 covers:
+  A. Installation
+  B. Design and construction
+  C. Piping and fittings
+  *D. Name plate and stamping requirements
+  E. Refrigeration equipment
+
+
+It is ________ for an unqualified person to weld on a boiler, pressure vessel, or pressure piping system.
+  A. Allowed
+  B. Useful
+  C. Expediant
+  *D. Illegal
+  E. Okay
+
+
+Informational found in the Power engineering regulations section that discusses qualifications and examinations will include:
+  *A. Credit for successfully completing relevant, approved training courses
+  B. Stamping of identification numbers
+  C. Registration of fittings
+  D. CSA requirements for operators
+  E. References to federal labor legislation
+
+
+Section IV of the ASME code covers:
+  A. Rules for care and operation of heating boilers
+  B. Rules for care of power boilers
+  *C. Construction of heating boilers
+  D. Power boilers
+  E. Construction of power boilers
+
+
+Class A fires are extinguished by:
+  *A. Cooling the fire and fuel
+  B. Using halogenated agents
+  C. Using dry powder
+  D. Smothering with excess oxygen
+  E. None of these answer are correct
+
+
+Carbon Dioxide (CO2. extinguishers:
+  A. Are the best for Class A fires
+  *B. Are self expelling
+  C. Are the quietest in operation
+  D. Present no hazards during use
+  E. Are the most difficult to use
+
+
+A factor that has a large impact on the outcome of a worker’s post accident recovery is his/her:
+  A. Life style off the job
+  B. Support received from the immediate family
+  C. Pre-accident safety record
+  D. Current financial situation
+  *E. Attitude before and after the accident
+
+
+The first step in eliminating hazards is:
+  A. Using correct protective equipment
+  B. Avoiding hazards
+  *C. Identifying them
+  D. Write a company policy
+  E. Never work in a site with hazards
+
+
+The purpose of WHMIS is:
+  A. Provide suppliers with a method to avoid liability
+  B. Provide a legal framework for OH & S enforcement
+  *C. Provide workers with information to safely use hazardous materials
+  D. Provide management with information to purchase hazardous materials
+  E. Provide hazardous material information to homeowners
+
+
+Fall protection must be used when a worker is at risk of falling:
+  *A. 3 meters
+  B. 2 meters
+  C. 1 meter
+  D. 5 feet
+  E. 3 feet
+
+
+One of the most important requirements of any breathing apparatus is:
+  A. They are self sanitizing
+  *B. Proper training prior to use
+  C. They comply with ASME codes
+  D. The face mask pressure be maintained slightly negative
+  E. That the user be clean shaven daily
+
+
+The standpipe system that contains water, but is not hooked up to a permanent water supply is:
+  A. Wet standpipe system
+  B. Automatic wet standpipe
+  C. Semi-automatic dry standpipe
+  *D. Manual wet pipe system
+  E. Combined standpipe system
+
+
+When ignition can occur without any apparent external ignition source:
+  A. Simultaneous ignition
+  *B. Spontaneous ignition
+  C. Magnetic induction
+  D. Inductive ignition
+  E. Synchronous ignition
+
+
+The best type of fire extinguisher to use on deep fat fryer would be a:
+  A. Foam extinguisher
+  B. Dry chemical extinguisher
+  C. Carbon dioxide extinguisher
+  D. Dry powder extinguisher
+  *E. Wet chemical extinguisher
+
+
+In order for hydrocarbons to burn, the:
+  *A. Fuel must be vaporized
+  B. Air/fuel mixture should be above the upper flammable limit
+  C. Temperature must be below the boiling point
+  D. Fuel/air mixture must be rich
+  E. Mixture must be lean
+
+
+A high proportion of reported injuries are from the age group of:
+  A. 25 to 30
+  *B. 16 to 25
+  C. 45 to 55
+  D. 55 to 65
+  E. 30 to 45
+
+
+Halon extinguishers:
+  A. Create radiation shielding
+  B. Isolate and coat the fuel
+  C. Remove oxygen supply
+  *D. Break the uninhibited chain reaction
+  E. Cool below the ignition temperature
+
+
+A fire can be stopped by:
+  a. Removing or cutting off the fuel supply
+  b. Cooling the material below the ignition temperature
+  c. Removing or cutting off the oxygen supply
+  d. Installing an effective fire detection system
+  A. a, b, d
+  B. b, c, d
+  C. a, c
+  D. a, b, c, d
+  *E. a, b, c
+
+
+The best type of fire extinguisher to use on an electrical fire would be a:
+  *A. Carbon dioxide extinguisher
+  B. Foam extinguisher
+  C. Dry chemical extinguisher
+  D. FF extinguisher
+  E. Dry powder extinguisher
+
+
+The process whereby plants consume carbon dioxide, water, and the suns energy to make food is known as the:
+  *A. Photosynthetic cycle
+  B. Meteorological cycle
+  C. Photoelectric cycle
+  D. Hydrological cycle
+  E. Hydrostatic cycle
+
+
+The environment consists of:
+  A. Organic and natural elements
+  B. Soil and water
+  *C. Living and non-living elements
+  D. Air and water cycles
+  E. Plant and animal life
+
+
+Most Flue Gas Desufurization byproducts are disposed of by:
+  A. Used by the landscaping industry
+  *B. Diverted to waste disposal
+  C. Used by construction industry
+  D. Used to build roads
+  E. Used to produce sulfuric acid
+
+
+Herbivores and/or carnivores as they are seen in the ecosystem are considered:
+  *A. Consumers
+  B. Decomposers
+  C. Producers
+  D. Inorganic matter
+  E. Inactive matter
+
+
+The best way to reduce cost of reclamation when dealing with environmental impacts due to wastes is to:
+  A. Conduct periodic inspections of the company used to dispose of hazardous waste
+  *B. Operate in an environmentally responsible manner
+  C. Ensure it conforms with the TDG Act (Alberta)
+  D. Use long term storage
+  E. Ensure that disposal of material waste conforms with required legislation
+
+
+Nitrogen oxides in flue gas may be reduced by:
+  A. Raising the furnace temperature
+  *B. Reducing the percentage of excess air
+  C. Employing a dilute sulphuric acid scrubbing system
+  D. Decreasing the size of the furnace
+  E. Scrubbing the flue gas with lime
+
+
+Carbon is removed from the atmosphere via:
+  *A. Photosynthesis
+  B. Decomposition
+  C. Condensation
+  D. Adsorption
+  E. Combustion
+
+
+Thermally separated layers in lakes are called:
+  A. Temperature layers
+  B. Inclines
+  *C. Thermoclines
+  D. Anticlines
+  E. Temperature gradients
+
+
+Floatation Grease traps separate grease from water use the principle of:
+  A. Rotation filter cylinder
+  B. Centrifugal separation
+  C. Vacuum filters
+  D. Settling pond
+  *E. Different density
+
+
+Soil contaminated by a hazardous material should be:
+  A. Flushed with plenty of water
+  *B. Removed and disposed of as hazardous waste
+  C. Contained within the defined boundary
+  D. Neutralized by an acidic or alkaline solution
+  E. Heated to above 500°C to drive off the contaminant
+
+
+An example of Non-destructive testing of a weld:
+  A. Thermal shocking a vessel to the point of fracture
+  *B. Subjecting the weld to a radiographic inspection
+  C. Testing the weld by means of chemical analysis
+  D. Mechanical testing of a sample or small portion of a weld
+  E. Raising the hydrostatic pressure on a vessel to the point of rupture
+
+
+The current supply for electric arc welding may be a/an:
+1. Alternating current
+2. Direct current and straight polarity
+3. Direct current and reverse polarity
+4. Direct current
+  A. 2, 3, 4
+  *B. 1, 2, 3, 4
+  C. 1, 3, 4
+  D. 1, 3
+  E. 1, 2, 4
+
+
+When using radiographic inspections, defects such as cracks and porosity show up as:
+  A. Lighter shadows on the penetrameter
+  B. Wave signals on a small screen
+  C. Lighter shadows on the photographic paper
+  *D. Darker shadows on the photographic paper
+  E. Darker shadows on the penetrameter
+
+
+Slag inclusion results from:
+  A. Creation of a gas pocket due to trapped gases
+  B. Stresses built up after the weld process
+  C. Adding pieces of rod or metal as filler to the weld
+  *D. Solid non-metallic materials being trapped in the weld
+  E. Metal particles being sprayed out during the weld process
+
+
+During OFW, if a filler metal is used:
+  A. It is usually made of a mixture of tin and lead
+  B. It is made from an alloy of copper and zinc
+  C. It is made using high alloy stainless steel
+  *D. It is the same composition as the parent metal
+  E. It is made of bronze
+
+
+With straight polarity:
+  A. AC or DC power may be supplied to the electrode
+  B. The welding electrode is connected to the positive terminal
+  *C. The welding electrode is connected to the negative terminal
+  D. AC power is supplied to the electrode
+  E. DC power is supplied to the electrode
+
+
+A common method used to start the arc in submerged arc welding is with:
+  *A. A piece of steel wool
+  B. A striker similar to that used in oxy-acetylene
+  C. An electric sparker
+  D. A long wooden match
+  E. An oil soaked torch
+
+
+Grey Cast Iron is used for:
+  A. Crusher jaws
+  B. Aircraft frames
+  *C. Machinery bases
+  D. Pipe fittings
+  E. Boiler tunes
+
+
+Tee joints and Lap joints are constructed using:
+  A. Backing welds
+  B. Expansion mandrel
+  C. Groove welds
+  D. Butt welds
+  *E. Fillet welds
+
+
+Stainless steel:
+  A. Contains a high percentage of chromium
+  B. Has a high carbon content
+  C. Has a high graphite content
+  *D. Is corrosion resistant
+  E. Is not an alloy steel
+
+
+A valve that often contains a dashpot to cushion the action of the valve is the:
+  A. Needle valve
+  B. Swing check valve
+  C. Pressure regulating valve
+  *D. Lift check valve
+  E. Safety valve
+
+
+Up to and including NPS 12 pipe, the size of the pipe is expressed as a measure of nominal:
+  A. Thickness of wall
+  B. Outside diameter
+  *C. Inside diameter
+  D. Outside radius
+  E. Circumference
+
+
+A valve that has the greatest capability of handling slurries and fluids with high suspended solids is the:
+  A. Plug valve
+  B. Needle valve
+  C. Globe valve
+  D. Gate valve
+  *E. Ball valve
+
+
+Materials used for water and instrument air piping in power plants are:
+1. Cast iron
+2. Copper
+3. Brass
+4. Galvanized steel
+5. Alloy steel
+  *A. 2, 3
+  B. 1, 4, 5
+  C. 3, 4, 5
+  D. 1, 3
+  E. 1, 2, 4
+
+
+Two main categories of steel piping manufactured are the:
+  *A. Seamless or welded type
+  B. Single or double walled
+  C. Ferrous or copper type
+  D. Plastic or steel type
+  E. Thick or thin type
+
+
+When two or more boilers are connected to a common header, they must have:
+  A. A stop valve and globe valve with a drain between them
+  B. Check valves and pressure reducing station
+  *C. Two stop valves and a drain between
+  D. Non-return valve and steam control valve
+  E. Non-return valve on each boiler only
+
+
+A _____ should be installed just ahead of a steam trap.
+  A. Pressure reducing valve
+  B. Pressure gauge
+  C. Non-return valve
+  *D. Sediment separator
+  E. Check valve
+
+
+The Van Stone type flange fits on the pipe:
+  A. In a fixed position
+  B. By welding to the inside of the flange
+  C. By evenly spaced set screws
+  D. By threads on the end
+  *E. Loosely
+
+
+Ring joint gaskets are:
+  A. Hexagonal in cross section
+  B. Flat
+  C. Square in cross section
+  *D. Oval in cross section
+  E. Hollow
+
+
+An insulation suitable for temperatures up to 454°C is:
+  *A. Glass fiber
+  B. Asbestos
+  C. Plastic foam
+  D. Cellular glass
+  E. Magnesia
+
+
+Utility companies have a surcharge to their customers based on:
+  A. The maximum amperage used
+  *B. Peak demand
+  C. System capacitance
+  D. Transformer efficiency
+  E. The maximum voltage used
+
+
+Fuses have two main current ratings:
+  A. High Voltage, low Voltage
+  B. Constant, interpreted
+  *C. Continuous, interrupting
+  D. Open, closed
+  E. Contact, non contact
+
+
+A rheostat is also known as a:
+  A. Resistance regulator
+  B. Flux field regulator
+  *C. Variable resistor
+  D. Voltage regulator
+  E. Current controller
+
+
+Neglecting the efficiency of a 15 kW motor connected to a 400 volt supply, the amperage will be _____ amperes.
+  *A. 37.5
+  B. 0.0375
+  C. 26.667
+  D. 2.667
+  E. 3.75
+
+
+A kilowatt-hour meter has a small motor which:
+  *A. Has a speed proportional to power consumption
+  B. Moves the meter demand pointer
+  C. Slows down as power consumption increases
+  D. Indicates the multiplier to be used when reading the meter
+  E. Turns at a constant speed
+
+
+The minimum voltage generated by a single loop DC generator occurs when the conductor is cutting the magnetic lines of force at an angle of:
+  A. 45°
+  B. 270°
+  C. 120°
+  *D. 180°
+  E. 90°
+
+
+Transformers should be inspected at least:
+  A. Quarterly
+  B. Tri-annually
+  C. Daily
+  *D. Annually
+  E. Monthly
+
+
+Heat buildup due to failing to do cleaning during regular maintenance can lead to:
+  *A. Failure of insulation on the motor windings
+  B. Excess voltage buildup
+  C. High back EMF
+  D. Noisy brushes
+  E. Low speeds
+
+
+DC motors can handle short periods of overspeed, up to:
+  A. 10%
+  B. 200%
+  *C. 25%
+  D. 50%
+  E. 100%
+
+
+Alternators must run at constant speed in order to maintain:
+  A. Resistance
+  B. Current
+  C. Portable drills
+  *D. Frequency
+  E. Power
+
+
+An important maintenance check for non- ventilated dry-type transformers is:
+  A. Check for oil leaks
+  *B. Compare temp of air inlet and outlet
+  C. Test oil for acidity
+  D. Check oil level
+  E. Check oil temperature
+
+
+Ohms law can be stated as:
+  A. Watts times ohms equals volts
+  *B. E = I x R
+  C. I = R / E
+  D. R = I / E
+  E. Volts equals ohms divided by amperes
+
+
+A common use for a DC generator is:
+  A. An automobile alternator
+  B. Computer room power supply
+  *C. Power supply for an elevator
+  D. Power factor correction
+  E. Power supply for a machinist lathe
+
+
+Transformers function on the principle of:
+  A. Conductance
+  B. Interaction of residual magnetism
+  C. Mutual conductance
+  *D. Mutual inductance
+  E. High resistance to DC current
+
+
+The electrical schematic or elementary diagram shows:
+  A. A one line diagram where each line represents all of the conductors in the circuit
+  B. The location, markings and interconnection of each terminal
+  *C. By means of graphical symbols the function, sequence, connection and electrical relationship of each circuit
+  D. By means of single lines and simplified symbols the electrical distribution system in a multistoried building
+  E. The relative physical arrangement of components including all wiring and connections
+
+
+A compact and sensitive thermostat uses:
+  *A. Spiral bimetal strip
+  B. Variable diaphragm
+  C. Stepper motor
+  D. Spiral glass bulb
+  E. Remote bulb
+
+
+HMI stands for:
+  A. Human Mechanical Interference
+  B. Hard wired Mechanical Interface
+  C. Hierarchy of Mechanical Interaction
+  D. Historical Measured Inputs
+  *E. Human Machine Interface
+
+
+The major elements needed to construct automatic control loop instrumentation systems include a sensing element, a _____, and controller and a final control element.
+  A. Float cage
+  B. Resistance
+  C. Recorder
+  D. Manometer
+  *E. Transmitter
+
+
+An inclined manometer is commonly used:
+  A. When reading accuracy is not critical
+  B. For measuring level
+  C. When very low pressures or vacuums are being used
+  D. In conjunction with a flexible rubber diaphragm
+  *E. To measure very small pressure differentials
+
+
+When using a dead weight tester, this should be done to reduce friction:
+  A. Lubricate the weights
+  *B. Rotate the piston assembly
+  C. Stroke the weights up and down
+  D. Use a hydraulic comparator
+  E. Rotate the pressure gauge
+
+
+A humidistat measures:
+  *A. Relative humidity
+  B. Differential pressure
+  C. Moisture content
+  D. Absolute humidity
+  E. Relative temperature
+
+
+Workstations are normally connected to:
+  A. PLC
+  B. LPG
+  *C. LAN
+  D. Modem
+  E. WAN
+
+
+When controller output is proportional to the amount of deviation, the controller is:
+  A. Proportion plus reset plus rate
+  B. Derivative only
+  *C. Proportional
+  D. Two-position
+  E. Integral
+
+
+The controller that can respond before a change takes place is:
+  A. Split range
+  *B. Feed forward
+  C. Feed back
+  D. High/low select
+  E. Cascade
+
+
+Computer run time totals are commonly used:
+  *A. For maintenance management
+  B. For inventory control
+  C. For logic supervisory systems
+  D. With a modem
+  E. In graphic displays
+
+
+To show materials of construction in a sketch we can use:
+  *A. Section lining
+  B. ASME color coding
+  C. Cross-hatching but not hatching
+  D. Color coding as per NFPA
+  E. Shading
+
+
+Which of these is not correct about a PID?
+  A. Shows detailed instrumentation
+  B. Shows piping sizes
+  C. Shows all connections
+  *D. Drawn to scale
+  E. Shows equipment details
+
+
+A PID drawing that shows an instrumentation device LRC contained in a circle with a single horizontal line is:
+  A. Field panel mounted level receiving control valve
+  *B. Field panel mounted level recording controller
+  C. Field mounted alarm repeating constrictor
+  D. Control room panel mounted level recording controller
+  E. High level alarm and recorder
+
+
+Process Flow Diagrams (PFD's. usually include:
+  A. Flow rates
+  B. Direction of flow
+  C. Pressures
+  D. Temperatures
+  *E. All of these are correct
+
+
+Equipment diagrams may include:
+  A. Instrumentation and control details
+  B. Piping sizes and classifications
+  C. Block diagrams
+  *D. Complex 3-D assembly drawings
+  E. Electrical power details
+
+
+When all other planning and approvals have been obtained, before proceeding with a maintenance job, the operations department must issue a:
+  A. Letter to the plant manager
+  B. Management of change certificate
+  C. Maintenance request
+  *D. Work permit
+  E. Engineering report
+
+
+An instrumentation device that is shown on a PID inside a circle with two horizontal lines in it:
+  A. Field mounted instrument
+  B. Control system displayed
+  C. Instrument on a field panel
+  *D. Instrument on a control room panel
+  E. System safety function
+
+
+The equipment symbol for a closed gate valve is:
+  A. 3 triangles at right angles
+  B. 4 triangles at right angles to each other
+  C. Open opposing triangles
+  D. Triangle circle triangle
+  *E. Filled in opposing triangles
+
+
+The association responsible for standardizing symbols used to indicate materials of construction in a sketch is the:
+  A. ASME
+  B. ISO
+  C. Canadian standards association
+  D. ANSI
+  *E. American standards association
+
+
+A major limitation of a two way radio is:
+  A. It can only hear
+  B. It can only transmit
+  *C. It cannot transmit and receive at the same time
+  D. It is too heavy to carry around all day
+  E. It doesn’t work inside the plant
+
+
+Tube stubs welded to drums and headers, which are used for connecting fittings and attachments, are also known as:
+  *A. Nozzles
+  B. Fittings
+  C. Manifolds
+  D. Nipples
+  E. Flanges
+
+
+Recuperative and regenerative are types of:
+  A. Reheaters
+  B. Boilers
+  C. Superheaters
+  *D. Air heaters
+  E. Economizers
+
+
+When considering the flue gas passage of a steam generator, the economizer is usually located:
+  A. Between the primary and secondary superheaters
+  *B. Between the superheater and air preheater
+  C. Between the air preheater and ID fan
+  D. In the furnace section
+  E. After the air heater
+
+
+In a multi pass boiler, each reversing chamber has one or more partition plates or baffles to:
+  A. Stop the flow of gases
+  B. Reverse the direction of the flame
+  C. Change the direction of the water
+  D. Control the pressure in the boiler
+  *E. Redirect the flow of gases
+
+
+A vertical boiler with only a central furnace tube is referred to as:
+  A. Steam jacketed tube boiler
+  B. Horizontal tubeless boiler
+  C. Central boiler
+  *D. Tubeless boiler
+  E. Furnaceless boiler
+
+
+When a packaged firetube boiler is used as a hot water unit:
+  A. It will not require an expansion tank
+  B. An atmospheric burner must be used
+  *C. Forced circulation is required
+  D. It can be constructed of thinner material for a given pressure
+  E. A water column and gauge glass is required
+
+
+The use of bent tube boiler designs allows the furnace wall to be lined with tubes, thereby exposing more of the heating surface to:
+  A. Conducted heat
+  B. Latent heat
+  C. Convection heat
+  *D. Radiant heat
+  E. Residual heat
+
+
+Bent tube watertube boilers:
+  A. Are extremely fired
+  B. Cannot have the furnace water-lined
+  *C. Make more efficient use of the furnace
+  D. Cannot be fitted with heat recovery components
+  E. Have poor utilization of floor space
+
+
+Significant causes of boiler explosions include:
+  A. Poorly trained operators
+  B. Inadequate boiler design
+  C. Inconsistent boiler construction
+  D. Unskilled operators
+  *E. All of these answers are correct
+
+
+When hot combustion gases travel through boiler tubes which are surrounded by the boiler water, the boiler is called a:
+  A. Coil type boiler
+  B. Packaged boiler
+  C. Watertube boiler
+  D. Tubular boiler
+  *E. Firetube boiler
+
+
+To accommodate expansion during warm up, bottom supported boilers are:
+  A. Designed to prevent any expansion
+  B. Allowed to expand downwards
+  *C. Fixed to their foundation at only one end
+  D. Made of flexible materials
+  E. Pre expanded to account for the expansion
+
+
+In a top supported boiler design, the Mud drum:
+  A. Is supported by the foundation frame
+  B. Hangs from the steam drum by the fire tubes
+  *C. Hangs from the steam drum by the watertubes
+  D. Supports the steam drum by the watertubes
+  E. Is connected above the steam drum by the watertubes
+
+
+Diagonal stays, stay tubes. Through stays, and stay bolts all support the boiler’s ______.
+  A. Furnace tube
+  B. Steam header
+  C. Baffles
+  *D. Flat surfaces
+  E. Relief valve
+
+
+Manholes are:
+  *A. Provided for inspection purposes
+  B. Always oval in shape
+  C. Always circular in shape
+  D. Installed on fossil fired boilers only
+  E. Installed on all boilers
+
+
+The combination of insulation and a metal jacket on a boiler wall is called:
+  A. Refractory
+  B. Leading
+  C. Wrapping
+  D. Waterwall
+  *E. Lagging
+
+
+What safety device is not required on an electrode electric type boiler:
+  A. Gauge glass
+  B. Pressure gauge
+  C. Blown-off valve
+  D. Safety valve
+  *E. Low water cut-off
+
+
+All boilers currently manufactured in Canada are designed and built in accordance with:
+  A. Purchaser specifications
+  *B. National and Provincial codes and regulations
+  C. European codes
+  D. Vendor specifications
+  E. ISO 9000 quality standards
+
+
+A main disadvantage of an electric boiler is:
+  A. Energy transfer efficiency is low
+  *B. Input energy cost is high
+  C. Furnace refractory tends to be high maintenance item
+  D. Vibration requires special footings
+  E. They are not very compact
+
+
+Steam from the high pressure turbine, goes through the reheater and then to:
+  A. Superheater
+  *B. Low pressure turbine
+  C. Feedwater heater
+  D. Steam condenser
+  E. Economizer
+
+
+The steam produced by an electrode type boiler depends on the:
+  A. Amperage supplied to the elements
+  B. Voltage supplied to the elements
+  C. Number of baffles
+  D. Number of heating elements engaged
+  *E. Level of water in the generating chamber
+
+
+The medium used in a thermo hydraulic feed water regulator is:
+  A. Water and carbon dioxide
+  *B. Water and steam
+  C. Water and nitrogen
+  D. Oil and nitrogen
+  E. Mercury and neon
+
+
+Oil burners can be divided into three classes:
+1. Air and steam atomizing burners
+2. Mechanical or pressure atomizing burners
+3. Centrifugal or rotary cup burners
+4. Atmospheric pressure burners
+5. Gravitational pressure burners
+  A. 3, 4, 5
+  *B. 1, 2, 3
+  C. 2, 3, 5
+  D. 1, 2, 4
+  E. 2, 3, 4
+
+
+The balanced equation for the complete combustion of hydrogen is:
+  A. 2H + O₂ = H₂O + heat
+  *B. 2H₂ + O₂ = 2H₂O + heat
+  C. H₂ + O = H₂O + heat
+  D. 2H₂ + 2O₂ = 2H₂O + heat
+  E. H₂ + 2O₂ = 2H₂O + heat
+
+
+A diaphragm draft gauge on a furnace indicates the draft in:
+  A. mm of mercury column
+  B. mm water per square metre
+  *C. mm of water column
+  D. kPa
+  E. MPa
+
+
+A boiler low water fuel cutoff:
+  A. Cannot be tested
+  B. Must have a normally closed switch
+  C. Should never be tested
+  D. Should be located on the expansion tank
+  *E. Should be tested regularly
+
+
+Blowdown guidelines can be found in:
+  A. ASME VIII and CSA B52
+  B. CSA B52 and CSA B51
+  C. ASME IX and ASME VII
+  D. ASME B51 and CSA VII
+  *E. ASME VII and CSA B51
+
+
+A furnace wall sootblower sequence of operation is:
+  A. Extend, blow, retract, rotate
+  B. Rotate, extend, blow, retract
+  C. Retract, blow, rotate, extend
+  *D. Extend, rotate and blow, retract
+  E. Rotate and blow, extend, retract
+
+
+The low water fuel cutoff:
+  A. Controls the water level in the boiler
+  B. Shuts off the fuel and water supply
+  C. Shuts off the water flow if the fuel pressure is low
+  *D. Shuts off the fuel if the water level is too low
+  E. Shuts off the fuel if the water pressure is low
+
+
+Sootblowers are especially required on a boiler fired with:
+  *A. Pulverized coal
+  B. Natural gas
+  C. Diesel fuel
+  D. Propane gas
+  E. Butane gas
+
+
+When a diaphragm draft gauge is used to measure furnace draft:
+  A. It can only be used on a balanced draft system
+  B. It can only be used on a forced draft system
+  C. Furnace draft connections are on both sides of the diaphragm
+  *D. The furnace draft connection is on one side of the diaphragm
+  E. It can only be used for positive pressures
+
+
+Strategies to reduce NOx when burning biomass does not include:
+  A. Increasing the fuel to air ratio
+  *B. Increasing the temperature
+  C. Treating the combustion gases
+  D. Lowering the mixing time in the burner
+  E. Lowering the combustion temperature
+
+
+Soot and ash are undesirable on tube surfaces because they:
+  A. Cause overheating of the tubes
+  *B. Reduce boiler efficiency
+  C. Increase heat transfer through the heating surfaces
+  D. Reduce draft for power requirements
+  E. Reduce the heating surface of the boiler
+
+
+Before removing oil burners from the furnace, the burner should be blown out with:
+  A. Solvent
+  B. Coal oil
+  C. A high temperature combustible solvent
+  D. Nitrogen or carbon dioxide
+  *E. Steam or air
+
+
+The main function of a gas burner is to:
+  A. Shoot the gas into the furnace
+  B. Regulate the amount of excess air
+  *C. Provide intimate mixing of the gas with combustion air
+  D. Consume the combustion air
+  E. Regulate the gas flow into the furnace
+
+
+The blowdown system has two valves. They should be opened and closed in the correct sequence to:
+  A. Prevent a high level in the steam drum
+  *B. Protect the valve closest to the boiler
+  C. Prevent excessive blowdown
+  D. Prevent the boiler losing level
+  E. Carry out the blowdown accurately
+
+
+Float controlled switches can be used for:
+  A. Feedwater temperature controller
+  B. High humidity alarm
+  C. Fuel gas temperature alarm
+  D. Furnace temperature control
+  *E. Low-high water level alarms
+
+
+It is important to recover and reuse condensate because:
+  A. Smaller volumes of raw water will need treatment
+  B. Less treatment chemical are used
+  C. Less boiler heat is required to heat water
+  D. Less fuel consumption and emissions
+  *E. All of these are correct
+
+
+On a boiler blowdown system, a valve which requires at least five 360° turns of the operating mechanism to change from full open to full closed and vice versa is known as a/an:
+  A. Non-return valve
+  B. High velocity valve
+  C. Isolating valve
+  *D. Slow opening valve
+  E. Quick opening valve
+
+
+If dissolved solids are not removed from boiler water, the result may be:
+  *A. Foaming and carry-over
+  B. Overheating of radiant zone tubes
+  C. Purer steam leaving the steam drum
+  D. Overheating of convection zone tubes
+  E. Steam that will be more saturated with latent heat
+
+
+Heating boiler condensate return systems are classified as either:
+  A. Fresh and raw
+  B. Low and high
+  *C. Gravity or pumped
+  D. Raw and makeup
+  E. Central and remote

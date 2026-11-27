@@ -1,0 +1,5 @@
+# Optional database exploration tools; the web server does not need these.
+ipykernel==7.4.0
+pandas==3.1.1
+nbformat==5.11.1
+nbclient==0.11.0

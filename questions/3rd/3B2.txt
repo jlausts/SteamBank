@@ -1,0 +1,4660 @@
+
+Chapter 1
+
+199. In an impulse steam turbine nozzle, the following events take place:
+    1)     The steam pressure decreases
+    2)     The enthalpy of the steam decreases
+    3)     The velocity of the steam increases
+    4)     The volume of the steam increases 
+a. 1, 2, 4 
+b. 1, 3, 4 
+c. 2, 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 3  
+
+200. Turbine nozzles convert heat energy into:
+a. Potential energy 
+b. Enthalpy 
+c. Eddy-currents 
+*d. Kinetic energy 
+e. Pressure  
+
+201. The purpose of the bucket or moving blade on the rotor is to convert the ____________ energy of the steam into ________ energy:
+a. heat, potential 
+b. kinetic, useful 
+*c. kinetic, mechanical 
+d. heat, kinetic 
+e. mechanical, kinetic 
+
+202. In an impulse turbine as the steam passes through the moving blades the ________ drops but the ______ remains the same:
+*a. velocity, pressure 
+b. enthalpy, velocity 
+c. pressure, velocity 
+d. volume, velocity 
+e. velocity, kinetic energy  
+
+203. The pressure at the outlet from the moving blades is the same as the pressure at the inlet to the moving blades in __________ turbine:
+a. a topping 
+b. a reaction 
+c. a back-pressure 
+*d. an impulse 
+e. an extraction 
+
+204. Steam turbine stationary nozzles serve to:
+    1)     Decrease steam pressure
+    2)     Increase steam enthalpy
+    3)     Decrease steam friction
+    4)     Increase steam velocity 
+a. 1, 2, 3 
+b. 1, 3, 4 
+*c. 1, 4 
+d. 2, 3 
+e. 2, 3, 4  
+
+205. On an extraction turbine the extraction pressure is:
+a. Not critical 
+b. Varied according to turbine load 
+*c. Maintained constant regardless of turbine load 
+d. Proportional to the turbine load 
+e. Reduced if load increases  
+
+206. A back-pressure turbine which exhaust steam to an old boiler header still supplying steam to an old boiler header still supplying steam to an old lower pressure turbine is called:
+a. Condensing-bleeder turbine 
+b. Cross compound turbine 
+c. Condensing turbine 
+*d. Topping turbine 
+e. Mixed pressure turbine  
+
+207. A topping turbine is a special application of a ________ turbine:
+a. condensing 
+b. extraction 
+c. condensing-bleeder 
+d. tandem compound 
+*e. back-pressure  
+
+208. _____________ turbines are large turbines consisting of two or more turbines in series coupled together as one shaft and applied to one generator:
+a. Topping 
+*b. Tandem-compound 
+c. Condensing-bleeder 
+d. Cross-compound 
+e. Mixed pressure  
+
+209. A generator coupled on one shaft to a turbine consisting of two or more turbine in series is called:
+a. Condensing-bleeder 
+b. Cross-compound turbine 
+c. Mixed pressure 
+*d. Tandem-compound turbine 
+e. Topping  
+
+210. __________________ turbines are large turbines with parallel shafts with a generator on each shaft:
+a. Condensing 
+b. Tandem-compound 
+c. Extraction-bleeder 
+d. Condensing-bleeder 
+*e. Cross-compound  
+
+211. In a reaction turbine the steam pressure drops across both the fixed and moving blades while the steam's ______ velocity rises in the fixed blades and drops in the moving blades:
+a. secondary 
+b. primary 
+c. stationary 
+d. moving 
+*e. absolute 
+
+212. The distinguishing feature of a reaction turbine is the fact that the pressure drop across the _________ blades:
+a. cutting 
+b. moving 
+c. sectional 
+d. stationary 
+*e. moving and stationary  
+
+213. In a steam turbine having pressure drop across the moving blades, an unbalanced ________ thrust will be developed upon the rotor:
+*a. axial 
+b. centrifugal 
+c. radial 
+d. impulse 
+e. rotational 
+
+214. Reaction turbine blades (moving):
+    1)     Convert the kinetic energy of the steam into mechanical energy
+    2)     Convert heat energy into kinetic energy
+    3)     Are nozzle shaped
+    4)     Increase the absolute velocity 
+*a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 4 
+e. 1, 4  
+
+215. A reaction turbine results in a long machine due to a large number of alternate rows of:
+a. Nozzles and moving blades 
+b. Nozzles and stationary blades 
+*c. Fixed and moving blades 
+d. Stationary blades 
+e. Moving blades and nozzles  
+
+216. A turbine that expands the steam in two or more sets of nozzles in series, each set having velocity-compounded blades to receive the steam issuing from the nozzles is called:
+a. Extraction turbine 
+b. Velocity compounded turbine 
+c. Pressure compounded turbine 
+*d. Pressure-velocity compounded turbine 
+e. Mixed-pressure turbine  
+
+217. In pressure compound steam turbine:
+    1)     The expansion of steam from boiler pressure to exhaust pressure is carried out in a number of steps or stages
+    2)     Each stage has a set of nozzles and a row of blades
+    3)     All of the velocity available is developed in one set of nozzles
+    4)     The rows of moving blades are separated from each other by partitions or diaphragms into which the nozzles are set 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+*d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+218. In a steam turbine using velocity compounding _____________ expands the steam from initial to exhaust pressure:
+a. two sets of nozzles and moving blades 
+b. stationary blades 
+c. stationary and moving blades 
+d. moving blades 
+*e. one of the nozzles  
+
+219. In a condensing-bleeder turbine up to 20% of the total steam flow may be bled off. What is the bleed-steam used for:
+a. Building heating 
+b. Relieving pressure 
+c. Atomization of the fuel 
+d. To be reheated in boiler 
+*e. Feed-water heating  
+
+220. A condensing-bleeder turbine can bleed up to ______ of the total steam flow:
+a. 0.1 
+b. 0.15 
+*c. 0.2 
+d. 0.25 
+e. 0.3 
+
+221. The primary purpose of a back-pressure turbine is electrical generation:
+a. True 
+*b. False 
+
+222. In a back-pressure turbine the process steam pressure is:
+*a. Kept constant and the generator output depends on the demand for process steam 
+b. Varied and the generator output remains constant 
+c. Kept constant and the generator output remains constant 
+d. Not important 
+e. Dependant on the generator output  
+
+223. Extraction turbines are turbines where steam is extracted at one or more points at constant _________:
+a. flow 
+*b. pressure 
+c. load 
+d. temperature 
+e. efficiency 
+
+224. Labyrinth seals are:
+    1)     Made of cast iron
+    2)     A positive leak-proof seal arrangement
+    3)     Design to have large clearances between the shaft and casing
+    4)     Made of brass or stainless steel
+    5)     Use on larger diameter turbine shaft 
+a. 1, 2, 5 
+b. 2, 4, 5 
+c. 3, 4, 5 
+*d. 4, 5 
+e. 1, 2, 3  
+
+225. A steam turbine water seal is used ________ to insure that no air leaks in along the shaft:
+a. on start-up 
+b. at speed below 2000 rev/min 
+c. on shut-down 
+d. only on condensing turbine 
+*e. at speed above 2000 rev/min  
+
+226. On larger turbines, the _________ is split in a horizontal direction:
+a. shaft 
+b. governor 
+*c. cylinder 
+d. rotor 
+e. drum 
+
+227. It is general practice to let the thickness of the walls and flanges ___________ from inlet to exhaust end of a steam turbine casing:
+*a. decrease 
+b. fluctuate 
+c. be the same 
+d. vary 
+e. increase  
+
+228. Materials at the given maximum temperature and under constant pressure continue to deform with very slowly increasing strain of the material; this phenomenon is called _________________:
+*a. creep 
+b. elongation 
+c. deformation 
+d. jerking 
+e. movement 
+
+229. Steam turbine casing joints are made steam tight by matching _______ exactly:
+a. thin high temperature gasket 
+b. bowel pins 
+c. alignment notches 
+*d. flange faces 
+e. rubber gasket 
+
+230. A steam turbine assembled casing is machined off inside in a boring mill to:
+    1)     Make grooves for shaft seals
+    2)     Make grooves for diaphragms
+    3)     Machine surfaces for bearings
+    4)     Machine flange surfaces flat 
+*a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3 
+d. 1, 2, 4 
+e. 1, 4  
+
+231. A Hollow Drum Rotor, for good balance, is machined both outside and inside thus the drum must be open at one end. How is the drum end cover with shaft installed in the rotor:
+a. Press fitted 
+b. Welded on 
+c. Bolted 
+d. Press fit and belted 
+*e. Shrink fit and welded  
+
+232. When disc rotors are assembled, the discs are heated until they are easily slid along the shaft and then located in the correct position on the shaft and shaft key. A small clearance between the discs prevents ________ :
+a. noises 
+b. slippage 
+*c. thermal stress in the shaft 
+d. acceleration 
+e. vibrations 
+
+233. Rotors for high outputs and high temperatures are generally made of________ steels:
+a. chromium 
+b. chromium-nickel 
+c. nickel-molybdenum 
+*d. chromium-nickel-molybdenum 
+e. copper-nickel-bronze  
+
+234. The axial thrust in impulse turbines is nearly eliminated by use of a balance or dummy piston:
+a. True 
+*b. False 
+
+235. A balance piston on a steam turbine is used to:
+a. Counteract vibration and therefore ensure a smooth running unit 
+b. Increase turbine output 
+c. Measure axial position 
+*d. Counteract end thrust 
+e. Provide an area to install a labyrinth seal  
+
+236. A steam turbine balance piston is fitted with rings to ensure a tight seal:
+a. True 
+*b. False 
+
+237. A steam turbine balance piston is fitted with ______ to ensure a tight seal:
+a. carbon rings seal 
+b. blades seal 
+c. water seal 
+d. diaphragm 
+*e. labyrinth seal  
+
+238. Reaction steam turbines often uses __________________ seals as part of the shroud with the seal clearances kept as small as possible:
+a. radial 
+b. Water 
+*c. radial and axial 
+d. Carbon 
+e. Axial 
+
+239. The purpose of a thrust bearing on large reaction steam turbine is to:
+    1)     Give confidence to the operator
+    2)     To keep the rotor in an exact position in the casing
+    3)     Prevent any steam from escaping
+    4)     To absorb any axial thrust on the rotor
+    5)     Support the dummy piston 
+a. 1, 2, 3 
+b. 2, 4, 5 
+*c. 2, 4 
+d. 3, 5 
+e. 1, 4  
+
+240. If left at a standstill, while the turbine is still hot, the lower half of the rotor will cool off faster than the upper half and the rotor will ______________________ or "hog":
+a. turn on it's own 
+*b. bend upwards 
+c. twist 
+d. bend downwards 
+e. stall  
+
+241. A barring gear consists of an electric motor and several sets of reducing gears to turn the turbine shaft at a low speed. It is used:
+    1)     After stopping a hot turbine to prevent "hogging"
+    2)     Only on small turbine
+    3)     Continually when the turbine is not operating
+    4)     Prior to start-up for approximately 3 hours 
+a. 1, 2, 4 
+b. 1, 2, 3 
+*c. 1, 4 
+d. 2, 3 
+e. 2, 4  
+
+242. A jacking oil pump is used to:
+    1)     Make slight adjustments to the turbine bearing housings during overhaul to maintain alignment
+    2)     Supply oil to a hydraulic motor for the turning gear
+    3)     Supply oil to the bearings under the shaft at all times so lubrication is assured
+    4)     Supply a high volume of oil at high pressure 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 3, 4 
+*e. None of the above  
+
+243. In a nuclear power station a _____________ supplies heat through a _________ to the working fluid in place of a steam plant boiler:
+    1)     reactor
+    2)     heat exchanger
+    3)     burner
+    4)     pump 
+*a. 1, 2 
+b. 1, 3 
+c. 3, 2 
+d. 1, 4 
+e. 2, 4  
+
+244. In a nuclear power plant circulating coolant picks up heat in the reactor and rejects it to the _______________ in the steam cycle by means of a heat exchanger:
+a. hotwell 
+b. condenser 
+*c. working fluid 
+d. turbine 
+e. feed pump  
+
+Chapter 2
+
+245. With _________ a series of nozzle valves opens in sequence as the load increases. This type of governing is most efficient and is used for impulse turbines:
+a. throttle governing 
+*b. nozzle governing 
+c. speed governing 
+d. by-pass governing 
+e. overload governing 
+
+246. Throttle governing uses a single large control valve so when the steam is throttled the _______ , thus increasing turbine efficiency:
+*a. superheat will increase 
+b. superheat will decrease 
+c. pressure will increase 
+d. pressure will stay the same 
+e. temperature will decrease 
+
+247. Overload governing is used on ________ turbines:
+a. small 
+b. impulse 
+c. low pressure 
+d. reaction 
+*e. impulse and reaction  
+
+248. _________________ is the percent change in speed required for load change equal to the rated:
+a. Speed governor 
+*b. Governor speed drop 
+c. Governor speed increase 
+d. Throttle governing 
+e. Integral band  
+
+249. The two types of Governors used on steam turbines are:
+    1)     Flow sensitive governor
+    2)     Pressure sensitive governor
+    3)     Temperature sensitive governor
+    4)     Speed sensitive governor 
+*a. 2, 4 
+b. 1, 3 
+c. 1, 2 
+d. 3, 4 
+e. 2, 3   
+
+250. Back pressure and extraction turbines use _________ in connection with ___________:
+    1)     pressure sensitive governor
+    2)     throttle governing
+    3)     speed sensitive governor
+    4)     by-pass governing 
+a. 1, 2 
+*b. 1, 3 
+c. 2, 3 
+d. 3, 4 
+e. 4, 1  
+
+251. The overspeed trip on a turbine is usually set to trip the mechanism when it reaches ________ of operating speed:
+a. 1 
+b. 1.05 
+*c. 1.1 
+d. 1.15 
+e. 1.2  
+
+252. In an/a ____________ , the spring loaded tripping bolt has a center of gravity slightly off the centre of the shaft:
+a. electric turning gear 
+b. nozzle 
+c. barring gear 
+d. shear pin coupling 
+*e. overspeed trip  
+
+253. In an overspeed trip the spring loaded tripping bolt has a center of gravity:
+a. Concentric with the shaft 
+b. Towards the nut end of the bolt 
+c. Towards the condenser end of the shaft 
+*d. Towards the head end of the bolt 
+e. Towards the centre of the bolt  
+
+254. When a hydraulic overspeed trip operates:
+    1)     High pressure oil forces the main steam valve shut
+    2)     High pressure oil supply is shut off
+    3)     The stop valve oil cylinder drain is closed
+    4)     The stop valve oil cylinder drain is opened
+    5)     A spring closes the main steam valve
+    6)     The pilot drain is closed 
+a. 1, 3, 6 
+*b. 2, 4, 5 
+c. 3, 4, 6 
+d. 2, 4, 6 
+e. 3, 4, 5  
+
+Chapter 3
+
+255. When starting up a turbine it is not necessary to open trap bypasses as the traps will remove condensate as it is produced:
+a. True 
+*b. False 
+
+256. Sealing steam to the turbine glands is admitted ___________ is put in operation:
+a. before the extraction pump 
+b. before the condenser circulating water pump 
+c. after the air ejector 
+*d. after the extraction pump 
+e. after the throttle valve is open  
+
+257. The extraction (condensate) pump is put into operation ______ the ______:
+    1)     before
+    2)     after
+    3)     air ejector
+    4)     jack oil pump
+    5)     condenser circulating water pump 
+*a. 1, 3 
+b. 2, 3 
+c. 1, 4 
+d. 1, 5 
+e. 2, 5  
+
+258. The jacking oil pump supplies oil at pressures of _______to________ kPa:
+a. 6000 - 8000 
+b. 7000 - 9000 
+*c. 8000 - 10000 
+d. 9000 - 11000 
+e. 10000 - 12000 
+
+259. The jacking oil pump supplies lubricating oil to the:
+a. Side of the bearing 
+b. Top of the bearing 
+c. Center of the shaft 
+*d. Bottom of the bearings 
+e. Thrust bearing  
+
+260. Heat transfer takes place from a ________:
+a. hotter to a cooler body except in refrigeration 
+b. hotter to cooler if the pressure on hot body is higher 
+c. cooler to a hotter body 
+d. cooler to a hotter body 
+*e. hotter to a cooler body  
+
+261. The rate of heat transfer will depend on:
+    1)     Temperature difference
+    2)     Thermal resistance to heat flow at the material separating
+the two fluids
+    3)     Area of transmitting surface 
+a. 1 
+b. 1, 2 
+*c. 1, 2, 3 
+d. 2, 3 
+e. 3, 1  
+
+262. In a steam turbine condenser the temperature difference from exhaust steam to cooling water will:
+a. Remain the same under all loads 
+b. Increase with a load decrease 
+*c. Increase with a load increase for most loads 
+d. Remain the same under most loads 
+e. Decrease with a load increase  
+
+263. Power plant thermal efficiencies could be easily doubled by removing the _________ and using the exhaust steam for heating:
+a. hot well 
+*b. condenser 
+c. feed pump 
+d. circulating pump 
+e. deaerator 
+
+264. If the cooling water for a condenser, taken from a cooling tower is high in dissolved oxygen, the ability of the condenser to act as a deaerator is ____________ :
+a. directly proportional to the level of dissolved oxygen 
+*b. not impeded 
+c. inversely proportional to the level of dissolved oxygen 
+d. impeded 
+e. reduced  
+
+265. The _______________ cooling water is in direct contact with the turbine exhaust steam:
+a. down flow condenser 
+b. central flow condenser 
+c. radial flow condenser 
+*d. jet condenser 
+e. air ejector 
+
+266. A _______________ also acts as a deaerator even with the turbine at full load and the condenser operating at a reduced vacuum:
+a. feed pump 
+b. cooling tower 
+c. air cooled condenser 
+*d. surface condenser 
+e. jet condenser 
+
+267. In a ______________ the feed pump draws from the hot well only the quantity of feed water required by the boiler, the remainder overflows into the cooling pond where it is cooled and reused as cooling water:
+a. surface condenser 
+b. counterflow condenser 
+c. down flow condenser 
+*d. radial flow condenser 
+e. jet condenser 
+
+268. The purposes of a surface condenser is to:
+    1)     Maintain a vacuum at the turbine exhaust
+    2)     Conserve pure boiler feedwater
+    3)     Act as a deaerator
+    4)     Cool the condensate below saturation temperature 
+*a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 2, 4 
+d. 1, 3, 4 
+e. 1, 2, 3, 4  
+
+269. A surface condenser may be ________________ :
+    1)     oval
+    2)     triangular
+    3)     cylindrical
+    4)     rectangular
+    5)     hexagon 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 3, 4, 5 
+d. 1, 2, 5 
+*e. 1, 3, 4  
+
+270. Condenser tube plates can be installed with __________:
+    1)     ferrules
+    2)     metallic or fiber packings
+    3)     roll expanding
+    4)     combination of roll expanding and ferrule
+    5)     all of the above 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 2, 4 
+d. 1, 2, 5 
+*e. 1, 3, 4  
+
+271. In a surface condenser, when the tubes and the tube plates are practically the same material such as admiralty brass tubes in admiralty brass plates, the tubes can be ________ into the tube plates:
+a. ferruled 
+*b. welded 
+c. roll-expanded 
+d. packed with metallic or fiber packing 
+e. roll-expanded at inlet and ferruled at outlet 
+
+272. Allowances must be made for differential expansion of the tubes and shell. Packed tube-ends may allow the tube to move ____________ :
+a. through an expansion joint 
+b. through an expansion loop 
+c. very little 
+*d. axially in the packing 
+e. radially in the packing 
+
+273. The classic material for water boxes has always been:
+a. Admiralty brass 
+*b. Cast iron 
+c. Muntz metal 
+d. Low carbon steel 
+e. Steel alloy  
+
+274. Air in a surface condenser:
+    1)     Increases the pressure
+    2)     Retards heat transfer
+    3)     Enters with the high pressure ejector steam
+    4)     Is cooled before being removed 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 3, 4 
+*d. 1, 2, 4 
+e. 2, 3  
+
+275. In a two stage air ejector for a surface condenser the pressure of the first stage ejector cooler is _________ atmospheric but above ____________ pressure:
+    1)     above
+    2)     ejector
+    3)     condenser
+    4)     below
+    5)     steam 
+a. 1, 2 
+*b. 1,3 
+c. 4, 2 
+d. 4, 3 
+e. 1, 5  
+
+276. The cooling water for the air ejectors on a surface condenser is _____________ :
+a. row water 
+b. treated water 
+*c. condensate 
+d. river water 
+e. distilled water 
+
+277. The methods to detect cooling water leaks in a surface condenser while it is in operation are:
+    1)     pH test
+    2)     electrical conductivity test
+    3)     plastic wrapping test
+    4)     silver nitrate test
+    5)     fluorescing dye test 
+*a. 2, 4 
+b. 1, 2, 5 
+c. 2, 3, 4 
+d. 1, 3 
+e. 3, 4  
+
+278. Under normal operating conditions a surface condenser, the atmospheric relief valve is held closed by ___________:
+a. a spring 
+b. vacuum 
+c. atmospheric pressure 
+*d. water pressure 
+e. pressure difference between the atmosphere outside the vacuum in the shell 
+
+279. The _____________ function is to continually extract the condensate from the condenser hotwell and pump it through the air ejector coolers:
+*a. extraction pump 
+b. circulating pump 
+c. vacuum pump 
+d. feed water pump 
+e. cooling water pump  
+
+280. The condenser extraction pump suction operates at pressures ______________:
+a. slightly above atmospheric 
+b. just below atmospheric 
+*c. near absolute zero 
+d. equal to 2 atmosphere 
+e. determined by the level of condensate in the condenser 
+
+281. In order to prevent air from entering the condenser when the condenser condensate extraction pump is in stand-by position, the pump is equipped with:
+a. Shaft sleeves 
+b. Labyrinth seals 
+c. Mechanical seals 
+d. Carbon rings 
+*e. Water sealed glands  
+
+282. Feedwater heaters use _____________ of bleed steam to heat feedwater:
+a. sensible heat 
+*b. latent heat 
+c. super heat 
+d. sensible and latent heat 
+e. sensible and super heat  
+
+283. Low-pressure feedwater heaters are exposed on the waterside to the discharge pressure of the _______________ pump:
+a. circulating 
+*b. extraction 
+c. cooling water 
+d. boiler feedwater 
+e. air ejector 
+
+284. High-pressure feedwater heaters are exposed on the waterside to the discharge pressure of the ______________ pump:
+a. extraction 
+b. cooling water 
+*c. boiler feedwater 
+d. circulating 
+e. air ejector 
+
+285. Low-pressure feedwater heaters commonly use a __________ design:
+*a. straight-tube 
+b. "U" tube 
+c. "c" tube 
+d. bent tube 
+e. low tube  
+
+286. High-pressure feedwater heaters commonly use a _______ design for thermal expansion and contraction:
+a. "c" tube 
+b. straight tube 
+c. low tube 
+*d. "U" tube 
+e. bent tube  
+
+Chapter 4
+
+287. The gas turbine system is:
+a. Ideal for large generator systems 
+b. Ideal to be used over a steam turbine 
+*c. Ideal to be used for unmanned and remote locations 
+d. Ideal for all applications of a process plant 
+e. Ideal for large gas plant 
+
+288. Gas turbines are used in industry as prime movers for:
+    1)     Portable generators
+    2)     Fire pumps
+    3)     Air compressors
+    4)     Emergency equipment 
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+*d. 1, 2, 3, 4 
+e. 2, 3, 4  
+
+289. Gas turbine units are used:
+    1)     For electrical generation
+    2)     Where energy is produced for process plants
+    3)     Where waste gases from the process may be used to drive the gas turbine
+    4)     Where high thermal efficiency is required 
+*a. 1, 2, 3 
+b. 1, 3, 4 
+c. 2, 3, 4 
+d. 1, 2, 3, 4 
+e. 1, 2, 4  
+
+290. Gas turbines are used in large power plants to provide almost instant emergency power for:
+a. Peak load shaving 
+b. High heating load 
+c. Water pumps 
+d. Exit lighting 
+*e. Essential services  
+
+291. Some of the characteristics which make the gas turbine a better choice over other prime movers are:
+    1)     Low maintenance
+    2)     Minimum cooling water required
+    3)     High thermal efficiency
+    4)     Rapid start up and loading 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+292. Gas turbines are far superior to other types of engines in their:
+a. Fuel consumption 
+b. Efficiency 
+c. Lubricating oil consumption 
+*d. Power per mass ratio 
+e. Fuel usage  
+
+293. A closed cycle gas turbine system:
+a. Does not use a starting motor 
+b. Has lower pressure used in system 
+*c. Will use the same working fluid over again 
+d. Must use a cooler before the regeneration 
+e. Has a lower initial cost than that of the open cycle gas turbine  
+
+294. The compressor on a gas turbine:
+*a. Can be driven by the load turbine 
+b. Is always of the axial type 
+c. Is always a multi-stage compressor 
+d. Can be of the reciprocating type 
+e. Is always of the centrifugal type  
+
+295. In a dual shaft gas turbine arrangement:
+*a. The load turbine is down stream from the compressor turbine 
+b. The load turbine drives the prop on a turbo prop engine 
+c. Is always used in an open cycle 
+d. System flexibility is reduced 
+e. A larger starting motor is required  
+
+296. The advantages of a dual shaft gas turbine arrangement are:
+    1)     Greater flexibility
+    2)     It is cheaper
+    3)     Smaller starting motor may be used
+    4)     High pressures and temperatures may be obtained 
+a. 1, 2 
+*b. 1, 3 
+c. 2, 3 
+d. 2, 4 
+e. 1, 4  
+
+297. In a gas turbine cycle using an intercooler the following advantages are obtained:
+    1)     The specific volume of the air is reduced
+    2)     The cooler air recovers more heat from the regenerator
+    3)     The temperature of the second stage compressor will be increased thus increasing thermal efficiency
+    4)     More of the turbine power can be available for the output load 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+298. The advantages of using a reheater in a gas turbine cycle are:
+    1)     More air can be compressed
+    2)     A small combustor may be used
+    3)     Less air will have to be compressed in order to do the same amount of work
+    4)     The thermal efficiency of the cycle will be improved 
+a. 1, 3 
+b. 1, 4 
+c. 2, 3 
+d. 2, 3 
+*e. 3, 4  
+
+299. The purpose of a regenerator in a gas turbine is:
+a. To clean the exhaust gases 
+*b. To improve the efficiency of the turbine 
+c. To decrease the temperature in the combustion chamber 
+d. To raise the air temperature before compression 
+e. To decrease the air temperature after compression  
+
+300. The regenerator in a gas turbine cycle is located:
+a. Between the power and load turbine 
+b. Between the turbine outlet and compressor inlet 
+*c. Between the compressor and combustor 
+d. Between the combustor and turbine 
+e. Between the power turbine and generator  
+
+301. The regenerator of a gas turbine cycle is a:
+a. Second combustor 
+*b. Heat exchanger 
+c. Vessel used to transfer heat from the exhaust gas to the working fluid before compression occurs 
+d. Increase the pressure of the working fluid in the system 
+e. Increase the temperature of the combustor's outlet  
+
+302. A gas turbine air compressor with an intercooler:
+a. Has the intercooler located after the compressor 
+b. Increases the volume of air being supplied 
+*c. Allows more output at the turbine 
+d. Used only with axial type compressors 
+e. Are not as efficient  
+
+303. The combustion chamber of a gas turbine:
+a. Increases the pressure of the compressed air 
+*b. Burns fuel with excess air 
+c. Is located between the load turbine and the compressor turbine 
+d. Is always of the multiple burner type 
+e. Utilizes 70 % of the air supplied by the compressor for actual combustion process  
+
+304. A gas turbine combustion chamber requires:
+a. A cooling water jacket on the inner canister 
+b. A vacuum breaker 
+c. A safety pressure relief device 
+*d. A high voltage ignition plug for initial ignition 
+e. An annual hydrostatic test  
+
+305. The capacity of a gas turbine will increase in cold weather because:
+a. High grades of fuel oil burn better at cooler temperatures 
+*b. The density of the air is increased 
+c. The volume if the air will increase 
+d. The temperature drop throughout the cycle will be less 
+e. The atmospheric pressure will increase 
+
+306. Which of the following are advantages of a gas turbine:
+    1)     Simple design
+    2)     Low cost
+    3)     Minimal manpower
+    4)     Maximum outage time
+    5)     Rapid starting 
+a. 1, 2, 3, 4 
+b. 2, 3, 4, 5 
+c. 1, 3, 4, 5 
+*d. 1, 2, 3, 5 
+e. 1, 2, 4, 5   
+
+307. Which of the following are disadvantages of a gas turbine:
+    1)     Complicated design
+    2)     High manufacturing costs
+    3)     Slow response to load change
+    4)     Low efficiency 
+    5)     Suitable for low power applications 
+a. 1, 3, 5 
+b. 2, 3, 4 
+c. 3, 4, 5 
+d. 1, 4, 5 
+*e. 1, 2, 3  
+
+308. The term peaking gas turbine refers to:
+a. Gas turbines that produce max power 
+b. Gas turbines used with peak horsepower 
+c. Gas turbines used during major outages 
+d. Gas turbines used every day 
+*e. Gas turbines used in heavy load situations  
+
+309. Industrial gas turbines compared to aero-derivative turbines are:
+a. Light weight 
+b. Rapid load changers 
+*c. Less efficient 
+d. Use all different fuels 
+e. Fast starting  
+
+310. In simple gas turbines the air is compressed to the following maximum pressures:
+a. 2000 kPa 
+b. 2500 kPa 
+*c. 3000 kPa 
+d. 3500 kPa 
+e. 4000 kPa 
+
+311. Gas turbine final combustion temperatures in a simple gas turbine are:
+a. 1500ºC 
+b. 1700ºC 
+c. 1800ºC 
+*d. 2000ºC 
+e. 2200ºC  
+
+312. Gas Temperatures at the simple gas turbine inlet section are at maximum:
+a. 580ºC 
+b. 770ºC 
+c. 875ºC 
+*d. 920ºC 
+e. 1050ºC 
+
+313. Gas Temperatures at the exhaust of a simple gas turbine are at maximum:
+a. 500°C 
+b. 540°C 
+c. 760°C 
+d. 680°C 
+*e. 640°C  
+
+314. Aero-derivative engines are aircraft jet engines that:
+*a. Are converted from a turbo prop engine 
+b. Are heavier in construction than a jet engine 
+c. Are closer in design to industrial gas turbines 
+d. Are more rapid in their startup than jet engines 
+e. Use less power turbine blades  
+
+315. In dual shaft Gas Turbines the load is driven by:
+a. The high pressure turbine 
+b. The starting motor and low pressure turbine 
+*c. The low pressure turbine 
+d. The exhaust gases from the combustion chamber 
+e. The output shaft from the compressor  
+
+316. The term open cycle means:
+a. The compressor inlet is open to atmosphere 
+b. The compressor outlet is open to the combustion chambers 
+c. The turbine exhaust is open to atmosphere 
+*d. The working fluid is drawn from and returned to the atmosphere 
+e. Every cycle the inlet and the outlet are open  
+
+317. What part of the gas turbine is normally smaller in dual shaft Gas Turbines:
+a. The load 
+b. The combustion chambers 
+*c. The starting motor 
+d. The compressor 
+e. The turbine blades  
+
+318. Closed cycle means:
+a. Compressor outlet is closed and the inlet is open 
+b. Combustion chamber is heated internally 
+c. Combustion chamber is heated externally 
+d. The regenerator is not open on either side 
+*e. The exhaust gases are not open to atmosphere  
+
+319. An advantage of Closed cycle is:
+*a. Cooling water lowers cost 
+b. Fuel is cheaper 
+c. Working fluid supports combustion 
+d. Pressures are lower so stress is lower on all the equipment 
+e. Complexity is less  
+
+320. Exhaust systems are required on Gas Turbines to:
+    1)     Allow the installation of silencers
+    2)     Allow the installation of heat recovery equipment
+    3)     Direct the flow to heat recovery systems
+    4)     Minimize power losses
+    5)     Protect operators 
+a. 1, 3, 5 
+*b. 1, 2, 3 
+c. 3, 4, 5 
+d. 1, 4, 5 
+e. 1, 3, 4  
+
+321. Gas Turbines enclosures are used to:
+    1)     Protect equipment from the elements
+    2)     Allows the incorporation of heat and gas detectors
+    3)     Contains the gas turbine DCS controls 
+    4)     Keep the turbine from cooling down, more efficient
+    5)     Provides ventilation systems 
+a. 1, 2, 3 
+*b. 1, 2, 5 
+c. 2, 3, 4 
+d. 2, 3, 5 
+e. 3, 5, 1  
+
+322. Auxiliary systems on Gas Turbines are needed to:
+    1)     Provide fuel at the proper temperature and pressures
+    2)     Clean and treat fuels
+    3)     Provide hydraulic fluid for bearing lubrication 
+    4)     Inject steam to clean the ducts and housing
+    5)     Provide anti-icing 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 3, 4, 5 
+*d. 1, 2, 5 
+e. 2, 4, 5  
+
+323. Reducing gears on gas turbines are used:
+a. To control speeds 
+b. To drive slower lube oil pumps 
+c. To drive slower hydraulic pumps 
+*d. To match turbine and generator speeds 
+e. To increase horsepower  
+
+324. Advantages of gas turbines intakes are:
+    1)     Remove contaminants
+    2)     Prevent damage from foreign objects
+    3)     Allow addition of special cooling systems
+    4)     Smooth air flow into the compressor
+    5)     Decrease the velocity of the incoming air 
+*a. 1, 2, 3, 4 
+b. 2, 3, 4, 5 
+c. 3, 4, 5, 1 
+d. 4, 5, 1, 2 
+e. 5, 1, 2, 3  
+
+325. Gas Turbines are rated by:
+a. Output shaft power output vs. fuel energy rate 
+*b. Power produced at the output shaft 
+c. Horsepower 
+d. Ratio of rated power to the fuel energy rate 
+e. Ratio of rated power to the LHV of the fuel  
+
+326. Improving gas turbine efficiency is done by:
+    1)     Regeneration
+    2)     Precooling
+    3)     Aftercooling
+    4)     Intercooling
+    5)     Reheating 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 3, 4, 5 
+*d. 4, 5, 1 
+e. 1, 2, 5  
+
+327. Regenerators are installed:
+a. Between the Lp and the Hp compressor sections 
+b. Between the Lp and the Hp turbine sections 
+*c. Between the outlet and the LP turbine sections 
+d. Between the hp compressor and the combustor sections 
+e. Between the combustors and the Hp turbine sections  
+
+328. The beneficial effect of intercoolers decreases with:
+a. Combining with regeneration 
+*b. Pressure ratio increase 
+c. Colder cooling water 
+d. Smaller sized turbines 
+e. Higher air throughput  
+
+329. Reheat is accomplished by:
+a. Expanding and heating the gases in two stages 
+b. Heating the gases after the Lp compressor section 
+*c. Heating the gases between the Hp and Lp turbine 
+d. Heating the air between the Lp and Hp compressor stages 
+e. Heating the air between the Hp compressor and the Hp turbine sections  
+
+330. How much of the energy provided by the fuel, is absorbed by the compressor:
+*a. Up to 2/3 
+b. Up to 1/3 
+c. Up to 1/2 
+d. Up to 3/4 
+e. Up to ¼  
+
+331. The purpose if a compressor diffuser is to:
+a. Convert the compressed air exiting the casing 
+b. Convert the compressed air exiting the impellor 
+c. Convert the high pressure air into velocity for the casing 
+*d. Convert the high velocity air to pressure energy 
+e. Convert high velocity air to high pressure  
+
+332. The advantages of centrifugal over axial compressors are:,
+    1)     High capacity
+    2)     Short length
+    3)     High flow rates
+    4)     Strength
+    5)     Adjustable flow 
+a. 1, 2 
+b. 2, 3 
+c. 3, 4 
+d. 4, 5 
+*e. 2, 4  
+
+333. In axial flow compressors, compression occurs by:
+a. Adjusting the stationary blades 
+b. Adjusting the rotating blades 
+*c. Adjusting both stationary and rotating blades 
+d. The use of nozzle blocks between stages 
+e. Adjusting only the moving blades  
+
+334. In the combustors, how much air is utilized for fuel combustion:
+a. 0.1 
+*b. 0.2 
+c. 0.3 
+d. 0.4 
+e. 0.5  
+
+335. In the combustors, how much air bypasses the combustion chambers:
+a. 0.9 
+*b. 0.8 
+c. 0.7 
+d. 0.6 
+e. 0.5  
+
+336. The air bypassing the combustors is used for:
+a. Increasing the mass of gas products flowing 
+b. Ensuring enough air for complete combustion 
+c. Raising the product temperatures flowing into the turbine blades 
+d. Raising the combustion efficiency 
+*e. Cooling the turbine blades  
+
+337. The combustion chamber exit gas temperatures will reach a maximum of:
+a. 1550°C 
+b. 1570°C 
+c. 1650°C 
+*d. 1670°C 
+e. 1750°C  
+
+338. The turbine exits gas temperatures will be a maximum of:
+a. 600°C 
+*b. 700°C 
+c. 750°C 
+d. 800°C 
+e. 850°C 
+
+339. Large volume combustors are used when:
+a. Simplicity is required 
+b. Frontal area is no concern 
+*c. A regenerator is being used 
+d. Less complicated design is called for 
+e. Air flow path is less convoluted  
+
+340. The advantage of the Can-Annular design is:
+*a. Uniform outlet temperatures 
+b. Multiple ignitors ensure combustion 
+c. Fuel lines distribute fuel more rapidly 
+d. Is a more efficient use of space 
+e. If one can quits the others will keep working  
+
+341. In a single can combustor the interconnected tubes:
+a. Decreases the number of ignitors used 
+b. Decreases the number injectors required 
+c. Decreases the complexity of the turbine 
+*d. Decreases the pressures differences in each tube 
+e. Decreases the number of flame tubes required  
+
+342. Power is extracted in a gas turbine by:
+a. Expanding the gases through the turbine blades 
+b. Attaching a generator to the turbine 
+c. Changing pressure to velocity to drive the turbine blades 
+d. Changing velocity to pressure to drive the turbine blades 
+*e. Decreasing the hot gas temperature and pressure  
+
+343. There are fewer turbine blades than compressor blades because:
+*a. Energy can be extracted more efficiently 
+b. Turbine blades are bigger so require fewer 
+c. Higher exhaust temperatures can be tolerated 
+d. The hot gases occupy more volume 
+e. Hot exhaust gases are required for the HRSG's  
+
+344. Gas turbine blades are cooled to:
+a. Increase power output to the HRSG 
+b. Increase metal temperatures out of the turbine 
+*c. Increase the longevity of the blades 
+d. Increase flow rates through each section 
+e. Cool the temperatures going into the next section  
+
+345. The greatest limitation on increased turbine output is:
+a. Turbine blade configurations 
+*b. Heat resisting steels 
+c. Design limitations of the turbine shafts 
+d. Casing designs that allow flexing 
+e. Cost of expensive fuels  
+
+346. The maximum run time before blade replacement is:
+a. 75,000 hours 
+*b. 100,000 hours 
+c. 150,000 hours 
+d. 125,000 hours 
+e. 50,000 hours  
+
+347. Control of a gas turbine is accomplished by:
+a. Varying the loading station 
+b. The power turbine all speed governor 
+c. Varying load on the generator 
+*d. Varying the fuel flow 
+e. Controlling the shaft speed  
+
+348. Automatic emergency trips shut off the main fuel valve in the event of:
+*a. High exhaust temperatures 
+b. Differential pressures are too high across the filters 
+c. Inlet air temperatures exceed maximum 
+d. Compressor discharge pressures are too high 
+e. Compressor discharge temperatures are too high  
+
+349. Vibration accelerometers are used:
+a. If journal or tilt pad bearings are used 
+b. To trip the turbine on rapid acceleration 
+c. To control the ramp speed on startup 
+d. On large industrial gas turbines 
+*e. For anti-friction bearings  
+
+350. Protective devices will shutdown the turbine if:
+a. Lube oil pressure is too high 
+b. Governor oil pressure is too low 
+c. Compressor air flow is too high 
+d. Combustor gas temperature is too low 
+*e. Exhaust gas temperature is too high  
+
+351. Operators are allowed too control______________:
+a. the air ratios to the combustors 
+*b. the turbine speeds 
+c. the burner logic for the combustors 
+d. the turbine ramp rates for start up 
+e. the shut down sequencing  
+
+352. The performance of a gas turbine is calculated by________________:
+a. the turbine efficiency 
+*b. heat rate vs. power output 
+c. gas flow in vs. kWh out 
+d. gas flow in vs. power output 
+e. gas flow and pressure in vs. power output  
+
+353. The number one factor limiting turbine efficiency increases is________________________:
+a. the blade metallurgy 
+b. the low compressor discharge pressures 
+c. the blade design configuration 
+*d. the compression ratio 
+e. the reduction of pressure losses  
+
+354. Turbine inlet air temperature __________________:
+a. increases the work done by the turbine 
+b. decreases the amount of fuel used for the same output 
+*c. decreases the mass of gas flow in the turbine 
+d. improves overall combustion in the combustors 
+e. increases the power output of the compressor section  
+
+355. Maximum power achieved by a gas turbine is a function of______________________:
+a. the number of turbine stops and starts every year 
+b. the number of times base load power output is exceeded 
+c. the number of times peak load is obtained in a year 
+d. the number of times operational limits are exceeded 
+*e. life expectancy of hot gas components  
+
+356. The operating output of a gas turbine is effected the most by _________________________:
+*a. changing inlet air temperature 
+b. changing the heat valve of the fuel 
+c. changing the gas pressure to the combustors 
+d. changing the combustion flame pattern 
+e. changing from base loading to peak loading  
+
+Chapter 5
+
+357. Lube oil systems provide two basic functions:
+a. Filtration and antifriction:
+*b. Lubricating sliding surfaces in the bearings and cool the bearings:c. An adequate supply of oil to machinery and cooling machine parts:
+d. Filtration and lubricate sliding surfaces:
+e. Vibration dampening and cooling the bearings:
+
+358. All major oil systems consist of what basic components:
+    1)     An oil reservoir to ensure an adequate supply of oil
+    2)     Filters to ensure the oil is clean
+    3)     Pumps to provide pressure
+    4)     Coolers to ensure oil temperatures are kept within operating limits
+    5)     Protective, monitoring and control devices 
+a. 1, 2, 3, 4 
+b. 1, 2, 5 
+*c. 1, 2, 3, 4, 5 
+d. 1, 5 
+e. 5  
+
+359. Gas turbines use what two different types of bearings:
+    1)     Antifriction (roller and/or ball) bearings
+    2)     Radial (journal or tilt-pad) bearings
+    3)     Axial (spherical) bearings
+    4)     Take-up (frame) bearings
+    5)     Swing (levered) bearings 
+a. 1, 4 
+*b. 1, 2 
+c. 1, 3 
+d. 2, 4 
+e. 4, 5  
+
+360. Why is natural gas the best fuel for a gas turbines:
+*a. It promotes the most efficient combustion and produces the lowest environmental emissions:b. It is less expensive than other fuel sources:c. It has the highest efficiency of combustion:d. It has less contaminants as compared to other fuels sources:e. It is a lower explosion risk than other fuels.  
+
+361. Routine maintenance on a gas turbine should involve checking for fuel leaks on a __________ basis:
+a. yearly 
+b. monthly 
+c. weekly 
+*d. daily 
+e. hourly  
+
+362. An essential auxiliary in a gas turbine installation is:
+a. A generator 
+b. A reheater 
+*c. A starting motor 
+d. An air heater 
+e. A water pump  
+
+363. Introducing warm air into the gas turbine intake as a result of an anti-icing system will:
+*a. Reduce the capacity of the unit, because warm air is less dense than cold air:b. Form ice in the air intake:c. Cause major damage resulting in catastrophic destruction of the compressor section blading:d. Bleed air from the compressor:e. Increase hot turbine exhaust.  
+
+364. What is the final step in the sequence of starting a Gas Turbine:
+a. Preparation for startup 
+*b. Loading 
+c. Warmup 
+d. Crank and lightoff 
+e. Start initiation  
+
+365. What is the first step in the normal shutdown of a gas turbine:
+*a. Reduce the speed to idle so the gas turbine can cool down:b. Open the breaker that connects the generator to the power system:c. Close the fuel valve:d. Stop the rotor:e. Stop the lube oil system.  
+
+366. In order to keep the gas pass of a gas turbine clean the following must be done:
+    1)     Inspect and clean air intake filters
+    2)     Water washing of compressor blades
+    3)     Inspect and clean air intake ducts
+    4)     Good quality fuel must be used 
+a. 1, 2 
+b. 1, 3 
+c. 1, 2, 3 
+*d. 1, 2, 3, 4 
+e. 1, 3, 4  
+
+367. Why do microturbines require only air bearings:
+    1)     No governing oil system
+    2)     Small overall size
+    3)     Simplicity of components
+    4)     Everything on one shaft
+    5)     No oil systems 
+a. 1, 2 
+b. 2, 3 
+*c. 2, 5 
+d. 3, 4 
+e. 4, 5  
+
+368. Most aero derivative turbines lube oil systems require:
+a. Two back lube oil pumps 
+b. Separate inlet and outlet filter systems 
+c. Separate lube oil tanks and coolers 
+*d. Separate lube oil systems 
+e. Separate back up pumps  
+
+369. Thrust bearings on dual shaft gas turbines are positioned:
+*a. At the front of the compressor and next to the turbine bearing:
+b. At the front of both the compressor and the turbine section:
+c. At the back of both the compressor section and the turbine section:
+d. At the back of the compressor and next to the turbine bearing:
+e. At the front and back of the turbine section.  
+
+370. Tilt pad bearings are used:
+    1)     In aero-derivative gas turbines
+    2)     According to the manufacturers specifications
+    3)     On duel shaft industrial gas turbines
+    4)     In large industrial gas turbines
+    5)     With pivot pins 
+a. 1, 2 
+b. 2, 3 
+c. 3, 4 
+*d. 4, 5 
+e. 5, 1  
+
+371. Aero-derivative lube oil systems use a scavenge pump to:
+a. Recycle oil form the cleaning system 
+b. Collects oil from all users for recycling 
+c. Siphons off small amounts of oil for cleaning 
+d. Collects oil from the supply and return filters for cleaning 
+*e. Returns the oil from the bearings to the supply  
+
+372. Natural gas is the best fuel for gas turbines because:
+    1)     No onsite storage
+    2)     Most efficient combustion
+    3)     Simplest control system
+    4)     Highest heat value
+    5)     Cleanest burning 
+a. 1, 3 
+b. 2, 4 
+c. 3, 5 
+*d. 2, 5 
+e. 2, 3  
+
+373. A fuel gas compressor must be used on gas turbines if:
+a. The complexity of the gas system reduces the gas pressure to low 
+*b. The gas supply pressure is less than the compressor last stage pressure 
+c. The total pressure drop across the combustors is too great 
+d. Multiple gas nozzles drops the burner gas pressure too low 
+e. The combustor outlet pressure is greater the compressor outlet pressure  
+
+374. The most important component of a fuel metering system is:
+a. Fuel gas Hi/Lo pressure switches 
+b. Duplex filters/separators 
+*c. Fuel metering valve 
+d. Primary and secondary shut off valves 
+e. Fuel gas scrubber  
+
+375. The use of a low heating value (LHV) fuel requires:
+*a. Special nozzles and combustors 
+b. Higher pressure gas supply 
+c. Higher pressure gas compressors 
+d. Higher pressures from the compressor 
+e. Larger bore piping for high flow rates  
+
+376. Typical fuel gas metering valves are:
+a. Pneumatically actuated 
+b. A type of pneumatic gas metering control valve 
+c. Hydraulically actuated 
+d. Electro-pneumatically actuated 
+*e. Becoming electrically actuated  
+
+377. Gas Turbines use duel fuels for:
+    1)     Consistent power delivery
+    2)     Use as backup
+    3)     Increasing overall power output
+    4)     Switching to cheaper fuels
+    5)     Less complicated controls during operation 
+a. 1, 2 
+b. 2, 3 
+*c. 2, 4 
+d. 3, 4 
+e. 4, 5  
+
+378. Fuel system daily maintenance checks consist of:
+    1)     Checking the treatment components
+    2)     Checking for fuel leaks
+    3)     Checking fuel pressures and temperatures
+    4)     Checking Delta P across the filters
+    5)     Checking the protective devices 
+a. 1, 2 
+*b. 2, 3 
+c. 3, 4 
+d. 2, 4 
+e. 3, 5  
+
+379. The most important requirement in a Duel fuel system is:
+a. Two types of fuels 
+b. Ability to burn both fuels together 
+c. A complex control system 
+d. Proper design of the combustors 
+*e. Special fuel nozzles  
+
+380. Fuel treatment systems consist of :
+a. Centrifuges, filters , strainers , pumps and related instrumentation 
+b. Filters, dewatering and chemical treatment 
+*c. Centrifuges, filters, dewatering and chemical treatment 
+d. Dewatering and chemical treatment 
+e. Mechanical and chemical treatment  
+
+381. Chemicals harmful to the turbine section are:
+a. Calcium, magnesium and phosphate 
+b. Calcium, potassium and silica 
+c. Potassium, calcium and magnesium 
+d. Sodium, vanadium and silica 
+*e. Sodium, potassium, and vanadium  
+
+382. Two ways to decrease NOx are:
+    1)     Lower the combustion temperature
+    2)     Use staged air in the combustors
+    3)     Utilize special burners
+    4)     Decrease the fuel to air ratio
+    5)     Operate with a lean fuel mixture 
+a. 1, 2 
+b. 2, 3 
+c. 2, 4 
+*d. 4, 5 
+e. 3, 5  
+
+383. The main disadvantage to water or steam injection is:
+*a. Reduced thermal efficiency 
+b. Corrosion of the rotating blades 
+c. Corrosion of the stationary blades 
+d. Corrosion of hot section components 
+e. Require ultra-pure water or steam  
+
+384. Dry low NOx combustion systems operate on:
+a. Staged fuel burning 
+*b. Lean premixed combustion 
+c. Bypass air cooling the flame temperature 
+d. Alternating the spray patterns of the burners 
+e. Injection of dry scrubbing compounds  
+
+385. Control of the dry low NOx burners is done by:
+a. Adjustable flow nozzles 
+b. Rotating fuel nozzles 
+c. Using three gas headers to inject the fuel 
+*d. Extensive solenoid gas staging system 
+e. Computer controlled fuel staging valves  
+
+386. The practical limit for NOx with steam or water injection for natural gas is:
+a. 5 ppm 
+b. 10 ppm 
+c. 15 ppm 
+d. 20 ppm 
+*e. 25 ppm  
+
+387. The practical lower limit for NOx for liquid fuels is:
+a. 22 ppm 
+b. 32 ppm 
+*c. 42 ppm 
+d. 52 ppm 
+e. 62 ppm 
+
+388. Starter systems are disengaged when the turbine shaft reaches:
+a. Once the shaft speeding up 
+b. Once the turbine speed overruns the starting motor 
+c. 30% speed 
+d. 50% rated speed 
+*e. Fuel is ignited  
+
+389. Which device is not used to start a gas turbine:
+*a. Small gas engines 
+b. Small diesel engines 
+c. Pneumatic starters 
+d. Electric motors 
+e. Steam turbine expanders  
+
+390. Remote gas pipeline stations use___________ for starting gas turbines:
+a. small gas engines 
+b. small diesel engines 
+*c. pipeline gas 
+d. compressed air tugger motors 
+e. electro-hydraulic motors  
+
+391. Turning gears are used to:
+a. Rotate the shaft every hour 
+b. Rotate the shaft 90 degrees every hour 
+c. Lower the stress on the starting motor 
+*d. Prevent the shaft from locking 
+e. Prevents the shaft developing flat spots  
+
+392. Turning gears require:
+a. Extensive cooling systems 
+b. Warm up and cool down on usage 
+*c. A method to engage and or disengage the shaft 
+d. Variable frequency drive motors 
+e. Hydraulic coupling  
+
+393. The first piece on an air intake system is:
+*a. Mesh screen 
+b. Cooling coils 
+c. Heating coils 
+d. Guard filter 
+e. Drift eliminators  
+
+394. The air intake duct is mounted above the gas turbine enclosure to:
+a. Lower the inlet air flow resistance 
+b. Keep the intake duct a short as possible 
+c. Make the enclosure more compact 
+d. Provide support for the filters 
+*e. Place it in cleaner air  
+
+395. Inlet air temperatures to the gas turbine are reduced by:
+a. Spray cooling 
+b. Fog cooling 
+c. Evaporative pads 
+*d. Evaporative cooling 
+e. Refrigeration coils  
+
+396. Anti-icing systems are used to prevent:
+a. Plugging of filters with ice 
+b. Damage to the duct work from icing 
+*c. Blade damage 
+d. Too low an intake air temperature 
+e. Compressor surging  
+
+397. Anti-icing systems can cause:
+a. Wetting of the paper filter elements 
+b. Lowering of the unit pressure ratio 
+c. Higher temperatures on the back end of the turbine section 
+*d. Less air flow throughput 
+e. Higher costs for little gain  
+
+398. The preparation for startup of a gas turbine usually assumes:
+a. Subsystem checkout first 
+b. Turning on the cooling water 
+c. Starting some auxiliary systems 
+*d. Automatic operation at remote sites 
+e. It is done by operator interaction  
+
+399. When the gas turbine start button is pressed what will start first:
+a. Lubrication pump start 
+b. Hydraulic pump start 
+*c. Ventilation fans start 
+d. Gas valves close 
+e. Permissives are checked  
+
+400. Purging starts when:
+a. The compressor runs up 
+*b. Air flow is established 
+c. Compressor reaches maximum 
+d. Air flow reaches peak 
+e. Starter motor disengages  
+
+401. Startup after a trip is done by:
+a. Satisfying all the 'permissives' 
+b. The operator initiating a restart 
+c. The computers re-initiating the startup 
+*d. Resetting of the system 
+e. Selecting the manual restart on the screen  
+
+402. The Recycle valve is used to:
+*a. Load the compressor 
+b. Recycle hot compressor air for inlet warming 
+c. Allow the turbine to rapidly increase loading 
+d. Control the combustion in the combustion chambers 
+e. Recycle cooling air back to the combustion chamber  
+
+403. Loading is started when:
+a. The generator is at minimum 
+*b. After the warm up 
+c. The recycle valve is fully open 
+d. Pressures stabilize 
+e. The bleed valves are fully open  
+
+404. A rapid decrease in gas turbine speeds can result in:
+a. Overcooling the unit 
+b. High pressures in the compressor sections 
+c. High pressures in the turbine sections 
+d. Failure of the recycle valve 
+*e. Combustion being interrupted  
+
+405. Prior to lighting off the turbine the operator must:
+a. Allow the speed to drop to idle 
+b. Allow the bleed valves to fully open 
+c. Check the guide vane position 
+*d. Warm the turbine slowly 
+e. Open the fuel valves  
+
+406. The first step in a normal gas turbine shutdown is:
+a. Close the fuel valve 
+b. Cool down the turbine 
+*c. Reduce speed to idle 
+d. Open the recycle valve 
+e. Take load of the generator  
+
+407. Fast shutdowns should be avoided because___________:
+a. of the rapid cool down 
+*b. of increased wear on the unit 
+c. most gas valves can not react quick enough 
+d. will cause other units to trip 
+e. can cause flexing of the compressor blades  
+
+408. Turbine rotor speed on shutdown decreases once___________:
+a. the cool down timer times out 
+b. the shaft speed decreases below preset limit 
+c. the turning gear takes over 
+*d. the fuel valve closes 
+e. the main oil pump shuts down  
+
+409. Once the turbine rotor stops on some models_____________:
+*a. the barring gear starts 
+b. the cool down timer times out 
+c. the auxiliary oil pump starts 
+d. the main oil pump shuts down 
+e. the jacking oil pump starts  
+
+410. The fuel valve closing first on a shutdown is a sign of_________________:
+a. an operator error 
+*b. an emergency shutdown 
+c. a failure of the postlube pump 
+d. a failure of the cool down timer 
+e. a failure of the recycle valve  
+
+411. The purpose of a gas turbine water wash is to__________________:
+a. clean the unit front to back 
+b. clean the combustion blades 
+c. clean the gas headers injectors and burners 
+d. clean the combustion chambers 
+*e. clean the compressor blading  
+
+412. The cleaning of a gas turbine is accomplished by_____________:
+a. taking the unit offline and washing each section individually 
+b. injecting cleaners into the gas or fuel system to clean the internals 
+c. shutting down the rotor 
+*d. running a liquid or abrasive through the blades 
+e. injecting cleaners while the unit is running under load  
+
+413. A carbo-blast cleaning consists of__________________:
+a. using carbon black to clean the unit 
+b. removing all the carbon by blasting it off with solvents 
+*c. removing all the dirt by scrubbing the blades with rice 
+d. removing dirt and carbon with high pressure water 
+e. removing carbon from the gas passages, blades, and nozzles  
+
+414. Water wash is accomplished by_____________________:
+a. using hard water to scrub the blades 
+b. using scrub water mixed with sodium, potassium and vanadium 
+*c. injecting water and cleaning solvents into the compressor 
+d. by adding cleaning solvents to the turbine at one half load 
+e. by scrubbing all parts with brushes and solvents  
+
+415. Off-line washing is performed by____________________:
+a. having the unit isolated and the speed at zero 
+b. injecting cleaners into the inlet at 50% rated speed 
+c. injecting cleaners at 30% rated speed 
+d. injecting cleaners into the inlet at zero shaft speed 
+*e. injecting cleaners at crank speed  
+
+416. Water or steam injection reduces NOX emissions from a gas turbine by:
+a. Creating a reaction environment to bind the NOX compounds 
+b. Preventing corrosion 
+*c. Dropping the combustion temperature 
+d. Facilitating the production of H2 NO3 
+e. Allowing the removal of excess steam from the combustion process chamber  
+
+Chapter 6
+
+417. An example of an internal combustion engine is:
+*a. A diesel engine 
+b. A steam engine 
+c. A steam turbine 
+d. A gas turbine 
+e. An air compressor  
+
+418. A two-stroke cycle engine has a power stroke every:
+a. Two crank shaft revolutions 
+b. Four crank shaft revolutions 
+*c. Crank shaft revolution 
+d. One half revolution 
+e. One half revolution  
+
+419. The distinguishing characteristics of the gasoline engine are________________________________________:
+a. vaporized gasoline mixed with air is drawn into the cylinder during the intake stroke 
+*b. ignition is achieved by means of a spark plug 
+c. governing takes place by throttling the air-fuel mixture 
+d. the fuel is injected at high pressure 
+e. four stroke cycle  
+
+420. The major differences of the diesel engine compared to the gasoline engine are:
+    1)     The charge drawn into the cylinder is air only
+    2)     The fuel is injected at high pressure at the beginning of the compression stroke
+    3)     Ignition is due to the high temperature resulting from the compression of the air
+    4)     The fuel is injected at high pressure at the end of the compression stroke
+    5)     The fuel is injected into the engine cylinder at a high temperature 
+*a. 1, 3, 4 
+b. 2, 3, 4 
+c. 3, 4, 5 
+d. 1, 4, 5 
+e. 2, 4, 5  
+
+421. Scavenging is:
+a. The supplying of air for combustion 
+*b. The removal of exhaust gases from the cylinder 
+c. Used in all diesel engines 
+d. Usually used in four-stroke cycle engines 
+e. Recirculation of exhaust gases to reduce emissions  
+
+422. A two-stroke cycle diesel engine:
+a. Always has valves 
+*b. Has difficulty removing exhaust gas from the cylinder 
+c. Are always of a uniflow type of action 
+d. Always use scavenging air 
+e. Requires oil mixed in the air for lubrication  
+
+423. During the compression stroke of a diesel engine, the temperature may be as high as________:
+a. 250°C 
+b. 350°C 
+c. 450°C 
+*d. 650°C 
+e. 850°C  
+
+424. The oil scraper ring in a diesel engine is located:
+a. Above the compression rings 
+b. On the crank shaft 
+*c. On the bottom portion of the piston 
+d. Next to the camshaft 
+e. In between the two compression rings  
+
+425. The pistons use on a diesel engine are commonly made of _____ or _____:
+    1)     stainless steel
+    2)     aluminum alloy
+    3)     carbon steel
+    4)     cast iron 
+a. 1, 3 
+b. 1, 4 
+c. 2, 3 
+d. 1, 2 
+*e. 2, 4  
+
+426. An engine that has a/an _____ has the oil contained within the engine crankcase:
+*a. wet sump type 
+b. dry sump type 
+c. gravity feed reservoir 
+d. outside storage 
+e. underground storage  
+
+427. Cylinder liners in diesel engines are usually constructed of______________________:
+*a. cast iron 
+b. aluminum 
+c. white-metal 
+d. carbon steel 
+e. alloy steel  
+
+428. Diesel piston crowns are usually____________:
+a. convex 
+*b. concave 
+c. flat 
+d. contoured 
+e. none of the above  
+
+429. Most pistons in large internal combustion engines are provided with______________:
+a. four rings 
+b. three rings 
+*c. five rings 
+d. six rings 
+e. two rings  
+
+430. Connecting rods are hollow bored to convey lubricating oil to the_______________________:
+*a. gudgeon pins 
+b. pistons 
+c. camshaft 
+d. cylinder walls 
+e. piston skirt  
+
+431. Connecting rods are usually made of_______________:
+a. carbon steel 
+*b. forged steel 
+c. aluminum 
+d. cast iron 
+e. aluminum alloy  
+
+432. The purpose of the rocker arm is to operate_______________:
+a. the camshaft 
+b. the push rods 
+c. the oil pump 
+*d. the inlet valves 
+e. the exhaust valves  
+
+433. The wet type of cylinder liner is________________:
+*a. water cooled 
+b. oil cooled 
+c. made of white-metal 
+d. submerged partly in oil 
+e. all of the above  
+
+434. The fuel injector_________________________________:
+a. injects a mixture of fuel and air into the cylinder 
+b. injects fuel in the cylinder during the intake stroke 
+*c. has a fuel injection nozzle 
+d. is used in conjunction with spark ignition 
+e. None of the above  
+
+435. The purpose of the carburetor is to:
+    1)     Mix the fuel and air
+    2)     Atomize the fuel
+    3)     Heat the mixture of fuel and air
+    4)     Control the amount of air-fuel mixture to the engine
+    5)     Produce a vacuum to draw fuel into the engine 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 1, 2, 3, 4, 5 
+*d. 1, 2, 4, 5 
+e. 1, 3, 4, 5  
+
+436. The purpose of the coil in a battery ignition system is to:
+*a. Increase the voltage to the plugs 
+b. Decrease the voltage to the plugs 
+c. Prevent an arc across points 
+d. To protect the resistor 
+e. To interrupt the primary current quickly  
+
+437. The choke in a carburetor produces a very rich air-fuel mixture for cold engine starts:
+*a. True 
+b. False  
+
+438. A magneto ignition system:
+a. Does not require a coil 
+b. Produces ac power 
+*c. Produces a hotter spark at high speeds 
+d. Does not require points 
+e. Does not require a condenser  
+
+439. In the distributor system for the injection of fuel into a diesel cylinder:
+*a. Two pumps are used 
+b. One pump is used 
+c. One pump is used for each cylinder 
+d. Only a metering pump is used 
+e. None of the above  
+
+440. In the common rail system used for injection of fuel into the diesel cylinder:
+a. The fuel is injected into the cylinder by the fuel pump 
+*b. The fuel is injected into the cylinder by the injector 
+c. The system requires two pumps 
+d. The system does not require a return from the injector 
+e. The excess fuel returns directly to the inlet of the pump  
+
+441. The solid injection method includes:
+    1)     Individual pump system
+    2)     Distributor system
+    3)     Common rail system
+    4)     Air injection system
+
+    The air injection system supplies air to the cylinder before compression:
+a. 1, 2 
+b. 2, 3 
+c. 3, 4 
+*d. 1, 2, 3 
+e. 1, 3, 4  
+
+442. In the common rail system of fuel injection, the fuel is pumped from the tank by a ________________________:
+a. low pressure pump to the filter 
+b. low pressure pump to the distributor 
+c. high pressure pump to the injector 
+d. high pressure pump to the distributor 
+*e. low pressure pump to the injector  
+
+443. Superchargers are _______________________________:
+a. used to force more air-fuel mixture into the cylinder of a diesel engine 
+b. used to force more air only into the cylinder of a gasoline engine 
+c. are usually of the rotary screw or the centrifugal type 
+*d. used to increase power output 
+e. are never used on gasoline engines  
+
+444. In the turbo charger:
+a. The exhaust gases are cooled before entering the turbine:
+b. The air is cooled before it enters the turbo charger to increase its' density:
+c. The air is cooled after the centrifugal blower to decrease the density of the air:
+*d. The air is cooled after the centrifugal blower to increase the density of the air:
+e. The exhaust gases drive the centrifugal blower which drives the gas turbine.  
+
+445. The pressure at the discharge of a supercharger may be as high as__________:
+a. 100 kPa 
+b. 120 kPa 
+c. 10 kPa 
+d. 30 kPa 
+*e. 140 kPa  
+
+446. Diesel engines frequently employ extra cooling for the pistons by:
+    1)     Circulating oil through passages in the piston
+    2)     Spraying oil on the underside of the piston
+    3)     Increasing the water flow in the cylinder water jackets
+    4)     Decreasing the temperature of the cooling water 
+*a. 1, 2 
+b. 1, 3 
+c. 2, 3 
+d. 2, 4 
+e. 1, 2, 4  
+
+447. In a closed-cooling system for an internal combustion engine:
+a. The pump is on the high water temperature side of the engine:
+*b. The pump is on the low water temperature side of the engine:
+c. The expansion tank is on the water supply side of the engine:
+d. The cooling water is circulated intermittently:e. None of the above  
+
+448. Closed circuit cooling systems incorporate____________:
+*a. a heat exchanger 
+b. a raw-water supply which passes through the engine 
+c. a check valve 
+d. an aluminum coil 
+e. mechanical coolers  
+
+449. Lubrication of the internal combustion engine is necessary in order to:
+    1)     Reduce friction between moving parts
+    2)     Reduce wear of parts
+    3)     Provide cooling of engine parts
+    4)     Keep parts clean
+    5)     Increase the life of the valves
+    6)     Seal between pistons and cylinder walls 
+a. 1, 2, 3, 5 
+*b. 1, 2, 3, 4, 5, 6 
+c. 3, 4, 5, 6 
+d. 2, 3, 4, 5, 6 
+e. 1, 3, 5, 6  
+
+450. The four-cycle engine is lubricated by thoroughly mixing a measured quantity of lubricating oil with the gasoline:
+a. True 
+*b. False  
+
+451. The oil filter in a large diesel engine lubricating system is ________________________________:
+a. placed on the suction side of the pump 
+b. between the pump and oil cooler 
+c. not always required 
+d. between the return line and the sump 
+*e. None of the above  
+
+452. Large diesel engines most commonly use ________ for rotation of the engine during starting:
+a. compressed nitrogen 
+b. compressed natural gas 
+*c. compressed air 
+d. compressed oxygen 
+e. All of the above  
+
+453. The approximate air pressure required for starting a large internal combustion engine is ___________:
+a. 21000 kPa 
+b. 1500 kPa 
+c. 1000 kPa 
+d. 210 kPa 
+*e. 2100 kPa  
+
+454. When high-pressure air is used to start an internal combustion engine, the air is applied to the _________ :
+a. supercharger 
+b. turbo charger 
+c. intake valve 
+*d. cylinders 
+e. crankcase 
+
+455. When high-pressure air is used to start an internal combustion engine, the air is applied to the supercharger:
+a. True 
+*b. False 
+
+456. The governor in a spark ignition engine controls _______________________________________:
+a. the quantity of fuel entering the cylinders 
+*b. the quantity of fuel-air mixture to engine cylinder 
+c. the spark 
+d. the quantity of air-fuel mixture entering the carburetor 
+e. None of the above  
+
+457. The governor in an internal combustion engine regulates _________________________________:
+a. the quantity of air to a gasoline engine 
+b. the quantity of air to a diesel engine 
+c. the quantity of air and fuel to a diesel engine 
+d. the quantity of fuel to a gasoline engine 
+*e. None of the above  
+
+458. The fuel injection system used for diesel engines is called the______________________________:
+a. fluid injection system 
+b. spray injection system 
+c. continuous injection system 
+*d. solid injection system 
+e. turbo injection system  
+
+459. In a diesel engine with a supercharging system, the amount of fuel burned is ______________:
+*a. increased 
+b. decreased 
+c. constant 
+d. increased during start up and decreased at operating speed 
+e. increased during shut down  
+
+460. By using exhaust gas to drive a turbo charge, the exhaust temperature is __________________________:
+a. increased 
+*b. decreased 
+c. constant 
+d. decreased during start up and increased at operating speed 
+e. constant but decreased during shut down  
+
+461. For high compression diesel engines:
+a. 95% of the heat is converted to work and 5% to waste:
+b. 80% of the heat is converted to work and 20% to waste:
+*c. 70% of the heat is converted to work and 30% to waste:
+d. 50% of the heat is converted to work and 50% to waste:
+e. 10% of the heat is converted to work and 90% to waste.  
+
+462. The coolant circulation method used for a cooling water system of a diesel engine is the ____________________:
+a. natural circulation method 
+b. condensate return system 
+c. return trap system 
+d. vacuum pump with a condensate return system 
+*e. forced circulation with a centrifugal pump  
+
+463. A typical lubrication system for a medium sized diesel engine is a _________________________:
+a. natural feed 
+b. return circulation 
+c. splash feed 
+*d. forced feed 
+e. spray feed  
+
+464. A supply of oil to a turbocharger is for reason of:
+    1)     Heating the unit
+    2)     Lubricating the high speed bearings
+    3)     Cooling the rotor
+    4)     Driving the turbocharger 
+a. 1, 2 
+b. 1, 3 
+c. 1, 4 
+*d. 2, 3 
+e. 2, 4  
+
+465. The cylinder lubrication of small diesel engines is generally_____________:
+*a. splash 
+b. spray 
+c. forced 
+d. natural 
+e. upfeed  
+
+466. The compressor supplying compressed air to the cylinder of a large diesel engine is generally driven by_____________:
+a. a steam engine 
+b. a steam turbine 
+c. a gas turbine 
+d. a turbo charger 
+*e. an electric motor  
+
+467. An electric starter motor powered by a storage battery may start engines up to_______________:
+*a. 1000 kw 
+b. 1500 kw 
+c. 2000 kw 
+d. 2500 kw 
+e. 3000 kw  
+
+468. In a hydraulic starting system for a diesel engine, to turn over the engine___________________________:
+a. oil flows from the filter to the hydraulic motor, causing rotation 
+*b. oil flows from the accumulator to the hydraulic motor, causing rotation 
+c. oil flows from the reservoir to the hydraulic motor, causing rotation 
+d. oil flows from the engine driven hydraulic pump to the motor, causing rotation 
+e. oil flows from the hand pump to hydraulic motor, causing rotation  
+
+469. In order to keep a large diesel engine running smoothly and efficiently, the following items must be continuously monitored:
+    1)     Oil level, temperature and pressure
+    2)     Cooling system, temperature and pressure
+    3)     Engine speed
+    4)     Cooling system, temperature and pressure 
+a. 1, 2 
+b. 2, 3 
+c. 1, 2, 3 
+d. 2, 3, 4 
+*e. 1, 2, 3, 4  
+
+470. In the digital type of monitoring and control system for a large diesel engine, it utilizes a/an ______________ to take input from the engine sensors:
+a. G.P.S:
+b. D.C.M:
+c. I.C.M:
+*d. E.C.M:
+e. T.C.M  
+
+471. An engine governor is used to regulate the ___________ of an internal combustion engine:
+*a. speed 
+b. exhaust 
+c. pressure 
+d. temperature 
+e. life span  
+
+472. Before starting a large industrial diesel engine, special care should be taken to see that the ___________________:
+a. tires' pressure are correct 
+b. fuel tank is full 
+c. the engine room is well lit 
+d. the floor is free of oil spills 
+*e. the fuel injection pump is primed  
+
+473. Before starting a large industrial diesel engine, to ensure that all valves work freely in their guides, __________ is applied to the valve system:
+*a. a little clean kerosene 
+b. a little clean gasoline 
+c. a little clean water 
+d. a little clean diesel 
+e. a little clean sulphuric acid 
+
+474. While starting a large industrial diesel engine, the oil pressure may not go above the low oil pressure trip setting until the engine has started up, therefore a/an __________ switch is pushed in to override the trip:
+a. crossover 
+b. overriding 
+c. interlocking 
+*d. by-pass 
+e. equalizing 
+
+475. If possible, an industrial size diesel engine should start up with _________ load until normal operating temperature has been reached:
+*a. no 
+b. high 
+c. medium 
+d. full 
+e. extra 
+
+476. Shortly after a large diesel engine is started up and the oil pressure is increased to above the trip setting, the bypass switch is to be returned to the ____________ position:
+a. off 
+*b. run 
+c. hand 
+d. controlled 
+e. manual 
+
+Chapter 7
+
+477. Co-generation can be defined as:
+a. Having two steam generation units in one plant:
+b. The utilization of steam for process and power generation purposes:
+c. The utilization of waste heat of a steam boiler to heat feedwater:
+*d. The utilization of one form of input energy to generate two or more forms of output energy:
+e. The utilization of two forms of input energy to generate one single form of output energy.  
+
+478. The primary purpose of cogeneration is_____________________:
+a. to reduce the equipment cost 
+b. to increase the life span of equipment 
+c. to reduce the prices of natural gas 
+d. to reduce staffing cost 
+*e. to reduce the energy cost  
+
+479. The advantages as comparing to conventional facilities of cogeneration at micro (local) level include:
+    1)     Reduction in the total energy bill when electricity is required at the site
+    2)     It is generally more compact and less maintenance required as compared to the conventional facilities
+    3)     Reduction of load demand on heavier polluting, coal-fired facilities
+    4)     Shorter start up time 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+480. The applications of cogeneration can befall into which of the following areas:
+    1)     Institutional establishments
+    2)     Large scale industries plants
+    3)     Localized central and heating and cooling plant
+    4)     Theatres and restaurants 
+*a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 3, 4 
+e. 1, 2, 3, 4  
+
+481. Which of the following are the types of simple-cycle cogeneration used today:
+    1)     Back Pressure Steam Turbine
+    2)     Waste Heat Cogeneration
+    3)     Heat Engine Cogeneration
+    4)     Gas Turbine 
+    5)     Condensing steam turbine 
+a. 1, 2, 3, 5 
+b. 1, 2, 4, 5 
+c. 1, 3, 5 
+d. 2, 3, 4 
+*e. 1, 2, 3, 4  
+
+482. Which one of the following simple-cycle cogeneration systems best describes this process? "Steam produced from a boiler drives a steam turbine, which in turn drives the electric generator. The low pressure exhaust steam from the turbine is supplying the required heat to the process. The condensed steam from the process is then returned to the boiler." 
+*a. Back Pressure Steam Turbine 
+b. Condensing Steam Turbine 
+c. Waste Heat Cogeneration 
+d. Heat Engine Cogeneration 
+e. Gas Turbine  
+
+483. Which one of the following simple-cycle cogeneration systems best describes this process? "The waste heat produced by the gas turbine passes through an exhaust heat boiler. The steam produced by the boiler is used for heating purposes and for an absorption refrigeration system":
+a. Back Pressure Steam Turbine 
+b. Condensing Steam Turbine 
+c. Waste Heat Cogeneration 
+d. Heat Engine Cogeneration 
+*e. Gas Turbine  
+
+484. Which one of the following simple-cycle cogeneration systems best describes the process? "Fuel burned to produce heat for a process and then to use the waste heat from the process to produce steam in the boiler. The steam from the boiler is fed to the steam turbine to turn an electric generator. The low pressure exhaust steam from the steam turbine is used to drive another turbine on to provide heat to the feedwater heaters." 
+a. Back Pressure Steam Turbine 
+b. Condensing Steam Turbine 
+*c. Waste Heat Cogeneration 
+d. Heat Engine Cogeneration 
+e. Gas Turbine 
+
+485. Which one of the following simple-cycle cogeneration system best describes this process? "The heat engine turns and electric generator and the exhaust gases from the heat engine provides the heat source for the heat recovery unit":
+a. Back Pressure Steam Turbine 
+b. Condensing Steam Turbine 
+c. Waste Heat Cogeneration 
+*d. Heat Engine Cogeneration 
+e. Gas Turbine 
+
+486. Combined cycle cogeneration refers to the production of electricity from __________________________________:
+a. one source utilizing one fuel source 
+b. two sources utilizing two fuel sources 
+*c. two sources utilizing one fuel source 
+d. one source utilizing two fuel sources 
+e. three sources utilizing one fuel source  
+
+487. Which one of the following cogeneration systems best describes this process? "The fuel is burned in a conventional gas turbine combustor. The gas turbine is connected to an electrical generator. The exhaust from the gas turbine is then used as combustion air to mix with fuel burned in the boiler. The steam produced from the boiler is used to drive a steam turbine which is connected to a second electrical generator":
+a. Back Pressure Steam Turbine Cogeneration 
+b. Waste Heat Cogeneration 
+c. Gas Turbine Cogeneration 
+d. Combined-cycle Steam/Gas Turbine Cogeneration 
+*e. Combined-cycle Gas/Steam Turbine Cogeneration 
+
+488. Which one of the following cogeneration systems requires neither an FD nor ID fans for the boiler:
+a. Back Pressure Steam Turbine 
+b. Condensing Steam Turbine 
+c. Open Cycle Gas Turbine 
+d. Combined-cycle Steam/Steam Turbine 
+*e. Combined-cycle Gas/Steam Turbine 
+
+489. Which one of the following cogeneration systems best describes this process? "The compressor driven by the gas turbine supplies pressurized combustion air to mix with fuel and burned in the boiler. The steam produced by the boiler is used to drive a steam turbine which is connected to an electrical generator. The exhaust gases from the boiler are then fed to the gas turbine which is connected to a second electrical generator." 
+a. Back Pressure Turbine 
+b. Waste Heat 
+c. Gas Turbine 
+*d. Combined-cycle Steam/Gas Turbine 
+e. Combined -cycle Gas/Steam Turbine  
+
+490. The term HRSG stands for:
+a. High Return Steam Generator 
+b. Heat Recovery Superheated Generator 
+c. Hot Return Steam Generator 
+*d. Heat Recovery Steam Generator 
+e. Heat Return Steam Generator 
+
+491. Which one of the following cogeneration systems best describes this? "The system consists of a gas turbine, steam turbine, electrical generators (driven by the gas and steam turbines) and a fixed HRSG unit." 
+*a. Fully Fixed Combined-cycle 
+b. Steam/Gas Turbine Combined-cycle 
+c. Gas/Steam Turbine Combined-cycle 
+d. Back Pressure Steam/Gas Turbine Combined-cycle 
+e. Condensing Steam/Gas Turbine Combined-cycle 
+
+492. A HRSG extracts most of its heat energy from the exhaust of a gas turbine and the remainder of the required heat energy to run the steam turbine is supplied by:
+a. The flue gases of the auxiliary boiler 
+*b. Burning fuel in a series of auxiliary burners 
+c. The heat from the exhaust heat boiler 
+d. Increasing the input energy to the gas turbine 
+e. A separately fired heater independent of the HRSG 
+
+493. The advantages of a combined-cycle cogeneration plant as compared to a conventional, steam generating plant:
+    1)     Higher production of electrical energy
+    2)     Higher thermal efficiency
+    3)     Lower emissions to atmosphere
+    4)     Lower fuel consumption 
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+*e. 1, 2, 3, 4  
+
+494. In Combined cycles systems the term pressurized means___________________________________:
+a. the HRSG is under steam pressure 
+*b. the gas turbine exhaust is fed into the boiler 
+c. the combustion chamber is under air pressure 
+d. the boiler is fed by forced and induced draft fans 
+e. the gas turbine is pressurized from the boiler  
+
+495. A single shaft combined-cycle power plan can be arranged so that________________________________:
+a. the steam turbine is between the generator and the gas turbine 
+b. the gas turbine is between the generator and the steam turbine 
+*c. the generator is between the gas turbine and the steam turbine 
+d. the generator is between the HRSG and the steam turbine 
+e. the generator is between the HRSG and the gas turbine  
+
+496. A single shaft combined-cycle power plant can be arranged so that _________________________________:
+a. the HRSG unit is between the gas turbine and the steam turbine 
+b. the HRSG unit is between the generator and the steam turbine 
+c. the generator is between the HRSG and the steam turbine 
+*d. the gas turbine drives the generator and the exhaust gas from the gas turbine enters the HRSG 
+e. the boiler flue gases enter the gas turbine which drives the generator with a HRSG providing additional heat energy  
+
+497. The benefits of a combined-cycle with a single shaft gas/steam turbine arrangement are:
+    1)     High level of thermal efficiency
+    2)     Low capital cost
+    3)     Fast start up and shut down
+    4)     Short construction time
+    5)     Low maintenance cost 
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 1, 2, 3, 4 
+*e. 1, 2, 3, 4, 5  
+
+498. The HRSG used to raise the temperature of the saturated steam before entering the steam turbine in a dual shaft combined-cycle power plant arrangement____________________________:
+a. has a series of auxiliary burners 
+*b. receives heat energy from the exhaust gas of the gas turbine 
+c. receives heat energy from the exhaust gas of the steam boiler 
+d. receives heat energy from a number of outside sources 
+e. has separately fired unit to increase heat energy  
+
+499. Multi-shaft combined-cycle power plant has high efficiency at ______ operation:
+a. high load 
+b. low load 
+*c. base load 
+d. variable load 
+e. medium load  
+
+500. When the fuel supplied first produces electrical power with the thermal energy produced as a by-product. This cogeneration system is called the:
+a. Waste Heat Cycle 
+b. Gas Turbine Cycle 
+c. Heat Engine Cycle 
+*d. Topping Cycle 
+e. Bottoming Cycle 
+
+501. When the fuel supplied produces high temperature thermal energy for processes and the heat exhausted from these processes is used to produce electrical energy from a HRSG. The cogeneration system is called the:
+a. Waste Heat Cycle 
+b. Gas Turbine Cycle 
+c. Heat Engine Cycle 
+d. Topping Cycle 
+*e. Bottoming Cycle 
+
+502. The ______ system has the electrical production from the cogeneration system fixed at maximum and changing electrical requirements met by the electrical utility grid:
+a. home based 
+*b. base loaded 
+c. set electrical demand 
+d. constant based 
+e. demand based  
+
+503. The _____ system has the electrical supply from the utility grid fixed and the cogeneration system looks after changing the electrical requirements:
+a. home based 
+b. base Loaded 
+*c. set electrical demand 
+d. constant based 
+e. demand based  
+
+504. In a cogeneration system the thermal load can be controlled by which two of the following strategies:
+    1)     Fixed production of a minimum thermal energy
+    2)     Varying requirements for thermal energy
+    3)     Base loaded for maximum thermal energy
+    4)     Topping for minimum thermal energy 
+*a. 1, 2 
+b. 2, 3 
+c. 1, 3 
+d. 2, 4 
+e. 1, 4  
+
+505. Fixed production of a minimum thermal energy for thermal load control strategy of a cogeneration system is achieved by:
+a. Varying the prime mover output and fixed the thermal energy output:
+*b. Operating the prime mover at constant maximum output and adjust the thermal requirements by other means:
+c. Operating the prime mover at full load and fixed the thermal requirements by other means:
+d. Varying both the prime mover and the auxiliary firing equipment outputs:
+e. Adjusting the thermal energy output of the auxiliary firing equipment.  
+
+506. During low thermal requirement periods of a cogeneration system a diverter valve is used to:
+a. Direct the exhaust gases from the HRSG to the atmosphere:
+b. Direct the thermal energy from the duct burner to the atmosphere:
+c. Direct the excess electrical energy to another utility grid:
+d. Direct the thermal energy from the gas turbine to the duct burner:
+*e. Direct the exhaust gases from the gas turbine to the atmosphere:
+
+507. When additional thermal energy is required in a cogeneration system, a _____ is often used for this purpose:
+a. HRSG 
+b. Gas Turbine 
+c. Boiler 
+*d. Duct Burner 
+e. Unit Heater 
+
+508. The main application for HRSG, WHRG and TEG on a cogeneration system is for:
+a. Heat generation to drive the gas turbine:
+b. Mechanical energy generation utilizing the gas turbine exhaust gases:
+c. Electrical generation utilizing the gas turbine exhaust gases:
+*d. Steam generation utilizing the gas turbine exhaust gases:
+e. Light energy generation utilizing the gas turbine exhaust gases:
+
+509. The design the HRSG in a cogeneration system depends on:
+    1)     Thermal requirements
+    2)     Mechanical requirements
+    3)     Electrical requirements
+    4)     Volumetric requirements 
+a. 1, 2 
+*b. 1, 3 
+c. 1, 4 
+d. 2. 3 
+e. 2, 4  
+
+510. The duct burners in a cogeneration system with a gas turbine can be used to:
+    1)     Increase the production of steam:    2)     Control the temperature of the exhaust gas of the turbine:    3)     Control the superheater temperatures
+    4)     Meet process steam temperature requirements:
+a. 1, 2, 3 
+b. 1, 2, 4 
+*c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+511. Some HRSG boilers of the once through forced circulation design equipped with high alloy tubes and it can:
+a. Operate with high velocity water flow through the tubes:
+b. Operate with high volume water flow through the tubes:
+c. Operate with low steam flow through the tubes:
+*d. Operate without water flow through the tubes:
+e. Operate without chemical treatment for the boiler.  
+
+512. Cogeneration systems can be designed to burn various fuels and these fuels can produce the following gases which will affect the environment negatively:
+    1)     SO 
+    2)     NOX
+    3)     C2H4
+    4)     CO2 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+513. The production of nitrous oxides leads to_____________________:
+a. alkaline corrosion 
+b. scaling of the boiler tubes 
+c. high Ph level in the boiler water 
+d. low Ph level in the boiler water 
+*e. acid rain  
+
+514. _____ and _____ can be used in a HRSG to reduce NOX leaving the HRSG:
+*a. Steam and NH3 
+b. CO2 and NH3 
+c. SO2 and NH3 
+d. H2O and NH3 
+e. CO2 and SO2   
+
+515. _____ is well known for its contribution to the greenhouse effect:
+a. C4H82 
+b. CO 
+c. CO3 
+*d. CO2 
+e. CH3   
+
+516. In order to counter the corrosion nature of the condensate produced from burning fuel with a high sulphur content, a _________ heat exchanger is installed in the condensing heat recovery systems:
+a. plastic lined 
+b. mild steel 
+c. high carbon steel 
+d. high alloy steel 
+*e. stainless steel  
+
+517. Cogeneration systems with an IC engine connected to a HRWH can obtain good efficiency in ______ systems:
+a. heavy industry 
+b. normal household 
+*c. small industry 
+d. small air conditioning 
+e. large heating  
+
+518. The water jackets on an IC engine with a HRWH is designed to:
+    1)     Cool the air surrounding the engine:    2)     Recover the waste heat from the engine:    3)     Cool the engine:    4)     Cool the lubricating oil:
+a. 1, 2, 3 
+b. 1, 2, 4 
+c. 1, 3, 4 
+d. 2, 3, 4 
+*e. 1, 2, 3, 4  
+
+519. When an IC engine is used as part of a cogeneration system, the added advantages are:
+    1)     Higher power to weight rates than the gas turbine:    2)     Ambient temperature does not affect the electrical energy output:    3)     Higher thermal efficiency than a conventional gas:    4)     Capability of intermittent operation:
+a. 1, 2 
+b. 2, 3 
+c. 3, 4 
+d. 1, 3 
+*e. 2, 4  
+
+520. HRWH stands for:
+a. Heat Recovery Waste Heater 
+b. Heat Recovery Water Hydrotreater 
+*c. Heat Recovery Water Heater 
+d. Heat Recovery Waste Hydrotreater 
+e. Heat Recovery Warming Heater 
+
+521. HRHWG stands for:
+a. Heat Recovery High Water Generator 
+b. Heat Recovery Generator Hot Waste 
+c. Heat Recovery High Efficiency Waste Heat Generator 
+*d. Heat Recovery Hot Water Generator 
+e. Heat Recovery High Efficiency Water Generator 
+
+522. Before attempting to start up a combined-cycle cogeneration system, ______ should be consulted first:
+a. the jurisdictional inspector 
+b. the local fire department 
+*c. manufacturers guidelines and operating instructions 
+d. the power company 
+e. the local gas company 
+
+523. During the start up of a cogeneration system with a gas turbine:
+a. The gas turbine is normally started up by compressed air:
+*b. The gas turbine is turned/started by a separate starter motor:
+c. The gas turbine will start up automatically as soon as power is engaged:
+d. The diverter valve will divert thermal energy from the HRSG to start the gas turbine:
+e. The auxiliary burner will provide additional thermal energy to start the gas turbine:
+
+524. When starting a cogeneration system with a gas turbine, the starting motor will disengage from the turbine when the turbine is at approximately ____ % of its rated speed:
+a. 5 
+b. 10 
+c. 25 
+d. 35 
+*e. 55 
+
+525. When starting a cogeneration system with a gas turbine, the fuel is admitted to the combustor and ignited at approximately ____% of the rated speed of the turbine:
+a. 5 
+b. 10 
+c. 25 
+*d. 55 
+e. 15 
+
+526. When running up a Cogeneration system the diverter valve is opened 100% when________________________:
+a. the turbine is at rated load 
+b. the temperature is rising in the turbine blades 
+c. the combustion turbine temperature is at maximum 
+d. the HSSG is pre-warmed and up to temperature 
+*e. the HRSG is producing steam  
+
+Chapter 8
+
+527. __________ of a compressor is known as free air delivered or free air capacity:
+*a. Capacity 
+b. Displacement 
+c. Absolute pressure 
+d. Efficiency 
+e. Pressure ratio  
+
+528. Reciprocating compressors are suitable for_________________:
+a. low pressure service 
+b. only high pressure service 
+*c. all ranges of pressure 
+d. single stage only 
+e. None of the above  
+
+529. Four ways of dividing reciprocating compressors into types are:
+    1)     Single or double acting
+    2)     Method of compression
+    3)     Number of impellers
+    4)     Speed of prime mover
+    5)     Method of drive
+    6)     Cylinder arrangement 
+a. 3, 4, 5, 6 
+*b. 1, 2, 5, 6 
+c. 1, 3, 5, 6 
+d. 2, 3, 4, 6 
+e. 1, 3, 4, 5  
+
+530. ________ positive displacement compressors require intake and discharge valves:
+a. Rotary 
+b. Centrifugal 
+c. Sliding vanes 
+d. Rotary lob 
+*e. Reciprocating  
+
+531. A reciprocating compressor is suited for all ranges of ______ :
+a. discharge air temperatures 
+b. speed 
+c. oil lubrication 
+d. cooling water temperatures 
+*e. pressures 
+
+532. Reciprocating air compressors are best suited to _____________________:
+a. high speed, low volume applications 
+b. low pressure, high volume applications 
+c. low pressure, low volume applications 
+*d. high pressure, moderate volume applications 
+e. high speed, high volume applications  
+
+533. Cylinder arrangements of reciprocating air compressors may be:
+    1)     Vertical or horizontal
+    2)     Rotary or simplex
+    3)     The V or Y type
+    4)     An angle type
+    5)     Twin impeller type 
+*a. 1, 3, 4 
+b. 1, 3, 5 
+c. 2, 4, 5 
+d. 1, 2, 3 
+e. 2, 3, 5  
+
+534. In a multistage reciprocating compressor the highest pressure stages may be_______________________:
+a. remote controlled 
+b. poppet valve regulated 
+c. double lobe 
+*d. single acting 
+e. free piston  
+
+535. A free piston air compressor _____________________________:
+a. has a spare or free piston for air compression 
+b. uses one steam cylinder to drive two compression pistons 
+c. has a common intake and discharge valve system 
+*d. has a cushion cylinder that acts as a flywheel 
+e. has two crankshaft  
+
+536. A double acting reciprocating air compressor __________________:
+a. must have at least two pistons 
+*b. receives and discharges air at both ends of the cylinder 
+c. increases the pressure twice from inlet pressure value 
+d. has one compression stroke for every crankshaft revolution 
+e. None of the above  
+
+537. In multistage compression, the high-pressure cylinders are __________ because the volume is __________ and the pressure is __________than the lower pressure stages:
+    1)     smaller
+    2)     larger
+    3)     higher
+    4)     lower
+    5)     more
+    6)     less 
+a. 2, 5, 4 
+b. 1, 5, 4 
+c. 2, 4, 6 
+d. 2, 5, 6 
+*e. 1, 6, 3  
+
+538. _______ and carbon rings can be used in reciprocating air compressors to deliver oil free air:
+a. Brass 
+b. Aluminum 
+c. Titanium 
+d. Ceramic 
+*e. Teflon  
+
+539. Oil free air may be provided by reciprocating air compressors by _______________________________:
+a. use of a porous filter 
+b. use of an oil filter 
+c. nylon and brass piston rings 
+*d. carbon or Teflon piston rings 
+e. use of an intercooler  
+
+540. The prime purpose of water cooling or air cooling of air compressors is to ______________________________:
+a. cool the air 
+b. help increase moisture and volume of the air 
+*c. keep the cylinder at a reasonable temperature 
+d. prevent fire from occurring in the receiver 
+e. prevent operator injury  
+
+541. Air compressor pistons are constructed of:
+    1)     Steel
+    2)     Cast iron
+    3)     Brass
+    4)     Aluminum
+    5)     Copper alloy 
+a. 1 
+b. 1, 2 
+c. 3, 4, 5 
+*d. 1, 2, 4 
+e. 2, 3, 4, 5  
+
+542. Water cooling by water jacketing of air compressor cylinders is preferred over air cooling because _________________________:
+a. the construction of the compressor is cheaper than the finned type 
+b. there is less piping involved 
+c. the construction is fairly simple 
+*d. more efficient cooling is obtained 
+e. the air temperature can not be controlled  
+
+543. Reciprocating compressor valves are usually found in two common forms ____________________________:
+*a. plate disc and channel type 
+b. composition and rubber 
+c. copper and aluminum 
+d. angle and inverted 
+e. ribbed and push rods  
+
+544. Compressor valves are usually automatic and open and close by _________________________________:
+a. action of a poppet valve 
+b. movement of the piston covering or uncovering ports 
+c. operation of an air solenoid valve 
+*d. a pressure difference 
+e. a camshaft  
+
+545. If _____________ is used then the cylinder is constructed with integral cast fins, which provide increased radiating area:
+a. water cooling 
+b. water jacket 
+c. glycol cooling 
+d. sliding vane compressor 
+*e. air cooling  
+
+546. Compressor connecting rods are constructed of _____________:
+a. cast iron 
+b. stainless steel 
+*c. forged steel 
+d. black iron 
+e. brass  
+
+547. A reciprocating compressor can deliver oil-free air if it ________________________________ :
+a. uses an oil separator at the compressor discharge 
+b. uses an oil filter before the compressor inlet 
+c. implements a charcoal filter at the compressor discharge 
+*d. implements carbon or Teflon piston rings 
+e. uses an intercooler to increase the oil viscosity  
+
+548. Lubricating oil is necessary in an air compressor in order to perform the following functions:
+    1)     Provide sealing
+    2)     Remove heat
+    3)     Reduce friction
+    4)     Eliminate water cooling
+    5)     Reduce corrosion
+    6)     Remove carbon
+    7)     Prevent wear 
+a. 1, 2, 3, 4, 5 
+b. 1, 2, 3, 4, 5, 6, 7 
+c. 1, 3, 4, 6 
+*d. 1, 2, 3, 5, 7 
+e. 1, 2, 4, 5  
+
+549. Internal lubrication of air compressors refers to:
+    1)     The crankcase and crankshaft
+    2)     Cylinder walls and pistons
+    3)     Vanes and casing walls of some compressors
+    4)     Impellers of a centrifugal compressor 
+*a. 2, 3 
+b. 1, 3, 4 
+c. 3, 4 
+d. 1, 4 
+e. 1, 2, 3  
+
+550. Single-acting compressors having the bottom of the cylinder open to the crankcase will have lubrication provided by _________________________:
+a. a pressure lubricator 
+b. a force fed oil pump 
+*c. a splash system 
+d. an oil ring 
+e. None of the above  
+
+551. Compressor lubrication may be divided into two main sections __________ lubrication and __________ lubrication:
+    1)     peripheral
+    2)     internal
+    3)     splash
+    4)     external
+    5)     pressure 
+a. 1, 2 
+b. 3, 5 
+c. 3, 4, 5 
+d. 2, 3, 4 
+*e. 2, 4  
+
+552. A kind of rotary compressor is _________________:
+*a. a two lobe 
+b. a cross - compound double cylinder 
+c. sliding piston 
+d. axial 
+e. All of the above  
+
+553. The operating speed of a typical two-stage sliding vane compressor ranges up to _____________:
+a. 250 rpm 
+b. 5000 rpm 
+c. 1800 rpm 
+*d. 3000 rpm 
+e. 2000 rpm  
+
+554. An important advantage of a sliding vane compressor is that it ___________________________________:
+a. does not require internal lubrication 
+b. has a high starting torque 
+*c. does not require inlet or discharge valves 
+d. requires light nylon timing gears 
+e. does not require a prime mover  
+
+555. In a rotary lobe compressor one lobe is directly driven by the driving mechanism while the other lobe is driven by __________________________:
+a. intermeshing with the driven lobe 
+b. a reduction gear 
+*c. means of timing gears 
+d. speed increasing gears 
+e. a belt  
+
+556. The impellers of a _________ compressor maintain their relative positions with each other by the use of timing gears:
+a. siding vane 
+b. free piston 
+c. axial flow 
+d. angle types 
+*e. lobe type rotary  
+
+557. In the ________ compressor, the male rotor has convex lobes and the female rotor has concave flutes:
+a. lobe type rotary 
+b. axial flow 
+c. sliding vanes 
+*d. rotary screw 
+e. free piston  
+
+558. The lobe type compressor runs at speeds up to about _________ Rev/min:
+a. 1550 
+b. 1600 
+c. 1650 
+d. 1700 
+*e. 1750 
+
+559. The rotary screw compressor usually has the _____________________:
+*a. male lobe driven 
+b. male flute driven 
+c. female flute driven 
+d. female lobe driven 
+e. female and male driven  
+
+560. Rotary lobe compressors have their elements ________________________ :
+a. lubricated by graphite 
+b. enclosed by an aluminum casing 
+c. as spring loaded vanes 
+*d. revolving in opposite directions 
+e. lubricated by oil  
+
+561. Three different designs of rotary compressors are:
+    1)     Sliding vane
+    2)     Rotary screw
+    3)     Axial flow
+    4)     Volute centrifugal
+    5)     Rotary lobe
+    6)     Diffuser vane centrifugal 
+a. 2, 4, 6 
+b. 1, 2, 3 
+c. 3, 4, 6 
+d. 1, 3, 5 
+*e. 1, 2, 5  
+
+562. Centrifugal compressors are commonly used for ___________________:
+a. low volume, high pressure applications 
+b. low speed, high pressure applications 
+c. high humidity, low volume applications 
+*d. large volume, low pressure applications 
+e. large volume, low speed  
+
+563. Adjustable diffuser vanes on centrifugal air compressors are implemented to ______________________________:
+*a. change the operating characteristics of the compressor 
+b. prevent back or reverse flow of air 
+c. remove foreign particles from the air 
+d. reduce the amount of air entering the compressor 
+e. change the direction of the air flow to remove moisture  
+
+564. Centrifugal air compressors are used for __________________ pressure applications:
+a. changing 
+b. low volume, high pressure 
+c. low volume, low pressure 
+d. high volume, high pressure 
+*e. high volume, low pressure 
+
+565. For changing the air ____________ in centrifugal air compressors to ______________, volute casings and diffuser vanes are implemented:
+    1)     pressure
+    2)     volume
+    3)     velocity
+    4)     temperature 
+a. 1,2 
+b. 2,4 
+c. 4,1 
+*d. 3,1 
+e. 4, 2  
+
+566. A centrifugal air compressor may have ________ for multi-staging:
+a. two or more pistons 
+b. two or more impellers on separate shaft 
+c. two or more compressors 
+d. two or more diffuser vanes 
+*e. two or more impellers on same shaft  
+
+567. Each pair of moving and fixed blades in an axial air compressor constitutes a/an _______________:
+a. pressure drop 
+b. temperature decrease 
+c. program of air 
+*d. stage 
+e. obstacle  
+
+568. Axial flow compressor advantages are similar to those of centrifugal air compressors, they have an added advantage of ______________________:
+a. being lower in cost 
+b. being a shorter machine 
+c. being corrosion and erosion free 
+*d. being approximately 10% more efficient 
+e. solid forged rotor  
+
+569. In axial air compressors, the pressure rise per stage is ____________ therefore, for high pressures ____________ stages are required:
+    1)     low
+    2)     high
+    3)     single
+    4)     multi 
+a. 1, 3 
+*b. 1, 4 
+c. 2, 3 
+d. 2, 4 
+e. 2, 1  
+
+570. Axial flow compressor blades are subject to greater ________ and ________ than there is in a centrifugal compressor:
+    1)     fouling
+    2)     erosion
+    3)     corrosion
+    4)     cleaning 
+a. 1, 3 
+b. 1, 4 
+c. 2, 1 
+d. 3, 4 
+*e. 2, 3  
+
+571. Axial flow compressors are _______________________:
+*a. a dynamic type of compressor 
+b. a single acting compressor 
+c. a rotary type of compressor 
+d. centrifugal compressor 
+e. All of the above  
+
+572. ___________ on centrifugal air compressors are provided in order to control the amount of air flowing to the impeller and thus control the capacity of the unit:
+*a. Adjustable inlet vanes 
+b. Adjustable diffuser vanes 
+c. Variable frequency drive 
+d. Moving and fixed blades 
+e. Dummy piston  
+
+Chapter 9
+
+573. A compressor driven by a constant speed driver has its output varied by _____________________________:
+a. a stop and start switch 
+b. a solenoid valve 
+c. a mercury switch 
+*d. some type of unloading device 
+e. a safety relief valve  
+
+574. A variable speed control regulates the speed of the _________ from air receiver pressure monitoring:
+*a. driver 
+b. compressor crankshaft 
+c. compressor impellers 
+d. compressor blades 
+e. coupling 
+
+575. The stop and start system is best employed where ____________________________:
+a. the air demand is constant 
+*b. the air demand is low and infrequently demanded 
+c. a large AC motor is used as the driver 
+d. a diesel engine is used as the driver 
+e. variable speed and start, stop  
+
+576. In the variable speed control method the compressor output is regulated by _______________________:
+a. adjustment of clearance pockets 
+b. a rheostat 
+c. a safety relief valve 
+*d. a driver that can be throttled 
+e. only small receivers are available  
+
+577. A method of unloading a reciprocating compressor is to ________________________:
+a. hold the discharge valve closed 
+b. hold the discharge valve open 
+c. place a check valve in the discharge line 
+*d. hold the inlet valves in the open position 
+e. unloading a cylinder  
+
+578. The item used to activate the inlet air unloader is ________________:
+*a. a spring loaded pilot valve 
+b. a torsion bar 
+c. a bleed-off valve 
+d. a compressor flywheel 
+e. None of the above  
+
+579. The flow of air from a compressor must be _______ to suit load requirements and to maintain constant pressure in the system:
+a. increased 
+b. decreased 
+c. dampened 
+d. interrupted 
+*e. regulated 
+
+580. The ________ control method can be used when the compressor is driven by a steam engine, a turbine, or an internal combustion engine:
+a. constant speed 
+b. start and stop 
+c. dual 
+d. start and stop in conjunction with constant speed 
+*e. variable speed 
+
+581. Output from a compressor using the constant speed control method must use some type of ______________ device:
+*a. unloading 
+b. uploading 
+c. down loading 
+d. start stop device 
+e. variable speed 
+
+582. To prevent surging, the capacity of the compressor must not be allowed to fall below the ___________:
+*a. surge limit 
+b. maximum volume 
+c. rated point 
+d. rated pressure 
+e. set point  
+
+583. One method to prevent surging in dynamic compressors is to ___________________:
+a. sue variable frequency drive 
+b. use vanes 
+c. install a recirculation line 
+*d. open a discharge line blow-off valve to atmosphere 
+e. use a safety valve  
+
+584. The reasons for cooling the air in an air compression system is to:
+    1)     Remove water vapor and oil vapor from the air:    2)     Make cylinder lubrication more effective:    3)     Decrease the amount of power required to compress the air:    4)     Remove fixed carbon from the value s:
+a. 2, 4 
+b. 1, 4 
+*c. 1, 2, 3 
+d. 1, 2, 3, 4 
+e. None of the above  
+
+585. A good method of drying air before it goes into the receiver is to ____________:
+a. heat it 
+b. pressurize it 
+*c. cool it 
+d. increase the velocity 
+e. decrease the velocity  
+
+586. Air compressor inter and after coolers may be______________:
+*a. water or air cooled 
+b. oil or hydrogen cooled 
+c. teflon lubricated 
+d. electrically heated 
+e. freon refrigerant cooled  
+
+587. The aftercooler is used in an air compression system to _____________________:
+a. cool the air after the first stage of compression 
+b. cool the lubricating oil of large axial compressors 
+c. cool the air after it leaves the receiver 
+*d. cool the air after the last stage of compression 
+e. cool the air before being compressed  
+
+588. It is advisable that ________ is fitted between the aftercooler and air receiver:
+a. a gauge glass 
+b. pressure gauge 
+*c. a moisture separator 
+d. an air filter 
+e. temperature gauge 
+
+589. In a compressed air system, if water vapour is not removed from the air then it may collect in pipelines and cause:
+    1)     Increase in pressure
+    2)     Water hammer
+    3)     Gurgling noise
+    4)     Damage from freezing 
+a. 1, 3 
+b. 3 
+c. 1, 4 
+*d. 2, 4 
+e. 1, 2, 3  
+
+590. If there is a shut-off valve between the aftercooler and the receiver, the aftercooler must also be fitted with a ________:
+*a. safety valve 
+b. pressure gauge 
+c. thermometer 
+d. fusible plug 
+e. vacuum breaker  
+
+591. An air compressor will require more power to compress the air if an intercooler is implemented:
+a. True 
+*b. False 
+
+592. Effective intercooling will reduce weakening of parts due to high temperatures, and reduce possibility of ___________:
+a. compressor explosions 
+*b. water hammer 
+c. compressor implosions 
+d. compressor leaks 
+e. corrosion  
+
+593. Aftercoolers should be fitted with _______________:
+a. pressure gauges 
+b. thermometers 
+c. possibly a safety valve 
+d. water separator 
+*e. All of the above  
+
+594. The presence of ________ in the air may later result in the compressed air piping being subjected to water hammer:
+a. oil 
+b. corrosion 
+c. dirt particles 
+d. nitrogen 
+*e. moisture 
+
+595. Detrimental effects of moisture in an air compression system are:
+    1)     It may cause corrosion
+    2)     It may cause water hammer
+    3)     It will reduce compressor capacity
+    4)     It will cool the air below the dew point
+    5)     It may wash carbon off the valves
+    6)     It may freeze in the air lines 
+*a. 1, 2, 3, 6 
+b. 3, 4, 5, 6 
+c. 1, 2, 3, 4, 5, 6 
+d. 2, 4, 5, 6 
+e. 1, 2, 3, 4, 5  
+
+596. The inlet pipe to the compressor must be _________________:
+a. larger that the compressor intake 
+b. twice as large as the compressor intake 
+c. smaller than the compressor intake 
+*d. at least as large as the compressor intake 
+e. at least as large as the compressor discharge  
+
+597. An air filter on an air compressor inlet pipe is used to ___________________:
+a. reduce the air velocity 
+b. keep out the moisture 
+c. purify the air by removing exhaust process gases 
+*d. prevent dust and other particulate from entering the compressor 
+e. increase the air velocity  
+
+598. A typical air dryer type consists of a pressure vessel containing a chemical known as a ____________:
+a. drying agent 
+*b. desiccant 
+c. moisture eliminator 
+d. dryer 
+e. silica  
+
+599. In an air dryer desiccant is used to _________________:
+a. fill the empty space in the air dryer 
+*b. absorb moisture 
+c. prevent corrosion in the receiver 
+d. add moisture to the air 
+e. heat the air  
+
+600. The specifications for an air receiver must conform to the A.S.M.E. section _____:
+a. I 
+b. VI 
+c. IV 
+d. VII 
+*e. VIII Air receivers should be used on air lines where necessary and smaller ones located close to where the air is to be used:
+
+601. The four major purposes of an air receiver is to:
+    1)     Act as a reservoir or storage vessel
+    2)     House fittings such as safety valve, pressure gauge, and fusible plug
+    3)     Dampen the pulsations of a reciprocating compressor
+    4)     Act as a compressor output control reference point
+    5)     Allow moisture and oil particles to settle out
+    6)     Allow further heating of the air before going to the use 
+a. 1, 2, 5, 6 
+*b. 1, 3, 4, 5 
+c. 1, 2, 3, 6 
+d. 2, 3, 4, 5 
+e. 2, 4, 5, 6  
+
+602. The axis of an air receiver may be:
+    1)     Vertical
+    2)     45° from vertical
+    3)     Horizontal
+    4)     30° for vertical 
+a. 1 
+b. 2 
+c. 3 
+d. 4, 2 
+*e. 1, 3  
+
+603. Air receivers should be inspected regularly and then ______________:
+a. pneumatically tested 
+*b. hydrostatically tested 
+c. dismantle and cleaned 
+d. tested for explosive gases 
+e. shipped to a pressure vessel tester  
+
+604. An air receive is a pressure vessel which is used:
+    1)     As a reservoir
+    2)     To dampen pulsation of reciprocating compressor
+    3)     To allow moisture and oil particles to settle out from the air 
+a. 1 
+b. 2 
+c. 3 
+d. 1, 2 
+*e. 1, 2, 3  
+
+605. When first starting a compressor operate the cylinder lubricator by hand to _______________:
+a. take some load off the pressure lubricator 
+b. make sure it works for duration of compressor operation 
+*c. supply some oil to the cylinder for start-up 
+d. to ensure that there is oil in the crankcase 
+e. All of the above  
+
+606. Air compressors should be automatically unloaded ______________:
+a. by the operator 
+b. during the shutting-down period 
+*c. for the start-up period 
+d. at all times of compressor output 
+e. if there is no cooling water for the aftercooler  
+
+607. When starting up a compressor, ensure the manual block valves in the suction and discharge lines are ______________:
+*a. both wide open 
+b. both closed 
+c. both valves throttled back 
+d. suction valve wide open and discharge valve closed 
+e. suction valve closed and discharge valve wide open  
+
+608. When starting up a compressor, make sure:
+    1)     No one is still working on the unit
+    2)     The suction and discharge valves are closed
+    3)     To check the system for oil leaks
+    4)     It is unloaded 
+a. 1, 2, 3 
+b. 1, 2, 4 
+*c. 1, 3, 4 
+d. 2, 3, 4 
+e. 1, 2, 3, 4  
+
+609. Once the compressor is started and running at rated speed and all conditions are satisfactory, it is recommended to load the compressor up __________:
+a. quickly to 100% load 
+b. quickly to 75% load 
+c. quickly to 50% load 
+*d. gradually 
+e. slowly to 10% load and stop  
+
+Chapter 10
+
+610. A refrigerant may be defined as a:
+a. A liquid that absorbs heat at high pressure and gives up heat at low pressure:
+*b. A fluid that absorbs heat at a low temperature & pressure and gives up heat by condensing at a higher temperature & pressure:
+c. A fluid that absorbs heat at a high pressure:
+d. Medium for creating heat:
+e. A fluid that absorbs heat at a high temperature & pressure and gives up heat by condensing at a lower temperature & pressure.  
+
+611. A good refrigerant should require a _________________:
+a. low latent heat value 
+b. high temperature boiling point 
+c. high condensing temperature 
+d. high condensing pressure 
+*e. large amount of heat to evaporate  
+
+612. Ammonia refrigerant will ___________________________:
+a. mix easily with mineral oils 
+*b. not mix with mineral oils 
+c. mix with oils when heated 
+d. not mix with water 
+e. be added with oil for lubrication purposes  
+
+613. A good refrigerant should have _____________________:
+*a. a high net refrigeration effect 
+b. a low net refrigeration effect to save power 
+c. a medium refrigeration effect 
+d. a high condensing pressure 
+e. a condensing temperature  
+
+614. Group 3 refrigerants are __________________________:
+*a. extremely flammable 
+b. moderately flammable 
+c. non flammable 
+d. moderately explosive 
+e. non explosive  
+
+615. Group 1 refrigerants ______________________________:
+a. are quite poisonous 
+b. are easily ignited 
+c. have the highest latent heat value 
+*d. are considered the safest 
+e. are moderately toxic  
+
+616. NH3 (R-717) refrigerant ___________________________:
+a. will not cause corrosion to metals 
+b. is non-toxic 
+*c. is corrosive in the presence of water to nonferrous metals 
+d. is very expensive 
+e. is extremely explosive  
+
+617. R-12 and R-22 refrigerants are ____________________:
+*a. known as halocarbons or Freons 
+b. used only in commercial establishments 
+c. extremely toxic 
+d. used only in indirect systems 
+e. extremely explosive  
+
+618. The heat necessary to evaporate a liquid refrigerant in mechanical refrigeration is _______________________:
+a. sensible heat 
+b. refrigeration super heat 
+*c. latent heat 
+d. heat of condensation 
+e. superheat  
+
+619. In a mechanical vapor compression system the compressor's function is to _______________________:
+a. condense the high pressure gas 
+*b. establish two pressure levels 
+c. reduce the temperature of the refrigerant gas 
+d. control the flow of refrigerant to the evaporator 
+e. to compress the vapour, so that heat can be easily removed  
+
+620. Most modern refrigeration systems make use of the principle of absorbing heat by ______________________:
+a. condensing refrigerant at a low pressure 
+b. high evaporating pressures 
+*c. the evaporation of a liquid, and then discarding the heat to the atmosphere 
+d. evaporation of brine 
+e. high condensing temperature & pressure  
+
+621. The flow of refrigerant to the evaporator is controlled by the ______________________________:
+a. king valve 
+b. suction flow regulating valve 
+c. purge valve 
+*d. expansion valve 
+e. discharge flow regulating valve  
+
+622. The discharge pressure on centrifugal compressors is increased by ____________________________:
+a. running the stages in parallel 
+*b. arranging the stages in series 
+c. slowing up the compressor 
+d. throttling the nozzles 
+e. throttling the suction valve  
+
+623. The high and low sides of a refrigerating system are separated by an imaginary line _____________________:
+a. from the king valve to the compressor discharge valve 
+b. between the compressor discharge and suction valves to the brine valve 
+*c. between the compressor discharge and suction valves to the expansion valve 
+d. From the equalizing valve to the expansion valve 
+e. between the compressor discharge and suction valves to the king valve  
+
+624. The function of the condenser in a refrigeration compression system is ____________________:
+a. to evaporate the liquid to a high pressure gas 
+b. to establish a pressure differential 
+*c. to cool the hot compressed refrigerant vapor until it condenses to a liquid 
+d. to condense or liquefy the purge gases 
+e. to cool the hot compressed liquid refrigerant in the receiver  
+
+625. The purpose of the expansion valve is to ____________:
+a. isolate the high and low sides of the system 
+*b. regulate the flow of refrigerant to the evaporator 
+c. expand the refrigerant gas for better refrigeration effect and higher temperatures 
+d. control the brine flow 
+e. control the temperature of the refrigerant  
+
+626. Some reciprocating compressors on ammonia systems are protected from liquid slugs by _________________:
+*a. spring loaded safety heads 
+b. automatic drain traps 
+c. extra heavy valves 
+d. low pressure cut outs 
+e. high water cut outs  
+
+627. The evaporator is where _________________________:
+a. the liquid refrigerant is stored 
+*b. the liquid refrigerant absorbs heat and boils into a vapor 
+c. the gas condenses 
+d. most of refrigerant is stored 
+e. the refrigerant is charged into liquid  
+
+628. The liquid receiver is a/an ________________________:
+a. oil storage unit 
+b. storage for most of the brine 
+c. contaminated liquid storage tank 
+d. vessel to charge the system with oil 
+*e. pressure vessel  
+
+629. Brine used in ammonia indirect systems is usually ____________:
+a. lithium bromide 
+*b. calcium chloride 
+c. sodium chloride 
+d. sodium hydroxide 
+e. calcium hydroxide  
+
+630. In an indirect ammonia system using brine ______________:
+a. the refrigerant is cooled by the brine 
+b. the brine is used to condense the ammonia 
+*c. the brine absorbs heat from the space to be cooled 
+d. only Freon 22 refrigerants are used 
+e. the condenser pressure must be very high  
+
+631. Absorption systems compared to compression require _________________:
+*a. more items of equipment 
+b. less items of equipment 
+c. approximately the same amount of equipment 
+d. less space 
+e. more electrical power to run  
+
+632. Absorption type refrigeration systems require ____________:
+a. condenser, receiver, compressor & expansion valve 
+b. reciprocating compressors 
+c. pumps and compressors 
+d. centrifugal compressors 
+*e. more space than compression systems  
+
+633. The direct refrigeration system is one in which the evaporator is in direct contact with _____________:
+a. the cooling water in the condenser 
+*b. the material being refrigerated 
+c. the calcium chloride in the cooling coil 
+d. the brine in the brine tank 
+e. the cooling water on the suction side of the compressor  
+
+634. Solution of calcium chloride used in an indirect refrigeration system can be subjected to temperatures as low as _____________:
+a. -11°C 
+b. -18°C 
+c. -25°C 
+*d. -51°C 
+e. -4°C  
+
+635. The evaporator in a centrifugal compressor (chiller unit) system is also called a ________________:
+a. vaporizer 
+b. eliminator 
+c. purger 
+*d. cooler 
+e. vent condenser  
+
+636. A two stage, duplex compressor refrigeration system is used where _______________:
+a. moderate low temperatures are desired 
+*b. extremely low temperatures are desired 
+c. small quantities of refrigerant are required 
+d. high quantities of refrigerant are required 
+e. the cost of refrigerant is high  
+
+637. A duplex compression refrigeration system is used when temperatures below ____ °C are required:
+a. -18 
+b. -20 
+c. -45 
+d. -51 
+*e. -92  
+
+638. In a two stage, duplex compressor refrigeration system, the condenser for the first stage is the ______________ for the second stage:
+a. eliminator 
+b. purger 
+c. receiver 
+*d. evaporator 
+e. liquid cooler  
+
+639. In a two stage refrigeration system, the 1st stage compressor is usually a ____________ compressor:
+a. centrifugal 
+b. axial flow 
+c. diffuser 
+*d. rotary 
+e. reciprocating 
+
+640. In a two stage refrigeration system, the 1st stage compressor is also known as a ___________ compressor:
+*a. booster 
+b. standby 
+c. low volume 
+d. extraction 
+e. refrigerant 
+
+641. In a two stage refrigeration system, the 2nd stage compressor is usually a ____________ compressor:
+a. centrifugal 
+b. axial flow 
+c. diffuser 
+d. rotary 
+*e. reciprocating 
+
+642. Because of the greater range between the suction and discharge pressures of a multi-stage refrigeration system, the necessary compression is usually divided between ____ single-stage compressors:
+*a. 2 
+b. 3 
+c. 4 
+d. 5 
+e. 6 
+
+643. There are ____ basic elements common to most compression refrigeration systems:
+a. 2 
+b. 3 
+c. 4 
+*d. 5 
+e. 6 
+
+644. A/An _____________ is usually provided between the low pressure discharge and high-pressure suction of a multi-stage refrigeration system:
+a. condenser 
+b. receiver 
+c. purger 
+d. evaporator 
+*e. intercooler 
+
+645. The separation of the solution of ammonia and water in the ammonia absorption system is done by means of ___________:
+*a. heat 
+b. sprayers 
+c. gravity 
+d. rectification 
+e. centrifuge 
+
+646. At about 240 kpa, the ammonia will boil at a temperature of about _____ °C:
+a. -10 
+*b. -15 
+c. -20 
+d. -25 
+e. -30  
+
+Chapter 11
+
+647. When the pressure difference across a capillary tube is increased ___________________:
+*a. the flow of refrigerant increases 
+b. the flow of refrigerant decreases 
+c. the pressure of the refrigerant increases 
+d. the pressure of the refrigerant decreases 
+e. there is no change in the flow rate  
+
+648. The king valve on an ammonia vapor compression system serves as a ______________________:
+a. refrigerant control valve 
+b. valve to connect the ammonia drum when charging the system 
+c. brine control valve 
+*d. master isolation shut-off valve 
+e. the condenser flow control  
+
+649. The automatic expansion valve is controlled by _____________:
+a. transmitter 
+*b. evaporator pressure 
+c. capillary action 
+d. refrigerant level 
+e. the king valve  
+
+650. The thermostatic expansion valve controls refrigerant flow by __________________________:
+a. liquid level in the condenser 
+b. a temperature sensor at the evaporator inlet 
+c. evaporator pressure 
+d. liquid level in the evaporator 
+*e. a temperature sensor at the evaporator outlet  
+
+651. The low-side float valve is controlled by ______________:
+a. refrigerant level in the receiver 
+*b. the brine level 
+c. a float connected to/or in the evaporator 
+d. evaporator pressure 
+e. refrigerant level in the condenser  
+
+652. A capillary tube is mainly used on __________________:
+a. large industrial refrigeration units 
+*b. small household systems 
+c. ammonia systems 
+d. lithium bromide units 
+e. absorption systems  
+
+653. The high-side float is usually installed on ____________:
+*a. the liquid receiver or may act as a float chamber itself 
+b. the evaporator inlet 
+c. the condenser 
+d. the line between the compressor and condenser 
+e. the line between the condenser and receiver  
+
+654. The capillary tube has a __________________________:
+*a. very small diameter 
+b. medium sized diameter 
+c. large diameter 
+d. convergent-divergent cross-section 
+e. concaved cross-sectional area  
+
+655. Refrigeration control can be achieved by regulating the flow of refrigerant to the evaporator and also by ______________:
+a. increasing the brine concentration 
+*b. regulating the output of the compressor 
+c. removing refrigerant from the system 
+d. increasing the level of the receiver 
+e. regulating the level of the condenser  
+
+656. The starting and stopping of the compressor is normally done automatically by means of __________________:
+a. a pressure limiting device 
+b. an automatic low pressure cut-out 
+*c. either a temperature actuated control or a pressure actuated control 
+d. a rheostat 
+e. a heat sensor in the evaporator  
+
+657. Condenser cooling water is usually controlled by ______________:
+a. level controls 
+b. cooling tower demands 
+c. solenoid valves 
+*d. hand operated gate valves 
+e. the level in the receiver  
+
+658. A low-pressure control in a refrigerating system can be used for _________________:
+a. condenser pressure control 
+*b. to start and stop the compressor 
+c. purging non-condensable gases 
+d. keeping the receiver pressure from getting too high 
+e. evaporator pressure control  
+
+659. Low-pressure cut-outs are used on refrigeration systems to _________________:
+a. stop the compressor on high pressure 
+*b. stop the compressor when the suction pressure drops too low 
+c. shut the system down due to non-condensable gases 
+d. stop the compressor when charging the system 
+e. stop the compressor when the discharge pressure is too low  
+
+660. Pressure relief devices may be _____________________:
+a. safety valves and pressure limiting devices 
+b. low pressure cut outs and rupture members 
+*c. relief valves, fusible plugs or rupture members 
+d. charging safety equipment 
+e. high & low level cut offs  
+
+661. An oil pressure failure switch is used to ______________:
+*a. prevent damage to the compressor due to inadequate lubrication 
+b. add oil automatically to the compressor 
+c. warn the operator of low oil 
+d. close the expansion valve if the oil pressure gets low 
+e. prevent damage to the condenser due to inadequate oil level  
+
+662. The oil separator is always inserted in the system __________________:
+a. to prevent oil logging 
+b. in a cool pot 
+*c. discharge line 
+d. suction line 
+e. the bottom of the evaporator  
+
+663. Oil separators and traps on an ammonia system _________________:
+a. return the oil to the receiver 
+b. remove the oil from the condenser discharge and direct it to the drain 
+*c. separate the oil from the compressor discharge and return it to the compressor 
+d. help the oil in the condenser and receiver to be drained when necessary 
+e. separate the oil from the receiver and return it to the compressor  
+
+664. Purging lines and valves are usually located in ammonia compression systems on the _____________________:
+a. evaporator outlet 
+b. bottom of the receiver 
+*c. top of the receiver 
+d. compressor outlet 
+e. top of the evaporator  
+
+665. Refrigeration systems are purged ___________________:
+a. to release excess refrigerant 
+*b. to rid the system of non-condensable gases 
+c. to rid the system of moisture 
+d. to lower the evaporator pressure 
+e. to lower the system pressure  
+
+666. Purge valves are required on a refrigeration system for ______________________:
+a. ridding the system of oil vapors 
+b. getting rid of non-condensable gases in the brine 
+c. reducing back pressure on start-up 
+*d. purging non-condensable gases out of the system 
+e. purging oil out of the condenser  
+
+667. Moisture in refrigerating systems could cause _________________:
+a. high temperatures 
+*b. freeze-ups and clogged expansion valves 
+c. the relief valves to open 
+d. high discharge pressure 
+e. high suction pressure  
+
+668. The effects of moisture in a refrigeration system are __________________:
+a. it helps to cool and increases the refrigeration effect 
+b. it does not cause any troubles 
+*c. it can freeze and clog expansion valves 
+d. it prevents condensate from forming 
+e. it can cause high receiver level  
+
+669. Moisture in refrigeration systems can be removed by _______________:
+a. purging 
+b. heating the refrigerant 
+c. making the oil more absorbent 
+*d. using a dehydration device or strainer drier 
+e. blowing down the system  
+
+670. Freon leaks are usually detected by _________________:
+a. a lighted sulphur stick 
+b. a sniffer 
+c. using a blow torch 
+*d. a halide torch 
+e. a carbon tetrachloride detector  
+
+671. If dry nitrogen is used as a testing medium in refrigeration systems the following procedure should be used ________________:
+a. remove the relief valves but not the controls 
+b. use higher pressure gauges 
+*c. remove controls, relief valves and isolate the compressor and block off holes where relief valves were fitted 
+d. call the Boiler Inspector 
+e. all gas detectors must be activated  
+
+672. Before charging a refrigeration system, a high vacuum is maintained inorder to ______________________:
+a. draw in atmospheric air 
+b. prevent an explosion 
+c. condense moisture to be removed 
+d. prevent condensate from evaporating 
+*e. evaporate moisture so it can be removed in vapor form  
+
+673. The liquid charging valve is usually connected to a line located _____________________:
+*a. between the liquid shut-off valve and the expansion valve 
+b. between the king valve and the condenser 
+c. at the compressor discharge line 
+d. between the purge valve and condenser 
+e. between the purge valve and the expansion valve  
+
+674. In an indirect ammonia system using brine and a water-cooled condenser, the discharge pressure is controlled by ______________________:
+a. the load on the brine 
+b. regulating the expansion valve 
+*c. regulating the cooling water to the condenser 
+d. using a pressure release valve 
+e. the amount of ammonia refrigerant used  
+
+675. In an indirect ammonia vapor compression system using brine, the suction pressure is controlled by ________________:
+*a. the load on the brine 
+b. the flow of the condensing water to the condenser 
+c. throttling the metering valve 
+d. equalizing valve 
+e. the flow of the cooling water to the suction side of the compressor  
+
+676. A pressure-limiting device will _____________________:
+a. prevent the rupture disc from breaking 
+b. prevent the emergency disc from breaking 
+*c. stop the compressor before the relief valves lift 
+d. keep the clearance pocket pressure regulated 
+e. prevent the pressure relief valve from discharging  
+
+677. The emergency discharge line on refrigeration systems shall _______________________:
+*a. be connected directly to the top of the receiver or other vessel used for storing the refrigerant 
+b. be connected to the compressor 
+c. have two valves connected to charging drum 
+d. have two return bends in the piping 
+e. be connected directly to the top of the condenser and the compressor  
+
+678. The emergency valve shall be installed _________________:
+a. within reach of the receiver 
+b. outside of the engine room at a height of two metres 
+c. in a glass fronted box painted yellow 
+d. in a glass fronted box painted bright orange, inside of the control room and so placed that it cannot be tampered with by any other than the person called upon to open the valve in an emergency 
+*e. in a glass fronted box painted bright red, outside of the building and so placed that it cannot be tampered with by any other than the person called upon to open the valve in an emergency  
+
+679. The emergency line of refrigeration system shall be provided with a _____________________________:
+a. check valve 
+*b. diffuser at its upper end which shall be placed above the roof 
+c. strainer 
+d. drain valve 
+e. two stop valves  
+
+680. Pressure limiting devices of refrigeration systems shall be connected _________________________:
+a. between the compressor and the stop valve on the suction side 
+b. to a blowdown tank 
+c. to the receiver outlet 
+*d. between the compressor and the stop valve on the discharge side 
+e. between the inlet of the condenser and the outlet of the receiver  
+
+681. The person in charge of a refrigerating system, containing more than 23 kg of refrigerant _____________:
+*a. shall post a card of instructions near the refrigerant compressor 
+b. shall have the operating instructions in safe keeping 
+c. shall not worry about emergency instructions 
+d. shall give the operators the instructions 
+e. shall be operated by 3rd class power engineer only  
+
+682. Regulations for refrigeration are contained in the _________________:
+a. CSA B-51 code 
+*b. CSA B-52 code 
+c. ASME Section IV 
+d. ASME Section VII 
+e. ASME Mechanical refrigeration code  
+
+683. The emergency valve on ammonia systems should be _____________:
+a. located near the compressor 
+b. between emergency line and the evaporator 
+*c. located outside the building 
+d. near the fire alarm 
+e. located at the exit leading to the outside of the building  
+
+684. High pressure cut-outs are used on refrigeration systems to ________________________:
+*a. stop the compressor when the pressure on the high pressure side of the system is too high 
+b. stop the compressor when the pressure on the low pressure side of the system is too low 
+c. stop the compressor due to non condensable gases in the system being too high 
+d. stop the compressor when changing the system 
+e. stop the compressor when the system ran too long  
+
+685. Pressure limiting devices should be provided on a refrigeration system with more than ____ kg of refrigerant:
+a. 1 
+b. 3 
+c. 5 
+d. 7 
+*e. 9  
+
+686. The problem with oil is the greatest in the ____________ of a refrigeration system:
+a. condenser 
+b. receiver 
+*c. evaporator 
+d. compressor 
+e. purger 
+
+687. An oil separator is installed in refrigeration systems to prevent oil from carrying over to the ______________:
+*a. condenser 
+b. receiver 
+c. evaporator 
+d. compressor 
+e. purger  
+
+688. Which of the following oil separator used in a refrigeration consists of a series of baffles through which the oil laden refrigerant must pass:
+a. Cyclone 
+*b. Impingement 
+c. Oil still 
+d. Inverted trap 
+e. I.G.F.  
+
+689. The presence of non condensable gases in a refrigeration system can cause _____________________:
+a. breakdown of the lubricating oil 
+b. impurities in the refrigerant 
+c. low discharge pressure 
+*d. high discharge pressure 
+e. low suction pressure  
+
+690. The majority of the non condensable gases in a refrigeration system tends to collect at the highest point of the _____________ naturally:
+a. compressor 
+b. receiver 
+*c. condenser 
+d. evaporator 
+e. purger 
+
+691. When moisture combines with refrigerants it could cause the formation of ______________________:
+a. concentrated refrigerant 
+b. diluted refrigerant 
+c. mildly corrosive compounds 
+*d. highly corrosive compounds 
+e. strong base cation  
+
+692. When using __________ as a refrigerant, moisture corrosion will not usually be a problem:
+a. ammonia 
+b. propane 
+c. R-12 
+*d. R-22 
+e. CO2  
+
+693. Before admitting any refrigerant, the entire refrigeration system is put _________________________________________________:
+a. slightly above atmospheric pressure 
+b. well above atmospheric pressure 
+c. under a slight vacuum 
+*d. under a high vacuum 
+e. above the dew point 
+
+694. A salometer is a type of _____________________ that is used to indicate the percentage of salt in a solution:
+*a. hydrometer 
+b. manometer 
+c. flowmeter 
+d. concentrator 
+e. spectrophotometer 
+
+695. When a concentrated solution is at its lowest freezing point, it is called a ______________________ solution:
+a. sub temperature 
+b. super critical 
+c. sub critical 
+d. critical 
+*e. eutectic 
+
+696. The lowest freezing point obtainable for a mixture of sodium chloride and water is _____________:
+a. -12°C 
+*b. -21°C 
+c. -30°C 
+d. -43°C 
+e. -51°C  
+
+697. The lowest freezing point obtainable for a mixture of calcium chloride and water is ___________:
+a. -12°C 
+b. -21°C 
+c. -30°C 
+d. -43°C 
+*e. -51°C  
+
+Chapter 12
+
+698. A ___________ works on the principle of cool air contacting and removing heat from warm water:
+a. shell and tube exchanger 
+b. circulating pump 
+*c. cooling tower 
+d. evaporator 
+e. deaerator  
+
+699. The hyperbolic cooling tower has the advantages of:
+    1)     Low initial cost
+    2)     Low power consumption
+    3)     Long service life
+    4)     Minimum maintenance 
+a. 1, 2, 3 
+*b. 2, 3, 4 
+c. 1, 3, 4 
+d. 1, 2, 4 
+e. 1, 2, 3, 4  
+
+700. The cooling tower design in which the fan is least likely to ice up is:
+a. Hyperbolic 
+*b. Induced draft 
+c. Forced draft 
+d. Counterflow 
+e. Balance draft  
+
+701. The cooling tower design in which the noise level from the fan is likely to be the lowest is:
+a. Hyperbolic 
+*b. Induced draft 
+c. Forced draft 
+d. Counterflow 
+e. Balance draft  
+
+702. The double pipe heat exchanger belongs to the ___________ category:
+a. regenerative 
+b. bent pipe 
+c. double tube 
+d. jacketed pipe 
+*e. recuperative 
+
+703. The concentric pipe heat exchanger is suitable for high pressure service because ______________________:
+a. the metal selected is stainless steel 
+*b. the tubes, etc are small in dimension 
+c. the tubes are seamless construction 
+d. the unit is ASME stamped 
+e. None of the above  
+
+704. The double pipe heat exchanger is a _______________ flow design:
+a. concurrent 
+b. high differential temperature 
+c. high differential pressure 
+*d. countercurrent 
+e. low differential temperature 
+
+705. Concentric pipe heat exchanger fins can be attached by ________________:
+*a. mechanical insertion 
+b. casting 
+c. brazing 
+d. None of the above 
+e. All of the above  
+
+706. The disadvantages of hairpin heat exchangers are:
+    1)     Small heat transfer surface area
+    2)     Not a flexible design
+    3)     Cleaning is expensive
+    4)     Each hairpin introduces more leak points
+    5)     Non-standardized parts 
+*a. 1, 3, 4 
+b. 1, 2, 3 
+c. 3, 4, 5 
+d. 1, 4, 5 
+e. 2, 4, 5  
+
+707. Which of the following is a disadvantage of a U-shaped shell and tube heat exchanger ____________________:
+a. tubes are bent to a minimum radius 
+b. outer tubes are easily replaced 
+*c. only one tube sheet 
+d. no differential expansion 
+e. good for high temperatures only  
+
+708. U shaped shell and tube heat exchangers are not known for ______________________:
+a. high heat transfer rates 
+b. high temperatures 
+c. high pressure 
+*d. high differential expansion 
+e. All of the above  
+
+709. Fixed tube sheet shell and tube heat exchangers have ________________:
+a. tube sheets that are contained with in the shell 
+b. little access for cleaning 
+c. tubes that are hard to plug 
+d. tube sheets not welded to the shell 
+*e. None of the above  
+
+710. Fixed tube sheet chemical cleaning is used to clean ________________:
+a. the inside of the tubes 
+*b. the outside of the tubes 
+c. only the tubesheets 
+d. All of the above 
+e. None of the above  
+
+711. The floating tube sheet in the design allows for the _____________:
+a. tube bundles to be easily removed 
+b. tube bundles to be easily repaired 
+c. different designs for different applications 
+*d. different rates of expansion 
+e. use of different pressures and temperatures  
+
+712. Reboilers are _________________________________:
+a. an exchanger with process fluids on the tube inside 
+b. a boiler with steam on the outside of the tubes 
+*c. an exchanger with steam inside the tubes 
+d. an exchanger that only reheats fluids to drive off vapours 
+e. a boiler that produces steam to heat vapours  
+
+713. What are the advantages of a Kettle type reboiler:
+    1)     Provides flexibility
+    2)     Rapid steamer
+    3)     Gravity circulation
+    4)     Easily accessible
+    5)     Smaller size 
+a. 1, 2, 3 
+b. 2, 3, 5 
+c. 3, 4, 5 
+d. 1, 4, 5 
+*e. 1, 3, 4  
+
+714. Horizontal thermosyphon reboilers require _________________:
+a. a large vapor space 
+b. a small vapour space 
+*c. a flooded shell 
+d. lots of heat transfer tubes 
+e. placement equal to the liquid level in the tower  
+
+715. Vertical thermosyphon reboiler often has _____________________:
+*a. heated liquid on the tube side 
+b. positioning next to a horizontal tower 
+c. steam on the tube side 
+d. liquid on the shell side 
+e. All of the above  
+
+716. In a horizontal thermosyphon reboiler, heat is controlled by _____________________________________:
+a. adding more steam to the vessel 
+b. raising the vapour pressure on the shell 
+c. reducing the vapour pressure on the shell 
+d. raising the levels on the shell side 
+*e. by varying the condensate level in the tube side  
+
+717. Plate heat exchangers (PHE's) use what to separate the two mediums a/an _______________________________:
+a. rubber gaskets 
+b. different flow patterns 
+c. the plate corrugations 
+d. inlet and outlet piping 
+*e. alternate plates  
+
+718. Maximum cooling in PHE's is maintained by _______________:
+a. corrugating the plates 
+*b. inlets and outlets at the plate corners 
+c. counter flowing the two streams 
+d. the thickness of the gaskets 
+e. thinness of the steel plates  
+
+719. High heat transfer coefficients are maintained by ________________:
+a. the use of numerous plates 
+b. the use of stainless steel 
+c. thinness of the gaskets 
+*d. close spacing of the plates 
+e. All of the above  
+
+720. The use of compression bolts on PHE's is to ________________:
+a. tighten end plates 
+b. seal gaskets 
+c. compress the plate pack 
+d. decrease flow channel size 
+*e. All of the above  
+
+721. Advantages of PHE's include:
+    1)     A rapid start up
+    2)     Leakage easily detected
+    3)     Enables use of low flow rates for erosion 
+    4)     Can cool toxic materials
+    5)     Minimal heat loss 
+a. 1, 3, 4 
+b. 1, 2, 5 
+c. 2, 3, 4 
+d. 3, 4, 5 
+*e. 1, 3, 5  
+
+722. Aerial Coolers are not used for _____________________:
+*a. cooling below ambient temperature 
+b. where water supply is limited 
+c. cooling in series with water coolers 
+d. cooling before water coolers 
+e. cooling where water fouling is a concern  
+
+723. Aerial coolers can be used when the liquid temperature is above:
+a. 25°C 
+b. 35°C 
+c. 45°C 
+*d. 55°C 
+e. 65°C  
+
+724. Aerial coolers are arranged in _____________________:
+a. units 
+b. bays 
+c. bundles 
+d. banks 
+*e. All of the above  
+
+725. In an Aerial cooler, how many bundles are in a bay _____________________:
+a. one 
+b. two 
+*c. one or more 
+d. two or more 
+e. three  
+
+726. In an aerial cooler, a bay has how many fans:
+a. one 
+b. one or more 
+c. two 
+*d. two or more 
+e. three  
+
+727. Temperatures in Aerial coolers are not controlled by ___________________:
+a. stop, start of fans 
+b. induced draft fans 
+c. louvers open or closed 
+*d. natural draft 
+e. forced draft  
+
+728. Vertical arrangements of overhead aerial coolers are not used _____________________:
+a. to take advantage of natural flow from top to bottom 
+b. to take the wind into consideration 
+*c. in steam condensing applications 
+d. to keep the footprint small 
+e. in small packaged units  
+
+729. The most common configuration of an overhead aerial cooler is __________________________________:
+a. vertical 
+b. A frame 
+c. V frame 
+*d. horizontal 
+e. All of the above  
+
+730. Overhead aerial condensers control very low freezing temperatures by _________________________:
+a. closing louvers at the entrance 
+b. closing louvers at the exit 
+*c. recirculating hot exhaust air 
+d. controlling the fan speed 
+e. shutting down all the fans  
+
+731. The most common configuration of power generating plant steam condensing overhead aerial condensers are _____________________:
+a. vertical 
+*b. A frame 
+c. V frame 
+d. horizontal 
+e. All of the above  
+
+732. The most commonly used method of increasing aerial cooler capacity is ______________________:
+a. larger cooling fans 
+b. increase number of headers 
+c. increase the number of tube bundles 
+d. change the tube configuration 
+*e. add fins to the tubes  
+
+733. When cooling fluids, atmospheric spray cooling towers do not depend on __________________________:
+a. atmospheric conditions 
+b. wind drift 
+c. wind direction 
+*d. tower fill 
+e. spray  
+
+734. The cooling process in atmospheric packed tower depends on _____________________________:
+*a. the production of fine droplets 
+b. the direction of the wind 
+c. air speed through the tower 
+d. the proper use of natural currents 
+e. the proper design of the louvres  
+
+735. The greatest savings in a Hyperbolic cooling tower is the _________________:
+a. use of small amounts of packing 
+b. concrete structures last forever 
+*c. savings in power 
+d. small footprint 
+e. reliability of the tower  
+
+736. In counterflow hyperbolic cooling towers, the cooling is most dependent on _________________________:
+a. clean suction screens 
+*b. density difference of the air 
+c. adequate water flow over the tower 
+d. cooling water drift 
+e. adequate air flows  
+
+737. Hyperbolic towers are used because ____________________:
+a. they work in humid climates 
+b. they are extremely dependable 
+c. they are predictable in operation 
+d. they cost less to maintain 
+*e. All of the above  
+
+738. Mechanical draft cooling towers are best used when _________________________:
+*a. they are in a dry climate 
+b. the intakes are unobstructed 
+c. they are close to the plant 
+d. there is no wind 
+e. the water flow in each cell is equal  
+
+739. Makeup to a cooling tower is best prevented by ____________________:
+a. use of smaller fans 
+b. installation of tower packing 
+c. use of louvres 
+d. tower orientation 
+*e. drift eliminators  
+
+740. Forced draft cooling towers do not use ______________________:
+a. fill 
+b. spray 
+c. pack 
+*d. louvres 
+e. drift eliminators  
+
+741. Forced draft cooling towers are not suited to cold weather operation because ___________________:
+*a. the fans pump cold air 
+b. the exhausted hot air can not be recirculated 
+c. the cold inlet air causes freezing in the tower bottom 
+d. The drift eliminators freeze up and plug 
+e. None of the above  
+
+742. What is the greatest advantage of induced draft cooling towers:
+a. The fans will not freeze 
+b. A smaller footprint-fits on an existing site 
+*c. No recirculation of warm air 
+d. The induced draft cooling tower has the highest heat transfer 
+e. None of the above  
+
+743. The greatest disadvantage of a counterflow induced draft tower is ___________:
+a. the height of the tower 
+*b. high horsepower electric motors 
+c. very complex path for the air flow 
+d. structure must be heavier to withstand the added weight 
+e. louvers can freeze and cause collapse of tower  
+
+744. The greatest advantage of a crossflow cooling tower is _____________:
+a. they are lower in height 
+b. they are larger and have a more stable footprint 
+c. they are smaller and have lighter fans 
+*d. they have a very long air travel path 
+e. they are less prone to warm air recirculation  
+
+745. The greatest influence on the operating efficiency of a cooling tower is ________________________:
+a. the size of the fans 
+b. the height of the tower 
+c. the length of the air path 
+d. the amount of fill and spray 
+*e. the contact time between air and water  
+
+746. The number one reason for fill in a cooling tower is to ___________________________:
+a. break the water into small droplets 
+b. make the air path as tortuous as possible 
+c. increases the cooling capacity 
+d. lower the overall height of the tower 
+*e. maximize air/water contact time  
+
+Chapter 13
+
+747. Most indirect fired heaters have ______________ firing systems:
+a. elaborate 
+b. very expansive 
+*c. simple 
+d. complicated 
+e. manual  
+
+748. The pilot used for most of the indirect fired heaters are the ______________ type:
+a. on-demand 
+b. ignition 
+c. interrupted 
+*d. continuous 
+e. intermittent  
+
+749. The main burner on the indirect fired heater is turned off and on by a thermostat which senses ___________________:
+a. the heater stack temperature 
+*b. the heater solution temperature 
+c. the fire tube temperature 
+d. the coil bundle temperature 
+e. the flue gas temperature  
+
+750. Before starting an indirect fired heater, ensure the proper operating level of the heat transfer fluid has been established in the heater shell and __________________:
+*a. the level is always above the process heating coil 
+b. the level is always just below the process heating coil 
+c. the level is always between the fire tube and the process tube 
+d. the level is always at the mid point of the heater 
+e. the level is always above the expansion tank  
+
+751. The burner of an indirect heater will burn at ____________ rate until the desired heat transfer fluid temperature is reached:
+a. 28%
+b. 50% 
+c. 75%
+*d. full 
+e. modulating  
+
+Chapter 14
+
+752. Toxicity levels in wastewater treatment are measured in __________:
+*a. mg/L 
+b. kg/L 
+c. mg/mL 
+d. kg/kL 
+e. mg/ML  
+
+753. The upper PH level limit for wastewater is at _____ :
+a. 8 
+*b. 8.5 
+c. 9 
+d. 9.5 
+e. 10  
+
+754. The lower Ph level limit for wastewater is at _____:
+a. 5.5 
+b. 6 
+*c. 6.5 
+d. 7 
+e. 7.5 
+
+755. In regards to wastewater the abbreviation BOD means; ___________________:
+a. bad oil damage 
+b. biodegradable oil demand 
+c. biochemical odor department 
+*d. biochemical oxygen demand 
+e. biochemical oxygen damage  
+
+756. The temperature of the water being dumped into the receiving water is important. The higher the temperature the higher the need for _________________________:
+a. chemical treatment 
+b. deaeration 
+c. acidity test 
+d. direct input to the river 
+*e. a means of cooling the incoming water  
+
+757. Methods of cooling the wastewater prior to dropping the incoming water into the receiving water are:
+    1)     Cooling towers
+    2)     Deaeration
+    3)     Long serpentine channels
+    4)     Retention ponds 
+*a. 1, 3, 4 
+b. 1, 2, 4 
+c. 2, 3, 4 
+d. 1, 4 
+e. 2, 3  
+
+758. The added benefit of using a cooling tower to cool the wastewater is ______________________:
+a. some of the water evaporates in the air, less to take care of 
+*b. it increases the dissolved oxygen content of the wastewater 
+c. it will cool the wastewater below ambient temperature 
+d. no operator required 
+e. the chemical oxygen demand is increased  
+
+759. To allow for reasonable separation in an oil/water separation pond, which is a component of an industrial wastewater treatment plant, the separator should have sufficient capacity to hold the average flow for _________ :
+a. 1 day 
+b. 1 to 2 days 
+*c. 2 to 3 days 
+d. 3 to 4 days 
+e. 4 to 5 days  
+
+760. The stabilization lagoon should be large enough to hold the effluent of the of the oil/water separation pond to contain _________ discharge from the plant:
+a. one week 
+b. two weeks 
+c. three weeks 
+*d. one month 
+e. two months  
+
+761. In order to enable aerobic bacteria and other organisms to break down the organic components in the wastewater __________ are used:
+a. clarifiers 
+b. chemicals 
+c. enzimes 
+d. a combination of sun lights and ultra violet light 
+*e. compressed air bubbles  
+
+762. ___________________ is/are mixed with the effluent of the wastewater heater to help breakdown the organic materials in the flow:
+*a. Activated sludge 
+b. Activated chemicals 
+c. Oils 
+d. Polishing chemicals 
+e. Steam  
+
+763. In the clarifier some of the activated sludge is sent back to the first stage aeration tank, the remainder is sent to __________:
+a. wastewater heater 
+*b. disposal 
+c. second stage aeration 
+d. polishing pond 
+e. oil/water separation pond  
+
+764. The removal of inorganic material in municipal wastewater system is carried out in grit and screen sections. This removal section is sometime known as _________:
+a. tailworks 
+b. hardworks 
+*c. headworks 
+d. midworks 
+e. removalworks 
+
+765. The primary separation of suspended solids is facilitated by_________:
+a. pumps 
+b. chemicals 
+c. activated sludge 
+*d. gravity 
+e. rotating biological contactors 
+
+766. Grit, which has been removed from the wastewater in the grit chamber, is then disposed off _________:
+a. in barrels 
+b. in an incinerator 
+c. in a toxic dump 
+d. on farmers field 
+*e. in landfill 
+
+767. A rotating trash screen used in a wastewater treatment plant is also called a ________________:
+*a. comminuter 
+b. compactor 
+c. constrictor 
+d. accumulator 
+e. barminutor  
+
+768. In a wastewater plant, some organic material accumulates on the screen, this organic material is acceptable as landfill material:
+a. True 
+*b. False  
+
+769. An ångström unit is equivalent to ____________:
+*a. 10-10 
+b. 10-6 
+c. 10-3 
+d. 10-2 
+e. 10-1  
+
+770. _________ particles, are so small that they will not settle at the bottom or float to the top:
+a. ångström 
+*b. Colloidal 
+c. Activated sludge 
+d. Barminutor 
+e. Grit  
+
+771. This wastewater process involved changing the charge of the colloidal particles is called_________________:
+a. coagulation 
+b. floatation 
+*c. flocculation 
+d. sedimentation 
+e. clarifier  
+
+772. This wastewater process involves changing the colloidal particles charge, attaching them to polyelectrolites, and allowing them to settle is called______________:
+a. sedimentation 
+b. floatation 
+c. flocculation 
+*d. coagulation 
+e. clarifier  
+
+773. In the coagulation process the sedimentation takes about _____ hours:
+a. 0.5 
+b. 1 
+c. 2 
+d. 3 
+*e. 4 
+
+774. Coagulation involves the following processes
+    1)     Mixing
+    2)     Floatation
+    3)     Flocculation
+    4)     Stabilization lagoon
+    5)     Settling 
+*a. 1, 3, 5 
+b. 2, 3, 4 
+c. 3, 4, 5 
+d. 1, 2, 3 
+e. 1, 4, 5  
+
+775. The bacteria in activated sludge needs ________ to live:
+a. water 
+*b. oxygen 
+c. sugar 
+d. aluminum sulphate 
+e. salts 
+
+776. The bacteria in activated sludge feeds on _________in the wastewater:
+a. aluminum sulphate 
+b. salts 
+*c. organic material 
+d. polyelectrolytes 
+e. water 
+
+777. A rotating biological contactors main purpose is to reduce the ________ of the wastewater:
+a. temperature value 
+b. acidity value 
+c. toxicity 
+*d. biochemical oxygen demand value 
+e. PH value  
+
+778. The shaft of a rotating biological contactor is mounted in such a way that _____ of the shaft is exposed to the air:
+a. 0.1 
+b. 0.2 
+c. 0.3 
+d. 0.4 
+*e. 0.5 
+
+779. A rotating biological contactor rotates at ____________:
+*a. 1 to 2 rev/min 
+b. 3 to 5 rev/min 
+c. 5 to 10 rev/min 
+d. 10 to 20 rev/min 
+e. over 20 rev/min  
+
+780. The permeable portion of a tricking filter can be made of 
+    1)     Bed of rock
+    2)     Screens
+    3)     Shredder
+    4)     Slag
+    5)     Plastic 
+a. 1, 2, 3 
+*b. 1, 4, 5 
+c. 2, 3, 4 
+d. 3, 4, 5 
+e. 1, 2, 3, 4, 5  
+
+781. The wastewater is properly cleaned when the conditions are optimized. This means _________________________:
+a. the filters have a large enough diameter 
+b. the quality of the wastewater is below the guidelines for the plant 
+*c. the quantity of material in the wastewater is properly matched to the right quantity and types of organisms 
+d. the quantity of material in the wastewater is properly matched to the right types of organisms and speed of the rotating biological contactor 
+e. the grit level is low  
+
+782. The only place inlet samples are taken from is at the ___________:
+a. flare pit 
+b. stabilization lagoon 
+*c. headworks 
+d. oil/filter separator 
+e. clarifier  
+
+783. In a PBNR process, __________ are removed:
+a. carbon dioxides 
+b. colloidal materials 
+c. inorganic materials 
+*d. phosphorus compounds 
+e. sand and suspended solids 
+
+784. The manometer used when doing a BOD test is graduated in ___________:
+a. g/L 
+b. kg/L 
+c. mg/kL 
+d. dg/kL 
+*e. mg/L  
+
+785. When doing a settle ability test the sample needs to sit for _____ prior to taking a reading:
+a. 35 min 
+*b. 30 min 
+c. 25 min 
+d. 20 min 
+e. 15 min 
+
+Chapter 15
+
+786. In a preventive maintenance system, mechanical work means:
+    1)     Inspecting
+    2)     Adjusting
+    3)     Preparing work orders
+    4)     Parts inventory control
+    5)     Lubricating 
+a. 1, 2, 3 
+b. 2, 3, 4 
+c. 3, 4, 5 
+*d. 1, 2, 5 
+e. 2, 4, 5  
+
+787. Preventive maintenance is the systematic inspection, cleaning, lubrication and servicing of equipment:
+*a. True 
+b. False 
+
+788. If occasional shut downs are not critical or do not lead to expensive loss of production, preventive maintenance may be of marginal interest:
+*a. True 
+b. False 
+
+789. Preventative maintenance is the systematic __________, __________, __________, __________ of equipment:
+    1)     Cleaning
+    2)     Inspection
+    3)     Lubrication
+    4)     Supervision
+    5)     Servicing 
+a. 2, 3, 4 
+*b. 1, 2, 3, 5 
+c. 2, 3, 4, 5 
+d. 1, 2, 4, 5 
+e. 3, 4, 5  
+
+790. Preventative maintenance is based on:
+    1)     Repairing deficiencies
+    2)     Reporting deficiencies
+    3)     Scheduling maintenance inspections
+    4)     Recording repairs performed 
+a. 1, 3 
+b. 1, 2, 3 
+c. 2, 3, 4 
+d. 1, 3, 4 
+*e. 1, 2, 3, 4  
+
+791. Inspecting, adjusting and cleaning fall under which classification of preventative maintenance:
+a. Actual work 
+b. Pre-work 
+c. Maintenance work 
+*d. Mechanical work 
+e. Temporary work  
+
+792. Preventative maintenance can be separated into two classifications:
+    1)     Actual work
+    2)     Paper work
+    3)     Mechanical work
+    4)     Maintenance work 
+a. 1, 2 
+*b. 2, 3 
+c. 3, 4 
+d. 1, 4 
+e. 2, 4  
+
+793. Parts inventory control falls under which classification of preventive maintenance:
+a. Actual work 
+*b. Paper work 
+c. Temporary work 
+d. Mechanical work 
+e. Pre-work 
+
+794. A Third Class Chief Engineer should be familiar with the following maintenance management areas:
+    1)     Preventative maintenance
+    2)     Management information system
+    3)     Work order system
+    4)     Planning and scheduling work 
+a. 1, 2, 3 
+*b. 1, 3, 4 
+c. 2, 3, 4 
+d. 1, 2 
+e. 3, 4  
+
+795. Operations administration records are kept to a minimum and are only taken daily and weekly:
+a. True 
+*b. False 
+
+796. The authority that makes the keeping of the log book mandatory is the:
+*a. Boilers Act 
+b. Industry Trade Union 
+c. Plant or Chief Engineer 
+d. Institute of Power Engineers 
+e. Workers Compensation Board 
+
+797. Requirements for the Provincial Boiler and Pressure Vessels Act and Regulations, as far as record keeping goes, the following must be adhered to:
+    1)     A logbook is kept in all plants
+    2)     The log book must be available to the inspector and is a legal document
+    3)     The boiler registration and inspection certificates are kept in a safe place
+    4)     The Chief Inspector is kept informed of all accidents and casualties 
+a. 3, 4 
+b. 2, 4 
+c. 1, 2, 4 
+d. 1, 2, 3 
+*e. 1, 2, 3, 4  
+
+798. Required records are kept:
+    1)     To comply with the Provincial Boilers and Pressure Vessels Act and Regulations
+    2)     To comply with the Provincial Workers Compensation Board
+    3)     To comply with the ASME codes
+    4)     To comply with the insurance companies 
+a. 1, 2, 3 
+*b. 1, 2, 4 
+c. 2, 3, 4 
+d. 1, 2 
+e. 2, 4  
+
+799. The logbook is:
+*a. A legal document 
+b. Not required by Boiler Inspector 
+c. Not to be used as evidence in inquiries 
+d. Not to be used for recording operating temperatures and pressures 
+e. Used to record absenteeism 
+
+800. Gantt charts used in planning techniques are used for showing:
+    1)     Total time scheduled for a job
+    2)     Work done compared with work schedule
+    3)     Work completed
+    4)     Start of work 
+a. 1, 2 
+b. 2, 3, 4 
+c. 3, 4 
+*d. 1, 2, 3, 4 
+e. 1, 2, 3  
+
+801. In order to construct a good plan for a boiler outage, you must know:
+    1)     The extent and complexity of repairs
+    2)     The cost of the spare parts required
+    3)     The effects of the shut down on production
+    4)     The availability of a Boiler Inspector 
+a. 1, 2, 3 
+b. 2, 3, 4 
+*c. 1, 3, 4 
+d. 1, 2, 3, 4 
+e. 3, 4  
+
+802. The limitations of using a Gantt chart as a planning technique is that it:
+*a. Does not foresee delays or trouble 
+b. Can not cover enough basic information 
+c. Is only good for very small planning jobs 
+d. Is very hard to follow 
+e. Cannot be used to indicate actual work completed 
+
+803. The pre-work phase of a plan is to formulate the plan:
+*a. True 
+b. False 
+
+804. The actual work phase of a plan is to make sure that the work is done, hopefully meeting most of the time allocations:
+*a. True 
+b. False 
+
+805. The purpose of a review of a plan is:
+    1)     To gain experience
+    2)     To recommend changes for the next time
+    3)     To inform other people of various problems
+    4)     To make a report to become part of the continuous program of planning 
+a. 1, 2 
+b. 2, 3 
+c. 1, 3, 4 
+d. 2, 3, 4 
+*e. 1, 2, 3, 4  
+

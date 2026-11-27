@@ -1,0 +1,3133 @@
+
+Chapter 1
+
+1. Generally speaking, which fuel produces less Nitrogen oxides and Sulfur dioxide emissions?
+a. Coal
+b. Bunker C
+c. Number 4 Oil
+*d. Biomass
+e. Natural Gas
+
+2. Generally speaking, which of the listed fuels requires a reduced amount of excess air because of its composition?
+a. Coal
+b. Bunker C
+c. Number 4 Oil
+*d. Biomass
+e. Natural Gas
+
+3. How are the collecting electrodes of an electrostatic precipitator cleared of buildup?
+a. Water Jets
+*b. Rapping Hammers
+c. High Velocity Air
+d. DC Electric Current
+e. AC Electric Current
+
+4. How is viscosity measured?
+a. The distance for a standard quantity of oil to flow through a standard orifice.
+b. The time taken for a standard quantity of water to mix with a standard quantity of oil.
+*c. The time taken for a standard quantity of oil to flow through a standard orifice.
+d. The weight of a standard quantity of oil at a standard temperature.
+e. The time taken for a standard weight to drop through a standard column of oil.
+
+5. How much methane is in a typically marketable natural gas fuel?
+a. 40 – 50%
+*b. 60 – 90%
+c. 70 – 95%
+d. 20 – 40%
+e. 50 – 98%
+
+6. In a Biomass Boiler with travelling grates, how much of the combustion air is fed from above the grates?
+a. 60 – 85%
+b. 50 – 65%
+c. 30 – 45%
+*d. 15 – 40%
+e. 10 – 15%
+
+7. In a natural gas fuel supply system with an inlet pressure of 700 kPa, what would the main header pressure be after the first reduction station?
+a. 350
+b. 580
+*c. 280
+d. 680
+e. 250
+
+8. In a natural gas fuel supply system with an inlet pressure of 700 kPa, what would the normal gas burner operating pressure range be in kPa?
+a. 4 - 40
+b. 5 - 50
+c. 6 - 60
+*d. 7 - 70
+e. 8 - 80
+
+9. In a natural gas fuel supply system with an inlet pressure of 700 kPa, what would the normal pilot gas pressure be in kPa?
+a. 10
+*b. 20
+c. 30
+d. 40
+e. 50
+
+10. In a natural gas fuel supply system, how is the automatic shut off valving arranged?
+a. One auto shut off valve and one vent back to inlet header
+b. Two auto shut off valves and one vent back to inlet header
+*c. Two auto shut off valves and one vent to atmosphere
+d. One auto shut off valve and one auto control valve and one vent to atmosphere
+e. Two pressure reducing valves that double as auto shut off valves so no vent is required
+
+11. In a natural gas fuel supply system, how should connections be attached to main horizontal pipes?
+a. Always on the bottom to allow for drainage
+b. Always on top to simplify insulating and valve placement
+c. Always on the side to help with vertical pipe tray insulation
+d. On top, sides or bottom depending on the piping configuration
+*e. On the tops or sides to avoid transporting undesirables into the branch line
+
+12. In a natural gas fuel supply system, how should the piping be constructed?
+a. Have a pitch (slope) of at least 5 cm over a 15 m length and have a drip leg at every third low point within 70 m
+*b. Have a pitch (slope) of at least 2.5 cm over a 15 m length and have a drip leg at low points
+c. Have a pitch (slope) of no more than 0.05 cm over a 30 m length.  Drip legs are not required
+d. Have a pitch (slope) of at least 2.5 cm over a 60 length and have a drip leg every 30 m
+e. Have a pitch (slope) of at least 2.5 cm over a 150 m length and have a drip leg at the end of each run
+
+13. In a natural gas fuel supply system, where should shut off valves to individual buildings be placed?
+a. Inside the building immediately inside the wall
+b. Inside the building within the first 5 m of horizontal piping
+c. Outside the building in a separate enclosure
+*d. Outside the building in plainly marked and posted location
+e. Inside or outside the main building as long as there are no locks to hinder closing the valve in emergencies
+
+14. In a pulverized coal boiler system, where will fly ash be removed?
+a. Pulverizer Exhaust
+b. Boiler Bottom Hopper
+*c. Economizer Hopper
+*d. Air Heater Hopper
+*e. Precipitator
+f. Stack Exit
+
+15. In a pulverized coal feed system, how does the coal get to the boiler from the pulverizer?
+a. Conveyor
+b. Travelling Grates
+*c. Air
+d. Gravity Chute
+e. Mechanical Thrower
+
+16. In a typical refuse fuel preparation process, what happens after primary shredding?
+*a. Magnetic Separator removes ferrous materials
+b. Fuel is metered
+c. Fuel is stored
+d. Fuel is fed into the boiler
+e. Emission control system removes fumes from generated during the shredding
+
+17. In reference to boiler burners, the term “spud” refers to…
+a. Nozzle for steam atomized heavy oil
+b. Nozzle for mechanically atomized heavy oil
+*c. Nozzle for gas burning giving the flame its location and shape
+d. Piping for oil or gas burning simultaneously
+e. Piping and nozzle for ignition of oil or gas fired burners
+
+18. In the diagram of the Biomass / Coal Boiler, what type of burning surface would be present? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_01_03.jpg]
+a. Vibrating grate
+*b. Fluidized bed
+c. Travelling grate
+d. Pinhole grate
+e. Rotating grate
+
+19. On a Heavy Fuel Oil Handling System, what does the Constant Flow Cycle Control Valve do?
+a. Controls the flow of excess oil to the secondary burners
+*b. Controls the flow of excess oil back to the storage tank
+c. Controls the flow of primary air to the burner head at a constant volume
+d. Controls the flow of oil from the lower suction to the oil pumps
+e. Controls the flow of oil from the pumps to the burner header
+
+20. On a Heavy Fuel Oil Handling System, where does the combustion control system send a signal?
+*a. Automatic Control Valve supplying oil to the burners
+b. Automatic Control Valve supplying combustion air to the burners
+c. Automatic Control Valve for steam from the boiler
+d. Automatic Control Valve return oil from the burners
+e. Automatic Control Valve for the boiler blowdown
+
+21. The diagram shows an example of a steam atomizing burner tip. Which flow combination listed is correct? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_01_02.jpg]
+*a. Steam E; Oil D & F
+b. Steam D & F; Oil E
+c. Steam F & A; Oil E
+d. Steam D; Oil B & C
+e. Steam E & F; Oil D
+
+22. The specific gravity of any petroleum product bears a direct relationship to which property?
+*a. Heating value
+b. Viscosity
+c. Flashpoint
+d. Fire point
+e. Pour point
+
+23. What compounds are present when a gas is called sour gas?
+a. Carbon dioxide and nitrogen
+*b. Hydrogen sulphide and mercaptans
+c. Carbon monoxide and hydrogen
+d. Sulphur compounds and carbon dioxide
+e. Carbon dioxide and mercaptans
+
+24. What compounds are removed in the processing of sweetening sour gas?
+a. Carbon dioxide, long chain hydrocarbons and nitrogen
+b. Hydrogen sulphide, long chain hydrocarbons and mercaptans
+c. Carbon monoxide, long chain hydrocarbons and hydrogen
+d. Sulphur compounds, long chain hydrocarbons and carbon dioxide
+*e. Carbon dioxide, long chain hydrocarbons and mercaptans
+
+25. What compounds make up the bulk of the inert portion of commercial natural gas?
+*a. Carbon dioxide and nitrogen
+b. Hydrogen sulphide and mercaptans
+c. Carbon monoxide and hydrogen
+d. Sulphur compounds and carbon dioxide
+e. Carbon dioxide and mercaptans
+
+26. What fuel oil pump pressure range is required to supply burners using steam atomization?
+a. 345 to 1725 kPa
+*b. 15 to 860 kPa
+c. 345 to 860 kPa
+d. 1725 to 1945 kPa
+e. 5 to 1725 kPa
+
+27. What fuel oil pump pressure range is required to supply burners using steam atomization?
+a. 345 to 1725 kPa
+*b. 15 to 860 kPa
+c. 345 to 860 kPa
+d. 1725 to 1945 kPa
+e. 5 to 1725 kPa
+
+28. What fuel oil temperature in °C is required for effective firing of burners using mechanical atomization?
+a. 38
+b. 54
+c. 85
+d. 96
+*e. 104
+
+29. What fuel oil temperature in °C is required for effective firing of burners using mechanical atomization?
+a. 38
+b. 54
+c. 85
+d. 96
+*e. 104
+
+30. What is added to fuel gas during the conditioning process?
+a. Water
+b. Liquid hydrocarbons
+c. Hydrogen sulphide
+d. Inert gases
+*e. Odourant
+
+31. What is fuel oil derived from?
+*a. Crude oil
+b. Diesel
+c. Kerosene
+d. Gasoline
+e. Bunker C
+
+32. What is referred to as residual oils?
+a. They are vapours that are captured and condensed
+b. They are the residual vapours that are left after cracking
+*c. They are the bottoms left after distillation
+d. They are the main product of cradling
+e. They are the main product of cracking
+
+33. What is the main composition of Biomass and wood fuels?
+a. Methane and Butane
+*b. Cellulose and Water
+c. Methane and Water
+d. Hydrogen sulphide and Mercaptans
+e. Carbon and Hydrogen
+
+34. What is the minimum temperature in °C of Heavy Oil in the suction box area so it can be pumped to the oil heaters?
+a. 30
+b. 34
+*c. 38
+d. 42
+e. 46
+
+35. What is the recommended maximum for the amount of water and sediment to be found in a fuel oil?
+a. Greater than 0.5%
+b. Greater than 1.0%
+c. Greater than 1.5%
+*d. Greater than2.0%
+e. Greater than 2.5%
+
+36. What is the specific gravity at 15° / 15° of a fuel oil with a Specific Gravity in degrees API of 13?
+a. 1.000
+b. 1.0291
+*c. 0.9792
+d. 0.9465
+e. 1.0520
+
+37. What is the typical mesh size for a suction filter on a system using Bunker C?
+a. 100
+b. 1000
+*c. 10
+d. 44
+e. 88
+
+38. What must a Heavy Fuel Oil System pump be equipped with?
+a. An inline heater
+b. An external heater
+*c. A pressure safety valve
+d. A redundant supply line
+e. A secondary storage tank
+
+39. When referring to solid fuel systems, what does RDF stand for?
+a. Recycled dangerous fuels
+*b. Refuse derived fuels
+c. Regular derived fuels
+d. Recycled deposited fuels
+e. Refuse dirt filters
+
+40. Which grade of oil is highly volatile producing a minimum of residue as it evaporates?
+*a. Grade 1
+b. Grade 2
+c. Grade 4
+d. Grade 5
+e. Grade 6
+
+41. Which grade of oil is used FOR atomizing burners?
+a. Grade 1
+*b. Grade 2
+c. Grade 4
+d. Grade 5
+e. Grade 6
+
+42. Which grade of oil requires some preheating and atomizing types of burners?
+a. Grade 1
+b. Grade 2
+c. Grade 4
+*d. Grade 5
+e. Grade 6
+
+43. Which is an accurate list of the most important properties of fuel oil?
+*a. Sulphur content, heating value, viscosity, flashpoint, specific gravity, fire point, pour point
+b. Sulphur content, heating value, opacity, flashpoint, specific gravity, fire point, pour point
+c. Sulphur content, heating value, viscosity, compression rate, specific gravity, fire point, pour point
+d. Nitrogen content, heating value, viscosity, flashpoint, turbidity, specific gravity, pour point
+e. Sulphur content, heating value, viscosity, flashpoint, specific gravity, fire point, hydrogen content
+
+44. Which process produces more of the valuable lighter hydrocarbons from crude oil?
+a. Distillation
+*b. Cracking
+c. Residual modification
+d. Cradling
+e. Stripping
+
+45. Which process uses heat and pressure to separate oil?
+a. Distillation
+*b. Cracking
+c. Residual modification
+d. Cradling
+e. Stripping
+
+46. Which process uses only heat to separate oil?
+*a. Distillation
+b. Cracking
+c. Residual modification
+d. Cradling
+e. Stripping
+
+47. Which standard viscometer is usually used as reference in Canada and the U.S.?
+a. Redwood
+b. Engler
+*c. Saybolt
+d. Fairwood
+e. Huntington
+
+48. Which statement about Heavy Fuel Oil Handling System is correct?
+a. Discharge strainer mesh is slightly larger than the suction strainer and the discharge viscosity is lower
+b. Discharge strainer mesh is slightly smaller than the suction strainer and the discharge viscosity is higher
+*c. Discharge strainer mesh is slightly smaller than the suction strainer and the discharge viscosity is lower
+d. Discharge strainer mesh is slightly larger than the suction strainer and the discharge viscosity is higher
+e. Discharge strainer mesh is as the suction strainer and the discharge viscosity is the same as the inlet
+
+49. Which statement describes normal operation in a typical Heavy Fuel Oil-handling System?
+a. Take oil through the high suction line
+b. Take oil through redundant high and low suction lines
+*c. Take oil through the low suction line
+d. Take oil through the low suction line with sludge pump in continuous operation
+e. Take oil through the high suction line with sludge pump in continuous operation
+
+50. Which type of coal burns with a short clear flame?
+a. Anthracite
+*b. Semi-anthracite
+c. Bitiminous
+d. Sub-bituminous
+e. Lignite
+
+51. Which type of coal has high ash and moisture content with a low heating value?
+a. Anthracite
+b. Semi-anthracite
+c. Bitiminous
+d. Sub-bituminous
+*e. Lignite
+
+52. Which type of coal is generally considered to be the best suited for power plants due to reasonable cost and availability?
+a. Anthracite
+b. Semi-anthracite
+*c. Bitiminous
+d. Sub-bituminous
+e. Lignite
+
+53. Which type of coal is harder than any other type?
+*a. Anthracite
+b. Semi-anthracite
+c. Bitiminous
+d. Sub-bituminous
+e. Lignite
+
+54. Which type of coal is often economical to use when the power plant is erected at the mine location?
+a. Anthracite
+b. Semi-anthracite
+c. Bitiminous
+*d. Sub-bituminous
+e. Lignite
+
+55. Why is there maximum allowable sulphur content in fuel oils?
+a. It causes corrosion and carbon dioxide emissions.
+b. It causes pitting and hydrogen sulphide emissions.
+*c. It causes corrosion and sulphur dioxide emissions.
+d. It causes water tube blockage and sulphur dioxide emissions.
+e. It increases the cost by weight of the fuel oil.
+
+56. Which statement is correct?
+*a. Fuel oils include most petroleum products which are less volatile than gasoline.
+b. Fuel oils include most petroleum products.
+c. Fuel oils include most petroleum products which are more volatile than gasoline.
+d. Fuel oils include all petroleum products which are more volatile than gasoline.
+e. Fuel oils include petroleum products that are less volatile and some that are more volatile than gasoline.
+
+
+Chapter 2
+
+1. At what point is clear liquid drawn off of the clarifier in the waste water system?
+a. Top outside rim
+b. Bottom outside edge
+c. Bottom of cone
+*d. Top center trough
+e. Midpoint of cone section between sludge and scum layers
+
+2. At what temperature range should the water in the deaerator storage be controlled?
+a. Within 10ºC of the operation steam saturation temperature
+b. Within 5ºC of the operation steam saturation temperature
+c. 5ºC higher than the operation steam saturation temperature
+d. 5ºC lower than the operation steam saturation temperature
+*e. Within 2ºC of the operation steam saturation temperature
+
+3. How is the operating efficiency and condition of a cooling system with cooling tower determined?
+a. Monitoring of outgoing cooling water temperature
+b. Monitoring of incoming turbidity
+*c. Performing a system heat balance
+d. Observation of water temperature in cooling tower main structure
+e. Monitoring the turbidity of the water in the tower basin
+
+4. How much discharge can a stabilization lagoon hold?
+a. One week of discharge from the plant
+*b. One month of discharge from the plant
+c. One day of discharge from the plant
+d. One quarter of discharge from the plant
+e. One year of discharge from the plant
+
+5. How much of the oxygen is removed in the final polishing trays of a deaerator?
+a. 15%
+b. 50%
+*c. 5%
+d. 25%
+e. 35%
+
+6. If the pipeline does not contain natural drainage points, where should drains be placed?
+a. At intervals of 15 meters
+*b. At intervals of 150 meters
+c. At each turn of more than 60 degrees
+d. At each isolation valve
+e. At every third flanged joint or 5th welded joint
+
+7. In mixed bed condensate polishers, what does the mixed bed consist of?
+a. Cation resin in the hydroxide form and anion resin in the hydrogen form
+*b. Cation resin in the hydrogen form and anion resin in the hydroxide form
+c. Cation resin in the amine form and anion resin in the hydrogen form
+d. Cation resin in the hydrogen form and anion resin in the amine form
+e. Cation resin in the nitrogen form and anion resin in the hydroxide form
+
+8. In the diagram of the LP Closed Feedwater Heater, what controls the valve at E? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_02_02.jpg]
+a. Action at C
+b. Action at A
+c. Action at B
+*d. Action at D
+e. Action at control panel
+
+9. In the diagram of the power plant cycle, how many low pressure heaters are there? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_02_01.jpg]
+a. 1
+b. 2
+c. 3
+*d. 4
+e. 5
+
+10. In the diagram of the power plant cycle, how many low pressure heaters are there? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_02_01.jpg]
+a. 1
+b. 2
+c. 3
+*d. 4
+e. 5
+
+11. In the diagram of the power plant cycle, where does bleed steam for the Deaerator come from?
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_02_01.jpg]
+a. High Pressure Turbine
+b. Low Pressure Turbine
+*c. Boiler Feedwater Turbine Exhaust
+d. Condenser
+e. Reheat Turbine
+
+12. Of the factors listed, which would impact the removal of gases from water in a deaerator?
+*a. Whether the gas ionizes in the water or is dissolved as a free gas
+b. The height of the trays above the storage compartment
+*c. The relative pressures of the gas in the water and in the atmosphere
+d. The size of the flash preventer in the deaerator
+*e. The water temperature
+f. The speed of travel of the steam in the incoming lines
+
+13. Typically, what happens to the steam after passing through the steam turbine?
+a. It is vented to atmosphere
+*b. It is returned to the deaerator for reuse as feedwater
+c. It is returned to the LP Closed Heater to supply heat to the incoming feedwater
+d. It Is sent to the heat tracing system to support the heating system
+e. It is sent to the process heat exchanger to support the process
+
+14. What characteristics are typical for the cooling water pumping requirements?
+a. Relatively low pressure and low volume
+b. Relatively high pressure and low volume
+*c. Relatively low pressure and high volume
+d. Relatively high pressure and high volume
+e. Variable pressures and low volume
+
+15. What common item is found ahead of risers, at ends of mains, ahead of expansion joints and ahead of valves and regulators?
+a. Pressure reducing stations
+*b. Drip or drain lines
+c. Isolation valves
+d. Inspection hand holes
+e. Inspection targets
+
+16. What form of gases can exert pressure in the water?
+a. Ionized
+b. De-ionized
+c. Demineralized
+*d. Free form
+e. Clarified
+
+17. What happens when water is raised to the boiling point for a given pressure?
+a. Dissolved gasses are ionized
+*b. Dissolved gases are driven off
+c. All Carbon dioxide is driven off but oxygen is left
+d. Dissolved and ionized gasses are driven off
+e. There is no impact on the gases at this point as the water must be heated above the boiling point
+
+18. What impact does temperature have on waste water being released to a water system?
+a. Higher temperature is better as it means the water will hold more oxygen
+*b. Higher temperature will adversely affect the ability of water to retain oxygen
+c. Water temperature is not an impacting factor as it will mix with the water it is going into
+d. Lower temperature caused more deaeration which improves the conditions for wildlife
+e. The water going into a river should be kept warmer and into a lake closer to the same
+
+19. What is a sign of corrosion in the boiler feedwater system
+a. Low level of iron in the boiler water and blowdown
+*b. High level of iron in the boiler water and blowdown
+c. High level of copper in the boiler water and blowdown
+d. Low level of copper in the boiler water and blowdown
+e. High level of oxygen in the boiler water and blowdown
+
+20. What is an acceptable level of oxygen in the deaerator effluent?
+a. 5-7 ppm
+*b. 5-7 ppb
+c. 7 -20 ppm
+d. 7-20 ppb
+e. 0 ppm
+
+21. What is one of the main elements of tertiary sludge in the waste water system?
+a. Calcium
+b. Magnesium
+*c. Colloidal silica
+d. Colloidal magnesium
+e. Dissolved oxygen
+
+22. What is the impact of high conductivity in the cooling water system?
+a. Sodium and copper deposits in the heat exchangers
+b. Lower blowdown rate of the system
+*c. Calcium and magnesium deposits in the heat exchangers
+d. Better heat transfer characteristics
+e. Higher coefficient of heat transfer at the chiller
+
+23. What is the more efficient way of reducing steam pressure?
+a. Automatic Pressure Reducing Station
+*b. Extracting Type Topping Turbine
+c. Manual Pressure Reducing Station
+d. Process System Pressure Control Valve
+e. Straight Through Turbine to Heat Sink
+
+24. What is the purpose of adding volatile amines to the high pressure steam?
+a. To reduce the pH of the steam condensate and reduce corrosive tendencies
+*b. To increase the pH of the steam condensate and reduce corrosive tendencies
+c. To reduce the total alkalinity of the steam condensate and decrease foaming
+d. To increase the total alkalinity of the steam condensate and decrease foaming
+e. To reduce the pH of the steam condensate and decrease foaming
+
+25. What is the purpose of the economizer in the feedwater system?
+a. To increase the water pressure close to steam drum pressure.
+b. To decrease the water temperature close to steam drum temperature.
+*c. To increase the water temperature close to steam drum temperature.
+d. To increase flu gas temperature by passing heat from outgoing steam.
+e. To increase the water temperature by passing excess heat from the superheaters
+
+26. What is the required pH level for the effluent leaving a wastewater treatment system?
+a. 6.0 – 7.0
+b. 6.5 – 7.5
+*c. 6.5 – 8.5
+d. 7.5 – 9.5
+e. 7.0 – 9.0
+
+27. What is the typical temperature of water leaving the cooling tower basin going back to the plant in ºC ?
+a. 15
+*b. 20
+c. 25
+d. 30
+e. 35
+
+28. What will be the result of taking the last stage of closed feedwater heating offline?
+*a. Overall higher power output with lower plant efficiency
+b. Overall lower power output with lower plant efficiency
+c. Overall lower power output with higher plant efficiency
+d. Overall higher power output with higher plant efficiency
+e. Overall decrease in fuel consumption with higher economizer efficiency
+
+29. What will happen if the deaerator storage water supply is lost?
+a. Water supply to the condenser will be lost in minutes
+*b. Water supply to boiler feedwater pumps will be lost in minutes
+c. Water supply to the deaerator feed will be lost in seconds
+d. Water supply to the boiler feedwater pumps will be lost within an hour or two
+e. Steam supply to the LP heaters will be increased as a supplementary measure
+
+30. Where do High Pressure steam traps generally vent to in a typical multi-pressure system?
+a. Lower pressure steam system
+b. Surface condenser
+*c. Medium pressure steam system
+d. Atmospheric vent
+e. Condensate return system
+
+31. Where do Medium Pressure steam traps generally vent to in a typical multi-pressure system?
+*a. Lower pressure steam system
+b. Surface condenser
+c. Medium pressure steam system
+d. Atmospheric vent
+e. Condensate return system
+
+32. Where does treated make up water from a local source usually enter the steam-condensate cycle?
+a. The deaerator
+*b. The surface condenser hotwell or storage tanks
+c. The boiler feedwater pump
+d. The LP Heater outlet
+e. The HP Heater outlet
+
+33. Which is a typical characteristic of a horizontal HP Closed Feedwater Heater?
+a. The steam and water travel in the same direction to maximize the heat transfer
+b. The steam is injected into the water to take best advantage of the closed design
+c. The steam and water travel in opposite directions with the steam on the tube side
+*d. The steam and water travel in opposite directions with the steam on the shell side
+e. The water is injected into the steam to maximize the heat transfer from the steam
+
+34. Which is a typical characteristic of a LP Open Feedwater Heater?
+a. The steam and water travel in the same direction to maximize the heat transfer
+*b. The steam passes in the opposite direction in direct contact with the water to heat it and remove gases
+c. The steam and water travel in opposite directions with the steam on the tube side
+d. The steam and water travel in opposite directions with the steam on the shell side
+e. The water is injected into the steam to maximize the heat transfer from the steam
+
+35. Which of these parts of a plant operation is started first and shut down last?
+a. Boiler
+b. Pumps
+*c. Cooling system
+d. Hydraulic systems
+e. Process equipment
+
+36. Which statement is true when comparing closed and open cooling water systems?
+a. Open systems are more expensive to build and maintain
+b. Open systems have broader range of cooling control
+c. Closed systems use less make up and require less blowdown
+*d. Purity of cooling water is easier to control in a closed system
+e. Higher evaporation rates in a closed system mean more blowdown
+
+37. Which water type contains no hardness, but has a low conductivity due to amines added for pH control of the system?
+a. Filtered or Treated Water
+b. Demineralized Water
+*c. Steam Condensate
+d. Regen WasteWater
+e. Potable Water
+
+38. Which water type has a high conductivity (20 000 - 40 000 mmohs) as it contains high levels of dissolved solids?
+a. Filtered or Treated Water
+b. Demineralized Water
+c. Steam Condensate
+*d. Regen WasteWater
+e. Potable Water
+
+39. Which water type has a turbidity of less than 1.0 NTU and is used for fire water, cooling water makeup?
+a. Filtered or Treated Water
+b. Demineralized Water
+c. Steam Condensate
+*d. Regen WasteWater
+e. Potable Water
+
+40. Which water type is high purity water that has had all impurities removed.?
+a. Filtered or Treated Water
+*b. Demineralized Water
+c. Steam Condensate
+d. Regen WasteWater
+e. Potable Water
+
+41. Which water type is water suitable for human consumption.?
+a. Filtered or Treated Water
+b. Demineralized Water
+c. Steam Condensate
+d. Regen WasteWater
+*e. Potable Water
+
+42. Why are drains and vents closed on a steam system when it is shutdown?
+a. To keep the system under pressure and ready for start up
+*b. To keep air and oxygen from entering the system
+c. To keep the system full of air so it will stay dry
+d. To keep the system under vacuum and prevent hammering while down
+e. To keep the lines full of condensate to prevent water hammer during start up
+
+43. What is the desired temperature of water when it reaches the steam drum from the feedwater system?
+a. As close as possible to the steam systems superheated steam temperature
+*b. As close as possible to the steam systems saturated steam temperature
+c. As close as possible to the polisher water temperature
+d. As close as possible to the deaerator water temperature
+e. As close as possible to the room temperature to remove excess air
+
+
+Chapter 3
+
+1. A constant level pot is used to:
+a. maintain a constant level in the vessel
+b. maintain a continuous signal from the transmitter
+c. bypass the control signal for calibration purposes
+*d. maintain a constant head on the high pressure side of a transmitter diaphragm
+e. provides a drainage container
+
+2. A force balance flow transmitter:
+a. is designed for crude calibrations
+b. balances differential pressure with mercury
+*c. has high and low pressure chambers separated by a diaphragm
+d. contains only one cantilever beam
+e. operates on the principle of a variable area meter
+
+3. A sensing element used to measure pressure would be a:
+*a. strain gauge
+b. venturi tube
+c. bimental strip
+d. thermopile
+e. thermowell
+
+4. A thermocouple consists of two wires each made up of a different metal. The two wires are joined together at one end, this joint or end is referred to as the:
+a. point
+b. welded junction
+c. voltage generator
+d. cold junction
+*e. hot junction
+
+5. A type of flowmeter that is well suited for liquids that contain suspended particles would be a:
+a. orifice plate
+b. pitot tube
+*c. target flowmeter
+d. rotameter
+e. inclined manometer
+
+6. A wheatstone bridge may be used in a strain gage circuit to detect:
+a. small changes in length
+b. large changes in length
+c. pressure
+*d. small electrical changes
+e. large electrical changes
+
+7. All practical types of thermistors:
+a. are conductors of electrical current
+b. commonly vary 10 to 20 percent in resistance at reference temperatures
+*c. have negative temperature coefficients of resistance
+d. exhibit non linear voltage-current characteristics
+e. are limited to reading very high temperature
+
+8. An electrical remote level transmitter:
+*a. utilizes a differential manometer as the vessel level indicator
+b. directly controls the level in the vessel
+c. maintains the circuit to the mercury switch
+d. picks up its signal from electrical probes
+e. uses a variable area meter
+
+9. Bernoulli’s principle is used for the measurement of:
+a. differential pressure
+*b. flow
+c. level
+d. pressure
+e. temperature
+
+10. Cage type float operated gauges:
+a. are generally limited in level changes to 3/4 the diameter of the float
+b. are able to utilize control valves up to 6 inches in size
+*c. are used when it is desired to locate the measuring mechanism outside the vessel
+d. are not able to provide remote level indication
+e. may result in excessive corrosion
+
+11. Differential pressure flowmeters include: 
+ 1. orifice plates 
+ 2. pitot tubes 
+ 3. venturi tubes 
+ 4. cylinder and piston 
+ 5. flow nozzle
+a. 1, 2, 3
+*b. 1, 2, 3, 5
+c. 1, 3, 4, 5
+d. 2, 3, 5
+e. 3, 4, 5
+
+12. Differential pressures are converted into a rotation in:
+a. a force-balance meter
+*b. a ring-balance meter
+c. low range manometers
+d. an aneroid meter
+e. an incline manometer
+
+13. Differential transformers in electric meter bodies:
+*a. each consist of two primary and one secondary coil
+b. measure opposing flux
+c. make them unsuitable for remote transmission
+d. operate on resistance principles
+e. make them suitable for explosive environments
+
+14. In a closed vessel using a displacement level controller:
+a. the tension spring and scale must be non corroding
+*b. a torque tube and arm transmit level
+c. a Bourdon tube is used to supply displacement
+d. a larger lapped pressure stuffing box is required
+e. a bellows is used in place of a spring
+
+15. In a ring balance meter, the ring assembly is mounted on a knife edge __________ which permits the rotation about the axis of the ring.
+a. bearing
+b. lip
+c. ring
+*d. pivot
+e. drop
+
+16. In a target flowmeter the force created on the target is transferred to a secondary measuring device by:
+a. one pressure tap downstream
+b. one pressure tap upstream
+c. a pressure tap upstream and a second pressure tap downstream
+d. rotation of a turbine
+*e. a lever arm
+
+17. In regard to the flow of a fluid in a pipe or other conductor, it can be shown that, if there is an increase in the fluid’s velocity, then there will be a corresponding decrease in its pressure. This is in accordance with __________ theorem which states that the sum of the potential energy, the pressure energy, and the velocity energy is a constant for fluid flow in a conductor.
+*a. Bernoulli’s
+b. Dalton’s
+c. Henry’s
+d. Ohm’s
+e. the electron
+
+18. Level instruments that measure differential pressure are required when:
+*a. a pressure greater than atmospheric is imposed on the surface of a liquid
+b. the liquid is flowing
+c. the density of the fluid changes due to temperature
+d. the level of the liquid is fluctuating rapidly
+e. orifices are used
+
+19. Pitot tubes measure the difference between:
+*a. static pressure and static pressure plus fluid velocity
+b. kinetic energy and static pressure
+c. static pressure and velocity pressure
+d. upstream velocity and downstream velocity
+e. static pressure and level
+
+20. Placing a restriction in a pipe will cause a pressure drop across the restriction and the flow will be:
+a. proportional to the pressure drop
+b. inversely proportional to the pressure drop
+c. directly proportional to the pressure drop
+*d. proportional to the square root of the pressure drop
+e. inversely proportional to the square root of the pressure drop
+
+21. Radiation pyrometers are based on:
+*a. the application of the Stefan Boltzmann law
+b. the Peltier effect of temperature
+c. Thomson's law of effect of temperatures on metals
+d. the emf generated from a thermopile
+e. latent heat
+
+22. Radiation pyrometers:
+a. are designed to measure only the infrared light
+b. measure the temperature as the square root of its energy
+c. cannot be used where furnace conditions are detrimental to thermocouples
+*d. are not capable of measuring gas temperatures
+e. may be used for any type of temperature measurements
+
+23. Remote water level indicators operating on the differential pressure principle are usually equipped with __________ tubes leading to the spaces in the boiler drum above and below water level.
+a. oval
+b. copper
+*c. connecting
+d. limiting
+e. mercury
+
+24. The advantage of an orifice plate over a venturi tube is:
+a. less pressure loss as the liquid or gas does not have to flow through a long tube
+b. it can handle 60% more flow
+c. it takes up more room
+d. it has a much lower resistance to the flow of liquid through it
+*e. it is cheaper in cost
+
+25. The bellows gauge consists of a chamber which is __________ in such a way that it will expand or contract in the direction of its length.
+a. levelled
+b. filled with fluid
+c. elliptical
+d. thickened
+*e. corrugated
+
+26. The mercury float type manometer operates on the principle of:
+*a. the ordinary U-tube
+b. inclined tube
+c. inverted U-tube
+d. cistern type
+e. a variable area meter
+
+27. The point downstream of the orifice plate where the lowest pressure occurs is called the:
+a. test point
+b. low pressure tap
+c. high pressure tap
+d. orifice zone
+*e. vena contracta
+
+28. The primary function of a valve positioner is to ensure that the control valve stem position is ______________ to the respective value of instrument output pressure.
+a. decreased
+b. increased
+c. reversed
+d. inversely proportional
+*e. directly proportional
+
+29. The ring balance flow meter:
+*a. is a radial torque meter
+b. converts differential into a linear function
+c. has 3 separate pressure compartments
+d. gives a direct linear rate of flow
+e. is a single pressure compartment
+
+30. The three principle metals used in resistance measuring devices are:
+a. copper, aluminium, palladium
+*b. nickel, copper, platinum
+c. nickel, zinc, platinum
+d. aluminium, zinc, copper
+e. aluminium, iron, zinc
+
+31. The wires used in a thermocouple to measure temperatures up to 400 deg C may be:
+a. constantan and chrome
+b. constantan and platinum and alumel
+c. copper and platinum
+d. copper and iron
+*e. copper and constantan
+
+32. To obtain an output proportional to the flow, when using a differential pressure meter a:
+a. differential pressure meter is required
+b. proportional pressure meter is required
+c. proportional transmitter is required
+d. root extractor is required
+*e. square root extractor is required
+
+33. When a differential pressure meter is to be used to measure gas flow, the tap holes should be placed:
+*a. on the top of the pipe
+b. on the side of the pipe
+c. on the bottom of the pipe
+d. one at the top and one at the bottom of the pipe
+e. one on either side of the pipe
+
+34. When bellows or diaphragm meters are used to measure flow, large reservoirs for pipe connections are not required because the fluid displacement in the meter body is:
+a. adjustable
+b. maximum
+c. minimum
+*d. much smaller than in a float manometer
+e. zero
+
+35. When liquid level in a closed vessel is to be transmitted using a pneumatic transmitter, the __________ head in the outer leg of the tank is applied to the top of the diaphragm in the transmitter.
+*a. constant
+b. mercury
+c. pneumatic
+d. variable
+e. hydro
+
+36. When using an orifice plate, the point where the pressure will be lowest will be:
+a. upstream of the orifice plate
+*b. in the smallest cross sectional area of flow
+c. in the largest cross sectional flow area
+d. just before the orifice plate
+e. the pressure remains constant with orifice plates
+
+37. Hydrostatic head is:
+a. the mass of liquid above a reference line
+b. dependent upon the volume of liquid
+c. only expressed in terms of pressure
+*d. independent of the shape of the vessel
+e. based on the expansion of liquids
+
+
+Chapter 4
+
+1. A limitation of the proportional controller is:
+a. the amount of change versus input cannot be controlled
+b. it takes into account the amount that the measured variable is above or below set point
+*c. it cannot return the variable to the set point after a change
+d. the selection of proportional band affects the amount of correction
+e. its on and off action
+
+2. A proportional controller continuously adjusts the:
+*a. manipulated variable
+b. measured variable
+c. error signal
+d. set point
+e. input
+
+3. A proportional controller not only recognizes whether the measured variable is above or below the set point, but it also takes into account the amount that the __________ variable is above or below the set point.
+a. error
+b. manipulated
+c. timed
+*d. measured
+e. output
+
+4. A three-element feedwater control system may switch to a single element control when:
+a. starting up a boiler
+b. shutting down a boiler
+c. the drum level is not working properly
+*d. the load is low
+e. manual control is desired
+
+5. A type of attemperator used for steam temperature control would be:
+a. gas recirculation
+*b. spray desuperator
+c. gas proportioning dampers
+d. gas recirculation
+e. burner selection
+
+6. An integral device on a controller:
+*a. causes the proportional action of the controller to repeat itself
+b. keeps decreasing the controller output until the variable is at the set point
+c. allows manual reset to move the variable to the set point
+d. causes the final element to assume a new position relative to a deviation from set point
+e. is required to activate the alarm
+
+7. Another name for derivative in a PID controller is:
+a. proportional
+*b. rate
+c. reset
+d. set point
+e. zone
+
+8. Another name for Integral in a PID controller is:
+a. proportional
+b. rate
+*c. reset
+d. set point
+e. zone
+
+9. Another term used instead of reset in proportional plus reset control is __________ .
+*a. integral
+b. proportional
+c. derivative
+d. limited
+e. inversed
+
+10. Basic steam-temperature control is usually achieved by arranging a balance between:
+a. convection superheaters and gas by-pass
+b. radiant superheaters and gas by-pass
+c. convection superheaters and gas recirculation
+*d. radiant and convection superheater areas
+e. gas by-pass and gas recirculation
+
+11. Boiler arrangements equipped with a "sum and difference control" scheme:
+a. adjust spray water flow to the desuperheaters
+b. have the attemperator located after the saturated steam outlet
+c. regulate tilting burners to effect a temperature change
+*d. regulate hot gas recirculation and proportioning dampers
+e. include drum water level
+
+12. Cascade control is used in _____________ feedwater control.
+a. float type
+b. thermal expansion
+c. single element
+d. two element
+*e. three element
+
+13. Derivative or rate action is a mode of control that provides an output from the controller that is ____________ to the rate of change of the deviation from the set point.
+a. integral
+b. inverse
+*c. proportional
+d. directed
+e. inversely directed
+
+14. For a given steam load adjustment of steam temperature can be achieved using:  
+ 1. convection superheaters  
+ 2. desuperheaters  
+ 3. gas by-pass  
+ 4. radiant superheates  
+ 5. tilting burners
+a. 1, 4
+b. 1, 3, 4
+c. 2, 3, 4
+*d. 2, 3, 5
+e. 3, 4, 5
+
+15. Gas tempering is used at high loads to _____________ furnace exit gas temperature and recirculation is used at low loads to ____________ superheated steam temperature.
+a. reduce, reduce
+*b. reduce, increase
+c. increase, reduce
+d. increase, increase
+e. superheat, increase
+
+16. If a 50 percent change in the controlled variable causes a 100 percent change in controller output the gain is:
+a. 0.25
+b. 0.5
+c. 1
+d. 1.5
+*e. 2
+
+17. In a feedwater control flow diagram, a proportional controller is indicated by:
+a. PID
+b. proportional being written on the flow diagram
+c. a “K” inside a triangle
+d. a triangle inside a rectangle
+*e. the letter “K”
+
+18. In a single element feedwater control system the variable used for control is:
+a. steam pressure
+b. steam flow
+*c. drum level
+d. drum pressure
+e. feedwater flow
+
+19. In a three-element feedwater control system, drum level must be monitored due to:
+*a. blowdowns
+b. carryover
+c. feedwater valve characteristics
+d. changes in feedwater pressure
+e. drum level can be disregarded
+
+20. In a two element feedwater control system the feedwater regulating valve will first respond to a change in:
+a. drum pressure
+b. steam line pressure
+c. pressure differential
+*d. steam load
+e. firing rate
+
+21. In cascade control a/an:
+*a. primary controller is the set point for a secondary controller
+b. secondary controller is the set point for a primary controller
+c. an inner loop is the set point for an outer loop
+d. primary controller forms an inner loop
+e. secondary controller forms an outer loop
+
+22. In order to obtain stable steam temperature regulation it has been necessary to:
+a. install rate action on all installations
+*b. employ extremely wide proportional band settings
+c. limit control to only one method
+d. control the differential between superheat and reheat temperatures
+e. narrow band settings
+
+23. In order to provide good regulation for steam temperature control, it is necessary to consider the use of __________ devices.
+*a. anticipating
+b. level
+c. pressure
+d. delaying
+e. pneumatic
+
+24. Increasing the gain of a proportional controller will ___________ the offset but will not eliminate ____________.
+a. decrease, rate
+b. increase, rate
+*c. decrease, offset
+d. increase, offset
+e. decrease, derivative action
+
+25. On 3 element feedwater control systems, a very broad proportional adjustment can be used on the __________ controller, minimizing the effect of __________ to a point which is negligible.
+a. level, pressure
+*b. level, swell
+c. swell, level
+d. pressure, shrink
+e. pressure, swell
+
+26. On a feedwater flow diagram, “f(x)” inside a box indicates:
+a. flow difference in a three element controller
+b. fuel calculation
+*c. final controlling function
+d. feedwater summing
+e. feedwater transmitter
+
+27. On a two element feedwater system, __________ control is from steam flow.
+*a. primary
+b. secondary
+c. tertiary
+d. air
+e. nozzle
+
+28. One of the basic requirements for an anticipating device used in steam temperature controls is it should:
+a. have a wide proportional band
+b. be able to accommodate a single controller
+*c. have minimum time lag
+d. be able to handle many different operating conditions
+e. delay any action
+
+29. Reasons for controlling steam temperatures within narrow limits are:  
+ 1. improved efficiency  
+ 2. fewer tube failures  
+ 3. helps to maintain turbine clearances  
+ 4. less erosion in the last stages of turbines  
+ 5. maintains drum pressure
+a. 1, 2, 3
+b. 1, 2, 5
+c. 1, 3, 4
+*d. 1, 2, 3, 4
+e. 2, 3, 4, 5
+
+30. Reheat steam temperatures are mainly affected by changes in:
+a. ash accumulation
+b. slat accumulation
+c. ash and slag accumulation
+d. radiant losses of turbines
+*e. steam output
+
+31. Self operated single element feedwater systems such as thermohydraulic systems:
+a. maintain a reasonably narrow proportional band
+*b. close the feedwater valve on an initial increase in steaming rate
+c. require an external source of power
+d. consist of a feedwater regulating valve and pneumatic actuator
+e. compensate for shrink and swell
+
+32. Single element self operated feedwater regulators are used on __________ pressure boilers having relatively __________ flow characteristics.
+a. high, low
+b. high, high
+c. low, low
+d. low, high
+*e. low, stable
+
+33. Superheater steam temperatures are mainly affected by changes in:
+a. ash accumulation
+b. slag accumulation
+c. ash and slag accumulation
+*d. steam output
+e. steam pressure
+
+34. Swell in boilers due to an increase in load may be compounded by:
+a. increased steam flow
+*b. increased combustion rate
+c. excess air
+d. increased steam pressure
+e. decreased steam flow
+
+35. Systems utilizing proportional plus reset control:
+a. require high reset rates to compensate for transfer lag
+b. eliminate the cycling effect where dead time is large
+*c. have the advantage of elimination of offset due to load changes
+d. require a lower reset rate where capacitances are small
+e. do not require manual and automatic settings
+
+36. The amount of difference between the corrected value in controllers and the set point is know as the __________.
+a. setpoint
+b. proportional
+c. deviation
+d. rate
+*e. offset
+
+37. The drop in boiler efficiency, when using excess air to control the output temperature of a convection superheater,, may be offset by a/an:
+a. decrease in temperature to the turbine
+b. increase in temperature to the turbine
+*c. increase in turbine efficiency
+d. increase in furnace efficiency
+e. increase in economizer and air heater efficiency
+
+38. The effect of gas recirculation on the heat absorption pattern, at a constant firing rate, will result in a decrease of the heat absorbed by the:
+a. economizer
+b. reheater
+c. secondary superheater
+d. primary superheater
+*e. furnace
+
+39. The integral action of a PI controller will cause the proportional action of the controller to ________________ until the controlled variable returns to its set point.
+a. decrease
+b. override the set point
+c. reverse
+d. remain constant
+*e. repeat
+
+40. The method of desuperheating steam using the venturi steam pressure drop to control a regulator is known as:
+a. high side control
+b. mechanical atomizing
+*c. ratio control
+d. deficiency flow
+e. low side control
+
+41. The most widely used feedwater control system, especially for utility boilers is:
+a. PID
+b. single element
+c. two element
+*d. three element
+e. combination two element/three element
+
+42. The problem with a single element feedwater control system, is that it:
+a. cannot be switched to manual control
+*b. does not respond properly during shrink and swell
+c. cannot control the steam flow rate at high loads
+d. cannot maintain the steam pressure
+e. does not respond to changes in steam load
+
+43. The term proportional gain refers to:
+a. the percentage of the full scale range of the controller
+b. some intermediate value of the controlled variable
+c. the amount of correction which the controller calls upon
+*d. the ratio of the change in control output to the change in the measured variable
+e. the rate of reset
+
+44. The type of control loop used for three-element feedwater control is:
+a. feedback
+b. derivative
+c. ratio
+*d. cascade
+e. characteristic
+
+45. To add derivative action to a proportional plus reset controller it is necessary to add:
+a. a restriction in the air line to the positive feedback bellows
+b. a restriction in the air line to the negative feedback bellows
+*c. a restriction in the air line to both negative and positive feedback bellows
+d. an additional positive feedback bellows
+e. an additional negative feedback bellows
+
+46. To eliminate the cycling of an on-off controller, a/an ___________ controller can be used.
+a. inverse
+*b. proportional
+c. rate
+d. reset
+e. set point
+
+47. When using a three element feedwater control system, on low loads:
+a. it may switch to a two-element system
+*b. It may switch to a single element system
+c. It will always remain in a three element control mode
+d. Control will be switched to manual control
+e. The boiler will have to be shut down
+
+48. Where steam temperature lags, spray desuperheaters located between two superheaters may use _____________ control configuration.
+*a. cascade
+b. temperature
+c. pressure
+d. level
+e. flow
+
+49. With 3 element control, any variation in feedwater __________ ahead of the valve, causing a change in flow, will be detected.
+a. density
+b. level
+*c. pressure
+d. temperature
+e. heat
+
+50. With single element pilot operated feedwater control, the auto reset allows for:
+a. a hand-auto selector valve
+b. remote manual control
+*c. constant level at all loads
+d. a stabilizer in the form of a steam flow controller
+e. on-off action
+
+51. The amount of deviation of the controlled variable necessary for control action in the two position mode:
+*a. varies with the controller design
+b. is limited to within 5% of the instrument range
+c. is the characteristic known as reaction zone
+d. reduces the cycling effect of the controlled variable
+e. is reversed
+
+
+Chapter 5
+
+1. A high carbon monoxide reading in the flue gas indicates:
+a. impurities in the fuel
+b. low furnace temperature
+c. high excess air
+d. moisture in the fuel
+*e. low excess air
+
+2. A proximate analysis of coal:
+*a. determines the percentage by weight of moisture content, volatile matter, fixed carbon, ash and sulphur
+b. is used to control coal quality
+c. is done using an Orsat analyzer
+d. is not used anymore
+e. determines percentage by weight of the various elements contained in coal, which include carbon, oxygen, nitrogen, hydrogen, sulphur and ash
+
+3. An ultimate analysis of coal:
+a. determines the percentage by weight of moisture content, volatile matter, fixed carbon, ash and sulphur
+b. is used to control coal quality
+*c. determines percentage by weight of the various elements contained in coal, which include carbon, oxygen, nitrogen, hydrogen, sulphur and ash
+d. is done using an Orsat analyzer
+e. is used with only the best grade of coal
+
+4. Carbon monoxide in the flue gas is a sign of:
+a. complete combustion
+b. baffle failure in the burner
+c. perfect combustion
+d. stoichiometric combustion
+*e. incomplete combustion
+
+5. Combustion calculations DO NOT depend on which of the following fundamental laws?
+a. Conservation of matter
+b. Conservation of energy
+c. The general gas law
+d. The law of combining masses
+*e. The gravitational law
+
+6. Combustion may be considered as the ____________________ union of the combustibles of a fuel and oxygen in the air.
+a. mechanical
+b. stoichiometric
+c. complete
+d. molecular
+*e. chemical
+
+7. During the combustion process, 24 kg of carbon will liberate:
+a. 33890 kJ of heat
+b. 81336 kJ of heat
+c. 143900 kJ of heat
+d. 222960 kJ of heat
+*e. 813360 kJ of heat
+
+8. During the combustion process, 44 kg of sulphur will liberate:
+a. 40876 kJ of heat
+b. 149116 kJ of heat
+*c. 408760 kJ of heat
+d. 557876 kJ of heat
+e. 633160 kJ of heat
+
+9. During the combustion process, 6 kg of hydrogen will liberate:
+a. 86340 kJ of heat
+b. 143900 kJ of heat
+c. 203340 kJ of heat
+*d. 557400 kJ of heat
+e. 863400 kJ of heat
+
+10. During the combustion process, the complete burning of 2 kg of carbon will produce:
+a. 2 kg of CO2
+b. 5.33 kg of CO2
+*c. 7.33 kg of CO2
+d. 10.66 kg of CO2
+e. 14.66 kg of CO2
+
+11. During the combustion process, the complete burning of 12 kg of sulphur will produce:
+a. 12 kg of SO2
+*b. 24 kg of SO2
+c. 32 kg of SO2
+d. 54 kg of SO2
+e. 108 kg of SO2
+
+12. During the combustion process, the complete burning of 4.5 kg of hydrogen will produce:
+a. 9.0 kg of H2O
+b. 12.0 kg of H2O
+c. 16.5 kg of H2O
+d. 36 kg of H2O
+*e. 40.5 kg of H2O
+
+13. During the complete combustion of 1.5 m^3 of ethane, the resulting products of combustion will be:
+a. 1.5 m^3 of CO2; 11.28 m^3 of N2; 3 m^3 of H2O
+*b. 3 m^3 of CO2; 19.76 m^3 of N2; 4.5 m^3 of H2O
+c. 3 m^3 of CO2; 11.28 m^3 of N2; 4.5 m^3 of H2O
+d. 1.5 m^3 of CO2; 19.76 m^3 of N2; 3 m^3 of H2O
+e. 3 m^3 of CO2; 11.28 m^3 of N2; 3 m^3 of H2O
+
+14. During the complete combustion of 2 kg of carbon to CO2, the resulting products of combustion will be:
+*a. 7.34 kg of CO2; 17.64 kg of N2
+b. 3.14 kg of CO2; 17.64 kg of N2
+c. 3.14 kg of CO2; 3.78 kg of N2
+d. 7.34 kg of CO2; 3.78 kg of N2
+e. 3.67 kg of CO2; 8.82 kg of N2
+
+15. During the complete combustion of 2 kg of ethane, the resulting products of combustion will be:
+a. 2 kg of CO2; 6.62 kg of N2; 3.31 kg of H2O
+b. 2.75 kg of CO2; 2.25 kg of N2; 13.24 kg of H2O
+c. 2.93 kg of CO2; 1.80 kg of N2; 12.36 kg of H2O
+d. 5.50 kg of CO2; 4.50 kg of N2; 26.48 kg of H2O
+*e. 5.86 kg of CO2; 24.72 kg of N2; 3.60 kg of H2O
+
+16. During the complete combustion of 2 kg of ethane, the resulting products of combustion will be:
+a. 2 kg of CO2; 6.62 kg of N2; 3.31 kg of H2O
+b. 2.75 kg of CO2; 2.25 kg of N2; 13.24 kg of H2O
+c. 2.93 kg of CO2; 1.80 kg of N2; 12.36 kg of H2O
+d. 5.50 kg of CO2; 4.50 kg of N2; 26.48 kg of H2O
+*e. 5.86 kg of CO2; 24.72 kg of N2; 3.60 kg of H2O
+
+17. During the complete combustion of 2 kg of sulphur to SO2, the resulting products of combustion will be:
+a. 2 kg of SO2; 3.31 kg of N2
+b. 4 kg of SO2; 3.31 kg of N2
+c. 2 kg of SO2; 6.62 kg of N2
+d. 1 kg of SO2; 1.15 kg of N2
+*e. 4 kg of SO2; 6.62 kg of N2
+
+18. During the complete combustion of 2 m^3 of methane, the resulting products of combustion will be:
+a. 1 m^3 of CO2; 7.52 m^3 of N2; 2 m^3 of H2O
+b. 2 m^3 of CO2; 13.17 m^3 of N2; 3 m^3 of H2O
+*c. 2 m^3 of CO2; 15.04 m^3 of N2; 4 m^3 of H2O
+d. 1 m^3 of CO2; 15.04 m^3 of N2; 3 m^3 of H2O
+e. 2 m^3 of CO2; 13.17 m^3 of N2; 4 m^3 of H2O
+
+19. During the complete combustion of 2 m^3 of methane, the resulting products of combustion will be:
+a. 1 m^3 of CO2; 7.52 m^3 of N2; 2 m^3 of H2O
+b. 2 m^3 of CO2; 13.17 m^3 of N2; 3 m^3 of H2O
+*c. 2 m^3 of CO2; 15.04 m^3 of N2; 4 m^3 of H2O
+d. 1 m^3 of CO2; 15.04 m^3 of N2; 3 m^3 of H2O
+e. 2 m^3 of CO2; 13.17 m^3 of N2; 4 m^3 of H2O
+
+20. During the complete combustion of 2.5 kg of carbon to CO2, the resulting products of combustion will be:
+*a. 9.18 kg of CO2; 22.05 kg of N2
+b. 3.67 kg of CO2; 8.82 kg of N2
+c. 9.18 kg of CO2; 8.82 kg of N2
+d. 88.82 kg of CO2; 22.05 kg of N2
+e. 3.67 kg of CO2; 22.05 kg of N2
+
+21. During the complete combustion of 3 kg of hydrogen to H2O, the resulting products of combustion will be:
+a. 9.0 kg of H2O; 26.48 kg of N2
+b. 27.0 kg of H2O; 26.48 kg of N2
+c. 9.0 kg of H2O; 79.44 kg of N2
+*d. 27.0 kg of H2O; 79.44 kg of N2
+e. 79.44 kg of H2O; 27.0 kg of N2
+
+22. In order to burn 1 kg of carbon, how much oxygen would be required?
+a. 3.0 kg
+b. 2.0 kg
+*c. 2.6 kg
+d. 3.5 kg
+e. 4.0 kg
+
+23. Oxygen accounts for what percentage of dry atmosphere air by volume:
+a. 16 %
+b. 18 %
+c. 20 %
+*d. 21 %
+e. 23 %
+
+24. Proximate analysis gives the percentages by mass of:
+a. volatile matter, ash, moisture and nitrogen
+b. volatile matter, ash, sulphur and oxygen
+c. volatile matter, ash, moisture and sulphur
+d. volatile matter, ash, oxygen and carbon
+*e. volatile matter, ash, moisture and carbon
+
+25. Proximate analysis is:
+a. the determination of composition of a fuel into its chemical constituents
+b. used only on solid fuels such as coal
+*c. the determination of composition of a fuel by mechanical means
+d. required of fuel in order to determine the burning qualities
+e. carried out in an oven at various temperatures
+
+26. Stoichiometic quantities refer to:
+*a. the exact proportion of oxygen and a combustible
+b. combustible elements
+c. excess amount required for complete combustion
+d. theoretical minimum of excess air
+e. the exact masses of each combustible in the fuel
+
+27. The amount of excess air provided should be:
+a. approximately 2% above the required amount
+*b. just enough to burn the fuel completely
+c. determined from the fuel composition
+d. sufficient to completely burn the fuel and provide excess to prevent an explosive condition
+e. the same for all conditions and fuels
+
+28. The heating value of a fuel is determined by:
+a. calculation made from the fuel analysis
+b. experimentally by determining the required oxygen
+c. by weighing the products of combustion
+*d. utilizing a calorimeter
+e. conducting a complicated lab experiment
+
+29. The higher heating value of a fuel is:
+a. the heat released per kg of fuel in the presence of excess oxygen
+*b. the total amount of heat produced including the latent heat of vaporization
+c. the heat produced by the combustion of hydrogen into water vapor
+d. the heat content including the vaporization of the water contained in the fuel
+e. the total amount of heat produced excluding the latent heat of vaporization
+
+30. The lower heating value of a fuel is:
+*a. the total amount of heat minus the latent heat of any water vapor formed
+b. the thermo chemical heat of water vapor
+c. the total heat liberated by a fuel at standard conditions
+d. the lesser of heat values between gaseous and solid fuels of the same substance
+e. the total amount of heat produced excluding the latent heat of vaporization
+
+31. The standard conditions of temperature and pressure are:
+*a. 101 kPa at 0°C
+b. 101 kPa at 32°C
+c. 100 kPa at 30°C
+d. 103 kPa at 0°C
+e. 103 kPa at 30°C
+
+32. The term mol refers to:
+a. the atomic mass of a substance
+*b. an amount of a substance equal to its molecular mass expressed in grams
+c. the molecular mass of combustible elements
+d. the small particles making up all substances
+e. the mass contained within the nucleus of an atom
+
+33. The volume of gas occupied by a mole of a substance is:
+a. 10.1 m^3
+b. 15.3 m^3
+*c. 22.4 m^3
+d. 32.3 m^3
+e. 101 m^3
+
+34. Ultimate analysis gives the composition of a fuel in percentages. What is not taken into account in this type of analysis?
+a. oxygen
+b. ash
+c. nitrogen
+*d. moisture
+e. soot
+
+35. Ultimate analysis is needed for the computation of ____________________ requirements, weight of products of combustion and heat losses on boiler tests.
+a. ignition
+b. excess air
+c. furnace
+d. flue gas
+*e. combustion air
+
+36. Water vapor is one of the products of combustion for all fuels which contain ____________________.
+a. sulphur
+*b. hydrogen
+c. carbon
+d. carbon dioxide
+e. nitrogen
+
+37. What is the actual mass of air required to burn 1 kg of hydrogen to H2O if the process occurs will 35% excess air?
+a. 10.8 kg
+b. 15.51 kg
+c. 23.27 kg
+d. 34.48 kg
+*e. 46.55 kg
+
+38. What is the actual mass of air required to burn 1 kg of carbon to CO2 if the process occurs will 35% excess air?
+a. 1.80 kg
+b. 3.61 kg
+c. 5.75 kg
+d. 7.76 kg
+*e. 11.49 kg
+
+39. What is the actual mass of air required to burn 1 m^3 of methane, if the process occurs with 15% excess air?
+a. 2.30 kg
+b. 2.74 kg
+c. 9.52 kg
+*d. 10.95 kg
+e. 16.67 kg
+
+40. What is the mass of excess air required to burn 2.4 kg of carbon to CO2 if there is 40% excess air present?
+a. 13.8 kg
+b. 16.09 kg
+c. 27.58 kg
+*d. 38.61 kg
+e. 82.75 kg
+
+41. What is the theoretical mass of air required to burn 1 kg of coal with an analysis of 85 % Carbon, 7 % Hydrogen, 3 % Oxygen, and the remainder ash?
+a. 9.37 kg
+b. 12.16 kg
+c. 18.74 kg
+*d. 22.74 kg
+e. 24.32 kg
+
+42. What is the theoretical mass of air required to burn 1 kg of hydrogen to H2O?
+a. 4.31 kg
+b. 5.75 kg
+c. 11.49 kg
+d. 17.24 kg
+*e. 34.48 kg
+
+43. What is the theoretical mass of air required to burn 1 m^3 of methane?
+a. 2.0 kg
+b. 2.38 kg
+c. 3.5 kg
+d. 4.31 kg
+*e. 9.52 kg
+
+44. What is the theoretical mass of air required to burn 1 m^3 of carbon monoxide?
+a. 1.33 kg
+b. 2.46 kg
+c. 2.67 kg
+*d. 5.75 kg
+e. 11.49 kg
+
+45. What is the theoretical mass of air required to burn 1 kg of carbon to CO2?
+a. 2.46 kg
+b. 2.67 kg
+c. 4.31 kg
+d. 5.75 kg
+*e. 11.49 kg
+
+46. What is the theoretical mass of air required to burn 1 kg of sulphur to SO2?
+a. 2.46 kg
+*b. 4.31 kg
+c. 5.75 kg
+d. 17.24 kg
+e. 34.48 kg
+
+47. What is the theoretical mass of air required to burn 1 m^3 of ethane?
+a. 2.68 kg
+b. 3.5 kg
+c. 4.31 kg
+d. 9.52 kg
+*e. 16.67 kg
+
+48. When calculating the heating value of a fuel using the ultimate analysis, the calculations can be performed using the following combustible materials:
+a. carbon and hydrogen
+*b. carbon, hydrogen and sulphur
+c. carbon, nitrogen and sulphur
+d. carbon, hydrogen, oxygen and sulphur
+e. carbon, hydrogen, oxygen and nitrogen
+
+49. Which formula is used to calculate the heating value of oil and coal?
+*a. Dulong's formula
+b. Ultimate analysis formula
+c. Molecular formula
+d. Avogadro's formula
+e. Proximate analysis formula
+
+50. With good combustion, an analysis of the flue gas will show:
+a. high oxygen and carbon dioxide, low carbon monoxide
+b. high oxygen and carbon monoxide, low carbon dioxide
+c. high oxygen and carbon dioxide, high carbon monoxide
+*d. low oxygen and carbon monoxide, high carbon dioxide
+e. low oxygen, high carbon dioxide and carbon monoxide
+
+51. Combustion is defined as:
+a. the burning of a fossil fuel
+*b. the rapid chemical combination of oxygen and combustible elements of a fuel
+c. the release of heat due to the expansion of steam
+d. the endothermic reaction of oxygen and a combustible substance
+e. the release of heat energy due to the chemical reaction of the elements in the fuel
+
+
+Chapter 6
+
+1. A balanced draft boiler requires:
+a. a forced draft fan only
+b. a natural chimney draft only
+c. both an induced draft and natural draft
+*d. both a forced draft and induced draft fans
+e. a very high chimney only
+
+2. A classifier is a device:
+a. to determine grades of coal
+b. that separates coal by moisture content
+*c. to separate out oversize coal particles
+d. that screens coal prior to entering the pulverizer
+e. recirculates oversized particles
+
+3. A clinker grinder is:
+a. used to break up oversize coal at the mine
+b. located just before the pulverizer
+c. used to break up coal previously heated
+*d. used to break up ash slag
+e. used to crash large pieces coal
+
+4. A _______________ is an intermittent type of bottom ash handling system.
+a. cyclone separator
+*b. water impounded hopper system
+c. filter baghouse
+d. submerged chain conveyor
+e. electrostatic precipitator
+
+5. A ____________________, driven by a motor located on the mill top, serves to screen the discharging coal and return oversize particles.
+*a. classifier
+b. pulverizer
+c. sluice gate
+d. tube mill
+e. stoker
+
+6. A/an ____________ installation used a forced draft fan and an induced draft fan to tall stack to maintain the furnace pressure slightly below atmospheric pressure.
+a. natural draft
+b. positive draft
+c. forced draft
+*d. balanced draft
+e. induced draft
+
+7. All impact type mills for pulverizing coal: 
+ 1. are low-speed mills 
+ 2. contain relatively little coal when in operation 
+ 3. have low maintenance costs 
+ 4. are high-speed mills 
+ 5. use hammers or pegs to break the coal
+a. 1, 2, and 3
+b. 1, 2 and 4
+c. 1, 2, and 3
+d. 1, 2, 3 and 4
+*e. 2, 4, and 5
+
+8. Arches play a primary role in combustion in:
+a. pulverized furnaces
+b. gas fired furnaces
+*c. stoker fired furnaces
+d. oil fired furnaces
+e. fluidized bed furnaces
+
+9. As the furnace size increases, the volume increases as the cube, but the wall area increases only as the square of the linear dimensions. In furnace design, this is significant because:
+a. the furnace must have a larger cross-section relative to its height
+*b. the heat release may become to large for the available wall area
+c. it requires the use of excessive convection-heating surfaces
+d. the heat release may become too small for the available wall area
+e. it produces lower convection zone temperatures
+
+10. As the furnace size increases, the volume increases as the cube, but the wall area increases only as the square of the linear dimensions. In furnace design, this can be compensated for by:  
+ 1. adding a centre wall of heat absorbing tubes  
+ 2. making the furnace of large cross-section relative to its height  
+ 3. making the furnace of small cross-section relative to its height  
+ 4. dispensing with the convection-heating surface  
+ 5. increasing the convection-heating surface.
+a. 1, 2, and 3
+*b. 1, 3, and 4
+c. 1, 3, and 5
+d. 1, 2, and 4
+e. 1, 4, and 5
+
+11. As the furnace size increases, the volume increases as the cube, but the wall area increases only as the square of the linear dimensions. In furnace design, this can be compensated for by:  
+ 1. adding a centre wall of heat absorbing tubes  
+ 2. making the furnace of large cross-section relative to its height  
+ 3. making the furnace of small cross-section relative to its height  
+ 4. dispensing with the convection-heating surface  
+ 5. increasing the convection-heating surface.
+a. 1, 2, and 3
+*b. 1, 3, and 4
+c. 1, 3, and 5
+d. 1, 2, and 4
+e. 1, 4, and 5
+
+12. Ash and residue from the combustion of solid fuels are discharged at 4 different points in the boiler flue gas stream, including:  
+ 1. the furnace bottom  
+ 2. the boiler back pass  
+ 3. the economizer  
+ 4. the air heater  
+ 5. the particulate collection device
+a. 1, 2, and 3
+b. 1, 2, 3 and 4
+c. 1, 2, 3 and 5
+d. 1, 2, 3 and 5
+*e. 1, 2, 4, and 5
+
+13. Atmospheric burners are characterized by:
+a. the amount of secondary air available is fixed
+b. secondary air is drawn through the center
+*c. their ability to aspirate part of the air for combustion
+d. the pressure of the gas supplied
+e. tertiary air being drawn through the center
+
+14. Boiler ash:
+a. is often referred to as fly ash
+*b. is removed from the furnace bottom
+c. is different from coarse ash
+d. is removed carried off with the flue gases
+e. must be separated from the flue gases
+
+15. Boilers operating with both forced and induced draft use the FD fan to:
+*a. push combustion air into the furnace
+b. push combustion air up the stack
+c. draw combustion air up the stack
+d. push combustion gases into the furnace
+e. control steam temperature and furnace absorption rates
+
+16. Combustion should be completed within the furnace to:
+a. to avoid high excess air percentages
+b. to prevent heat from being reflected by the suspended arches
+*c. avoid excessive temperatures in the convection sections
+d. to ensure superheat temperatures do not become excessive
+e. to prevent the formation of ash slag in the first row of the superheater.
+
+17. Combustion should be completed within the furnace to:
+a. to avoid high excess air percentages
+b. to prevent heat from being reflected by the suspended arches
+*c. avoid excessive temperatures in the convection sections
+d. to ensure superheat temperatures do not become excessive
+e. to prevent the formation of ash slag in the first row of the superheater.
+
+18. Doors on pressurized furnaces must be provided with ____________________ devices to prevent flames or hot gases from blowing out.
+a. sealing
+b. cooling
+c. depressurizing
+d. vibration dampening
+*e. aspirating
+
+19. Economizer ash:
+*a. should be removed continuously
+b. is frequently made up of fine particles
+c. is generally non combustible
+d. should always be removed into water holding tanks
+e. is removed periodically by air blowing
+
+20. For induced draft the fans generally used are:
+a. backward curved
+b. backward curved airfoil
+*c. forward curved or flat bladed
+d. inclined
+e. multi-stage airfoil
+
+21. Furnace proportioning must consider: 
+ 1. time required for combustion 
+ 2. radiant heat-absorbing area 
+ 3. produces increased turbulence in the combustion zone 
+ 4. gas temperature leaving the furnace
+a. 1, 2, and 3
+b. 1 and 2 only
+*c. 1, 2, and 4
+d. 1 and 4 only
+e. 1, 3, and 4
+
+22. If the premix percentage of air is low:
+a. the flame is generally long and pale blue
+*b. secondary air must be fed under forced conditions
+c. the flames usually contain a greenish inner core
+d. aspiration in the burners is low
+e. secondary air must not be fed to the burners
+
+23. In a chain grate stoker-fired furnace, suspended arches are used to reflect ____________________ heat.
+a. convective
+b. conductive
+*c. radiant
+d. residual
+e. primary
+
+24. In an atmospheric gas burner, if the burner-port size is fixed the nature of the burning depends largely on:
+a. the amount of energy in the low-pressure gas stream
+b. the number of gas ports
+*c. the amount of primary air
+d. the amount secondary air
+e. the shape of the burner ring
+
+25. In order to increase heat absorption in the furnace:
+a. soot blowers are operated more often
+*b. a center wall of tubes may be added
+c. tubes are made larger
+d. increases in convection heating surfaces are made
+e. tubes are made smaller
+
+26. In order to increase the load range of mechanical atomizing burners:
+*a. the rate of oil flowing in the return line is controlled
+b. steam is used to preheat the oil
+c. the oil is pumped to the burners at higher pressure
+d. the oil has a portion of air premixed before entering the nozzle
+e. the oil is pumped to the burners at low pressure
+
+27. In order to promote combustion within stoker fired furnaces:
+a. furnaces are operated under pressure
+*b. suspended arches are placed at the front and the rear
+c. water cooled walls surround the furnace
+d. temperatures are kept below the ash slagging temperature
+e. suspended arches are placed at the front only
+
+28. In refractory tunnel burners:
+a. the flame can be made luminous for high heat transfer
+b. air is drawn in by aspiration
+c. violent agitation results in long mixing tubes
+d. sectional burner heads mix the air
+*e. the flame can be luminous for high heat transfer
+
+29. In stoker-fired boilers, ash and dust are produced in the proportions of:
+a. 20% coarse ash; 80% dust
+b. 40% coarse ash; 60% dust
+c. 60% coarse ash; 40% dust
+d. 70% coarse ash; 30% dust
+*e. 80% coarse ash; 20% dust
+
+30. Induced draft fans must be designed to resist both corrosion and ____________________ when handling dust laden gas.
+a. vibration
+b. temperature
+c. high speeds
+*d. erosion
+e. low speeds
+
+31. Large stand-alone draft fans used to provide combustion air to a boiler furnace are:
+a. large propeller fans
+*b. centrifugal fans, usually of squirrel-cage design
+c. axial fans of impeller design
+d. multi-stage centrifugal fans
+e. multi-stage axial fans
+
+32. Large water cooled coal fired furnace are sized:
+a. so that the heat release functions as a cube of the volume
+b. so that an adequate supply of oxygen can be maintained
+c. depending upon the amount of heat absorbing area is available
+*d. so that the gas temperature passing over the superheater will not cause excessive slagging of the ash
+e. so that the gas temperature passing over the superheater will not be too low
+
+33. Mechanical atomization uses oil ____________________ to break down the oil.
+*a. pressure
+b. steam
+c. temperature
+d. air
+e. oscillation
+
+34. Mechanical atomizing burners:
+a. are suitable only for low grade oils
+b. force oil through cone shaped nozzles
+c. pump oil through narrow slots tangent to a swirl chamber
+*d. have a narrow load capacity range
+e. are suitable for low viscosity oils
+
+35. Most furnaces are operated at below atmosphere:
+*a. to permit the opening of furnace observation doors
+b. to provide closer conditions approaching ideal combustion
+c. increases the heat absorbency of the walls
+d. to increase the heat transfer in the radiant zone
+e. to increase air leakage into the furnace
+
+36. Most furnaces operate at a pressure  ____________________ atmospheric pressure.
+*a. slightly below
+b. slightly above
+c. equal to
+d. well above
+e. well below
+
+37. Most furnaces operate at pressures slightly below atmospheric pressure. This:  
+ 1. prevents local overheating due to furnace gas leakage  
+ 2. produces a gas temperature entering the first tube-row of the superheater which will not cause excessive slagging of the ash  
+ 3. produces increased turbulence in the combustion zone  
+ 4. permits the opening of furnace observation or access doors without serious danger
+a. 1, 2, and 3
+b. 1 and 2 only
+c. 1, 2, and 4
+*d. 1 and 4 only
+e. 1, 3, and 4
+
+38. On arrival in the ____________________, the ash is propelled by high pressure water from a succession of sluice nozzles.
+a. furnace
+b. economizer
+*c. sluiceway
+d. baghouse
+e. flue gas stack
+
+39. Primary air fans on coal-fired boilers supply pulverizers with air needed to:  
+ 1. pulverize the coal  
+ 2. dry the coal  
+ 3. transport the coal to the boiler  
+ 4. remove combustion gases from the furnace
+a. 1, 2, and 3
+b. 1 and 2 only
+c. 1, 2, and 4
+d. 1 and 3 only
+*e. 2 and 3 only
+
+40. Pure ____________________ burning is free from soot and smoke but yields a less radiant flame.
+a. hydrogen
+b. carbon
+c. heavy oil
+d. bunker-C
+*e. hydroxylation
+
+41. Refractory tunnels aid in:
+a. radiant heat transfer
+b. turbulent mixing of the fuel and air
+c. creating draft
+*d. heating the mixture for ignition
+e. admitting primary air to the furnace
+
+42. Single port atmospheric burners
+a. often suffer from poor flame propagation
+*b. can be grouped into large banks
+c. uses air energy to draw in the gas
+d. do not require low gas pressure cut off valves
+e. are separated by baffles into small banks
+
+43. Smoke, dust and hot gases may puff out of the cracks and gaps in the furnace wall if:
+a. the remains balanced for too long
+b. the furnace pressure goes slightly below atmospheric pressure
+c. the furnace pressure drops to zero
+d. the forced draft fan fails
+*e. the furnace pressure goes slightly above atmospheric pressure
+
+44. Suspended arches are placed at the front of the grate to:
+a. absorb radiant heat from the fuel
+b. assist in the burning of the fuel completely before it goes into the ashpit
+c. create turbulence in the combustion gas zone
+*d. heat the incoming fuel prior to ignition
+e. to assist in proper furnace sizing
+
+45. Suspended arches are placed at the rear of the grate to:
+a. absorb radiant heat from the fuel
+b. create turbulence in the combustion gas zone
+c. heat the incoming fuel prior to ignition
+d. to assist in proper furnace sizing
+*e. assist in the burning of the fuel completely before it goes into the ashpit
+
+46. The ball mill grinds coal by directing the coal flow though a ball race consisting of:
+a. 1 grinding ring and a set of steel balls
+b. 2 grinding rings and 2 sets of steel balls
+c. 2 grinding rings and a set of ceramic balls
+*d. 2 grinding rings and a set of cast iron balls
+e. 2 grinding rings and a set of steel balls
+
+47. The flow and temperature of air and flue gases can be controlled by:
+a. gas recirculation fans
+b. superheaters
+*c. dampers
+d. forced draft fans
+e. induced draft fans
+
+48. The forced draft fan is located:
+a. in the breeching behind the furnace so that it discharges air under a positive pressure into to the furnace for combustion
+b. in the breeching behind the furnace so it draws air into the boiler
+c. in the front of the furnace so that it discharges air under a negative pressure to the furnace for combustion
+d. in the breeching behind the furnace so that it discharges air under a negative pressure to the furnace for combustion
+*e. in the front of the furnace so that it discharges air under a positive pressure to the furnace for combustion
+
+49. The majority of bottom ash and mill reject systems use ____________________ pumps instead of centrifugal pumps.
+a. centrifugal
+b. reciprocating
+c. vane
+d. gear
+*e. jet
+
+50. The purpose of the front arch in a furnace:
+*a. is to heat the fuel prior to ignition
+b. is to provide the heat in order to ignite the fuel
+c. reflect conductive heat back to the fuel bed
+d. create turbulence flow of the entering air
+e. is to heat the fuel ignition
+
+51. The purpose of water impounding bottom ash is:
+*a. to fracture large pieces of slag by quenching effect
+b. to cool the slag so that it can be handled
+c. to prevent spontaneous combustion of the iron sulphides
+d. allow for the ash to be removed in larger pieces
+e. to prevent the large pieces from breaking up
+
+52. The requirements for a forced draft fan are best satisfied generally by:
+a. forward inclined fans
+b. backward curved fans
+*c. airfoil fans
+d. straight radial fans
+e. axial flow fans
+
+53. The requirements of forced draft fans are calculated from the fuel fired and the ____________________.
+a. steam flow
+b. steam pressure
+c. steam temperature
+d. theoretical air
+*e. excess air
+
+54. The shape of a boiler furnace must take into account:
+a. firing method
+b. gas temperature entering the first tube-row of the superheater
+*c. radiant heat-absorbing area
+d. time required for combustion
+e. placement of the centre wall of heat-absorbing tubes
+
+55. The steam pressure required for atomizing burners generally falls between:
+a. 300 - 600 kPa
+*b. 500 - 1000 kPa
+c. 1000 - 1200 kPa
+d. 1200 - 1500 kPa
+e. 1500 - 2000 kPa
+
+56. The term ____________________ draft is indicative of an absolute furnace pressure higher than that of the atmosphere.
+a. induction
+*b. forced
+c. induced
+d. natural
+e. balanced
+
+57. The tube mill is particularly suitable for grinding ____________________ and similar fuels.
+a. bituminous
+b. lignite
+c. sub-bituminous
+d. wood chips
+*e. anthracite
+
+58. To provide safe operation, ignition of a gas burner:
+*a. should remain close to the wall of a burner
+b. does not require mixing of air and gas in the throat
+c. requires gas pressures of at least 100 kPa
+d. requires 25% excess air
+e. should be at the center of the burner
+
+59. Units designed to operate with balanced furnace draft or without a forced draft fan require an induced draft fan to:
+a. control furnace heat absorption rates
+b. push air through the combustion air supply system into the furnace
+c. dry the coal and transport it to the boiler
+d. provide overfire air to the burner
+*e. move the gaseous products of combustion
+
+60. ______________ is the movement of air and gases of combustion from a point of high pressure to a point of lower pressure.
+a. Expansion
+b. Scrubbing
+c. Combustion
+d. Regeneration
+*e. Draft
+
+61. _______________ is the pushing of combustion air into the furnace to combine with the fuel for combustion.
+a. natural draft
+b. induced draft
+*c. forced draft
+d. pulverizing
+e. recirculation
+
+62. ___________________ is readily marketable for construction projects.
+a. flyash
+b. pulverized coal
+c. slag
+d. sluice water
+*e. Coarse ash
+
+63. Stoker firing is more economical for steam generating units of capacity less than:
+a. 25,000 kg
+*b. 45,000 kg
+c. 65,000 kg
+d. 75,000 kg
+e. 85,000 kg
+
+
+Chapter 7
+
+1. A fan interlock is activated by a _________ pressure proportional to air flow through the boiler.
+a. high
+b. low
+c. constantly changing
+d. small
+*e. differential
+
+2. A major advantage of a parallel control system is that it:
+a. ensures a proper air-fuel ratio at all times
+*b. offers a greater response to load changes
+c. eliminates the possibility of explosions when air flows fail
+d. eliminates carrying excess air for long periods of time
+e. eliminates insufficient air flow for long periods of time
+
+3. A principle element for detecting the presence of a flame is the __________ rod
+*a. flame
+b. lead sulphide
+c. photo electric
+d. ultraviolet
+e. flicker
+
+4. Boiler combustion controls are classed as:
+a. pneumatic and electric
+b. fuel flow and air flow
+c. air-flow and fuel-flow
+d. pressure demand
+*e. parallel and series
+
+5. Boiler combustion controls are classed as:
+a. pneumatic and electric
+b. fuel flow and air flow
+c. air-flow and fuel-flow
+d. pressure demand
+*e. parallel and series
+
+6. Fuel fee and air flow rates must be proportional to the load.
+a. when using on-off control
+b. so that steam flow will not change
+*c. to hold steam pressure constant
+d. every time the boiler is switched to manual control
+e. especially when steam production comes from more than one boiler
+
+7. Jackshaft combustion control is generally found on
+a. pulverized coal fired steam generators
+*b. small boilers only
+c. most large gas fired industrial boilers
+d. solid fuel fired utility boilers
+e. oil fired industrial boilers
+
+8. Lead Sulfide cells:
+a. have the property of increasing in resistance when exposed to radiation
+b. reacts to all wavelengths of light
+c. emit electrons when subjected to heat
+d. are most sensitive to red and infrared wavelengths of light
+*e. decreases in resistance when exposed to radiation
+
+9. Metering control is a further development of _________ control
+a. on – off
+*b. positioning
+c. jackshaft
+d. single point
+e. manual
+
+10. Modulating combustion controls for industrial boilers are subdivided into the following two basic classes
+a. pressure and flow
+b. single point and jackshaft
+c. on and off
+d. low fire and high fire
+*e. positioning and meeting
+
+11. Most control systems regulate combustion air
+*a. according to the master controller
+b. to maintain desired furnace pressure
+c. at an appropriate excess quantity
+d. to balance furnace pressure and draft
+e. based on steam flow
+
+12. Most furnace explosions occur:
+a. when the boiler is producing maximum NOx
+b. stopping or decreasing fuel feed with loss of ignition
+c. during the switching of multiple fuels
+d. when boilers are operated without adequate air
+*e. during start up or lighting off
+
+13. Oil flames are generally monitored by:
+a. flame electrodes
+*b. photocells
+c. flame rectifiers
+d. electrical impedance detectors
+e. ultraviolet sensors
+
+14. On-off control systems:
+a. cannot be modified to operate outside upper and lower limits
+b. are the most efficient method for small heating units
+*c. are found only on firetube and small watertube boilers
+d. allow the boiler to provide steam during off periods due to the heat still present in the furnace before it cools
+e. vary fuel and air addition with variation of steam pressure
+
+15. Parallel control is used primarily on:
+a. steam generators utilizing suspension burning
+*b. steam generators burning solid fuels on a fuel bed
+c. steam generators that burn multiple fuels
+d. gas fired generators
+e. steam generators burning oil only
+
+16. Positional control systems
+a. are commonly used for small heating boilers
+b. balance steam flow with the firing rate
+c. are sensitive to both steam and furnace pressure
+d. operate by setting the fuel and air supplies after steam pressure
+*e. presume a straight line relationship between positioning controls and actual flows of fuel and air
+
+17. Steam flow – air flow control systems are applicable to installations where fuel is burned
+a. manually
+b. on a grate
+*c. in suspension
+d. as a solid
+e. unsafely
+
+18. Steam pressure is a satisfactory way of controlling
+a. steam flow
+*b. fuel flow
+c. air flow
+d. combustion completeness
+e. water level
+
+19. The erosive nature of pulverized coal makes the __________ a poor choice for flame detection for this fuel.
+a. UV detector
+b. lead-sulphide cell
+*c. flame rod
+d. cadmium sulphide cell
+e. infrared detector
+
+20. The flame flicker method of monitoring a boiler flame
+a. is not reliable enough to be used in a large boiler
+*b. is used in coal fired boilers
+c. is the new standard for gas fired burner management control
+d. is considered too outdated for modern boiler reliability
+e. is only used with small heating boilers
+
+21. The infrared flame detector cell contains
+a. two electrodes  ------ one of lead, the other of sulphide
+b. two electrodes surrounded by gaseous lead sulphide
+*c. a photoresistor composed of lead sulphide
+d. lead sulphide electrodes surrounded by helium
+e. an electrolyte paste of sulphide between two lead elctrodes
+
+22. The main property of a lead-sulphide cell is that when it is exposed to radiation of certain wavelengths of light
+a. its electrical resistance increases
+*b. its electrical resistance decreases
+c. it produces more voltage
+d. it produces less voltage
+e. it ionizes more gases
+
+23. The most important burner control function is to:
+a. start and stop burners as required
+*b. prevent furnace or pulverizer explosions
+c. maintain efficient burner operation
+d. reduce the necessity of manual operation
+e. regulate steam pressure
+
+24. The most satisfactory method of controlling all types of fuel feed is by:
+a. air flow
+*b. steam pressure
+c. steam flow
+d. ratio control
+e. manual control
+
+25. The type of flame scanner that can be affected by the detection of an ignitor spark is the
+a. flame rod
+b. rectifying photocell
+*c. ultraviolet detector
+d. lead sulphide cell
+e. infrared detector
+
+26. The type of flame sensor that would normally be used on a pulverized coal fired multiburner boiler is
+a. a potassium sulphide detector
+*b. a flame flicker frequency detector
+c. an ultraviolet scanner
+d. a photodiode detector
+e. silicon detector
+
+27. The type of flame sensor that would normally be used on a pulverized coal fired multiburner boiler is
+a. a potassium sulphide detector
+*b. a flame flicker frequency detector
+c. an ultraviolet scanner
+d. a photodiode detector
+e. silicon detector
+
+28. Ultraviolet detectors are advantageous in that
+a. infrared light is not emitted from the flame
+b. infrared light is harder to detect
+*c. UV radiation is not emitted from hot bodies
+d. UV sensors are responsive over a wide band of light
+e. initial cost is about half of the cost of infrared sensors
+
+29. Ultraviolet flame sensors are best suited to monitor __________ flames.
+a. heavy oil
+*b. natural gas
+c. pulverized coal
+d. stoker coal
+e. oil and pulverized coal
+
+30. UV tubes use filament made of:
+a. molybdenum
+*b. tungsten
+c. cadmium
+d. silver
+e. copper
+
+
+Chapter 8
+
+1. At what temperature in °C do you get oxygen ion migration in a fuel-cell oxygen analyzer?
+a. 750
+b. 800
+*c. 850
+d. 700
+e. 650
+
+2. For an environmental monitoring system, what is considered out of control for an analyzer?
+a. If drift exceeds once the amount allowed in the performance specifications
+*b. If drift exceeds twice the amount allowed in the performance specifications
+c. If drift exceeds 3 times the amount allowed in the performance specifications
+d. If drift exceeds 4 times the amount allowed in the performance specifications
+e. If drift exceeds 5 times the amount allowed in the performance specifications
+
+3. For an environmental monitoring system, what is the minimum necessary for the system to be considered unavailable?
+a. Full system down for extended period
+*b. Quality data is not assured from all of the analyzers
+c. Half the analyzers not in operation for half the required time
+d. One quarter of the analyzers not in operation for all the time required
+e. Full system down for 30% of the required time
+
+4. How are emission limits often expressed?
+a. Specific target ranges against production rate with no time requirements
+*b. Average over unit period of time
+c. Maximum highs or lows only
+d. Fixed values for all production outputs
+e. Accumulated maximums with no specific timeframe
+
+5. How are Oxides of nitrogen measured for reporting and environmental monitoring purposes?
+a. Concentration only in units mass per unit volume
+b. Mass flow only as absolute mass produced per unit time
+c. Concentration only measured by Opacity
+d. Mass flow only as measured by velocity
+*e. Concentration in units mass per unit volume and mass flow in mass per unit volume
+
+6. How are solids and liquids entrained in stack gas normally measured in North America?
+a. Unit mass per unit volume of stack gases
+b. Unit weight per unit of mass of stack gases solids
+*c. Opacity
+d. Tubidity
+e. Conductivity
+
+7. How are waste water plant environmental permits determined?
+a. Specific to the province the plant is located in.
+b. Industry based for the output of the type of plant with national permit settings
+*c. Specific to the regulatory jurisdiction (s) that the plant is located in
+d. National federal standards applied to all industry of the same output
+e. National federal standards for the type of contaminants being discharged
+
+8. How is Carbon dioxide measured for reporting and environmental monitoring purposes?
+*a. Fuel consumption and carbon content of fuel
+b. Mass flow only as absolute mass produced per unit time
+c. Concentration only measured by Opacity
+d. Mass flow only as measured by velocity
+e. Concentration in units mass per unit volume and mass flow in mass per unit volume
+
+9. How is data from the DAHS of an environmental monitoring system initially presented to operating staff?
+a. Long term trends
+b. As various averages
+*c. In Real-time
+d. As alarm settings only to identify when out of compliance
+e. In paper charts as an interpreted average indication
+
+10. How is NOx mass flow rate measured?
+a. Multi-gas analyzing flowmeter
+*b. Calculated from NOx concentration and total stack gas flow rate
+c. SO2 analyzing flowmeter
+d. Measured with NOx in combined flowmeter
+e. Determined using opacity spectrometer calibrated for SO2
+
+11. How is SO2 mass flow rate measured?
+a. Multi-gas analyzing flowmeter
+*b. Calculated from SO2 concentration and total stack gas flow rate
+c. SO2 analyzing flowmeter
+d. Measured with NOx in combined flowmeter
+e. Determined using opacity spectrometer calibrated for SO2
+
+12. How is Sulphur dioxide measured for reporting and environmental monitoring purposes?
+a. Concentration only in units mass per unit volume
+b. Mass flow only as absolute mass produced per unit time
+c. Concentration only measured by Opacity
+d. Mass flow only as measured by velocity
+*e. Concentration in units mass per unit volume and mass flow in mass per unit volume
+
+13. How much of the mercury produced by humans is emitted by coal-fired electric generating plants according to the EPA?
+a. 10%
+b. 20%
+*c. 33%
+d. 50%
+e. 66%
+
+14. If the environmental monitoring system availability is compromised for a reporting period, what must be done?
+a. A report sent to the quality department for further analysis
+*b. Regulatory authorities made aware of the situation
+c. Maintenance staff notified so preventative measures can be reviewed
+d. Operation staff notified so reports can be backfilled with appropriate data
+e. Senior management notified at the next quarterly meeting so they are aware of the situation
+
+15. In a fuel-cell oxygen analyzer, oxygen ions move in what way?
+a. From sample side to reference side
+*b. From reference side to sample side
+c. From reference and sample sides to independent chamber
+d. Migrate within the gas in the reference side creating a differential pressure
+e. Migrate within the gas in the sample side creating a differential pressure
+
+16. In Canada, how long can back fill data, such as pre-determined mass balance correlation between emissions and plant load be used?
+a. 84 hours
+*b. 168 hours
+c. 42 hours
+d. 21 hours
+e. 150 hours
+
+17. In the diagram, the CEMS at A is considered of what category? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_08_01.jpg]
+*a. In situ
+b. Pneumatic
+c. Digital
+d. Extractive
+e. Manual
+
+18. In the diagram, the CEMS at B is considered of what category? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_08_01.jpg]
+a. In situ
+b. Pneumatic
+c. Digital
+*d. Extractive
+e. Manual
+
+19. In the diagram, what type of averaging is illustrated? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_08_05.jpg]
+a. 15 hour block average
+b. 6 hour block average
+c. 3 hour block average
+d. 15 hour rolling average
+*e. 3 hour rolling average
+
+20. In the diagram, what type of averaging is illustrated? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_08_05.jpg]
+a. 15 hour block average
+b. 6 hour block average
+c. 3 hour block average
+d. 15 hour rolling average
+*e. 3 hour rolling average
+
+21. Name the two categories of CEMS?
+a. Extractive and pneumatic
+b. In-situ and digital
+c. Pneumatic and digital
+*d. Extractive and in-situ
+e. In-situ and pneumatic
+
+22. What are the implications of non-compliance with CEMS regulations and licenses?
+a. A warning or review of the standards
+b. Penalties for the company involved only
+c. Penalties for the individuals involved only
+*d. Penalties for the company and individuals involved
+e. A review of the standards so that can be changed to ensure the company stays in compliance
+
+23. What are the solids and liquids entrained in the stack emissions other than pure water called?
+a. Opacity Particles
+*b. Particulate Matter
+c. Positive Matter
+d. Dissolvable Emissions
+e. Solid Particulate
+
+24. What can anerobic bacteria add to the water when it consumes organic materials?
+a. Oxygen
+b. Nitrogen
+c. Carbon MoNOxide
+*d. Hydrogen Sulphide
+e. Algae
+
+25. What causes the comparative difference between a COD and BOD test level?
+a. Biodegradable contaminants that oxidize in a water body by consuming oxygen directly
+b. Biodegradable contaminants that oxidize in a water body and release oxygen directly
+*c. Non-biodegradable contaminants that oxidize in a water body by consuming oxygen directly
+d. Non-biodegradable contaminants that oxidize in a water body and release oxygen directly
+e. Organic biodegradable materials that deoxidize in a water body and release oxygen indirectly
+
+26. What condition can encourage excessive selective plant growth in a river or lake impacted by plant effluent?
+a. Pressure change
+b. Flow rate
+c. Inorganic contamination
+d. Net amount of water returned increases
+*e. Net amount of water returned decreases
+
+27. What condition can encourage excessive selective plant growth in a river or lake impacted by plant effluent?
+a. Pressure change
+b. Flow rate
+c. Inorganic contamination
+d. Net amount of water returned increases
+*e. Net amount of water returned decreases
+
+28. What document describes the most significant power plant air emissions in Canada as produced by Environment Canada?
+a. Criteria Air Pollutants
+*b. Criteria Air Contaminant Emissions
+c. Critical Air Pollutants Listing
+d. Critical Air Contaminants and Pollutants
+e. Environment Canada Air Pollutants Index
+
+29. What does an accumulation of critical air pollutants cause?
+a. Fog
+b. High Turbidity Cloud cover
+*c. Smog
+d. Cloud seeding and excessive rain
+e. Excessive humidity level in localized situations
+
+30. What does an increase in BOD indicate?
+a. Increase in organic contamination and potential increase in oxygen concentration
+b. Decrease in organic contamination and potential decrease in oxygen concentration
+*c. Increase in organic contamination and potential decrease in oxygen concentration
+d. Decrease in organic contamination and potential increase in oxygen concentration
+e. Increase in oxidizable inorganic compounds and potential increase in oxygen concentration
+
+31. What does BOD stand for terms of water systems?
+a. Biological Oxygen Demand
+b. Biochemical Organic Demand
+c. Biodegradable Organic Deman
+*d. Biochemical Oxygen Demand
+e. Biological Organic Demand
+
+32. What does CEMS stand for with regards to stack monitoring?
+a. Controlled Environmental Measuring System
+b. Continuous Environmental Measuring System
+c. Continuous Emission Measuring System
+d. Controlled Environmental Monitoring System
+*e. Continuous Emission Monitoring Systems
+
+33. What does NOx look like?
+a. Smoky white gas
+b. Black smoky gas
+*c. Reddish brown gas
+d. Green particulate matter when mixed with water
+e. Bluish green particulate when mixed with SO2
+
+34. What does paramagnetic mean?
+a. Repelled by a magnetic field
+b. Generates a magnetic field
+*c. Attracted by a magnetic field
+d. Creates a paired magnetic field
+e. Counteracts a contacted magnetic field
+
+35. What impact does Ammonia have in natural waters?
+a. Encourages algae growth
+b. Makes the water turn black
+c. Increases the BOD
+*d. Increases the pH
+e. Decreases the pH
+
+36. What is a common health concern related to mercury typically found in stack emissions?
+a. Increased susceptibility to lung infections and may cause asthma
+b. Irritation to the scalp and skin
+c. Irritation to the eyes and throat
+*d. Atmospheric exposure is not a concern but bioaccumulation is
+e. Irritation to the ears and hearing chambers
+
+37. What is a common health concern related to oxides of nitrogen typically found in stack emissions?
+a. Increased susceptibility to lung infections and may cause asthma
+b. Irritation to the scalp and skin
+*c. Irritation to the eyes and throat
+d. There are no significant impacts until the particles get smaller
+e. Irritation to the ears and hearing chambers
+
+38. What is a common health concern related to the fine particles (rated PM10) typically found in stack emissions?
+a. Profuse sweating
+b. Irritation to the scalp and skin
+*c. Irritation to the eyes, throat and respiratory tract
+d. There are no significant impacts until the particles get smaller
+e. Irritation to the ears and hearing chambers
+
+39. What is a frequent cause of an increase in BOD and / or COD?
+a. Hydrocarbon removal
+*b. Hydrocarbon contamination
+c. Pressure increase
+d. Temperature increase
+e. Algae contamination
+
+40. What is a potential cause, related to plant effluent, of all life forms in entire lakes being killed?
+a. Increase in oxygen
+b. Increase in nitrogen
+c. Decrease in phosphorous
+*d. Lowering of the pH
+e. Lowering of oxygen
+
+41. What is a transmissometer used for?
+a. Measuring SO2
+*b. Measuring opacity
+c. Measuring NOx
+d. Measuring particulate matter concentrations
+e. Measuring noise level
+
+42. What is emissions trading?
+a. An initiative to increase carbon moNOxide emissions from stacks.
+b. An initiative to reduce carbon dioxide emissions from stacks.
+*c. An initiative to reduce sulpur dioxide emissions from stacks.
+d. An initiative to decrease ozone emissions from stacks.
+e. An initiative to decrease all emissions from stacks
+
+43. What is it an indication of if there are seasonal algae blooms in plant effluent impacted lakes?
+a. Boiler feedwater temperature too high
+b. Deaerator oxygen level too high
+c. Corrosion in plant equipment
+*d. Nitrogen levels high
+e. BOD level out of specified range
+
+44. What is it an indication of if there are seasonal algae blooms in plant effluent impacted lakes?
+a. Boiler feedwater temperature too high
+b. Deaerator oxygen level too high
+c. Corrosion in plant equipment
+*d. Nitrogen levels high
+e. BOD level out of specified range
+
+45. What is it an indication of if there is dissolved iron, in both ferrous and ferric form, in plant effluent?
+a. Boiler feedwater temperature too high
+b. Deaerator oxygen level too high
+*c. Corrosion in plant equipment
+d. Phosphate levels too low
+e. BOD level out of specified range
+
+46. What is one of the regulations regarding compliance instruments or compliance devices?
+a. Each instrument can be used for up to 4 sites if remotely located
+b. Each instrument is approved by the quality department for the regulatory authority
+*c. Each instrument is approved by the regulatory authority
+d. There are no specific regulations regarding the devices as long as they are quality equipment
+e. Each instrument can be set to monitor for 2 sites as long as emission limits are similar
+
+47. What is produced with every atom of carbon that is oxidized during the combustion process?
+a. A molecule of carbon monoxide
+b. A molecule of sulpur dioxide
+*c. A molecule of carbon dioxide
+d. A molecule of soda ash
+e. A molecule of water
+
+48. What is the allowable limit of oxygen leaving a stack as set by most government agencies?
+a. 26%
+b. 30%
+*c. not a reported requirement
+d. 15%
+e. 22%
+
+49. What is the impact of a high stack with high exit velocity on emissions?
+a. Emissions are released at a higher level and have a chance to be diluted causing less problems
+b. Emissions go up high enough not to be dispersed by local wind patterns
+*c. Emissions are spread over a wider area and can cause damage over a larger area
+d. The stack height and exit velocity allow the emissions to be cleaned better at the stack exit
+e. The stack height and exit velocity have no impact on the pollution potential of a plant
+
+50. What is the impact of Sulphur oxides in stack emissions?
+a. Can form Carbolic Acid as it leaves the stack and turns to solids in smog
+b. Neutralizes other emissions and improves the emission quality
+*c. Dissolves in water in the atmosphere forming Sulphuric acid
+d. Dissolves in oxygen in the atmosphere forming nitric oxide and turns to solids in smog
+e. Has no impact as it is an inert chemical
+
+51. What is the impact of violating environmental legislation or regulations?
+a. By the year 2015, there will be serious penalties in place
+b. It is not seen as serious and is dealt with at the municipal level only
+*c. It is seen as serious and has severe penalties
+d. It is seen as serious but there are no severe penalties at this time
+e. It is as a work in progress and the “reasonable effort” rule is in place for current plants
+
+52. What is the purpose of the instrument shown in the diagram? 
+
+
+[Image: https://panglobal.org/images/media/mypower/qb/SI/2nd/PE2_B2_08_02.jpg]
+a. Measuring temperature
+b. Measuring velocity
+*c. Measuring opacity
+d. Measuring pressure
+e. Measuring noise level
+
+53. What is the typical minima for an environmental monitoring system
+a. 50 - 55% in each calendar month
+b. 60 - 65% in each calendar month
+c. 70 - 75% in each calendar month
+d. 80 - 85% in each calendar month
+*e. 90 - 95% in each calendar month
+
+54. What may the oxygen level in the stack gases indicate?
+a. Low levels may indicate all carbon has been burned and none will be passing to the stack
+*b. Low levels may indicate incomplete combustion and the emission of carbon moNOxide
+c. High levels may indicate low production of NOx
+d. High levels may indicate high production of NOx
+e. High levels may indicate complete combustion in the boiler furnace
+f. Low levels may indicate high production of NOx
+
+55. What percentage of the mercury found in flue gas can be bound to Particulate Matter?
+a. Up to 50
+b. Up to 20
+*c. Up to 10
+d. Up to 70
+e. Up to 17.7
+
+56. What reference environment is used in an infrared spectroscopy?
+a. Pure Oxygen
+b. Hydrogen
+*c. Nitrogen
+d. No Gas (Vacuum)
+e. Nitrogen Dioxide
+
+57. What substances compound the effect of NOx?
+a. Oxygen and soda ash
+b. Soot and SO2
+*c. SO2 and ozone
+d. Ozone and oxygen
+e. Heavy metals and oxygen
+
+58. When environmental monitoring data is flatlining, what does this indicate?
+a. Analyzer is working well and operation is stable
+b. Analyzer is gradually failing
+*c. New data is not being collected
+d. Operation is at the top of the recorded parameters
+e. Operation is at recording at the minimum range of the instrumentation
+
+59. When environmental monitoring data is showing a long-term trend in one direction, what does this indicate?
+a. Analyzer is working well and operation is stable
+*b. Analyzer is gradually failing
+c. New data is not being collected
+d. Operation is improving consistently and results are improving
+e. Operation is increasing in output and monitored parameter is falling steadily
+
+60. Which industry or process operation is most likely to monitor hydrocarbon emissions?
+a. Pulp and Paper
+b. Utilities and Power production
+c. Waste Reclamation
+*d. Petroleum and Petrochemical
+e. Textiles
+
+61. Which is the most important of the greenhouse gases because of the volume produced every day?
+a. Carbon monoxide
+b. Sulphur dioxide
+*c. Carbon dioxide
+d. Sulphuric acid
+e. Nitrogen dioxide
+
+62. Who is responsible for implementing and enforcing National CEMS guidelines?
+a. Each individual company under guidance of the national body
+b. Implementation is federal and enforcement is provincial
+c. Implementation is provincial and enforcement is federal
+*d. Implementation is provincial and enforcement is provincial
+e. Implementation and enforcement are strictly municipal responsibilities
+
+63. What approach has the pulp and paper and chemical industries taken with regards to water contamination?
+a. Site specific discharge program
+*b. Zero effluent discharge program
+c. Meet the regulations discharge program
+d. Manage and maintain discharge program
+e. Monitor and manage discharge program
+
+
+Chapter 9
+
+1. How is fly ash typically removed from an Electrostatic Precipitator?
+a. Vacuum system
+b. Air blower system
+*c. Conveyor system
+d. Open bin system
+e. Closed bin system
+
+2. In a wet SO2 stripper, what can happen if the temperature drops to the point where water vapour condenses?
+a. Residual reagent will carry over into the ductwork and form algae
+b. The steam plume from the stripper may go out of compliance with environmental regulations
+*c. Residual SO2 may dissolve to form acid
+d. Residual reagent may mix with the vapour and form an alkaline film
+e. Pools of water can form in the outgoing ductwork and hinder flow of the flue gases
+
+3. In a wet Sulphur Dioxide stripper, which oxide of sulphur is the completed reaction form?
+a. SO
+b. SO2
+c. SO3
+*d. SO4
+e. SO5
+
+4. In the dry SO2 stripper what happens to the reagent?
+a. The liquid drops to the bottom slurry tank and is recirculated
+b. The liquid portion combines with the SO2 and the chemical portion drops out in the hopper
+*c. The liquid portion evaporates and the chemical mixes with the SO2 and drops out in the hopper
+d. There is no reagent as this is a dry system and relies on mechanical separation
+e. The chemical and SO2 remix with the cooled vapor and drop out in a separate hopper
+
+5. What are the products of an SCR unit reaction?
+a. Ammonia and Water
+*b. Nitrogen and Water
+c. Ammonia and Nitrogen
+d. Nitrogen and Carbon Dioxide
+e. Ammonia and Carbon Dioxide
+
+6. What can cause fabric hydrolysis in a Baghouse filter?
+a. Temperatures of flyash too high
+b. Density of fly ash coating to high
+*c. Condensation in the Baghouse
+d. Cleaning system operating too often
+e. Hopper temperature too high
+
+7. What chemicals can be used as a filter to control SO2 and NOx emissions?
+a. Trona
+b. Magnesium oxide
+*c. Activated carbon
+d. Nacholite
+e. Limestone
+
+8. What factors cause scale formation in a wet SO2 stripper system?
+a. Temperature and pressure of reagent
+b. Pressure of flue gas and temperature of reagent
+*c. pH and saturation of the solution
+d. pH and the temperature of the reagent
+e. pH and the velocity of the flue gas
+
+9. What happens in the main section of an Electrostatic Precipitator?
+a. Positively charged gas and fly ash particles migrate to the collector plates
+*b. Negatively charged gas and fly ash particles migrate to the collector plates
+c. Discharge electrodes supply a positive charge which ionizes gas particles
+d. Discharge electrodes supply a negative charge which directly charges fly ash particles
+e. Collector plates divert the positively charged fly ash to the collection conveyor below
+
+10. What is a typical design feature of a Baghouse?
+a. Rappers are used to remove the built up of fly ash from the bags
+b. Bags are organized in compartments which are arranged in series in the flue gas path
+*c. Bags are organized in compartments which are arranged in parallel in the flue gas path
+d. One universal cleaning systems is used to remove the built up of fly ash from the bags
+e. One cleaning systems per bag is used to remove the built up of fly ash from the bags
+
+11. What is blinding when referring to a Baghouse system?
+a. Build up of flyash and differential pressure across the bag fabric surface
+b. Removal of flyash and differential pressure across the bag fabric surface
+*c. Space between bag fabric becomes clogged with ash particles
+d. Space between bag fabric is cleaned of ash particles
+e. Closing off of a section of bags with manual valves and locks
+
+12. What is indicated when there are readings indicating excess oxygen and combustibles simultaneously?
+a. Air leakage before the burner
+*b. Air leakage after the burner
+c. Excess air to the burner
+d. Low air to the burner
+e. Poor quality fuel at the burner
+
+13. What is particle resistivity when speaking about an Electrostatic Precipitator?
+a. The ability of a particle to resist an electric charge
+*b. The ability of a particle to accept an electric charge
+c. The ability of a particle to convert an electric charge
+d. The ability of a particle to increase an electric charge
+e. The ability of a particle to decrease an electric charge
+
+14. What is referred to as a bottle when speaking about an Electrostatic Precipitator?
+a. A unit used to distribute cleaning spray to the collector plates
+b. A unit located at the upper end and used to hold the discharge plate in place
+*c. A unit located at the bottom end and used to hold the discharge electrode wire in place
+d. A unit located on a shaft and used to tap the collector plates to remove build up
+e. A unit located on a shaft and used to tap the discharge electrodes to remove build up
+
+15. What is referred to as back corona when speaking about an Electrostatic Precipitator?
+a. A flare which emits negative ions that cancel the positive charges on the particulate
+b. A steady pulse which emits high voltage causing sparking at the collector plates
+*c. A flare which emits positive ions that cancel the negative charges on the particulate
+d. The gradual increase of voltage until sparking occurs
+e. The gradual reduction of voltage to avoid flashover
+
+16. What is Selective Catalytic Reduction (SCR) technology used for?
+a. Removing SO2
+b. Adding SO2
+*c. Removing NOx
+d. Replacing CO2
+e. Removing CO2
+
+17. What is the first thing that happens to the flue gas upon entering an Electrostatic Precipitator?
+a. Moisture precipitates out of the flue gas
+b. Flue gas velocity is increased to 4 times the incoming rate
+c. Flue gas temperature is lowered so moisture can precipitate out
+*d. Flue gas velocity is decreased to about 1 tenth of the incoming rate
+e. Fly ash is charged with chemicals to help it to precipitate out of the flue gas
+
+18. What is the impact of the fly ash layer on a Baghouse operation?
+a. Reduces the efficiency of filtering
+*b. Reduces the effective micron size of the filter media
+c. Reduces the resistance to flue gas flow
+d. Increases the resistance to flex fatigue of the filter media
+e. Reduces bag and filter media life span
+
+19. What is the impact of the scrim on a Baghouse operation?
+a. Reduces the efficiency of filtering
+b. Reduces the effective micron size of the filter media
+c. Reduces the resistance to flue gas flow
+*d. Increases the resistance to flex fatigue of the filter media
+e. Reduces bag and filter media life span
+
+20. What is the normal pH range of the slurry of a wet SO2 stripper?
+a. 4.5 – 5.5
+*b. 5.0 – 8.0
+c. 6.5 – 9.5
+d. 7.0 – 9.5
+e. 6.0 – 8.0
+
+21. What is the waste from a wet Sulphur Dioxide stripper sometimes used to manufacture?
+a. Artificial ceramics
+b. Fertilizer
+c. Sulphur compounds for the petrochemical industry
+*d. Wallboard building materials
+e. Artificial or compressed wood products
+
+22. What solution is used in a Selective Catalytic Reduction unit?
+a. Sodium Carbonate
+b. Lime
+c. Limestone slurry
+*d. Ammonia
+e. Soda Ash
+
+23. What temperature range in ºC does the Selective Non-Catalytic Reduction (SNCR) unit operate at?
+a. 300 - 400
+b. 600 - 1000
+*c. 850 – 1050
+d. 600 - 900
+e. 300 - 850
+
+24. What temperature range in ºC is the boiler flue gas when entering the Selective Catalytic Reduction (SCR) unit?
+*a. 300 - 400
+b. 600 - 1000
+c. 850 – 1050
+d. 600 - 900
+e. 300 - 850
+
+25. When in the combustion reactions is thermal NOx produced?
+a. High furnace temperatures and atmospheric carbon monoxide
+b. Low furnace temperatures and atmospheric nitrogen
+c. High furnace temperatures and bound carbon dioxide
+*d. High furnace temperatures and atmospheric nitrogen
+e. High furnace pressure and low furnace temperature
+
+26. When referring to plants that burn coal and utilize Electrostatic Precipitators, what is the impact of sodium depletion?
+a. Causes precipitator efficiency and performance to improve gradually
+*b. Causes precipitator efficiency and performance to degrade gradually
+c. Causes upstream precipitator components to increase in temperature
+d. Causes upstream precipitator components to decrease in temperature
+e. Causes precipitator to maintain efficiency and performance levels
+
+27. When referring to plants that burn coal and utilize Electrostatic Precipitators, what is the impact of sodium depletion?
+a. Causes precipitator efficiency and performance to improve gradually
+*b. Causes precipitator efficiency and performance to degrade gradually
+c. Causes upstream precipitator components to increase in temperature
+d. Causes upstream precipitator components to decrease in temperature
+e. Causes precipitator to maintain efficiency and performance levels
+
+28. When speaking about an Electrostatic Precipitator, what would be observed about sodium ion depletion?
+*a. That is increases fly ash resistivity
+b. That is decreases fly ash resistivity
+c. That it is not desirable but does not impact the overall efficiency of the unit
+d. That it is a desirable action and helps to restore the condition of the collector plates
+e. That depletion of the sodium charge carriers in the ash layer occurs and increases the flow of current
+
+29. Where is a dry Sulphur Dioxide stripper usually located in the boiler system?
+*a. Before the Baghouse or precipitator and the ID Fan
+b. After the Baghouse or precipitator and the ID Fan
+c. After the Baghouse or precipitator and before the ID Fan
+d. Before the Baghouse or precipitator and after the ID Fan
+e. Incorporated in the precipitator and after the ID Fan
+
+30. Where is a wet Sulphur Dioxide stripper usually located in the boiler system?
+a. Before the baghouse or precipitator and the ID Fan
+b. After the baghouse or precipitator and the ID Fan
+*c. After the baghouse or precipitator and before the ID Fan
+d. Before the baghouse or precipitator and after the ID Fan
+e. Incorporated in the precipitator and after the ID Fan
+
+31. Where is the Selective Catalytic Reduction unit usually installed on the boiler?
+a. In the ducting after the air preheater
+b. In the superheater section
+*c. In a steam generator before the air heater
+d. In the air heater section
+e. In the stack
+
+32. Which is more important when trying to reduce NOx formation?
+a. Reduce the amount of combustion air to the furnace
+b. Increase the amount of combustion air in the vicinity of the burners
+*c. Decrease the amount of excess oxygen in the immediate vicinity of the burners
+d. Increase the amount of excess oxygen to the boiler overall
+e. Increase the amount of excess oxygen in the immediate vicinity of the burners
+
+33. Which of the following list of chemicals contribute to acid rain?
+*a. Oxides of Sulphur
+b. Oxides of Hydrogen
+c. Oxides of Phosphates
+d. Oxides of Nitrogen
+e. Oxides of Carbon
+
+34. Which of these factors positively affect the efficiency of an Electrostatic Precipitator?
+a. Gas passage through the precipitator must be a short as possible
+*b. Dust accumulation on the electrodes must be kept to reasonable level
+c. Strength of the electrical field must be kept low so as not to interfere with charging process
+d. Fly ash particle size is better if it is smaller
+e. Increase in flue gas velocity at the inlet improves dust collection process
+
+35. Why add sodium sulphate to a coal fired boiler burning cycle?
+a. To reduce pH levels
+*b. To decrease sodium depletion
+c. To increase sodium depletion
+d. To increase coal burn temperature
+e. To decrease coal burn temperature
+
+36. Why add Sulphur Trioxide to a coal fired boiler burning cycle?
+a. To reduce pH levels
+*b. To decrease sodium depletion
+c. To increase sodium depletion
+d. To increase coal burn temperature
+e. To decrease coal burn temperature
+
+37. Why would you use a chemical reagent in the flue gas?
+a. To dissipate the fly ash into small particles to aid the Baghouse operation
+*b. To agglomerate fly ash particles so they will fall out of the flue gas more easily
+c. To agglomerate fly ash particles so they will fall absorb more heat and reduce flue gas temperature
+d. To dissipate the fly ash into small particles to reduce opacity readings
+e. To agglomerate fly ash particles and increase the particulate emission values to meet regulations
+
+38. What does FGD stand for when talking about emission control systems?
+a. Fired Gas Dehydration
+b. Flue Gas Dehydration
+*c. Flue Gas Desulphurization
+d. Frontend Gas Desulphurization
+e. Fired Gas Detoxification
