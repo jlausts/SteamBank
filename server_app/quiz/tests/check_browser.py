@@ -9,6 +9,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from playwright.sync_api import sync_playwright, expect
+from browser_accounts import login_for_browser
 
 
 def main():
@@ -61,10 +62,19 @@ def main():
                 page.locator(f'input[name="chapter"][value="{chapter}"]').check()
             click("#startButton")
 
-        page.goto(args.url)
+        login_for_browser(page, args.url, args.database)
         ready()
         expect(page.locator(".class-card")).to_have_count(3)
         assert "bankData" not in page.content()
+        # Progress is available from the global header, before choosing a bank.
+        expect(page.locator(".header-actions #progressButton")).to_be_visible()
+        click("#progressButton")
+        expect(page.locator("#progressView")).to_be_visible()
+        expect(page.locator("#progressBanks button")).to_have_count(3)
+        expect(page.locator("#historyEmpty")).to_be_visible()
+        click('#progressBanks [data-class="3"]')
+        expect(page.locator('.progress-section-toggle')).to_have_count(4)
+        click("#homeButton")
         choose("3", "3A1")
         first_id = page.evaluate("active.id")
         first_items = items(first_id)
@@ -142,6 +152,25 @@ def main():
         page.screenshot(path=str(args.screenshots / "results-phone.png"))
         print("PASS: single-question delivery, locked grading, resume/quit, disjoint exams, 100 answers, results and mobile layouts", flush=True)
 
+        # All earlier tests, including the stopped exam, remain on Progress.
+        click("#homeButton")
+        expect(page.locator("#resumeCard")).not_to_be_visible()
+        click("#progressButton")
+        expect(page.locator("#historyRows tr")).to_have_count(2)
+        completed_row = page.locator(f'#historyRows tr[data-attempt="{second_id}"]')
+        stopped_row = page.locator(f'#historyRows tr[data-attempt="{first_id}"]')
+        expect(completed_row.locator('[data-label="% correct"]')).to_have_text("75%")
+        expect(stopped_row.locator(".history-status")).to_have_text("Stopped")
+        expect(stopped_row.locator('[data-label="Answered"]')).to_have_text("1 / 100")
+        for width in (1280, 375, 320):
+            page.set_viewport_size({"width": width, "height": 900})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
+            completed_row.scroll_into_view_if_needed()
+            assert completed_row.evaluate("e => e.getBoundingClientRect().left >= 0 && e.getBoundingClientRect().right <= innerWidth"), width
+            page.locator(".test-history").screenshot(path=str(args.screenshots / f"test-history-{width}.png"))
+        completed_row.get_by_role("button", name="View results", exact=True).click(); ready()
+        expect(page.locator("#resultPercent")).to_have_text("75% correct")
+
         click("#changeSessionButton")
         click("#homeButton")
         choose("3", "3B2", "chapter", "3B2-ch13")
@@ -164,7 +193,7 @@ def main():
         assert page.locator(".question-dot.unanswered").count() == 5
         print("PASS: fresh chapter attempts, sequential dots, missed-answer review and retained history", flush=True)
 
-        click("#homeButton"); click("#homeButton")
+        click("#homeButton")
         click('.class-card[data-class="4"]')
         # Simulate a committed start whose response is lost; retry must reuse its key.
         def drop_start(route):
@@ -202,11 +231,27 @@ def main():
         assert sorted(statuses) == [200, 409], statuses
         assert answers(retry_id) == 2
         page.reload(); ready()
+        # Reviewing either an old exam or a chapter must preserve the active exam.
+        click("#progressButton")
+        click('#progressBanks [data-class="3"]')
+        expect(page.locator("#historyRows tr")).to_have_count(4)
+        for old_id, percent in ((second_id, "75% correct"), (chapter_id, "80% correct")):
+            page.locator(f'#historyRows tr[data-attempt="{old_id}"]').get_by_role("button", name="View results", exact=True).click(); ready()
+            expect(page.locator("#resultPercent")).to_have_text(percent)
+            assert page.evaluate("savedExam.id") == retry_id
+            click("#progressButton")
+        click("#homeButton")
+        expect(page.locator("#resumeCard")).to_be_visible()
+        click("#resumeButton")
+        assert page.evaluate("active.id") == retry_id
+        expect(page.locator('[data-stat="Remaining"] strong')).to_have_text("98")
+        click("#homeButton")
         page.once("dialog", lambda dialog: dialog.accept())
         click("#quitSavedExamButton")
         page.reload(); ready()
         expect(page.locator("#resumeCard")).not_to_be_visible()
         print("PASS: lost-response recovery, idempotent starts, concurrent first-answer locking and saved-exam quit", flush=True)
+        print("PASS: global Progress navigation, saved exam/chapter history, old results, phone layouts, and independent exam resume", flush=True)
 
         for url, payload, headers in payloads:
             def question_count(value):

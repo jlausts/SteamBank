@@ -1,0 +1,7 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Please reload the page{% endblock %}
+{% block content %}
+    <h1>Please reload the page</h1>
+    <p>The session check failed. Reload the form and try again.</p>
+    <p><a href="{% url 'account_login' %}">Return to sign in</a></p>
+{% endblock %}

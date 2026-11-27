@@ -1,0 +1,18 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Create an account{% endblock %}
+{% block content %}
+    <p class="auth-eyebrow">START STUDYING</p>
+    <h1>Create your account</h1>
+    <p class="auth-intro">Save your answers and see which chapters need more practice.</p>
+    {% if signin_services %}
+        {% include "socialaccount/snippets/provider_list.html" with process="login" %}
+        <div class="auth-divider"><span>or use your email</span></div>
+    {% endif %}
+    <form action="{% url 'account_signup' %}" method="post">
+        {% csrf_token %}
+        {% include "account/fields.html" %}
+        {{ redirect_field }}
+        <button class="primary auth-submit" type="submit">Create account</button>
+    </form>
+    <p class="auth-switch">Already have an account? <a href="{{ login_url }}">Sign in</a></p>
+{% endblock %}

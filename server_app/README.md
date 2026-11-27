@@ -46,6 +46,171 @@ That command reloads Python changes automatically. Refresh the browser after
 changing HTML, CSS, or JavaScript. `run.sh` disables automatic reload to keep its
 startup straightforward; restart it after Python changes.
 
+## Sign in and create an account
+
+The home page now opens **Sign in**. Create an email/password account, verify the
+email, then start studying. **Forgot your password?** sends a password-reset link.
+**Account** opens three actions: **Change password**, **Sign out**, and **Delete
+account**. **Sign out** ends the current browser
+session. Passwords are hashed by Django. All quiz
+pages and API endpoints require a signed-in account with a verified email.
+
+The study-page header has **Your progress** and **Account**, plus **Question banks**
+when viewing another screen. Question banks returns to the bank chooser while retaining saved exams;
+sign-out is available on the Account page.
+
+Each account uses the **email address chosen at signup**. Email additions and
+changes are disabled, including the old email-settings POST actions and previously
+issued replacement verification links. Initial signup verification still works.
+
+**Delete account** opens a confirmation page and requires the current password.
+Submitting it permanently removes that account, its learner record, saved exams,
+answers, and question history in one transaction. Other accounts and the shared
+question bank are retained. The user is signed out and existing sessions on other
+devices lose access. Opening the page or cancelling does not delete anything.
+
+With the default console email backend, email goes to the **terminal running the server**.
+After signup, copy the verification URL from that terminal into the same browser
+and press **Verify email**. Password-reset links appear there too. The first account
+does not get administrator privileges, and there is no shared/default login.
+
+### Sending verification emails with Gmail
+
+Put real credentials in **`server_app/.env`**, which is ignored by Git, rather
+than in `.env.example` or Python source files. Enable 2-Step Verification on the
+sending Google account and create a **SteamBank App Password** using
+[Google's App Password instructions](https://support.google.com/accounts/answer/185833).
+Use that generated password for SMTP authentication.
+
+For Gmail, use the following settings, replacing the address and App Password:
+
+```dotenv
+EMAIL_HOST_USER=your-steambank-address@gmail.com
+EMAIL_HOST_PASSWORD=your-app-password-without-spaces
+EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USE_TLS=true
+EMAIL_USE_SSL=false
+DEFAULT_FROM_EMAIL="SteamBank <${EMAIL_HOST_USER}>"
+STEAMBANK_SOCIAL_LOGIN_ENABLED=false
+```
+
+Keep `EMAIL_HOST_USER` before `DEFAULT_FROM_EMAIL`: the `.env` loader fills in
+the sender automatically from that address. These use
+[Google's SMTP settings](https://support.google.com/mail/answer/7104828).
+Save the file and restart `sh run.sh`. Signup verification and password-reset
+messages then use this inbox as their sender. Replies can reach the same inbox
+you use for feedback and support. Keep the App Password in your local `.env`.
+
+To check delivery, create a test account through the signup page and check its
+inbox/spam folder. During local development, open the verification link on the
+machine running SteamBank: a `127.0.0.1` link points to whichever device opens it.
+The app still offers email/password sign-in only; using Gmail to send mail does
+not enable Google sign-in.
+
+### Optional sign-in services for later
+
+The app currently uses **email/password only**. Google, Microsoft, and Apple
+buttons, separators, and account-connection navigation are hidden, and their
+sign-in/callback routes are disabled. Existing credentials are not loaded while
+`STEAMBANK_SOCIAL_LOGIN_ENABLED=false` (the default). The integration and setup
+notes below are retained for later; no provider setup is needed now.
+
+To bring these sign-in options back:
+
+1. Copy `.env.example` to `.env` inside `server_app/` (leave an existing `.env` intact).
+2. Register the provider applications below and fill in their credentials.
+3. Set `STEAMBANK_SOCIAL_LOGIN_ENABLED=true` and restart `sh run.sh`.
+
+Once enabled, each provider button becomes usable when its credentials are
+configured. **Account → Sign-in services** also returns. Credentials are read
+on startup; `.env` is ignored by Git.
+
+For **Google**, create an OAuth **Web application** in
+[Google's developer console](https://console.cloud.google.com/), configure its
+consent screen/test users, and set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`.
+Register `http://127.0.0.1:8000/accounts/google/login/callback/` as an authorized
+redirect URI. See the [allauth Google setup](https://docs.allauth.org/en/latest/socialaccount/providers/google.html).
+
+For **Microsoft**, register a Web application in the
+[Microsoft Entra admin center](https://entra.microsoft.com/) supporting both
+organization and personal Microsoft accounts. Set `MICROSOFT_CLIENT_ID` to the
+Application (client) ID and `MICROSOFT_CLIENT_SECRET` to the secret **value**, not
+its ID. Keep `MICROSOFT_TENANT=common` for both account types. The provider requests
+the delegated `User.Read` permission. Its redirect URI is
+`http://127.0.0.1:8000/accounts/microsoft/login/callback/`.
+Microsoft's portal may require adding an HTTP `127.0.0.1` URI through the application
+manifest. Alternatively, register `http://localhost:8000/accounts/microsoft/login/callback/`
+and open SteamBank at `http://localhost:8000/` for that flow. Follow
+[Microsoft's loopback URI guidance](https://learn.microsoft.com/en-us/entra/identity-platform/reply-url#localhost-exceptions).
+
+### Sign in with Apple
+
+In your Apple Developer account, configure an eligible primary App ID with Sign in
+with Apple, associate a **Services ID** for this website, and create a Sign in with
+Apple private key. Follow [Apple's web setup requirements](https://developer.apple.com/help/account/capabilities/configure-sign-in-with-apple-for-the-web).
+Set these values in `server_app/.env`:
+
+| Variable | Value |
+| --- | --- |
+| `APPLE_CLIENT_ID` | The website's Services ID, not a native app Bundle ID. |
+| `APPLE_TEAM_ID` | Your Apple Developer Team ID. |
+| `APPLE_KEY_ID` | The ID of the Sign in with Apple key. |
+| `APPLE_PRIVATE_KEY_PATH` | Path to the downloaded `.p8` private key. |
+
+The path can be absolute, start with `~/`, or be relative to `server_app/`. Store
+the key outside the repository when possible, for example under
+`~/.config/steambank/`. `.p8` files are also ignored by Git. The server loads the
+key on startup and generates Apple's signed client secret; no manually renewed
+client-secret string is needed. Missing fields leave the button disabled; an
+unreadable or invalid configured key produces a startup error.
+
+Register this **return URL** for your Services ID, replacing `YOUR-DOMAIN`:
+
+```text
+https://YOUR-DOMAIN/accounts/apple/login/callback/
+```
+
+Apple requires HTTPS and a domain name; `localhost` and IP-address callbacks are
+not accepted. Live testing therefore needs a registered HTTPS development domain
+or HTTPS tunnel, with the app opened at that same address. See
+[Apple's authorization requirements](https://developer.apple.com/documentation/signinwithapplerestapi/request-an-authorization-to-the-sign-in-with-apple-server.).
+Set `DJANGO_ALLOWED_HOSTS` to include that host, `ACCOUNT_DEFAULT_HTTP_PROTOCOL=https`,
+and `DJANGO_SECURE_COOKIES=true`. HTTPS must be configured at the server/proxy;
+these settings do not create a tunnel or enable TLS themselves. A proxy must also
+pass the public host correctly. If it strips incoming `X-Forwarded-Proto` and sets
+that header itself, set `DJANGO_TRUST_PROXY_HTTPS=true` so Django recognizes HTTPS.
+Keep that option false for direct connections. Keep local email testing on the
+ordinary loopback URL until this is configured.
+
+The callback uses allauth's Apple POST/redirect handling so the ordinary session
+cookie can remain `SameSite=Lax`. Hide My Email relay addresses are accepted when
+verified by Apple. Before sending real email to relay addresses, register your
+outbound email sources with [Apple's Private Email Relay service](https://developer.apple.com/documentation/signinwithapple/configuring-your-environment-for-sign-in-with-apple).
+See also the [allauth Apple configuration](https://docs.allauth.org/en/latest/socialaccount/providers/apple.html).
+
+### Connecting accounts and sending email
+
+Use the same hostname when starting and completing sign-in. If using `localhost`
+for Google too, register its matching callback as well. Production callbacks must
+use your actual HTTPS domain. Configure credentials in `.env` only; do not also
+create duplicate SocialApp entries in Django admin. Provider credentials stay on
+the server, and provider tokens are not saved in the SocialToken table.
+
+Google's or Apple's verified email can complete signup immediately. Microsoft or another
+provider without verified-email evidence requires SteamBank's email confirmation.
+If you already have an email account, sign in first and use **Account → Sign-in
+services** to connect Google, Microsoft, or Apple. Matching email addresses alone do not
+silently link accounts. You can set a password on a provider-created account too.
+
+For real email delivery, change `EMAIL_BACKEND` to
+`django.core.mail.backends.smtp.EmailBackend` in `.env`, fill in the SMTP host,
+port, credentials, TLS/SSL settings, and set `DEFAULT_FROM_EMAIL` to a sender
+approved by your mail service. Use either TLS or SSL, not both. Restart the server.
+Local email account flows work without provider credentials; live provider login
+must also be tested after those credentials are supplied.
+
 ## What changed
 
 - The initial HTML and JavaScript contain no question bank or answer keys.
@@ -66,11 +231,19 @@ startup straightforward; restart it after Python changes.
 
 ## Learners and saved answers
 
-For local testing, opening the app creates an anonymous learner associated with
-an HttpOnly browser session cookie. A new browser/private window or cleared cookies
-creates a different learner. History persists in SQLite, but there is no recovery
-or cross-device identity until accounts are implemented. The learner model has an
-optional Django user relationship for that later integration.
+Each verified account owns a learner. Signing in on another browser/computer
+recovers the same saved exams, answers, understanding, and question rotation.
+The HttpOnly session cookie identifies the signed-in user; the server resolves
+that user's learner and never trusts a supplied learner ID as authority.
+
+Existing anonymous browser history is attached on the first verified sign-in in
+that browser. If the account already has history, the old answers are retained and
+rotation counts are combined. If both have an active exam, the account's current
+exam stays resumable and the older browser exam is closed with its answers kept.
+History belonging to another account cannot be claimed. Use your existing browser
+and address for this first sign-in: clearing its cookies first loses that link.
+Old unclaimed history remains in the database. Sign-out clears the browser session;
+the next person signing in gets their own history.
 
 Every accepted answer has an immutable question-version reference, attempt and
 position, selected letter, server-graded correctness, and submission time. The
@@ -83,15 +256,15 @@ so retrying a lost response cannot create multiple exams.
 **Quit exam** closes the current attempt and removes Resume. It now keeps its
 answers and question history in the database. Fresh chapter attempts also preserve
 earlier answers. The earlier offline browser history is not automatically imported.
-The **Your progress** button on session setup opens understanding progress for the
-selected class, calculated from this saved history.
+The **Your progress** button in the header opens understanding progress and saved
+test history. It works from every study screen, including the bank chooser. Choose
+a class using the buttons on the progress page.
 
 ## Understanding progress
 
 Each exam section starts as a collapsed button showing its overall red/green bar,
 understood count, total questions, and percentage. Select it to reveal the chapter
-table; select it again to hide it. Multiple sections can be expanded. Returning
-to setup preserves the chosen section, chapter, and session type.
+table; select it again to hide it. Multiple sections can be expanded.
 
 Each chapter has its own bar, total questions, total understood, and percentage.
 Green means understood. Red means not yet understood, including questions not
@@ -126,6 +299,27 @@ practice-only questions. Section percentages use summed chapter counts, not an
 average of chapter percentages. This differs from exam accuracy, which divides
 correct answers by answers submitted. Progress is refreshed on every visit.
 Spaced-review scheduling and more advanced mastery models remain later work.
+
+### Saved test results
+
+**Test history** on the progress page lists every exam and chapter attempt, newest
+first, including completed, stopped, and unfinished tests. Each row shows its start
+date, section/chapter, status, questions answered out of the total, correct answers,
+and percentage correct. Percentages use answered questions; an unanswered test has
+no score yet. This lets learners compare their results over time without treating
+partially answered tests as completed exams.
+
+**View results** opens any completed test's original score, chapter breakdown, and
+answer review. **Resume exam** is available for the current unfinished exam. Starting
+a fresh test or reviewing an old one does not overwrite previous scores or change
+which exam can be resumed. Completed exams no longer appear as a results card on
+the bank chooser or setup page.
+
+History loads 20 tests at a time; **Show older tests** retrieves earlier records.
+There is no history retention limit. Existing attempts appear automatically, with
+no migration or reset. Question versions and accepted answers stay in the database,
+so later practice and question-bank edits do not recalculate old test scores.
+The explicit **Delete account** action still removes that person's history.
 
 ## Avoiding repeated exam questions
 
@@ -177,7 +371,8 @@ described in the parent README. No original sources were deleted or rewritten.
 
 | Table/model | Stores |
 | --- | --- |
-| `Learner` | Browser learner; optional future account link. |
+| Django `User`, allauth `EmailAddress` / `SocialAccount` | Account, verified email, and connected provider identity. |
+| `Learner` | Account-owned study history; nullable user only for legacy browser records. |
 | `Bank`, `Section`, `Chapter` | Catalog structure and ordering. |
 | `Question` | Versioned prompt, choices, key, eligibility and content fingerprint. |
 | `Attempt` | Owner, mode, section/chapter, status, cursor, dates and start key. |
@@ -187,8 +382,9 @@ described in the parent README. No original sources were deleted or rewritten.
 
 | Endpoint | Result |
 | --- | --- |
-| `GET /api/bootstrap/` | Catalog metadata and most recent resumable exam/results. |
+| `GET /api/bootstrap/` | Catalog metadata and the current unfinished exam, if any. |
 | `GET /api/progress/<class_id>/` | Current learner's section/chapter understanding counts and percentages; no question content. |
+| `GET /api/attempt-history/<class_id>/` | Saved test summaries for the current learner; 20 per page, with `?before=<nextBefore>` for earlier tests. No question content. |
 | `POST /api/attempts/` | Create an exam or chapter attempt; metadata only. |
 | `GET /api/attempts/<id>/` | Saved cursor, counts and dot/chapter status. |
 | `POST /api/attempts/<id>/question/` | One question at the supplied `position`; records first display/cursor. |
@@ -196,7 +392,7 @@ described in the parent README. No original sources were deleted or rewritten.
 | `POST /api/attempts/<id>/quit/` | Close the attempt while retaining history. |
 | `GET /api/attempts/<id>/results/` | Completed scores and review metadata; no question text or keys. |
 
-All API requests require the current learner session. All mutations require a
+All API requests require a verified account session. All mutations require a
 CSRF token. Attempts are checked against their owner, answers require a previously
 displayed question in that attempt, and API responses use `Cache-Control: no-store`.
 SQLite uses immediate write transactions; learner row locks provide the equivalent
@@ -210,8 +406,9 @@ cd server_app
 .venv/bin/python manage.py createsuperuser
 ```
 
-Then visit `/admin/`. No administrator account or default password is supplied.
-The admin is separate from learner sign-in, which is still future work.
+Supply a real email when creating the superuser, then visit `/admin/`. Admin login
+uses the same email sign-in and verification flow. No administrator account or
+default password is supplied. Learner accounts do not have admin access.
 
 ## Explore the database in a notebook
 
@@ -237,12 +434,22 @@ if you do not want to include the displayed questions and learner history.
 
 ```sh
 server_app/.venv/bin/python server_app/manage.py check
-server_app/.venv/bin/python server_app/manage.py test quiz.tests
+server_app/.venv/bin/python server_app/manage.py test accounts quiz.tests
 ```
 
 Tests cover answer locking, duplicate requests, ownership, CSRF, private source
 paths, question-by-question delivery, quit/resume, history retention, repeat
-selection, balancing, duplicate content, and immutable import versions.
+selection, balancing, duplicate content, and immutable import versions. Account
+tests also cover signup/verification, password reset, CSRF, login throttling,
+provider state/PKCE, mocked Google/Microsoft/Apple callbacks, explicit provider linking,
+ownership across devices, and legacy
+history adoption/merging. Account-management checks cover disabled email changes,
+password/CSRF protection for deletion, throttling, rollback on failure, removal of
+only the requesting account's data, and loss of access on other devices.
+Apple checks exercise the cross-site POST callback,
+signed client secrets, signed identity validation, relay addresses, and rejection
+of wrong audiences, issuers, expired tokens, and invalid signatures. Test signing
+keys are generated in memory. No real provider account is contacted in these tests.
 
 Optional browser checks require Python Playwright and a Chromium-compatible
 browser. They must run against a separate test database to avoid adding test
@@ -252,7 +459,7 @@ attempts to your real history. For example, in one terminal:
 export STEAMBANK_DB=/tmp/steambank-browser-test.sqlite3
 server_app/.venv/bin/python server_app/manage.py migrate --noinput
 server_app/.venv/bin/python server_app/manage.py import_questions
-server_app/.venv/bin/python server_app/manage.py runserver 127.0.0.1:8001 --noreload
+EMAIL_BACKEND=django.core.mail.backends.console.EmailBackend server_app/.venv/bin/python -u server_app/manage.py runserver 127.0.0.1:8001 --noreload > /tmp/steambank-browser-test.log 2>&1
 ```
 
 In another terminal using a Python environment with Playwright:
@@ -261,9 +468,11 @@ In another terminal using a Python environment with Playwright:
 python server_app/quiz/tests/check_browser.py --database /tmp/steambank-browser-test.sqlite3
 ```
 
-The browser check completes 100-question and chapter attempts, checks desktop/
+The browser checks create separate verified test accounts in the specified QA
+database and sign in through the UI. The browser check completes 100-question and chapter attempts, checks desktop/
 phone layouts, inspects API payloads, simulates lost responses and competing answer
-requests, and verifies history directly against the test database.
+requests, saved results, and resuming an exam after reviewing an older test. It
+also verifies history directly against the test database.
 
 The progress-specific browser check uses the same isolated test server/database:
 
@@ -271,14 +480,33 @@ The progress-specific browser check uses the same isolated test server/database:
 python server_app/quiz/tests/check_progress_browser.py --database /tmp/steambank-browser-test.sqlite3
 ```
 
-It checks section expansion, desktop/phone tables, setup preservation, understanding
+It checks section expansion, desktop/phone tables, question-bank navigation, understanding
 updates and recovery across attempts, learner isolation, and exam resume.
+
+The account UI check creates an account through the signup form and reads its
+verification/reset links from the QA terminal log. Keep
+`STEAMBANK_SOCIAL_LOGIN_ENABLED=false` for this check of the email-only interface:
+
+```sh
+python server_app/accounts/check_browser.py --database /tmp/steambank-browser-test.sqlite3 --mail-log /tmp/steambank-browser-test.log
+```
+
+It checks signup, email verification, password recovery, sign-out, another browser
+recovering the same exam, password changes, the simplified account page, confirmed
+account deletion, and narrow phone layouts. It refuses
+the normal app database. Stop the QA server when finished; it is separate from
+your normal server and history.
 
 ## Next stages
 
 This server binds to loopback for local testing. Before public hosting, implement
-the already recorded Google/email accounts, payments/access checks, account linking,
-device-session policies, request limits, production settings, and PostgreSQL setup.
+payments/access checks, device-session policies, question request limits,
+production settings, and PostgreSQL setup. Email accounts are implemented;
+provider integration is retained but switched off for now. Re-enabling it, live
+credentials, and email delivery still need operator setup.
+Use HTTPS, secure cookies, an explicit host allowlist, and a shared cache for
+allauth's rate limits when running multiple server workers. The current local
+cache is per process. Authenticated accounts currently have access to every bank.
 Google Pay, Apple Pay, and public deployment are not implemented in this stage.
 The parent README retains those product requirements and later learning refinements.
 

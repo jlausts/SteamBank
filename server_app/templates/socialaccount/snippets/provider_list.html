@@ -1,0 +1,20 @@
+{% load socialaccount %}
+<div class="provider-list" aria-label="Sign-in services">
+    {% for service in signin_services %}
+        {% if service.enabled %}
+            {% provider_login_url service.id process=process as provider_url %}
+            <form action="{{ provider_url }}" method="post">
+                {% csrf_token %}{{ redirect_field }}
+                <button class="provider-button" type="submit">
+                    {% include "socialaccount/snippets/provider_icon.html" %}
+                    {% if process == 'connect' %}Connect{% else %}Continue with{% endif %} {{ service.name }}
+                </button>
+            </form>
+        {% else %}
+            <button class="provider-button" type="button" disabled aria-describedby="provider-{{ service.id }}-notice">
+                {% include "socialaccount/snippets/provider_icon.html" %}Continue with {{ service.name }}
+            </button>
+            <span class="provider-notice" id="provider-{{ service.id }}-notice">{{ service.name }} sign-in is not available yet.</span>
+        {% endif %}
+    {% endfor %}
+</div>

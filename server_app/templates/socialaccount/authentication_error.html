@@ -1,0 +1,7 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Couldn’t sign in{% endblock %}
+{% block content %}
+    <h1>Couldn’t complete sign-in</h1>
+    <p>The sign-in request could not be completed. Please try again, or sign in with your email and password.</p>
+    <p><a href="{% url 'account_login' %}">Return to sign in</a></p>
+{% endblock %}

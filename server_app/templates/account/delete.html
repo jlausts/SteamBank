@@ -1,0 +1,16 @@
+{% extends "allauth/layouts/base.html" %}
+{% block head_title %}Delete account{% endblock %}
+{% block content %}
+    <h1>Delete account?</h1>
+    <p class="auth-intro">This permanently deletes your account, saved exams, answers, and chapter progress. This cannot be undone.</p>
+    {% if user.has_usable_password %}
+        <form action="{% url 'account_delete' %}" method="post">
+            {% csrf_token %}
+            {% include "account/fields.html" %}
+            <button class="account-danger auth-submit" type="submit">Delete account</button>
+        </form>
+    {% else %}
+        <p><a href="{% url 'account_set_password' %}">Set a password</a> before deleting your account.</p>
+    {% endif %}
+    <p class="auth-switch"><a href="{% url 'account_settings' %}">Cancel</a></p>
+{% endblock %}

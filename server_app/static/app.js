@@ -4,6 +4,7 @@ const $ = id => document.getElementById(id);
 let classes = [], currentClass = null, active = null, savedExam = null;
 let currentQuestion = null, currentView = "classView", busy = false, advanceTimer = null, pendingStart = null;
 let chapterProgress = null, chapterProgressRequest = 0;
+let progressClassId = null, historyNext = null;
 const csrf = document.querySelector('meta[name="csrf-token"]').content;
 
 async function api(path, data) {
@@ -12,6 +13,10 @@ async function api(path, data) {
         headers: data === undefined ? {} : {"Content-Type": "application/json", "X-CSRFToken": csrf},
         ...(data === undefined ? {} : {body: JSON.stringify(data)})
     });
+    if (response.status === 401) {
+        window.location.assign("/accounts/login/?next=/");
+        throw new Error("Your session has ended. Please sign in again.");
+    }
     const result = await response.json().catch(() => ({}));
     if (!response.ok) throw new Error(result.error || "The server could not complete that request. Please try again.");
     return result;
@@ -38,13 +43,13 @@ function setupSection() { return currentClass.sections.find(s => s.id === docume
 function setupChapter() { return setupSection().chapters.find(c => c.id === document.querySelector('input[name="chapter"]:checked')?.value); }
 
 function updateResume() {
-    const visible = savedExam && ["classView", "setupView"].includes(currentView) && (!currentClass || currentClass.id === savedExam.classId);
+    const visible = savedExam?.status === "active" && ["classView", "setupView"].includes(currentView) && (!currentClass || currentClass.id === savedExam.classId);
     $("resumeCard").hidden = !visible;
-    $("quitSavedExamButton").hidden = !visible || savedExam.status === "complete";
+    $("quitSavedExamButton").hidden = !visible;
     if (!visible) return;
-    $("resumeTitle").textContent = savedExam.section.id + (savedExam.status === "complete" ? " exam results" : " exam in progress");
+    $("resumeTitle").textContent = savedExam.section.id + " exam in progress";
     $("resumeDetail").textContent = (savedExam.total - savedExam.remaining) + " of 100 questions answered";
-    $("resumeButton").textContent = savedExam.status === "complete" ? "View results" : "Resume exam";
+    $("resumeButton").textContent = "Resume exam";
 }
 
 function showView(id) {
@@ -53,7 +58,6 @@ function showView(id) {
     for (const view of ["classView", "setupView", "progressView", "quizView", "resultsView"]) $(view).hidden = view !== id;
     $("sessionStats").hidden = id !== "quizView";
     $("homeButton").hidden = id === "classView";
-    $("homeButton").textContent = id === "setupView" ? "Question banks" : id === "progressView" ? "Back to setup" : "New session";
     updateResume();
     window.scrollTo({top: 0, behavior: "instant"});
 }
@@ -90,24 +94,17 @@ function renderOptions(id, name, items, selected, change) {
     }
 }
 
-function updateSetupSummary() {
-    const section = setupSection(), exam = selectedMode() === "exam";
+function updateSetupMode() {
+    const exam = selectedMode() === "exam";
     $("chapterField").hidden = exam; $("chapterField").disabled = exam;
     $("startButton").textContent = exam ? "Start 100 random questions" : "Start chapter";
-    const headline = document.createElement("p"), detail = document.createElement("p");
-    detail.className = "detail";
-    headline.textContent = exam ? "100 random questions from " + section.id + ". Your percentage updates as you answer." : setupChapter().count.toLocaleString() + " questions";
-    detail.textContent = exam
-        ? (currentClass.hasChapters ? "A roughly equal mix, grouped by chapter. " : "") + "Questions you have not used come first. Repeats are kept to a minimum."
-        : "Start fresh with all questions in this chapter, in a random order. Your answer history is kept.";
-    $("setupSummary").replaceChildren(headline, detail);
 }
 
 function updateChapters() {
     const chapters = setupSection().chapters;
-    renderOptions("chapterOptions", "chapter", chapters, chapters[0].id, updateSetupSummary);
+    renderOptions("chapterOptions", "chapter", chapters, chapters[0].id, updateSetupMode);
     renderChapterHints();
-    updateSetupSummary();
+    updateSetupMode();
 }
 
 function renderChapterHints() {
@@ -152,8 +149,9 @@ async function refreshChapterHints() {
 function showSetup(classId, sectionId) {
     active = null; clearQuestion(); pendingStart = null;
     chapterProgress = null;
+    progressClassId = classId;
     currentClass = classes.find(bank => bank.id === classId);
-    $("setupHeading").textContent = currentClass.name + " — set up your session";
+    $("setupHeading").textContent = currentClass.name;
     $("breadcrumb").textContent = currentClass.name + " question bank";
     renderOptions("sectionOptions", "section", currentClass.sections, sectionId || currentClass.sections[0].id, updateChapters);
     $("chapterModeCard").hidden = !currentClass.hasChapters;
@@ -210,9 +208,24 @@ function progressTable(section) {
     return table;
 }
 
-async function showProgress() {
+async function showProgress(classId) {
+    cancelAdvance();
+    const bank = classes.find(bank => bank.id === (classId || (currentView === "progressView" ? progressClassId : currentClass?.id) || progressClassId)) || classes[0];
+    if (!bank) return;
     // Fetch on each visit so new answers and changes from another tab are included.
-    const report = await api("/api/progress/" + currentClass.id + "/");
+    const [report, history] = await Promise.all([
+        api("/api/progress/" + bank.id + "/"),
+        api("/api/attempt-history/" + bank.id + "/"),
+    ]);
+    progressClassId = bank.id;
+    $("progressBanks").replaceChildren();
+    for (const option of classes) {
+        const button = document.createElement("button"); button.type = "button"; button.className = "secondary";
+        button.dataset.class = option.id; button.textContent = option.name;
+        button.setAttribute("aria-pressed", String(option.id === bank.id));
+        button.addEventListener("click", () => run(() => showProgress(option.id)));
+        $("progressBanks").append(button);
+    }
     chapterProgressRequest += 1;
     chapterProgress = report;
     $("progressSections").replaceChildren();
@@ -244,22 +257,56 @@ async function showProgress() {
         card.append(heading, panel); $("progressSections").append(card);
     }
     if (!report.sections.length) $("progressSections").textContent = "No questions are available in this class yet.";
-    $("progressHeading").textContent = currentClass.name + " — your progress";
-    $("breadcrumb").textContent = currentClass.name + " · Your progress";
+    renderHistory(history);
+    $("progressHeading").textContent = bank.name + " — your progress";
+    $("breadcrumb").textContent = bank.name + " · Your progress";
     showView("progressView"); $("progressHeading").focus({preventScroll: true});
 }
 
-function leaveProgress() {
-    // Keep the existing setup controls, including the selected chapter and mode.
-    $("breadcrumb").textContent = currentClass.name + " question bank";
-    renderChapterHints();
-    showView("setupView"); $("progressButton").focus({preventScroll: true});
+function renderHistory(report, append = false) {
+    if (!append) $("historyRows").replaceChildren();
+    historyNext = report.nextBefore;
+    for (const attempt of report.attempts) {
+        const row = document.createElement("tr"); row.dataset.attempt = attempt.id; row.setAttribute("role", "row");
+        const date = document.createElement("td"); date.dataset.label = "Started"; date.setAttribute("role", "cell");
+        const time = document.createElement("time"); time.dateTime = attempt.startedAt;
+        time.textContent = new Date(attempt.startedAt).toLocaleString(undefined, {dateStyle: "medium", timeStyle: "short"});
+        date.append(time); row.append(date);
+        const test = document.createElement("th"); test.scope = "row"; test.setAttribute("role", "rowheader");
+        const title = document.createElement("span"); title.className = "history-title";
+        title.textContent = attempt.section.id + " · " + (attempt.mode === "exam" ? "100 random questions" : attempt.chapter.name);
+        const status = document.createElement("span"); status.className = "history-status";
+        status.textContent = {complete: "Completed", active: "In progress", quit: "Stopped"}[attempt.status];
+        test.append(title, status); row.append(test);
+        for (const [label, value] of [["Answered", attempt.answered + " / " + attempt.total], ["Correct", attempt.correct], ["% correct", attempt.percent === null ? "—" : attempt.percent + "%"]]) {
+            const cell = document.createElement("td"); cell.dataset.label = label; cell.setAttribute("role", "cell"); cell.textContent = value; row.append(cell);
+        }
+        const actions = document.createElement("td"); actions.className = "history-actions"; actions.setAttribute("role", "cell");
+        if (attempt.status === "complete" || (attempt.status === "active" && attempt.mode === "exam")) {
+            const button = document.createElement("button"); button.type = "button"; button.className = "secondary";
+            button.textContent = attempt.status === "complete" ? "View results" : "Resume exam";
+            button.addEventListener("click", () => run(() => attempt.status === "complete" ? renderResults(attempt.id) : resumeExam(attempt.id)));
+            actions.append(button);
+        }
+        row.append(actions); $("historyRows").append(row);
+    }
+    $("historyTable").hidden = !$("historyRows").children.length;
+    $("historyEmpty").hidden = !!$("historyRows").children.length;
+    $("olderTestsButton").hidden = !historyNext;
+}
+
+async function loadOlderTests() {
+    if (!historyNext) return;
+    renderHistory(await api("/api/attempt-history/" + progressClassId + "/?before=" + encodeURIComponent(historyNext)), true);
 }
 
 function acceptState(state) {
     active = state;
     currentClass = classes.find(bank => bank.id === state.classId);
-    if (state.mode === "exam") savedExam = state;
+    progressClassId = state.classId;
+    // Reviewing an older result must never replace a different unfinished exam.
+    if (state.mode === "exam" && state.status === "active") savedExam = state;
+    else if (savedExam?.id === state.id) savedExam = null;
     $("breadcrumb").textContent = currentClass.name + " · " + state.section.id + " · " + (state.mode === "exam" ? "100 random questions" : "Chapter practice");
 }
 
@@ -278,9 +325,9 @@ async function startSession() {
     pendingStart = null;
 }
 
-async function resumeExam() {
-    if (!savedExam) return;
-    acceptState((await api("/api/attempts/" + savedExam.id + "/")).attempt);
+async function resumeExam(attemptId = savedExam?.id) {
+    if (!attemptId) return;
+    acceptState((await api("/api/attempts/" + attemptId + "/")).attempt);
     if (active.status === "complete") await renderResults();
     else await navigateQuestion(active.index);
 }
@@ -392,8 +439,8 @@ async function submitAnswer(letter) {
     }
 }
 
-async function renderResults() {
-    const result = await api("/api/attempts/" + active.id + "/results/");
+async function renderResults(attemptId = active.id) {
+    const result = await api("/api/attempts/" + attemptId + "/results/");
     clearQuestion(); acceptState(result.attempt); showView("resultsView");
     const exam = active.mode === "exam";
     $("resultsHeading").textContent = exam ? active.section.id + " exam results" : active.chapter.name + " — practice results";
@@ -449,6 +496,7 @@ function renderReview() {
 async function initialize() {
     const result = await api("/api/bootstrap/");
     classes = result.catalog.classes; savedExam = result.savedExam;
+    progressClassId = savedExam?.classId || null;
     $("classCards").replaceChildren();
     for (const bank of classes) {
         const card = document.createElement("button"); card.type = "button"; card.className = "class-card"; card.dataset.class = bank.id;
@@ -465,23 +513,20 @@ async function initialize() {
 
 $("setupForm").addEventListener("submit", event => {event.preventDefault(); run(startSession);});
 $("progressButton").addEventListener("click", () => run(showProgress));
-document.querySelectorAll('input[name="mode"]').forEach(input => input.addEventListener("change", () => {pendingStart = null; updateSetupSummary();}));
+$("olderTestsButton").addEventListener("click", () => run(loadOlderTests));
+document.querySelectorAll('input[name="mode"]').forEach(input => input.addEventListener("change", () => {pendingStart = null; updateSetupMode();}));
 $("resumeButton").addEventListener("click", () => run(resumeExam));
 $("quitSavedExamButton").addEventListener("click", () => run(quitExam));
 $("quitExamButton").addEventListener("click", () => run(quitExam));
 $("nextButton").addEventListener("click", () => run(nextQuestion));
-$("homeButton").addEventListener("click", () => run(() => {
-    if (currentView === "progressView") leaveProgress();
-    else if (currentView === "setupView") showClasses();
-    else showSetup(currentClass.id, active.section.id);
-}));
+$("homeButton").addEventListener("click", () => run(showClasses));
 $("changeSessionButton").addEventListener("click", () => run(() => showSetup(currentClass.id, active.section.id)));
 $("newExamButton").addEventListener("click", () => run(async () => {
     const previous = active;
     showSetup(previous.classId, previous.section.id);
     document.querySelector('input[name="mode"][value="' + previous.mode + '"]').checked = true;
     if (previous.chapter) document.querySelector('input[name="chapter"][value="' + previous.chapter.id + '"]').checked = true;
-    updateSetupSummary(); await startSession();
+    updateSetupMode(); await startSession();
 }));
 $("showCorrectAnswers").addEventListener("change", renderReview);
 $("autoAdvance").addEventListener("change", () => {

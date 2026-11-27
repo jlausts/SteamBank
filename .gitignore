@@ -15,6 +15,7 @@ __pycache__/
 .env
 .env.*
 !.env.example
+*.p8
 
 # Rebuildable offline quiz output.
 /new_tests/

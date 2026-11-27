@@ -6,6 +6,7 @@ from django.utils import timezone
 
 from quiz.models import Answer, Attempt, AttemptItem, Bank, Chapter, Learner, Question, Section
 from quiz.services import understanding_from_answers
+from .helpers import sign_in
 
 
 class UnderstandingRuleTests(SimpleTestCase):
@@ -50,7 +51,7 @@ class ProgressAPITests(TestCase):
                 ))
 
     def setUp(self):
-        self.client.get("/")
+        sign_in(self.client)
         self.learner = Learner.objects.get(pk=self.client.session["learner_id"])
 
     def record(self, question, outcomes, *, learner=None, mode="chapter", status="complete"):
@@ -118,7 +119,7 @@ class ProgressAPITests(TestCase):
     def test_history_is_private_to_the_current_session(self):
         self.record(self.questions[0], [True])
         other = Client()
-        other.get("/")
+        sign_in(other)
         response = other.get(f"/api/progress/3/?learner_id={self.learner.pk}")
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json()["sections"][0]["understood"], 0)

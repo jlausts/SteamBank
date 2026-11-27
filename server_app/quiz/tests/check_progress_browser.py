@@ -5,6 +5,7 @@ from pathlib import Path
 import sqlite3
 
 from playwright.sync_api import expect, sync_playwright
+from browser_accounts import login_for_browser
 
 
 def main():
@@ -37,13 +38,24 @@ def main():
             page.locator(selector).click()
             ready()
 
+        def open_setup(class_id):
+            click("#homeButton")
+            expect(page.locator("#classView")).to_be_visible()
+            click(f'.class-card[data-class="{class_id}"]')
+
+        def chapter_setup():
+            open_setup("3")
+            page.locator('input[name="section"][value="3B2"]').check()
+            page.locator('input[name="mode"][value="chapter"]').check()
+            page.locator('input[name="chapter"][value="3B2-ch13"]').check()
+
         def open_progress(expected_known=None):
             click("#progressButton")
             expect(page.locator("#progressView")).to_be_visible()
             expect(page.locator("#setupView")).not_to_be_visible()
             expect(page.locator(".progress-section-toggle")).to_have_count(4)
             expect(page.locator('.progress-section-panel:not([hidden])')).to_have_count(0)
-            expect(page.locator("#homeButton")).to_have_text("Back to setup")
+            expect(page.locator("#homeButton")).to_have_text("Question banks")
             if expected_known is not None:
                 click("#progress-toggle-3B2")
                 row = page.locator('tr[data-chapter="3B2-ch13"]')
@@ -62,7 +74,7 @@ def main():
             attempt_id = page.evaluate("active.id").replace("-", "")
             return db.execute("SELECT i.position, q.id, q.correct_answer FROM quiz_attemptitem i JOIN quiz_question q ON q.id=i.question_id WHERE i.attempt_id=? ORDER BY i.position", (attempt_id,)).fetchall()
 
-        page.goto(args.url); ready()
+        login_for_browser(page, args.url, args.database); ready()
         click('.class-card[data-class="3"]')
         page.locator('input[name="section"][value="3B2"]').check()
         page.locator('input[name="mode"][value="chapter"]').check()
@@ -79,10 +91,7 @@ def main():
         page.keyboard.press("Space")
         expect(page.locator("#progress-toggle-3B2")).to_have_attribute("aria-expanded", "false")
         page.screenshot(path=str(args.screenshots / "sections-desktop.png"), full_page=True)
-        click("#homeButton")
-        expect(page.locator('input[name="section"][value="3B2"]')).to_be_checked()
-        expect(page.locator('input[name="mode"][value="chapter"]')).to_be_checked()
-        expect(page.locator('input[name="chapter"][value="3B2-ch13"]')).to_be_checked()
+        chapter_setup()
         click("#startButton")
         page.locator("#autoAdvance").uncheck()
         first_items = attempt_items()
@@ -92,7 +101,7 @@ def main():
             click(f'.answer-button[data-letter="{letter}"]')
             click("#nextButton")
         expect(page.locator("#resultsView")).to_be_visible()
-        click("#homeButton")
+        open_setup("3")
         row = open_progress(4)
         expect(row.locator(".understanding-detail")).to_have_text("1 need practice · 0 not tried")
         page.locator("#progress-toggle-3B2").scroll_into_view_if_needed()
@@ -109,28 +118,27 @@ def main():
         click("#progress-toggle-3B2")
         expect(page.locator("#progress-table-3B2")).not_to_be_visible()
         page.screenshot(path=str(args.screenshots / "sections-phone.png"), full_page=True)
-        print("PASS: collapsed sections, keyboard/click toggles, weighted totals, chapter bars, mobile tables and preserved setup", flush=True)
+        print("PASS: collapsed sections, keyboard/click toggles, weighted totals, chapter bars, mobile tables and question-bank navigation", flush=True)
 
         page.set_viewport_size({"width": 1280, "height": 1000})
         # Same question across fresh practice attempts: one recovery success is
         # insufficient, two qualify; any later wrong answer resets understanding.
         for correct_answer, known in [(True, 4), (True, 5), (False, 4), (True, 4), (True, 5)]:
-            click("#homeButton")
-            page.locator('input[name="chapter"][value="3B2-ch13"]').check()
+            chapter_setup()
             click("#startButton")
             items = attempt_items()
             position, _, key = next(item for item in items if item[1] == missed_id)
             click(f".question-dot >> nth={position}")
             letter = key if correct_answer else page.locator(f'.answer-button:not([data-letter="{key}"])').first.get_attribute("data-letter")
             click(f'.answer-button[data-letter="{letter}"]')
-            click("#homeButton")
+            open_setup("3")
             open_progress(known)
         page.reload(); ready()
         click('.class-card[data-class="3"]')
         open_progress(5)
         other = browser.new_context()
         other_page = other.new_page()
-        other_page.goto(args.url)
+        login_for_browser(other_page, args.url, args.database)
         other_page.wait_for_function("!busy")
         other_page.locator('.class-card[data-class="3"]').click()
         other_page.wait_for_function("!busy")
@@ -140,18 +148,17 @@ def main():
         other.close()
         print("PASS: immediate updates from accepted answers, two-answer recovery, later-error reset, persistence and learner isolation", flush=True)
 
-        click("#homeButton"); click("#homeButton")
-        click('.class-card[data-class="4"]')
+        open_setup("4")
         click("#progressButton")
         expect(page.locator(".progress-section-toggle")).to_have_count(2)
         click("#progress-toggle-4A")
         expect(page.locator("#progress-table-4A tbody tr")).to_have_count(1)
         expect(page.locator("#progress-table-4A .understanding-chapter")).to_have_text("All questions")
-        click("#homeButton")
+        open_setup("4")
         click("#startButton")
         click(".answer-button >> nth=0")
         saved_id = page.evaluate("active.id")
-        click("#homeButton"); click("#progressButton"); click("#homeButton")
+        open_setup("4"); click("#progressButton"); click("#homeButton")
         expect(page.locator("#resumeCard")).to_be_visible()
         click("#resumeButton")
         assert page.evaluate("active.id") == saved_id

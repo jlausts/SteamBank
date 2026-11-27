@@ -456,7 +456,7 @@ def main():
         answer(page, page.evaluate("currentQuestion.answer"))
         page.locator("#homeButton").click()
         page.locator('input[name="chapter"][value="3B2-ch13"]').check()
-        expect(page.locator("#setupSummary")).to_contain_text("Start fresh")
+        expect(page.locator("#setupSummary")).to_have_count(0)
         page.locator("#startButton").click()
         fresh_chapter(page)
         assert page.evaluate("Object.keys(progress).length") == 0

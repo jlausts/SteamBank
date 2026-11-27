@@ -15,7 +15,11 @@
         <div class="header-inner">
             <div class="heading-row">
                 <h1 id="appHeading">SteamBank</h1>
-                <button id="homeButton" class="secondary" type="button" hidden>New session</button>
+                <div class="header-actions">
+                    <button id="homeButton" class="secondary" type="button" hidden>Question banks</button>
+                    <button id="progressButton" class="secondary" type="button">Your progress</button>
+                    <a class="account-link secondary" href="{% url 'account_settings' %}" aria-label="Your account">Account</a>
+                </div>
             </div>
             <p id="breadcrumb" class="subtitle">Power engineering practice and section exams</p>
             <div id="sessionStats" hidden>
@@ -43,37 +47,32 @@
             <div id="classCards" class="class-grid"></div>
         </section>
         <section id="setupView" class="panel" aria-labelledby="setupHeading" hidden>
-            <div class="setup-heading-row">
-                <h2 id="setupHeading" tabindex="-1">Set up your session</h2>
-                <button id="progressButton" class="secondary" type="button">Your progress</button>
-            </div>
+            <h2 id="setupHeading" tabindex="-1">Set up your session</h2>
             <form id="setupForm">
-                <fieldset class="selection-field">
-                    <legend>Exam section</legend>
+                <fieldset class="selection-field" aria-label="Exam section">
                     <div id="sectionOptions" class="selection-grid"></div>
                 </fieldset>
-                <p class="field-help">Each section is a separate exam paper.</p>
                 <fieldset class="mode-options">
                     <legend>What kind of session?</legend>
-                    <label id="chapterModeCard" class="mode-card">
-                        <input type="radio" name="mode" value="chapter">
-                        <span><strong>One chapter at a time</strong><span>Answer each question with immediate feedback.</span></span>
-                    </label>
                     <label class="mode-card">
                         <input type="radio" name="mode" value="exam" checked>
                         <span><strong>100 random questions</strong><span>Get immediate feedback. Your first answer is final.</span></span>
+                    </label>
+                    <label id="chapterModeCard" class="mode-card">
+                        <input type="radio" name="mode" value="chapter">
+                        <span><strong>One chapter at a time</strong><span>Answer each question with immediate feedback.</span></span>
                     </label>
                 </fieldset>
                 <fieldset id="chapterField" class="selection-field" hidden>
                     <legend>Chapter</legend>
                     <div id="chapterOptions" class="selection-grid"></div>
                 </fieldset>
-                <div id="setupSummary" class="setup-summary" aria-live="polite"></div>
                 <button id="startButton" class="primary" type="submit">Start exam</button>
             </form>
         </section>
         <section id="progressView" class="panel" aria-labelledby="progressHeading" hidden>
             <h2 id="progressHeading" tabindex="-1">Your progress</h2>
+            <div id="progressBanks" class="progress-banks" role="group" aria-label="Choose a question bank for progress"></div>
             <p class="progress-intro">Choose a section to see your understanding by chapter. Select it again to hide the table.</p>
             <div class="progress-legend" aria-label="Understanding colours">
                 <span><i class="legend-dot correct" aria-hidden="true"></i>Understood</span>
@@ -81,6 +80,17 @@
             </div>
             <p class="progress-rule">Correct on the first try counts as understood. After any wrong answer, get that question right twice in a row.</p>
             <div id="progressSections" class="progress-sections"></div>
+            <section class="test-history" aria-labelledby="testHistoryHeading">
+                <h3 id="testHistoryHeading">Test history</h3>
+                <p class="field-help">Every exam and chapter practice is saved here. Compare your scores over time. Accuracy is based on the questions you answered.</p>
+                <p id="historyEmpty" class="field-help" hidden>No tests yet for this question bank.</p>
+                <table id="historyTable" class="history-table" role="table" hidden>
+                    <caption class="visually-hidden">Saved tests, newest first</caption>
+                    <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Started</th><th scope="col" role="columnheader">Test</th><th scope="col" role="columnheader">Answered</th><th scope="col" role="columnheader">Correct</th><th scope="col" role="columnheader">% correct</th><th scope="col" role="columnheader"><span class="visually-hidden">Actions</span></th></tr></thead>
+                    <tbody id="historyRows" role="rowgroup"></tbody>
+                </table>
+                <button id="olderTestsButton" class="secondary" type="button" hidden>Show older tests</button>
+            </section>
         </section>
         <section id="quizView" class="panel" aria-labelledby="questionText" hidden>
             <p id="questionContext" class="question-context"></p>

@@ -1,0 +1,6 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Sign-in service unavailable{% endblock %}
+{% block content %}
+    <h1>This sign-in service isn’t available yet</h1>
+    <p>You can still <a href="{% url 'account_login' %}">sign in with email</a> or <a href="{% url 'account_signup' %}">create an account</a>.</p>
+{% endblock %}

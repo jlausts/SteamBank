@@ -1,0 +1,8 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Check your email{% endblock %}
+{% block content %}
+    <h1>Check your email</h1>
+    <p>Open the verification link to finish creating your account. You’ll need to confirm your email before you can start studying.</p>
+    {% include "account/local_email_hint.html" %}
+    <p>Need another link? <a href="{% url 'account_login' %}">Sign in again</a> with your email and password to request one.</p>
+{% endblock %}

@@ -147,9 +147,7 @@
         .mode-card input { accent-color: var(--primary); flex-shrink: 0; width: 18px; height: 18px; margin: 4px 0 0; }
         .mode-card span span { display: block; margin-top: 3px; color: var(--muted); font-size: .95rem; }
         .mode-card strong { color: var(--primary-dark); }
-        .setup-summary { margin: 20px 0; padding: 14px 16px; background: var(--page-bg); border-left: 3px solid var(--primary); border-radius: 4px; }
-        .setup-summary p { margin: 4px 0; }
-        .setup-summary .detail { color: var(--muted); font-size: .9rem; }
+        #startButton { margin-top: 20px; }
         .question-context { font-size: .9rem; line-height: 1.7; margin: -4px 0 12px; overflow-wrap: anywhere; }
         .chapter-title { color: var(--primary-dark); font-weight: 500; text-decoration: underline; text-decoration-color: var(--blue-border); text-decoration-thickness: 1px; text-underline-offset: 4px; }
         .question-text { color: var(--text); }

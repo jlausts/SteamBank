@@ -2,8 +2,9 @@
 
 The next stage is in [server_app/](server_app/README.md): a local Django server
 with SQLite, one-question-at-a-time delivery, persistent answer history, chapter
-understanding progress, and exam selection that prioritizes unused questions. With
-Python 3.11+ installed, start it with `sh run.sh` and open http://127.0.0.1:8000/.
+understanding progress, email accounts, and exam selection that prioritizes unused
+questions. With Python 3.11+ installed, start it with `sh run.sh` and open
+http://127.0.0.1:8000/.
 The first run creates `server_app/.venv` and downloads the required packages;
 later runs reuse them. The virtual environment and local database are ignored by
 Git. See the server README for setup details. The original question sources remain intact.
@@ -124,19 +125,29 @@ the server stage; the notes below retain the larger product plan.
 
 Recorded November 26, 2026. These are not features of the offline prototype.
 Server delivery, answer logging, and baseline understanding progress are now
-implemented locally; accounts, payments, and sharing controls remain future work. The stack is Python
+implemented locally, along with verified email accounts and password recovery.
+Google/Microsoft/Apple sign-in integration is saved for later and switched off
+by default; the current app offers email/password only. Provider activation and
+real email delivery are configured in [server_app/.env.example](server_app/.env.example); see the
+[account setup guide](server_app/README.md#sign-in-and-create-an-account).
+Payments and sharing controls remain future work. The stack is Python
 with Django and local SQLite, with PostgreSQL and Render proposed for hosting.
 The target is up to 1,000 users; expected
 simultaneous usage still needs to be established before sizing the hosting.
 
 **Accounts and sign-in**
 
-- Offer **Sign in with Google**.
+- Offer **Sign in with Google**, **Microsoft**, and **Apple** later (integration
+  retained in the server but hidden and disabled; enabling the feature and adding
+  provider credentials restores the options).
 - Also offer email/password account creation and sign-in, including for people
   without Gmail or who do not want to use Google sign-in. A Google account must
   not be required to use the service.
-- Include email verification and password recovery when implementing local
-  accounts.
+- Include email verification and password recovery (implemented in the server;
+  verification/reset emails print to the terminal until SMTP is configured).
+- Keep one signup email per account, with no option to add or change addresses.
+  Account settings offer change password, sign out, and delete account. Deletion
+  requires the current password and removes the account's saved progress.
 
 **Payments and access**
 
@@ -193,7 +204,7 @@ simultaneous usage still needs to be established before sizing the hosting.
   prototype's resettable progress object is not this future learning record.
 
 Implemented understanding rule, evaluated separately for each learner and current
-question version. **Your progress** on the server app's setup page shows expandable
+question version. **Your progress** in the server app's header shows expandable
 section/chapter totals and red/green bars, using all accepted answer history:
 
 | Answer history for that question | Understanding status |
@@ -209,6 +220,11 @@ section/chapter totals and red/green bars, using all accepted answer history:
 “Consecutive” means consecutive graded answers to **that question**, across
 attempts, not answers to two different questions. Preserve the first-ever outcome
 when a new exam or chapter attempt starts.
+
+The server's **Your progress** page also keeps a dated test history for every exam
+and chapter practice, including stopped and unfinished tests. Completed tests have
+**View results** so earlier scores can be compared with later ones. Starting a new
+test never overwrites those records; explicit account deletion removes them.
 
 - Chapter understanding percentage = understood questions / total questions in
   the chapter × 100. **30 understood out of 50 means 60% understood.**

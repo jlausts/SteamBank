@@ -207,8 +207,8 @@ function setupChapter() {
 
 function updateChapters() {
     const chapters = setupSection().chapters;
-    renderSelectionOptions("chapterOptions", "chapter", chapters.map(chapter => ({ ...chapter, count: chapter.questions.length })), chapters[0].id, updateSetupSummary);
-    updateSetupSummary();
+    renderSelectionOptions("chapterOptions", "chapter", chapters.map(chapter => ({ ...chapter, count: chapter.questions.length })), chapters[0].id, updateSetupMode);
+    updateSetupMode();
 }
 
 function practiceStats(questions) {
@@ -217,32 +217,20 @@ function practiceStats(questions) {
     return { total: questions.length, remaining: questions.length - answered.length, percent: answered.length ? Math.round(correct / answered.length * 100) : 0 };
 }
 
-function updateSetupSummary() {
-    const section = setupSection();
+function updateSetupMode() {
     const mode = selectedMode();
+    $("setupError").hidden = true;
+    $("setupError").textContent = "";
     $("chapterField").hidden = mode !== "chapter";
     $("chapterField").disabled = mode !== "chapter";
     $("startButton").textContent = mode === "exam" ? "Start 100 random questions" : "Start chapter";
-    const headline = document.createElement("p");
-    const detail = document.createElement("p");
-    detail.className = "detail";
-    if (mode === "exam") {
-        headline.textContent = "100 random questions from " + section.id + ". Your percentage updates as you answer.";
-        detail.textContent = currentClass.hasChapters
-            ? "A roughly equal mix from all " + section.chapters.length + " chapters, grouped by chapter with questions shuffled within each group. Short chapters contribute what they can."
-            : "A random selection from this part. The 4th Class banks are not divided into chapters.";
-    } else {
-        headline.textContent = setupChapter().questions.length.toLocaleString() + " questions";
-        detail.textContent = "Start fresh with all questions in this chapter, in a random order.";
-    }
-    $("setupSummary").replaceChildren(headline, detail);
 }
 
 function showSetup(classId, sectionId = null) {
     active = null;
     currentQuestion = null;
     currentClass = classes.find(bank => bank.id === classId);
-    $("setupHeading").textContent = currentClass.name + " — set up your session";
+    $("setupHeading").textContent = currentClass.name ;
     $("breadcrumb").textContent = currentClass.name + " question bank";
     const sections = currentClass.sections;
     const selectedId = sections.some(section => section.id === sectionId) ? sectionId : sections[0].id;
@@ -271,7 +259,8 @@ function startSession() {
         try {
             questions = makeExam(section);
         } catch (error) {
-            $("setupSummary").textContent = error.message;
+            $("setupError").textContent = error.message;
+            $("setupError").hidden = false;
             return;
         }
         active = { mode, classId: currentClass.id, section, questions, answers: Object.create(null), index: 0, submitted: false };
@@ -575,7 +564,7 @@ function restartChapter() {
 }
 
 $("setupForm").addEventListener("submit", event => { event.preventDefault(); startSession(); });
-document.querySelectorAll('input[name="mode"]').forEach(input => input.addEventListener("change", updateSetupSummary));
+document.querySelectorAll('input[name="mode"]').forEach(input => input.addEventListener("change", updateSetupMode));
 $("resumeButton").addEventListener("click", resumeExam);
 $("quitSavedExamButton").addEventListener("click", quitExam);
 $("homeButton").addEventListener("click", () => {

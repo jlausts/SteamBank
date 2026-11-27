@@ -41,27 +41,25 @@
         <section id="setupView" class="panel" aria-labelledby="setupHeading" hidden>
             <h2 id="setupHeading" tabindex="-1">Set up your session</h2>
             <form id="setupForm">
-                <fieldset class="selection-field">
-                    <legend>Exam section</legend>
+                <fieldset class="selection-field" aria-label="Exam section">
                     <div id="sectionOptions" class="selection-grid"></div>
                 </fieldset>
-                <p class="field-help">Each section is a separate exam paper.</p>
                 <fieldset class="mode-options">
                     <legend>What kind of session?</legend>
-                    <label id="chapterModeCard" class="mode-card">
-                        <input type="radio" name="mode" value="chapter">
-                        <span><strong>One chapter at a time</strong><span>Answer each question with immediate feedback.</span></span>
-                    </label>
                     <label class="mode-card">
                         <input type="radio" name="mode" value="exam" checked>
                         <span><strong>100 random questions</strong><span>Get immediate feedback. Your first answer is final.</span></span>
+                    </label>
+                    <label id="chapterModeCard" class="mode-card">
+                        <input type="radio" name="mode" value="chapter">
+                        <span><strong>One chapter at a time</strong><span>Answer each question with immediate feedback.</span></span>
                     </label>
                 </fieldset>
                 <fieldset id="chapterField" class="selection-field" hidden>
                     <legend>Chapter</legend>
                     <div id="chapterOptions" class="selection-grid"></div>
                 </fieldset>
-                <div id="setupSummary" class="setup-summary" aria-live="polite"></div>
+                <p id="setupError" class="notice" role="alert" hidden></p>
                 <button id="startButton" class="primary" type="submit">Start exam</button>
             </form>
         </section>

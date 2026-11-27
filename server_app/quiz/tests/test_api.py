@@ -7,6 +7,7 @@ from django.test import Client, TestCase, SimpleTestCase
 from django.utils import timezone
 from quiz.models import Answer, Attempt, AttemptItem, Bank, Chapter, Learner, Question, QuestionHistory, Section
 from quiz.services import select_exam
+from .helpers import sign_in
 
 
 class APITests(TestCase):
@@ -23,7 +24,7 @@ class APITests(TestCase):
 
     def setUp(self):
         self.client = Client(enforce_csrf_checks=True)
-        self.client.get("/")
+        sign_in(self.client)
         self.csrf = self.client.cookies["csrftoken"].value
 
     def post(self, path, data, client=None):
@@ -85,7 +86,7 @@ class APITests(TestCase):
     def test_other_learner_cannot_access_or_mutate_attempt(self):
         attempt = self.start()
         other = Client(enforce_csrf_checks=True)
-        other.get("/")
+        sign_in(other)
         self.assertEqual(other.get(f'/api/attempts/{attempt["id"]}/').status_code, 404)
         self.assertEqual(other.get(f'/api/attempts/{attempt["id"]}/results/').status_code, 404)
         for endpoint, body in (("question/", {"position": 0}), ("answers/0/", {"answer": "B"}), ("quit/", {})):
@@ -183,7 +184,7 @@ class APITests(TestCase):
     def test_independent_learners_have_independent_rotation(self):
         self.start()
         other = Client(enforce_csrf_checks=True)
-        other.get("/")
+        sign_in(other)
         attempt = self.start(client=other)
         learner_id = Attempt.objects.get(pk=attempt["id"]).learner_id
         self.assertEqual(QuestionHistory.objects.filter(learner_id=learner_id, exam_uses=1).count(), 100)

@@ -1,0 +1,17 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Sign in{% endblock %}
+{% block content %}
+    <h1>Welcome back</h1>
+    <p class="auth-intro">Sign in to practise and keep track of what you understand.</p>
+    {% if signin_services %}
+        {% include "socialaccount/snippets/provider_list.html" with process="login" %}
+        <div class="auth-divider"><span>or sign in with email</span></div>
+    {% endif %}
+    <form action="{% url 'account_login' %}" method="post">
+        {% csrf_token %}
+        {% include "account/fields.html" %}
+        {{ redirect_field }}
+        <button class="primary auth-submit" type="submit">Sign in</button>
+    </form>
+    <p class="auth-switch">New to SteamBank? <a href="{{ signup_url }}">Create an account</a></p>
+{% endblock %}

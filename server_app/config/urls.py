@@ -1,7 +1,9 @@
 from django.contrib import admin
 from django.contrib.staticfiles import finders
 from django.http import FileResponse, Http404
-from django.urls import path
+from django.urls import include, path
+from allauth.account.decorators import secure_admin_login
+from accounts import views as account_views
 from quiz import views
 
 
@@ -13,12 +15,20 @@ def static_file(request, path):
     return FileResponse(open(filename, "rb"))
 
 
+admin.site.login = secure_admin_login(admin.site.login)
+
 urlpatterns = [
     path("", views.index),
+    path("accounts/", account_views.account_settings, name="account_settings"),
+    # Keep old bookmarks working without exposing allauth's email-editing actions.
+    path("accounts/email/", account_views.account_settings, name="account_email"),
+    path("accounts/delete/", account_views.delete_account, name="account_delete"),
+    path("accounts/", include("allauth.urls")),
     path("static/<path:path>", static_file),
     path("admin/", admin.site.urls),
     path("api/bootstrap/", views.bootstrap),
     path("api/progress/<str:class_id>/", views.progress),
+    path("api/attempt-history/<str:class_id>/", views.history),
     path("api/attempts/", views.start),
     path("api/attempts/<uuid:attempt_id>/", views.state),
     path("api/attempts/<uuid:attempt_id>/question/", views.question),

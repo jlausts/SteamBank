@@ -5,7 +5,7 @@ from django.db import models
 
 class Learner(models.Model):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
-    # Anonymous browser learners now; account linking can preserve their history later.
+    # Null remains valid for legacy browser history, attached on the next verified login.
     user = models.OneToOneField(settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.PROTECT)
     created_at = models.DateTimeField(auto_now_add=True)
 

@@ -186,5 +186,34 @@ def question_payload(item):
 
 
 def latest_exam(learner):
-    attempt = Attempt.objects.filter(learner=learner, mode="exam").select_related("section", "chapter").order_by("-created_at").first()
-    return attempt if attempt and attempt.status != "quit" else None
+    return (Attempt.objects.filter(learner=learner, mode="exam", status="active")
+            .select_related("section", "chapter").order_by("-created_at").first())
+
+
+def attempt_history(learner, bank, before=None):
+    """Saved scores from every attempt, including stopped and unfinished tests.
+
+    Use a stable cursor so starting a new test between pages does not skip or
+    duplicate older records. Aggregate scores without loading question content.
+    """
+    attempts = Attempt.objects.filter(learner=learner, section__bank=bank)
+    total = attempts.count()
+    if before is not None:
+        attempts = attempts.filter(Q(created_at__lt=before.created_at) |
+                                   Q(created_at=before.created_at, pk__lt=before.pk))
+    rows = list(attempts.select_related("section", "chapter").annotate(
+        question_count=Count("items"), answered_count=Count("items__answer"),
+        correct_count=Count("items__answer", filter=Q(items__answer__correct=True)),
+    ).order_by("-created_at", "-pk")[:21])
+    items = [{
+        "id": str(attempt.pk), "mode": attempt.mode, "status": attempt.status,
+        "section": {"id": attempt.section_id, "name": attempt.section.name},
+        "chapter": {"id": attempt.chapter_id, "name": attempt.chapter.name} if attempt.chapter_id else None,
+        "startedAt": attempt.created_at.isoformat(),
+        "finishedAt": attempt.finished_at.isoformat() if attempt.finished_at else None,
+        "total": attempt.question_count, "answered": attempt.answered_count,
+        "correct": attempt.correct_count,
+        "percent": int(attempt.correct_count / attempt.answered_count * 100 + 0.5) if attempt.answered_count else None,
+    } for attempt in rows[:20]]
+    return {"classId": bank.pk, "attempts": items, "total": total,
+            "nextBefore": str(rows[19].pk) if len(rows) > 20 else None}

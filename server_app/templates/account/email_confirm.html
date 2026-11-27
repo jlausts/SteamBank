@@ -1,0 +1,15 @@
+{% extends "account/base_entrance.html" %}
+{% block head_title %}Verify your email{% endblock %}
+{% block content %}
+    <h1>Verify your email</h1>
+    {% if confirmation and can_confirm %}
+        <p>Confirm <strong>{{ confirmation.email_address.email }}</strong> to use this email address for your SteamBank account.</p>
+        <form action="{% url 'account_confirm_email' confirmation.key %}" method="post">
+            {% csrf_token %}{{ redirect_field }}
+            <button class="primary auth-submit" type="submit">Verify email</button>
+        </form>
+    {% else %}
+        <p>This verification link has expired, has already been used, or cannot be confirmed.</p>
+        <p><a href="{% url 'account_login' %}">Sign in</a> to request a new verification email.</p>
+    {% endif %}
+{% endblock %}

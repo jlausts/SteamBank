@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block head_title %}Your account{% endblock %} · SteamBank</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🔥%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/static/app.css">
+    <link rel="stylesheet" href="/static/accounts.css">
+    {% block extra_head %}{% endblock %}
+</head>
+<body class="account-page">
+    <header>
+        <div class="header-inner heading-row">
+            <a class="brand" href="/">SteamBank</a>
+            {% if user.is_authenticated %}
+                <div class="header-actions">
+                    <a class="account-link secondary" href="/">Back to studying</a>
+                </div>
+            {% endif %}
+        </div>
+    </header>
+    <main class="auth-main">
+        {% block body %}
+            {% if messages %}
+                <div class="auth-messages" role="status">
+                    {% for message in messages %}<p>{{ message }}</p>{% endfor %}
+                </div>
+            {% endif %}
+            <section class="panel auth-card">
+                {% if user.is_authenticated %}
+                    <p class="account-identity">{{ user.email }}</p>
+                    {% block account_navigation %}
+                        <nav class="account-nav" aria-label="Your account">
+                            <a href="{% url 'account_settings' %}">Your account</a>
+                        </nav>
+                    {% endblock %}
+                {% endif %}
+                {% block content %}{% endblock %}
+            </section>
+            <p class="auth-caption">ABSA practice, with your progress saved.</p>
+        {% endblock %}
+    </main>
+    {% block extra_body %}{% endblock %}
+</body>
+</html>

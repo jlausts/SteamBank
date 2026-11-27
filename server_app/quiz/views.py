@@ -10,9 +10,12 @@ from django.utils import timezone
 from django.views.decorators.cache import never_cache
 from django.views.decorators.csrf import ensure_csrf_cookie
 from django.views.decorators.http import require_GET
+from allauth.account.decorators import verified_email_required
+from allauth.account.models import EmailAddress
+from accounts.learners import learner_for_login
 
 from .models import Answer, Attempt, AttemptItem, Bank, Chapter, Learner, Question, QuestionHistory, Section
-from .services import attempt_state, catalog_metadata, latest_exam, mark_shown, question_payload, reserve_exam, select_exam, understanding_progress
+from .services import attempt_history, attempt_state, catalog_metadata, latest_exam, mark_shown, question_payload, reserve_exam, select_exam, understanding_progress
 
 
 class APIError(Exception):
@@ -28,9 +31,14 @@ def api(method):
             try:
                 if request.method != method:
                     raise APIError("Method not allowed.", 405)
-                learner = Learner.objects.filter(pk=request.session.get("learner_id")).first() if request.session.get("learner_id") else None
+                if not request.user.is_authenticated:
+                    raise APIError("Sign in to continue.", 401)
+                if not EmailAddress.objects.filter(user=request.user, verified=True).exists():
+                    raise APIError("Verify your email address to continue.", 403)
+                # Never trust the old browser learner_id as proof of ownership.
+                learner = Learner.objects.filter(user=request.user).first()
                 if learner is None:
-                    raise APIError("Open the home page to start your local learner session.", 401)
+                    raise APIError("Open the home page to finish setting up your account.", 409)
                 request.learner = learner
                 if method == "POST":
                     if request.content_type != "application/json":
@@ -52,15 +60,17 @@ def api(method):
 
 @require_GET
 @never_cache
+@verified_email_required
 @ensure_csrf_cookie
 def index(request):
-    if not request.session.get("learner_id") or not Learner.objects.filter(pk=request.session["learner_id"]).exists():
-        request.session["learner_id"] = str(Learner.objects.create().pk)
+    learner_for_login(request, request.user)
     return render(request, "index.html")
 
 
 def csrf_failure(request, reason=""):
-    return JsonResponse({"error": "Session check failed. Reload the page and try again."}, status=403)
+    if request.path.startswith("/api/"):
+        return JsonResponse({"error": "Session check failed. Reload the page and try again."}, status=403)
+    return render(request, "account/session_error.html", status=403)
 
 
 def owned_attempt(request, attempt_id, allow_quit=False):
@@ -85,6 +95,19 @@ def bootstrap(request):
 def progress(request, class_id):
     bank = get_object_or_404(Bank, pk=class_id)
     return understanding_progress(request.learner, bank)
+
+
+@api("GET")
+def history(request, class_id):
+    bank = get_object_or_404(Bank, pk=class_id)
+    before = None
+    if "before" in request.GET:
+        try:
+            before_id = uuid.UUID(request.GET["before"])
+        except ValueError:
+            raise APIError("Choose a valid test-history page.")
+        before = get_object_or_404(Attempt, pk=before_id, learner=request.learner, section__bank=bank)
+    return attempt_history(request.learner, bank, before)
 
 
 @api("POST")
