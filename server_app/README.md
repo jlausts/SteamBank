@@ -46,6 +46,38 @@ That command reloads Python changes automatically. Refresh the browser after
 changing HTML, CSS, or JavaScript. `run.sh` disables automatic reload to keep its
 startup straightforward; restart it after Python changes.
 
+### Test through a Cloudflare tunnel
+
+With SteamBank running, start the tunnel in a second terminal:
+
+```sh
+cloudflared tunnel --url http://127.0.0.1:8000
+```
+
+Use the HTTPS address printed by that command. In `server_app/.env`, add or
+update these settings, replacing `YOUR-TUNNEL` with the actual hostname:
+
+```dotenv
+DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1,[::1],YOUR-TUNNEL.trycloudflare.com
+DJANGO_TRUST_PROXY_HTTPS=true
+ACCOUNT_DEFAULT_HTTP_PROTOCOL=https
+DJANGO_SECURE_COOKIES=true
+STEAMBANK_PUBLIC_URL=https://YOUR-TUNNEL.trycloudflare.com
+```
+
+Restart SteamBank with `sh run.sh`, leaving the tunnel running, then open its
+HTTPS address. Keep both terminals running. The allowed hostname fixes Django's
+400 response; the proxy setting lets sign-in recognize the public HTTPS origin.
+Keep Django bound to `127.0.0.1` so external requests pass through Cloudflare,
+which [overwrites `X-Forwarded-Proto`](https://developers.cloudflare.com/fundamentals/reference/http-headers/#x-forwarded-proto).
+
+[Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/)
+are temporary previews. Each new tunnel gets a new hostname: replace the old one
+in `DJANGO_ALLOWED_HOSTS` and `STEAMBANK_PUBLIC_URL`, then restart SteamBank.
+For ordinary local HTTP use again, set `DJANGO_TRUST_PROXY_HTTPS=false`,
+`DJANGO_SECURE_COOKIES=false`, `ACCOUNT_DEFAULT_HTTP_PROTOCOL=http`, and
+`STEAMBANK_PUBLIC_URL=http://127.0.0.1:8000`.
+
 ## Sign in and create an account
 
 The home page now opens **Sign in**. Create an email/password account, verify the
