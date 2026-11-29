@@ -7,14 +7,14 @@ from django.shortcuts import redirect, render
 from django.views.decorators.debug import sensitive_post_parameters
 from django.views.decorators.http import require_GET, require_http_methods
 
-from quiz.models import Answer, Attempt, AttemptItem, Learner, QuestionHistory
+from quiz.models import Answer, Attempt, AttemptItem, Learner, QuestionHistory, SectionAccess
 from .forms import DeleteAccountForm
 
 
 @login_required
 @require_GET
 def account_settings(request):
-    return render(request, "account/settings.html")
+    return render(request, "account/settings.html", {"section_count": SectionAccess.objects.filter(learner__user=request.user).count()})
 
 
 @sensitive_post_parameters("password")

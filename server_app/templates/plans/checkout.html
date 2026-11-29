@@ -1,0 +1,27 @@
+{% extends "plans/base.html" %}
+{% block head_title %}{{ section_title }} · Checkout{% endblock %}
+{% block plan_content %}
+    <section class="panel checkout-card" aria-labelledby="checkout-heading">
+        <h1 id="checkout-heading">{{ section_title }}</h1>
+        <p class="checkout-counts"><span>{{ question_count }} question{{ question_count|pluralize }}</span><span>{{ chapter_count }} chapter{{ chapter_count|pluralize }}</span></p>
+        {% if owned %}
+            <h2>Full question bank unlocked</h2>
+            <a class="plan-button primary" href="{{ study_url }}">Start studying</a>
+        {% else %}
+            <form class="checkout-form" method="post" action="{% url 'section_checkout' section.id %}">
+                {% csrf_token %}
+                <input type="hidden" name="quoted_amount" value="{{ offer.amount_cents }}">
+                {{ form.non_field_errors }}
+                <label for="{{ form.code.id_for_label }}">{{ form.code.label }}</label>
+                <div class="promo-entry">
+                    {{ form.code }}
+                    <button class="secondary" type="submit" name="action" value="apply">Apply code</button>
+                </div>
+                {% if form.code.errors %}<div class="form-errors" role="alert">{{ form.code.errors }}</div>{% endif %}
+                {% if offer.discount_percent %}<p class="promo-applied" role="status">{{ offer.discount_percent }}% discount applied.</p>{% endif %}
+                <button class="primary checkout-buy" type="submit" name="action" value="pay" {% if not payments_ready %}disabled aria-describedby="payment-unavailable"{% endif %}>Buy · ${{ total|floatformat:2 }} CAD</button>
+                {% if not payments_ready %}<p id="payment-unavailable" class="field-help">Payments are not available yet.</p>{% endif %}
+            </form>
+        {% endif %}
+    </section>
+{% endblock %}

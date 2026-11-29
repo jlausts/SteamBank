@@ -1,0 +1,31 @@
+.auth-main { max-width: 640px; padding: 36px 0; }
+.plan-heading { margin-bottom: 28px; }
+.plan-heading h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.plan-eyebrow { font-size: .875rem; font-weight: 700; letter-spacing: .08em; color: var(--primary); margin: 0 0 12px; }
+.plan-intro { color: var(--muted); margin: 16px 0 0; }
+.plan-button { display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: 46px; padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+.plan-button.primary { color: white; }
+.plan-button.secondary { color: var(--primary); }
+.plan-button:hover { color: var(--accent); background: #fff8f3; outline: 1px solid var(--accent); }
+.plans-content a:focus-visible, .checkout-form input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.checkout-card { padding: 28px; }
+.checkout-card h1 { font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.4; margin: 0 0 12px; }
+.checkout-card h2 { margin-top: 28px; font-size: 1.1rem; }
+.checkout-counts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0 0 28px; color: var(--muted); }
+.checkout-form label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--primary-dark); }
+.promo-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.promo-entry input { width: 100%; min-width: 0; min-height: 48px; padding: 10px 12px; border: 1px solid #8a99b1; border-radius: 8px; font: inherit; }
+.promo-entry button { white-space: nowrap; }
+.promo-applied { margin: 14px 0 0; color: #23632c; }
+.checkout-buy, .checkout-card .plan-button { width: 100%; margin-top: 24px; }
+.checkout-buy:disabled { opacity: .55; }
+#payment-unavailable { margin: 12px 0 0; }
+.payment-actions { display: grid; gap: 12px; margin-top: 22px; }
+.payment-actions form, .payment-actions .plan-button { margin: 0; }
+.payment-actions button { width: 100%; }
+.checkout-success .plan-button { margin-top: 10px; }
+@media (max-width: 600px) {
+    .auth-main { padding-top: 24px; }
+    .checkout-card { padding: 20px; }
+    .promo-entry { grid-template-columns: 1fr; }
+}

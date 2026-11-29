@@ -15,7 +15,8 @@ from allauth.account.models import EmailAddress
 from accounts.learners import learner_for_login
 
 from .models import Answer, Attempt, AttemptItem, Bank, Chapter, Learner, Question, QuestionHistory, Section
-from .services import attempt_history, attempt_state, catalog_metadata, latest_exam, mark_shown, question_payload, reserve_exam, select_exam, understanding_progress
+from .services import attempt_history, attempt_state, latest_exam, mark_shown, question_payload, reserve_exam, select_exam, understanding_progress
+from .plans import PlanError, check_question_access, owns_section, plan_catalog, trial_for
 
 
 class APIError(Exception):
@@ -52,6 +53,8 @@ def api(method):
                 return JsonResponse(view(request, *args, **kwargs))
             except APIError as error:
                 return JsonResponse({"error": error.message}, status=error.status)
+            except PlanError as error:
+                return JsonResponse({"error": str(error)}, status=403)
             except Http404:
                 return JsonResponse({"error": "Attempt or question not found."}, status=404)
         return wrapped
@@ -88,7 +91,8 @@ def lock_learner(request):
 @api("GET")
 def bootstrap(request):
     saved = latest_exam(request.learner)
-    return {"catalog": catalog_metadata(), "savedExam": attempt_state(saved) if saved else None}
+    catalog, plan = plan_catalog(request.learner)
+    return {"catalog": catalog, "plan": plan, "savedExam": attempt_state(saved) if saved else None}
 
 
 @api("GET")
@@ -122,14 +126,18 @@ def start(request):
     section_id, mode, chapter_id = data.get("sectionId"), data.get("mode"), data.get("chapterId")
     if not isinstance(section_id, str) or mode not in ("exam", "chapter") or (chapter_id is not None and not isinstance(chapter_id, str)):
         raise APIError("Choose a section and session type.")
+    section = get_object_or_404(Section.objects.select_related("bank"), pk=section_id)
+    full_access = owns_section(request.learner, section)
+    trial = trial_for(request.learner, section) if not full_access else None
     previous = Attempt.objects.filter(learner=request.learner, start_key=key).first()
     if previous:
         if (previous.section_id, previous.mode, previous.chapter_id) != (section_id, mode, chapter_id):
             raise APIError("That start key belongs to a different session.", 409)
         if previous.status == "quit":
             raise APIError("That attempt was already closed. Reload to start another.", 409)
+        if not full_access and not previous.is_trial:
+            raise APIError("Unlock this section to resume the full session.", 403)
         return {"attempt": attempt_state(previous)}
-    section = get_object_or_404(Section.objects.select_related("bank"), pk=section_id)
     chapter = None
     if mode == "exam":
         if chapter_id is not None:
@@ -140,24 +148,27 @@ def start(request):
         if current:
             current.status, current.finished_at = "quit", timezone.now()
             current.save(update_fields=["status", "finished_at"])
-        questions = list(Question.objects.filter(active=True, exam_eligible=True, chapter__section=section))
         history = {h.fingerprint: h for h in QuestionHistory.objects.filter(learner=request.learner)}
-        try:
-            questions = select_exam(list(section.chapters.all()), questions, history)
-        except ValueError as error:
-            raise APIError(str(error))
+        if full_access:
+            questions = list(Question.objects.filter(active=True, exam_eligible=True, chapter__section=section))
+            try:
+                questions = select_exam(list(section.chapters.all()), questions, history)
+            except ValueError as error:
+                raise APIError(str(error))
+        else:
+            questions = list(trial.questions.order_by("chapter__position", "position", "pk"))
         reserve_exam(request.learner, questions, history)
     else:
         if not section.bank.has_chapters:
             raise APIError("This bank has no chapter practice.")
         chapter = get_object_or_404(Chapter, pk=chapter_id, section=section)
-        questions = list(Question.objects.filter(active=True, chapter=chapter))
+        questions = list(Question.objects.filter(active=True, chapter=chapter) if full_access else trial.questions.filter(chapter=chapter))
         if not questions:
             raise APIError("This chapter has no questions.")
         random.SystemRandom().shuffle(questions)
         # Restarting chapter practice closes its former attempt but never its history.
         Attempt.objects.filter(learner=request.learner, mode="chapter", status="active").update(status="quit", finished_at=timezone.now())
-    attempt = Attempt.objects.create(learner=request.learner, section=section, chapter=chapter, mode=mode, start_key=key)
+    attempt = Attempt.objects.create(learner=request.learner, section=section, chapter=chapter, mode=mode, start_key=key, is_trial=not full_access)
     AttemptItem.objects.bulk_create([AttemptItem(attempt=attempt, question=q, position=i) for i, q in enumerate(questions)])
     return {"attempt": attempt_state(attempt)}
 
@@ -176,6 +187,7 @@ def question(request, attempt_id):
     if type(position) is not int or position < 0:
         raise APIError("Choose a valid question position.")
     item = get_object_or_404(attempt.items.select_related("question__chapter", "answer"), position=position)
+    check_question_access(request.learner, attempt, item.question)
     mark_shown(item)
     attempt.cursor = position
     attempt.save(update_fields=["cursor"])
@@ -188,6 +200,7 @@ def answer(request, attempt_id, position):
     lock_learner(request)
     attempt = owned_attempt(request, attempt_id)
     item = get_object_or_404(attempt.items.select_related("question__chapter", "answer"), position=position)
+    check_question_access(request.learner, attempt, item.question)
     selected = request.data.get("answer")
     if selected not in [c["letter"] for c in item.question.choices]:
         raise APIError("Choose one of the displayed answers.")

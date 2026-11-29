@@ -166,7 +166,7 @@ def attempt_state(attempt):
         "id": str(attempt.pk), "classId": attempt.section.bank_id,
         "section": {"id": attempt.section_id, "name": attempt.section.name},
         "chapter": {"id": attempt.chapter_id, "name": attempt.chapter.name} if attempt.chapter_id else None,
-        "mode": attempt.mode, "status": attempt.status, "index": attempt.cursor,
+        "mode": attempt.mode, "isTrial": attempt.is_trial, "status": attempt.status, "index": attempt.cursor,
         "total": len(items), "remaining": len(items) - answered, "correct": correct,
         "percent": int(correct / answered * 100 + 0.5) if answered else 0,
         "dots": [{"position": item.position, "status": status, "chapterId": item.question.chapter_id}
@@ -206,7 +206,7 @@ def attempt_history(learner, bank, before=None):
         correct_count=Count("items__answer", filter=Q(items__answer__correct=True)),
     ).order_by("-created_at", "-pk")[:21])
     items = [{
-        "id": str(attempt.pk), "mode": attempt.mode, "status": attempt.status,
+        "id": str(attempt.pk), "mode": attempt.mode, "isTrial": attempt.is_trial, "status": attempt.status,
         "section": {"id": attempt.section_id, "name": attempt.section.name},
         "chapter": {"id": attempt.chapter_id, "name": attempt.chapter.name} if attempt.chapter_id else None,
         "startedAt": attempt.created_at.isoformat(),

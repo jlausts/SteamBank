@@ -5,6 +5,7 @@ from django.urls import include, path
 from allauth.account.decorators import secure_admin_login
 from accounts import views as account_views
 from quiz import views
+from quiz import plan_views
 
 
 def static_file(request, path):
@@ -19,6 +20,11 @@ admin.site.login = secure_admin_login(admin.site.login)
 
 urlpatterns = [
     path("", views.index),
+    path("plans/<str:section_id>/checkout/", plan_views.checkout, name="section_checkout"),
+    path("plans/purchases/<uuid:purchase_id>/", plan_views.purchase_status, name="purchase_status"),
+    path("plans/purchases/<uuid:purchase_id>/resume/", plan_views.resume_payment, name="resume_payment"),
+    path("plans/purchases/<uuid:purchase_id>/cancel/", plan_views.cancel_payment, name="cancel_payment"),
+    path("payments/stripe/webhook/", plan_views.stripe_webhook, name="stripe_webhook"),
     path("accounts/", account_views.account_settings, name="account_settings"),
     # Keep old bookmarks working without exposing allauth's email-editing actions.
     path("accounts/email/", account_views.account_settings, name="account_email"),

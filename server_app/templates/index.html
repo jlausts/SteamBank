@@ -34,6 +34,7 @@
         <p id="storageNotice" class="notice" role="status" hidden></p>
         <p id="loadingNotice" role="status">Loading question banks…</p>
         <noscript><p class="notice">Enable JavaScript to use these question banks.</p></noscript>
+        <aside id="trialNotice" class="plan-summary" hidden><p>You’re practising your free sample. Unlock this section to study the full question bank.</p><a id="trialUpgradeLink">Unlock section · $30 CAD</a></aside>
         <aside id="resumeCard" class="resume-card" hidden>
             <div><strong id="resumeTitle"></strong><p id="resumeDetail"></p></div>
             <div class="resume-actions">
@@ -52,15 +53,16 @@
                 <fieldset class="selection-field" aria-label="Exam section">
                     <div id="sectionOptions" class="selection-grid"></div>
                 </fieldset>
+                <aside id="sectionAccess" class="plan-summary" hidden><p id="sectionAccessText"></p><a id="sectionAccessLink">Unlock section · $30 CAD</a></aside>
                 <fieldset class="mode-options">
                     <legend>What kind of session?</legend>
                     <label class="mode-card">
                         <input type="radio" name="mode" value="exam" checked>
-                        <span><strong>100 random questions</strong><span>Get immediate feedback. Your first answer is final.</span></span>
+                        <strong id="examModeTitle">100 random questions</strong>
                     </label>
                     <label id="chapterModeCard" class="mode-card">
                         <input type="radio" name="mode" value="chapter">
-                        <span><strong>One chapter at a time</strong><span>Answer each question with immediate feedback.</span></span>
+                        <strong>One chapter at a time</strong>
                     </label>
                 </fieldset>
                 <fieldset id="chapterField" class="selection-field" hidden>
@@ -73,16 +75,10 @@
         <section id="progressView" class="panel" aria-labelledby="progressHeading" hidden>
             <h2 id="progressHeading" tabindex="-1">Your progress</h2>
             <div id="progressBanks" class="progress-banks" role="group" aria-label="Choose a question bank for progress"></div>
-            <p class="progress-intro">Choose a section to see your understanding by chapter. Select it again to hide the table.</p>
-            <div class="progress-legend" aria-label="Understanding colours">
-                <span><i class="legend-dot correct" aria-hidden="true"></i>Understood</span>
-                <span><i class="legend-dot wrong" aria-hidden="true"></i>Not yet understood, including not tried</span>
-            </div>
             <p class="progress-rule">Correct on the first try counts as understood. After any wrong answer, get that question right twice in a row.</p>
             <div id="progressSections" class="progress-sections"></div>
             <section class="test-history" aria-labelledby="testHistoryHeading">
                 <h3 id="testHistoryHeading">Test history</h3>
-                <p class="field-help">Every exam and chapter practice is saved here. Compare your scores over time. Accuracy is based on the questions you answered.</p>
                 <p id="historyEmpty" class="field-help" hidden>No tests yet for this question bank.</p>
                 <table id="historyTable" class="history-table" role="table" hidden>
                     <caption class="visually-hidden">Saved tests, newest first</caption>

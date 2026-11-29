@@ -24,7 +24,7 @@ class APITests(TestCase):
 
     def setUp(self):
         self.client = Client(enforce_csrf_checks=True)
-        sign_in(self.client)
+        sign_in(self.client, full_access=True)
         self.csrf = self.client.cookies["csrftoken"].value
 
     def post(self, path, data, client=None):
@@ -184,7 +184,7 @@ class APITests(TestCase):
     def test_independent_learners_have_independent_rotation(self):
         self.start()
         other = Client(enforce_csrf_checks=True)
-        sign_in(other)
+        sign_in(other, full_access=True)
         attempt = self.start(client=other)
         learner_id = Attempt.objects.get(pk=attempt["id"]).learner_id
         self.assertEqual(QuestionHistory.objects.filter(learner_id=learner_id, exam_uses=1).count(), 100)

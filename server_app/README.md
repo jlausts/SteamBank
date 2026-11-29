@@ -50,7 +50,7 @@ startup straightforward; restart it after Python changes.
 
 The home page now opens **Sign in**. Create an email/password account, verify the
 email, then start studying. **Forgot your password?** sends a password-reset link.
-**Account** opens three actions: **Change password**, **Sign out**, and **Delete
+**Account** opens **Change password**, **Sign out**, and **Delete
 account**. **Sign out** ends the current browser
 session. Passwords are hashed by Django. All quiz
 pages and API endpoints require a signed-in account with a verified email.
@@ -500,15 +500,149 @@ your normal server and history.
 ## Next stages
 
 This server binds to loopback for local testing. Before public hosting, implement
-payments/access checks, device-session policies, question request limits,
+device-session policies, question request limits,
 production settings, and PostgreSQL setup. Email accounts are implemented;
 provider integration is retained but switched off for now. Re-enabling it, live
 credentials, and email delivery still need operator setup.
 Use HTTPS, secure cookies, an explicit host allowlist, and a shared cache for
 allauth's rate limits when running multiple server workers. The current local
-cache is per process. Authenticated accounts currently have access to every bank.
-Google Pay, Apple Pay, and public deployment are not implemented in this stage.
+cache is per process. Section access, free trials, promo codes, and Stripe-hosted
+checkout are implemented; connect your Stripe account as described below before
+accepting payments. Public deployment is still a separate step.
 The parent README retains those product requirements and later learning refinements.
 
 Framework references: [Django 5.2 documentation](https://docs.djangoproject.com/en/5.2/)
 and [Django's CSRF guidance](https://docs.djangoproject.com/en/5.2/howto/csrf/).
+
+## Section purchases, trial access, and promo codes
+
+Select a section on its class page and choose **Unlock section** to open its
+checkout. Checkout shows the section code and name, question and chapter counts,
+a promo-code field, and a **Buy** button showing the remaining total. There is no
+separate Upgrade plan page. Each section costs **$30 CAD once**, with no recurring
+subscription. A section purchase unlocks
+that section's full question bank and exams. All accounts start with **zero**
+fully unlocked sections, with free samples available in every section by default.
+Migration `0006` resets existing section grants once, including
+the earlier automatic grants for existing accounts. It closes unfinished full
+sessions while retaining their answers and history. Free trials remain available,
+and subsequent promo-code or paid unlocks are retained across restarts.
+
+Each account can study **every section** for free without activating a trial.
+Starting normal chapter practice or a sample section exam automatically saves up to
+**three questions per chapter** (all available questions if a chapter has
+fewer than three). Fourth Class sections have no chapter divisions, so their trial
+contains three questions total. Chapter practice and the sample section exam use
+that same fixed sample. Restarting, signing in elsewhere, or reimporting questions
+cannot rotate the trial into the rest of the bank. The sample has no time expiry.
+Upgrading keeps the trial's answers and progress. Full-access restrictions are
+enforced by the server, including direct question and answer requests. Migration `0007` allows
+one saved trial per account and section, preserving existing trial samples.
+
+Edit **`server_app/promo_codes.csv`** by hand or in a spreadsheet:
+
+```csv
+code,expiry,max_uses,discount_percent
+free,2026-11-30,-1,100
+```
+
+| Column | Meaning |
+| --- | --- |
+| `code` | Code to share. Letters, numbers, hyphens and underscores; up to 64 characters. Matching ignores case and surrounding spaces. |
+| `expiry` | Last valid day, `YYYY-MM-DD`, inclusive through 11:59:59 p.m. in America/Edmonton. |
+| `max_uses` | Lifetime successful redemptions across all people and sections. `-1` means unlimited; `0` disables the code. |
+| `discount_percent` | Whole-number discount from 1 to 100. `100` unlocks immediately for free; `50` leaves $15 CAD to pay. |
+
+For example, adding `friends50,2026-12-31,10,50` would create a 50%-off code for ten
+section purchases. Only the `free` row is included initially. It expires at the end
+of **November 30, 2026**, even though its use count is unlimited. Three-column CSVs
+without `discount_percent` are also accepted and mean 100% off.
+
+Save the CSV to apply edits to the next code submission; no restart is needed.
+The app never rewrites it. Codes are not served to browsers. Missing, duplicate or
+malformed entries fail closed with a customer-friendly error. Removing a code or
+lowering its limit prevents future use but does not remove access already granted.
+
+Usage counts live in the database, not the CSV. Redeeming again for an already
+owned section does not consume another use. Increasing `max_uses` raises the total
+allowed; renaming a code creates a new counter. An open discounted Stripe checkout
+reserves a use until Stripe confirms payment, cancellation or expiry, preventing
+two buyers from taking the last use. Checkout expires after one hour. Its quoted
+discount is honoured for that checkout even if the CSV changes or the code's date
+passes in the meantime. A partial discount never grants access without payment.
+
+Deleting an account removes its section access and free trials. Minimal payment
+records (without user profile or card data) and global promo-use counters remain
+for payment reconciliation. Pending payments cannot recreate a deleted account.
+
+## Connect Stripe, Apple Pay, and Google Pay
+
+The code is ready for Stripe **hosted Checkout**. Card details and wallet buttons
+are handled on Stripe's page. No publishable key, Apple sign-in configuration, or
+Google sign-in configuration is required for this payment flow.
+
+1. Add these values to your existing **`server_app/.env`**, preserving email and
+   other settings. Start with Stripe's test-mode keys:
+
+   ```dotenv
+   STRIPE_SECRET_KEY=sk_test_your_key_here
+   STRIPE_WEBHOOK_SECRET=whsec_your_endpoint_secret_here
+   STEAMBANK_PUBLIC_URL=https://your-domain.ca
+   ```
+
+2. In Stripe, configure a **snapshot-event webhook** at
+   `https://your-domain.ca/payments/stripe/webhook/` for
+   `checkout.session.completed`, `checkout.session.async_payment_succeeded`, and
+   `checkout.session.expired`. Use that endpoint's signing secret above. Keep the
+   trailing slash. Stripe must be able to reach this public HTTPS endpoint.
+3. Enable **Apple Pay** and **Google Pay** in Stripe's payment-method settings.
+   The hosted checkout offers eligible card wallets automatically; display depends
+   on the browser, device, saved wallet and Stripe settings. Apple Pay on hosted
+   Checkout needs no separate merchant certificate or website-domain registration.
+   See [Stripe Apple Pay](https://docs.stripe.com/apple-pay?platform=web) and
+   [Stripe Google Pay](https://docs.stripe.com/google-pay?platform=web).
+4. Restart `sh run.sh` to install the Stripe SDK, apply migrations, and load the keys.
+   Test a full-price purchase, a partial discount, and a free code before switching
+   to matching live-mode keys and webhook configuration.
+
+For a local Stripe test, set `STEAMBANK_PUBLIC_URL=http://127.0.0.1:8000`, run your
+server, then forward events with the Stripe CLI:
+
+```sh
+stripe listen --events checkout.session.completed,checkout.session.async_payment_succeeded,checkout.session.expired --forward-to http://127.0.0.1:8000/payments/stripe/webhook/
+```
+
+Use the signing secret printed by that CLI session. A real test checkout can be
+completed using Stripe's test card `4242 4242 4242 4242`, a future expiry, and any
+three-digit CVC. Do not use test cards in live mode. Wallet tests need an eligible
+device and a configured wallet. See [Stripe fulfillment and testing](https://docs.stripe.com/checkout/fulfillment).
+
+Without both Stripe keys, payment buttons clearly say payments are unavailable;
+100%-off codes still work. Prices are calculated on the server. Access is granted
+only after a signature-verified Stripe notification or a server-side Stripe lookup
+confirms the correct purchase, amount, currency and paid status. A success URL or
+client-supplied price cannot grant access. Repeated notifications are idempotent.
+
+If the webhook was unavailable, Stripe retries delivery. To also recheck unfinished
+checkouts and recover expired promo holds manually:
+
+```sh
+cd server_app
+.venv/bin/python manage.py reconcile_payments
+```
+
+This rechecks Stripe; it does not submit a payment. Lost checkout-creation responses
+are retried using the original order and idempotency key. Django admin provides
+read-only purchases, promo usage and trials, plus editable manual section access.
+
+Plan/payment regressions run with:
+
+```sh
+.venv/bin/python manage.py test quiz.tests.test_plans quiz.tests.test_payments
+```
+
+They use temporary promo files, mocked Stripe transport,
+and real webhook-signature verification, so no real payment account is needed.
+The browser check is `quiz/tests/check_plans_browser.py`. Use a separate QA database
+and a temporary CSV selected with `STEAMBANK_PROMO_CODES_FILE`; give it unexpired
+`free` (100%) and `half` (50%) codes. Leave Stripe keys empty for that browser check.

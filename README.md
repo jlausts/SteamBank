@@ -151,12 +151,18 @@ simultaneous usage still needs to be established before sizing the hosting.
 
 **Payments and access**
 
-- Support **Google Pay** and **Apple Pay** as payment options.
+- Stripe hosted Checkout supports cards, **Google Pay** and **Apple Pay** on eligible devices.
 - Associate paid access with the user's account and check access on the server
   before delivering questions.
-- Choose the payment provider, pricing, and whether access is a one-time
-  purchase or a subscription during implementation. Google sign-in and
-  Google Pay are separate features.
+- Each section is a **$30 CAD one-time purchase**. All accounts start with zero
+  fully unlocked sections, with automatic free access to three questions per chapter in every section.
+- Buy a section directly from its class page; checkout shows the remaining total
+  on the buy button after applying a promo code.
+- Edit `server_app/promo_codes.csv` to issue free or percentage-discount codes.
+  Free codes unlock immediately; partial discounts still require confirmed payment.
+- Stripe keys and a webhook must be configured before accepting payments; see the
+  [server setup instructions](server_app/README.md#connect-stripe-apple-pay-and-google-pay).
+  Google sign-in and Google Pay are separate features.
 
 **Detecting and limiting account sharing**
 

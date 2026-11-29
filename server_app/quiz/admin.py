@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Answer, Attempt, Learner, QuestionHistory
+from .models import Answer, Attempt, FreeTrial, Learner, PromoUsage, Purchase, QuestionHistory, SectionAccess
 
 
 class HistoryAdmin(admin.ModelAdmin):
@@ -38,3 +38,19 @@ class AttemptAdmin(HistoryAdmin):
 
 admin.site.register(Learner, HistoryAdmin)
 admin.site.register(QuestionHistory, HistoryAdmin)
+admin.site.register(FreeTrial, HistoryAdmin)
+admin.site.register(PromoUsage, HistoryAdmin)
+
+
+@admin.register(Purchase)
+class PurchaseAdmin(HistoryAdmin):
+    list_display = ["id", "learner_id", "section", "amount_cents", "promo_code", "status", "created_at"]
+    list_filter = ["status", "section"]
+    search_fields = ["stripe_session_id", "learner__user__email"]
+
+
+@admin.register(SectionAccess)
+class SectionAccessAdmin(admin.ModelAdmin):
+    list_display = ["learner", "section", "source", "granted_at"]
+    list_filter = ["section", "source"]
+    search_fields = ["learner__user__email"]

@@ -3,6 +3,7 @@
 {% block account_navigation %}{% endblock %}
 {% block content %}
     <h1 class="account-title">Your account</h1>
+    <p>{{ section_count }} section{{ section_count|pluralize }} unlocked</p>
     <div class="account-actions">
         {% if user.has_usable_password %}
             <a class="account-button" href="{% url 'account_change_password' %}">Change password</a>

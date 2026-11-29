@@ -3,6 +3,7 @@
 {% block content %}
     <h1>Delete account?</h1>
     <p class="auth-intro">This permanently deletes your account, saved exams, answers, and chapter progress. This cannot be undone.</p>
+    <p>Your unlocked sections and saved free samples will also be removed.</p>
     {% if user.has_usable_password %}
         <form action="{% url 'account_delete' %}" method="post">
             {% csrf_token %}

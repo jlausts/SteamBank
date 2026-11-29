@@ -103,7 +103,7 @@ def main():
         expect(page.locator("#resultsView")).to_be_visible()
         open_setup("3")
         row = open_progress(4)
-        expect(row.locator(".understanding-detail")).to_have_text("1 need practice · 0 not tried")
+        expect(row.locator(".understanding-detail")).to_have_count(0)
         page.locator("#progress-toggle-3B2").scroll_into_view_if_needed()
         page.screenshot(path=str(args.screenshots / "chapters-desktop.png"))
         row.screenshot(path=str(args.screenshots / "chapter-row-desktop.png"))

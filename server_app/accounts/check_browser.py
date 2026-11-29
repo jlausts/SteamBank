@@ -61,6 +61,13 @@ def main():
         expect(page.locator(".class-card")).to_have_count(3)
         page.wait_for_function("!busy")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        assert page.request.get(args.url + "/api/bootstrap/").json()["plan"]["ownedCount"] == 0
+        page.goto(args.url + "/plans/4A/checkout/")
+        page.locator('[name="code"]').fill("free")
+        page.get_by_role("button", name="Apply code", exact=True).click()
+        expect(page.get_by_role("heading", name="Full question bank unlocked")).to_be_visible()
+        page.goto(args.url)
+        page.wait_for_function("!busy")
         page.locator('.class-card[data-class="4"]').click()
         page.wait_for_function("!busy")
         page.locator("#startButton").click()
@@ -125,6 +132,7 @@ def main():
         page.get_by_role("link", name="Your account").click()
         expect(page.get_by_role("heading", name="Your account", exact=True)).to_be_visible()
         expect(page.locator(".account-actions a, .account-actions button")).to_have_count(3)
+        expect(page.get_by_role("link", name="Upgrade plan", exact=True)).to_have_count(0)
         expect(page.get_by_role("link", name="Change password", exact=True)).to_be_visible()
         expect(page.get_by_role("button", name="Sign out", exact=True)).to_be_visible()
         expect(page.get_by_role("link", name="Delete account", exact=True)).to_be_visible()
@@ -174,7 +182,7 @@ def main():
         context.close()
         browser.close()
     db.close()
-    print("PASS: signup/verification, phone layouts, logout, cross-browser progress, password change/reset, three account actions, and confirmed account deletion")
+    print("PASS: signup/verification, free-code upgrade, phone layouts, logout, cross-browser progress, password change/reset, account actions, and confirmed account deletion")
 
 
 if __name__ == "__main__":

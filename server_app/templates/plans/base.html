@@ -1,0 +1,13 @@
+{% extends "allauth/layouts/base.html" %}
+{% block head_title %}Checkout{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="/static/plans.css">{% endblock %}
+{% block body %}
+    <div class="plans-content">
+        {% for message in messages %}
+            {% if message.level >= DEFAULT_MESSAGE_LEVELS.WARNING %}
+                <div class="auth-messages" role="alert"><p>{{ message }}</p></div>
+            {% endif %}
+        {% endfor %}
+        {% block plan_content %}{% endblock %}
+    </div>
+{% endblock %}

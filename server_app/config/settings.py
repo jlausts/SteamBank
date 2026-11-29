@@ -53,6 +53,10 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 LANGUAGE_CODE = "en-ca"
 TIME_ZONE = "America/Edmonton"
 USE_TZ = True
+STEAMBANK_PROMO_CODES_FILE = Path(os.environ.get("STEAMBANK_PROMO_CODES_FILE") or BASE_DIR / "promo_codes.csv")
+STRIPE_SECRET_KEY = os.environ.get("STRIPE_SECRET_KEY", "")
+STRIPE_WEBHOOK_SECRET = os.environ.get("STRIPE_WEBHOOK_SECRET", "")
+STEAMBANK_PUBLIC_URL = os.environ.get("STEAMBANK_PUBLIC_URL", "http://127.0.0.1:8000").rstrip("/")
 STATIC_URL = "/static/"
 STATICFILES_DIRS = [BASE_DIR / "static"]
 SESSION_COOKIE_NAME = "steambank_session"
@@ -87,6 +91,7 @@ ACCOUNT_EMAIL_SUBJECT_PREFIX = "[SteamBank] "
 ACCOUNT_SESSION_REMEMBER = None
 ACCOUNT_LOGOUT_ON_GET = False
 ACCOUNT_PREVENT_ENUMERATION = True
+ACCOUNT_RATE_LIMITS = {"plan_checkout": "30/m/user", "payment_status": "30/m/user"}
 # Email-only for now. Keep provider integration available for a later stage.
 STEAMBANK_SOCIAL_LOGIN_ENABLED = os.environ.get("STEAMBANK_SOCIAL_LOGIN_ENABLED", "false").lower() == "true"
 # Retain allauth's rate limits and require an explicit, CSRF-protected provider POST.

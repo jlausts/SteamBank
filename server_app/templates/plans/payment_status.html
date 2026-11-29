@@ -1,0 +1,26 @@
+{% extends "plans/base.html" %}
+{% block head_title %}Your payment{% endblock %}
+{% block plan_content %}
+    <div class="plan-heading"><div><p class="plan-eyebrow">{{ section.bank.name|upper }} · {{ section.id }}</p>
+        <h1>{% if purchase.status == 'paid' %}Payment confirmed.{% elif purchase.status == 'expired' %}Checkout closed.{% else %}Your checkout{% endif %}</h1>
+        <p class="plan-intro">{{ section.name }} · ${{ total|floatformat:2 }} CAD</p>
+    </div></div>
+    <section class="panel checkout-success">
+        {% if purchase.status == 'paid' %}
+            <h2>Your section is unlocked</h2><p>Your payment is confirmed and full access is ready.</p>
+            <a class="plan-button primary" href="{{ study_url }}">Start studying</a>
+        {% elif purchase.status == 'expired' %}
+            <h2>This checkout is no longer active</h2><p>You can start a new checkout and apply a promo code again.</p>
+            <a class="plan-button primary" href="{% url 'section_checkout' section.id %}">Return to section</a>
+        {% else %}
+            <h2>Payment hasn’t been confirmed yet</h2>
+            <p>If you’ve just paid, refresh this page in a moment. Your section unlocks once payment is confirmed, even if you close this page.</p>
+            <div class="payment-actions">
+                <a class="plan-button secondary" href="{% url 'purchase_status' purchase.id %}">Check payment status</a>
+                <form method="post" action="{% url 'resume_payment' purchase.id %}">{% csrf_token %}<button class="primary" type="submit">Continue secure checkout</button></form>
+                <form method="post" action="{% url 'cancel_payment' purchase.id %}">{% csrf_token %}<button class="secondary" type="submit">Cancel this checkout</button></form>
+            </div>
+            <p class="field-help">To change your promo code, cancel this checkout first. An unfinished checkout holds a code use until it is cancelled or expires.</p>
+        {% endif %}
+    </section>
+{% endblock %}

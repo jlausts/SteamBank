@@ -48,7 +48,7 @@ function updateResume() {
     $("quitSavedExamButton").hidden = !visible;
     if (!visible) return;
     $("resumeTitle").textContent = savedExam.section.id + " exam in progress";
-    $("resumeDetail").textContent = (savedExam.total - savedExam.remaining) + " of 100 questions answered";
+    $("resumeDetail").textContent = (savedExam.total - savedExam.remaining) + " of " + savedExam.total + " questions answered" + (savedExam.isTrial ? " · Free trial" : "");
     $("resumeButton").textContent = "Resume exam";
 }
 
@@ -58,6 +58,8 @@ function showView(id) {
     for (const view of ["classView", "setupView", "progressView", "quizView", "resultsView"]) $(view).hidden = view !== id;
     $("sessionStats").hidden = id !== "quizView";
     $("homeButton").hidden = id === "classView";
+    $("trialNotice").hidden = !active?.isTrial || !["quizView", "resultsView"].includes(id);
+    if (active?.isTrial) $("trialUpgradeLink").href = "/plans/" + encodeURIComponent(active.section.id) + "/checkout/";
     updateResume();
     window.scrollTo({top: 0, behavior: "instant"});
 }
@@ -83,21 +85,30 @@ function renderOptions(id, name, items, selected, change) {
     $(id).replaceChildren();
     for (const item of items) {
         const label = document.createElement("label");
-        label.className = "selection-option";
+        label.className = "selection-option" + (name === "section" && item.access !== "owned" ? " is-locked" : "");
         const input = document.createElement("input");
         input.type = "radio"; input.name = name; input.value = item.id; input.checked = item.id === selected;
         input.addEventListener("change", () => {pendingStart = null; change();});
         const title = document.createElement("strong"); title.textContent = item.name;
         const detail = document.createElement("span"); detail.className = "selection-detail";
         detail.textContent = item.count.toLocaleString() + " questions";
+        if (name === "section") detail.textContent += " · " + {owned: "Full access", trial: "Free trial"}[item.access];
+        if (name === "chapter" && setupSection().access === "trial") detail.textContent = item.availableCount + " trial questions · " + item.count.toLocaleString() + " in full chapter";
         label.append(input, title, detail); $(id).append(label);
     }
 }
 
 function updateSetupMode() {
-    const exam = selectedMode() === "exam";
+    const exam = selectedMode() === "exam", section = setupSection();
+    const trial = section.access === "trial";
     $("chapterField").hidden = exam; $("chapterField").disabled = exam;
-    $("startButton").textContent = exam ? "Start 100 random questions" : "Start chapter";
+    $("examModeTitle").textContent = trial ? "Sample section exam" : "100 random questions";
+    $("startButton").disabled = trial && (exam ? !section.trialCount : !setupChapter()?.availableCount);
+    $("startButton").textContent = trial ? "Start " + (exam ? section.trialCount : setupChapter().availableCount) + " sample questions" : exam ? "Start 100 random questions" : "Start chapter";
+    $("sectionAccess").hidden = section.access === "owned";
+    $("sectionAccessText").textContent = currentClass.hasChapters ? "Your free sample includes up to 3 questions per chapter. Your progress is saved." : "Your free sample includes up to 3 questions. Your progress is saved.";
+    $("sectionAccessLink").href = "/plans/" + encodeURIComponent(section.id) + "/checkout/";
+    $("sectionAccessLink").textContent = "Unlock section · $30 CAD";
 }
 
 function updateChapters() {
@@ -169,7 +180,7 @@ function understandingBar(summary, label) {
     meter.setAttribute("aria-valuemin", "0");
     meter.setAttribute("aria-valuemax", String(summary.total || 1));
     meter.setAttribute("aria-valuenow", String(summary.understood));
-    meter.setAttribute("aria-valuetext", summary.understood + " of " + summary.total + " understood; " + summary.needsPractice + " need practice; " + summary.notTried + " not tried");
+    meter.setAttribute("aria-valuetext", summary.understood + " of " + summary.total + " understood");
     const green = document.createElement("span");
     green.className = "understanding-fill";
     green.style.width = (summary.total ? 100 * summary.understood / summary.total : 0) + "%";
@@ -195,9 +206,7 @@ function progressTable(section) {
         const row = document.createElement("tr"); row.setAttribute("role", "row"); row.dataset.chapter = chapter.id;
         const name = document.createElement("th"); name.scope = "row"; name.setAttribute("role", "rowheader");
         const label = document.createElement("span"); label.className = "understanding-chapter"; label.textContent = chapter.name;
-        const detail = document.createElement("span"); detail.className = "understanding-detail";
-        detail.textContent = chapter.needsPractice.toLocaleString() + " need practice · " + chapter.notTried.toLocaleString() + " not tried";
-        name.append(label, understandingBar(chapter, chapter.name), detail); row.append(name);
+        name.append(label, understandingBar(chapter, chapter.name)); row.append(name);
         for (const [key, title, value] of [["total", "Total questions", chapter.total.toLocaleString()], ["understood", "Total understood", chapter.understood.toLocaleString()], ["percent", "% understood", chapter.percent.toLocaleString() + "%"]]) {
             const cell = document.createElement("td"); cell.setAttribute("role", "cell");
             cell.dataset.label = title; cell.dataset.metric = key; cell.textContent = value; row.append(cell);
@@ -274,7 +283,7 @@ function renderHistory(report, append = false) {
         date.append(time); row.append(date);
         const test = document.createElement("th"); test.scope = "row"; test.setAttribute("role", "rowheader");
         const title = document.createElement("span"); title.className = "history-title";
-        title.textContent = attempt.section.id + " · " + (attempt.mode === "exam" ? "100 random questions" : attempt.chapter.name);
+        title.textContent = attempt.section.id + " · " + (attempt.mode === "exam" ? attempt.isTrial ? "Sample section exam" : attempt.total + " random questions" : attempt.chapter.name) + (attempt.isTrial ? " · Free trial" : "");
         const status = document.createElement("span"); status.className = "history-status";
         status.textContent = {complete: "Completed", active: "In progress", quit: "Stopped"}[attempt.status];
         test.append(title, status); row.append(test);
@@ -307,7 +316,7 @@ function acceptState(state) {
     // Reviewing an older result must never replace a different unfinished exam.
     if (state.mode === "exam" && state.status === "active") savedExam = state;
     else if (savedExam?.id === state.id) savedExam = null;
-    $("breadcrumb").textContent = currentClass.name + " · " + state.section.id + " · " + (state.mode === "exam" ? "100 random questions" : "Chapter practice");
+    $("breadcrumb").textContent = currentClass.name + " · " + state.section.id + " · " + (state.isTrial ? "Free trial" : state.mode === "exam" ? state.total + " random questions" : "Chapter practice");
 }
 
 async function startSession() {
@@ -495,7 +504,7 @@ function renderReview() {
 
 async function initialize() {
     const result = await api("/api/bootstrap/");
-    classes = result.catalog.classes; savedExam = result.savedExam;
+    classes = result.catalog.classes.filter(bank => bank.sections.length); savedExam = result.savedExam;
     progressClassId = savedExam?.classId || null;
     $("classCards").replaceChildren();
     for (const bank of classes) {
@@ -509,6 +518,9 @@ async function initialize() {
         $("classCards").append(card);
     }
     $("loadingNotice").hidden = true; showClasses();
+    const requested = new URLSearchParams(window.location.search).get("section");
+    const bank = classes.find(bank => bank.sections.some(section => section.id === requested));
+    if (bank) showSetup(bank.id, requested);
 }
 
 $("setupForm").addEventListener("submit", event => {event.preventDefault(); run(startSession);});

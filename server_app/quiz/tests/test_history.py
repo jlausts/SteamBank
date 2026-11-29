@@ -28,7 +28,7 @@ class TestHistoryAPITests(TestCase):
 
     def setUp(self):
         self.client = Client(enforce_csrf_checks=True)
-        self.user = sign_in(self.client)
+        self.user = sign_in(self.client, full_access=True)
         self.learner = Learner.objects.get(user=self.user)
 
     def record(self, *, mode="exam", status="complete", correct=2, answered=3, learner=None, section=None):
