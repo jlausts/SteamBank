@@ -58,8 +58,6 @@ function showView(id) {
     for (const view of ["classView", "setupView", "progressView", "quizView", "resultsView"]) $(view).hidden = view !== id;
     $("sessionStats").hidden = id !== "quizView";
     $("homeButton").hidden = id === "classView";
-    $("trialNotice").hidden = !active?.isTrial || !["quizView", "resultsView"].includes(id);
-    if (active?.isTrial) $("trialUpgradeLink").href = "/plans/" + encodeURIComponent(active.section.id) + "/checkout/";
     updateResume();
     window.scrollTo({top: 0, behavior: "instant"});
 }
@@ -398,7 +396,6 @@ function renderQuestion() {
     $("feedbackBox").className = "feedback protected-content" + (q.feedback ? q.feedback.correct ? " correct" : " wrong" : "");
     $("feedbackBox").textContent = q.feedback ? q.feedback.correct ? "Correct" : "Correct Answer: " + q.feedback.correctAnswer : "";
     $("practiceControls").hidden = exam; $("examControls").hidden = false;
-    $("keyboardHint").textContent = "Keys: A–G to answer · Enter for next. Your first answer is final.";
     const complete = active.status === "complete";
     $("nextButton").textContent = complete ? "View results" : "Next";
     $("nextButton").disabled = !complete && nextUnansweredIndex() === active.index;
